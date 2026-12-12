@@ -119,15 +119,16 @@ export default function IimCutoffs() {
       ...(LAST_VERIFIED_ISO ? { dateModified: LAST_VERIFIED_ISO } : {}),
       inLanguage: "en-IN",
       isAccessibleForFree: true,
+      license: absoluteUrl("/terms"),
     },
   ];
 
   return (
     <>
       <PageSEO
-        // Not "IIM cut-off ${YEAR}": most IIMs haven't published for CAT ${YEAR}
-        // yet, so most rows are last year's policy. Say so, in search results too.
-        title="IIM CAT Cut-offs: Latest Official Minimums"
+        // "for CAT ${YEAR}" is the query; "latest official" because most IIMs
+        // haven't published for CAT ${YEAR} yet. The description says how many have.
+        title={`IIM Cut-offs for CAT ${YEAR}: Official Minimums`}
         description={`Official minimum CAT percentiles of all ${COUNT} IIMs by category. CAT ${YEAR} cut-offs: ${ON_CURRENT} of ${COUNT} out so far; other rows are last year's, updated as IIMs publish.`}
         canonical={IIM_CUTOFFS_PATH}
         jsonLd={jsonLd}
@@ -136,13 +137,14 @@ export default function IimCutoffs() {
         <Hero
           crumbs={CRUMBS}
           eyebrow="Official data · latest published policies"
-          title="IIM CAT Cut-offs: Minimum Percentiles by Category"
+          title={`IIM Cut-offs for CAT ${YEAR}: Minimum Percentiles by Category`}
           answer={
             <p>
-              The {COUNT} IIMs below publish minimum CAT percentiles for their first shortlisting stage. For a General,
-              non-PwD candidate the overall minimum ranges from {GENERAL.min} ({joinNames(GENERAL.minNames)}) to{" "}
-              {GENERAL.max} ({joinNames(GENERAL.maxNames)}); for SC candidates it ranges from {SC.min} to {SC.max}.
-              These are entry thresholds, not closing cut-offs, and every row links to the policy it comes from.
+              IIM minimum CAT percentiles range from {GENERAL.min} ({joinNames(GENERAL.minNames)}) to {GENERAL.max} (
+              {joinNames(GENERAL.maxNames)}) overall for a General, non-PwD candidate, and from {SC.min} to {SC.max} for SC
+              candidates. These are the published minimums of all {COUNT} IIMs for their first shortlisting stage
+              {ON_CURRENT < COUNT ? ` (${ON_CURRENT} already for CAT ${YEAR}, the rest from last year's policy)` : ""}: entry
+              thresholds, not closing cut-offs. Every row links to the policy it comes from.
             </p>
           }
         />

@@ -1,11 +1,25 @@
 import { Mail, Phone, MapPin, Instagram, Linkedin, Sparkles, MessageCircle } from 'lucide-react';
 import PageSEO from "@/components/SEO/PageSEO";
 import QuickLeadForm from "@/components/leads/QuickLeadForm";
+import { ORGANIZATION_REF } from "@/lib/organizationSchema";
+import { absoluteUrl } from "@/lib/siteUrl.mjs";
+
+/** ContactPage about the ProCounsel Organization; PageSEO adds the full Organization node (address, phones, email). */
+const CONTACT_JSON_LD = [
+  {
+    "@context": "https://schema.org",
+    "@type": "ContactPage",
+    name: "Contact ProCounsel",
+    url: absoluteUrl("/contact"),
+    about: ORGANIZATION_REF,
+    mainEntity: ORGANIZATION_REF,
+  },
+];
 
 export default function ContactPage() {
   return (
     <div className="min-h-screen bg-gray-50">
-      <PageSEO title="Contact ProCounsel — Career & Admission Help" description="Get in touch with ProCounsel for career counselling, college admissions guidance, and support. We're here to help students choose the right path." canonical="/contact" />
+      <PageSEO title="Contact ProCounsel — Career & Admission Help" description="Get in touch with ProCounsel for career counselling, college admissions guidance, and support. We're here to help students choose the right path." canonical="/contact" jsonLd={CONTACT_JSON_LD} />
       <main className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-22 pb-12">
         {/* Hero Section */}
         <div className="text-center mb-16">

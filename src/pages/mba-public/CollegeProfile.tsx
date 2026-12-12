@@ -35,6 +35,7 @@ import {
   ALL_COLLEGES,
   ELIGIBILITY_TOOL_PATH,
   LAST_VERIFIED,
+  LAST_VERIFIED_ISO,
   MBA_COUNSELLING_PATH,
   NIRF,
   breadcrumbJsonLd,
@@ -50,6 +51,7 @@ import {
   mbaCrumbs,
   nirfFor,
   programmesJsonLd,
+  webPageJsonLd,
   programsWithCutoffs,
   thresholdRows,
   isCombinedIntake,
@@ -248,6 +250,7 @@ function Page({ inst }: { inst: MbaCollege }) {
         description={description.length > 155 ? `${description.slice(0, 152)}…` : description}
         canonical={path}
         jsonLd={[
+          webPageJsonLd({ name: `${inst.name}: MBA fees, cut-offs and placements`, path, dateModified: LAST_VERIFIED_ISO }),
           educationalOrganizationJsonLd(inst),
           ...programmesJsonLd(inst),
           breadcrumbJsonLd(crumbs, path),

@@ -64,6 +64,10 @@ export interface CounsellingCategory {
   intro: string;
   sections: SeoSection[];
   faqs: SeoFaqItem[];
+  /** ISO date the copy was last checked or changed; shown on the page and as dateModified. */
+  updated?: string;
+  /** Official sources the copy relies on, shown under the intro and as citation. */
+  sources?: { title: string; url: string }[];
 }
 
 export const COUNSELLING_CATEGORIES: CounsellingCategory[] = [

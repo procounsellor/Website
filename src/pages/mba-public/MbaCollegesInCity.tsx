@@ -18,7 +18,9 @@ import {
 } from "@/components/mba-public/MbaPublicUi";
 import {
   ALL_COLLEGES,
+  LAST_VERIFIED_ISO,
   NIRF,
+  articleJsonLd,
   breadcrumbJsonLd,
   faqJsonLd,
   getInstitute,
@@ -44,6 +46,12 @@ function CityPage({ slug }: { slug: string }) {
   const hasCap = capNames.length > 0 && CAP_META;
   const others = MBA_CITIES.filter((c) => c.slug !== slug && isPublished(cityPath(c.slug)));
   const year = NIRF?.year ?? "";
+  /** Colleges here whose own admission documents list CAT (the question this page is searched for). */
+  const acceptCat = profiles.filter((c) => c.acceptedExams.includes("cat"));
+  const catNames = acceptCat.map((c) => c.shortName || c.name);
+  const catLine = acceptCat.length
+    ? `${acceptCat.length} of the ${profiles.length} MBA colleges in ${city.name} we have verified accept CAT scores${catNames.length <= 6 ? `: ${joinNames(catNames)}` : `, including ${joinNames(catNames.slice(0, 5))}`}.`
+    : "";
 
   const answer = (
     <p>
@@ -53,7 +61,8 @@ function CityPage({ slug }: { slug: string }) {
           {ranked[0] ? `, led by ${ranked[0].name} (rank ${ranked[0].nirf!.rank})` : ""}.{" "}
         </>
       ) : null}
-      {profiles.length > 0 ? `We have verified fees and placements for ${profiles.length} of them. ` : ""}
+      {catLine ? `${catLine} ` : ""}
+      {profiles.length > 0 ? `We have verified fees and placements for ${profiles.length} MBA colleges in ${city.name}. ` : ""}
       {hasCap
         ? `${capNames.length} institutes in ${city.name} also fill MBA/MMS seats through Maharashtra's CAP counselling, admitting on MAH-CET (or CAT) scores; their official closing percentiles are below.`
         : "Compare each institute's fees, cut-offs and placements before you shortlist."}
@@ -61,6 +70,14 @@ function CityPage({ slug }: { slug: string }) {
   );
 
   const faqs: Faq[] = [
+    ...(acceptCat.length
+      ? [
+          {
+            q: `Which MBA colleges in ${city.name} accept CAT?`,
+            a: `${catLine} Each college's own admission page lists the exams it takes; many also accept other exams (such as SNAP, XAT, NMAT, CMAT or MAH-CET), shown on its profile.`,
+          },
+        ]
+      : []),
     ...(ranked.length
       ? [
           {
@@ -96,6 +113,7 @@ function CityPage({ slug }: { slug: string }) {
         description={description.length > 155 ? `${description.slice(0, 152)}…` : description}
         canonical={path}
         jsonLd={[
+          articleJsonLd({ headline: `MBA Colleges in ${city.name}`, description, path, dateModified: LAST_VERIFIED_ISO }),
           breadcrumbJsonLd(crumbs, path),
           itemListJsonLd(
             `MBA colleges in ${city.name}`,

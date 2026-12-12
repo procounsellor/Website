@@ -179,7 +179,7 @@ export default function MbaAdmissionGuide() {
   const guides = MBA_GUIDES.map((g) => ({ to: g.path, label: g.h1, detail: g.cardDetail }));
 
   const jsonLd = [
-    articleJsonLd({ headline: TITLE, description: DESCRIPTION, path: MBA_HUB_PATH, dateModified: UPDATED_ISO }),
+    articleJsonLd({ headline: TITLE, description: DESCRIPTION, path: MBA_HUB_PATH, dateModified: UPDATED_ISO, datePublished: "2026-11-12" }),
     breadcrumbJsonLd(CRUMBS, MBA_HUB_PATH),
     faqJsonLd(FAQS),
   ];

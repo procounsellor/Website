@@ -134,6 +134,11 @@ async function mainSharded(routes, shards) {
   copyFileSync("dist/index.html", "dist/200.html");
   const parts = Array.from({ length: shards }, () => []);
   routes.forEach((route, i) => parts[i % shards].push(route));
+  // react-snap only queues /404.html when it crawls, and shards do not crawl.
+  // Without dist/404.html Cloudflare Pages falls back to SPA mode and answers
+  // every unknown URL 200 with the home page (soft 404s site-wide, which is
+  // what happened on 11 Dec). One shard renders it explicitly.
+  if (!routes.includes("/404.html")) parts[0].push("/404.html");
   console.log(`[react-snap] Prerendering ${routes.length} routes in ${shards} parallel shards`);
   await (await import("node:fs/promises")).mkdir(SHARD_ROOT, { recursive: true });
   for (let i = 0; i < shards; i++) {
@@ -151,6 +156,9 @@ async function mainSharded(routes, shards) {
     }
   }
   rmSync(SHARD_ROOT, { recursive: true, force: true });
+  if (!existsSync("dist/404.html")) {
+    console.error("[react-snap] ERROR: dist/404.html was not written; unknown URLs will answer 200 (soft 404s).");
+  }
   console.log(`[react-snap] Prerendered ${routes.length} public routes`);
 }
 

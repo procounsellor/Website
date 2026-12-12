@@ -405,6 +405,23 @@ export function articleJsonLd({
   };
 }
 
+/**
+ * WebPage node carrying the date the page shows as "updated" (the sitemap's
+ * <lastmod> is read from it). For pages that are not articles, e.g. an
+ * institute profile, whose main node describes the institute.
+ */
+export function webPageJsonLd({ name, path, dateModified }: { name: string; path: string; dateModified?: string | null }) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    name,
+    url: absoluteUrl(path),
+    publisher: ORGANIZATION_REF,
+    inLanguage: "en-IN",
+    ...(dateModified ? { dateModified } : {}),
+  };
+}
+
 /** ItemList for a list that is rendered on the page; `url` only where we link the item. */
 export function itemListJsonLd(name: string, items: { name: string; path?: string | null }[]) {
   return {

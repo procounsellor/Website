@@ -19,8 +19,10 @@ import {
   Th,
 } from "@/components/mba-public/MbaPublicUi";
 import {
+  articleJsonLd,
   breadcrumbJsonLd,
   examInfo,
+  formatDay,
   faqJsonLd,
   howToJsonLd,
   isPublished,
@@ -30,6 +32,9 @@ import {
 import { MBA_PATHS, PUBLISHED_MOCKS, examPath, freeMockPath } from "@/lib/mbaRoutes.mjs";
 import { EXAM_MOCKS, FREE_MOCK_EXAMS, type FreeMockExamId } from "@/content/examFreeMocks";
 import type { ExamInfo } from "@/data/mbaSnapshotTypes";
+
+/** The day the current set of mocks went live (3 per exam, 11 Dec 2026). Bump when mocks are added. */
+const MOCKS_UPDATED_ISO = "2026-12-11";
 
 const plural = (n: number, one: string, many = `${one}s`) => `${n} ${n === 1 ? one : many}`;
 
@@ -95,7 +100,12 @@ function Page({ e, examId }: { e: ExamInfo; examId: FreeMockExamId }) {
     },
   ];
 
+  const pageDescription =
+    mocks > 1
+      ? `Free ${name} mock tests: ${mocks} full-length mocks of ${m.questions} original questions each in the official ${name} pattern, timed and marked like the real test, with solutions.`
+      : `Free ${name} mock test with ${m.questions} original questions in the official ${name} pattern, timed and marked like the real test, with step-by-step solutions.`;
   const jsonLd = [
+    articleJsonLd({ headline: `Free ${name} Mock Test ${m.cycle} with Solutions`, description: pageDescription, path, dateModified: MOCKS_UPDATED_ISO }),
     faqJsonLd(faqs),
     howToJsonLd(`How to take and analyse a ${name} mock test`, path, m.tips),
     breadcrumbJsonLd(crumbs, path),
@@ -105,11 +115,7 @@ function Page({ e, examId }: { e: ExamInfo; examId: FreeMockExamId }) {
     <>
       <PageSEO
         title={`Free ${name} Mock Test ${m.cycle} with Solutions`}
-        description={
-          mocks > 1
-            ? `Free ${name} mock tests: ${mocks} full-length mocks of ${m.questions} original questions each in the official ${name} pattern, timed and marked like the real test, with solutions.`
-            : `Free ${name} mock test with ${m.questions} original questions in the official ${name} pattern, timed and marked like the real test, with step-by-step solutions.`
-        }
+        description={pageDescription}
         canonical={path}
         jsonLd={jsonLd}
       />
@@ -119,6 +125,7 @@ function Page({ e, examId }: { e: ExamInfo; examId: FreeMockExamId }) {
           eyebrow={`Free ${name} prep · ${name} ${m.cycle}`}
           title={`Free ${name} Mock Test ${m.cycle}`}
           officialData={false}
+          updated={formatDay(MOCKS_UPDATED_ISO)}
           answer={
             <p>
               ProCounsel gives you {mockLine} for free{mocks > 1 ? ", each with" : ":"} {m.questions} original questions in {m.minutes} minutes, in the

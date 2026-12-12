@@ -1,5 +1,6 @@
 import { Helmet } from 'react-helmet-async';
 import { absoluteUrl } from '@/lib/siteUrl.mjs';
+import { fitTitle } from '@/lib/seoTitle';
 import { hasOrganizationNode, organizationJsonLd, referencesOrganization } from '@/lib/organizationSchema';
 
 const DEFAULT_IMAGE = absoluteUrl('/og-image.png');
@@ -41,10 +42,13 @@ function withPageDefaults(schemas: object[], image: string): object[] {
 
 const MAX_BRANDED_TITLE = 65;
 
-function brandedTitle(title: string): string {
+function brandedTitle(rawTitle: string): string {
   const suffix = ` | ${SITE_NAME}`;
   // Titles written with the suffix already: keep it only if it fits.
-  if (title.endsWith(suffix)) return title.length <= MAX_BRANDED_TITLE ? title : title.slice(0, -suffix.length);
+  if (rawTitle.endsWith(suffix)) {
+    return rawTitle.length <= MAX_BRANDED_TITLE ? rawTitle : fitTitle(rawTitle.slice(0, -suffix.length));
+  }
+  const title = fitTitle(rawTitle);
   if (title.toLowerCase().includes(SITE_NAME.toLowerCase())) return title;
   const branded = `${title}${suffix}`;
   return branded.length <= MAX_BRANDED_TITLE ? branded : title;

@@ -251,10 +251,11 @@ const CollegeDetailsPageNew = () => {
           ...(collegeData.establishedYear ? { foundingDate: collegeData.establishedYear } : {}),
           address: {
             '@type': 'PostalAddress',
-            streetAddress: collegeData.collegeFullAddress || undefined,
-            addressLocality: collegeData.collegesLocationCity || undefined,
-            addressRegion: collegeData.collegesLocationState || undefined,
-            postalCode: collegeData.pincode || undefined,
+            // The records carry stray spaces (" Pune"); schema values should not.
+            streetAddress: collegeData.collegeFullAddress?.trim() || undefined,
+            addressLocality: collegeData.collegesLocationCity?.trim() || undefined,
+            addressRegion: collegeData.collegesLocationState?.trim() || undefined,
+            postalCode: String(collegeData.pincode ?? '').trim() || undefined,
             addressCountry: 'IN',
           },
         }, {

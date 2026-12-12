@@ -140,7 +140,7 @@ export default function RevampBreadcrumbs() {
     }
     // College details
     else if (path.includes('/colleges/') || path.includes('/college-details/')) {
-      // crumbs.push({ label: 'Colleges' });
+      crumbs.push({ label: 'Colleges', path: '/colleges' });
       crumbs.push({ label: 'Details' });
     }
     // Other generic pages
@@ -211,7 +211,10 @@ export default function RevampBreadcrumbs() {
     );
   }
 
-  const breadcrumbSchema = breadcrumbs.length > 0 ? {
+  // College detail pages emit their own BreadcrumbList with the college's name
+  // (CollegeDetailsPage); a second, generic "Home > Details" one confused it.
+  const pageOwnsSchema = location.pathname.includes('/college-details/');
+  const breadcrumbSchema = breadcrumbs.length > 0 && !pageOwnsSchema ? {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     "itemListElement": breadcrumbs.map((crumb, index) => ({
