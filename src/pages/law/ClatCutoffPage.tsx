@@ -85,6 +85,8 @@ export default function ClatCutoffPage() {
       temporalCoverage: "2025-12/2026-06",
       dateModified: CLAT_CUTOFFS_CHECKED.iso,
       inLanguage: "en-IN",
+      isAccessibleForFree: true,
+      license: absoluteUrl("/terms"),
     },
     {
       "@context": "https://schema.org",

@@ -29,6 +29,10 @@ interface SeoArticleProps {
   /** Small uppercase chip label above the title */
   eyebrow?: string;
   className?: string;
+  /** Visible "Last updated" line under the intro, already formatted (e.g. "12 Dec 2026"). */
+  updated?: string;
+  /** Official sources the copy relies on, listed under the intro. */
+  sources?: { title: string; url: string }[];
 }
 
 /**
@@ -45,6 +49,8 @@ export default function SeoArticle({
   accent = "#2F43F2",
   eyebrow = "ProCounsel Guide",
   className = "",
+  updated,
+  sources = [],
 }: SeoArticleProps) {
   const [expanded, setExpanded] = useState(false);
   const hasMore = sections.length > 2 || faqs.length > 0;
@@ -67,6 +73,24 @@ export default function SeoArticle({
         {intro && (
           <p className="mt-4 font-poppins text-[15px] md:text-[17px] leading-[1.85] text-[#4B5366] max-w-4xl">
             {intro}
+          </p>
+        )}
+        {(updated || sources.length > 0) && (
+          <p className="mt-3 font-poppins text-[13px] leading-6 text-[#6B7280] max-w-4xl">
+            By ProCounsel Editorial Team{updated ? ` · Last updated ${updated}` : ""}
+            {sources.length > 0 && (
+              <>
+                {" · "}Sources:{" "}
+                {sources.map((s, i) => (
+                  <span key={s.url}>
+                    {i > 0 ? ", " : ""}
+                    <a href={s.url} target="_blank" rel="noopener noreferrer" className="underline">
+                      {s.title}
+                    </a>
+                  </span>
+                ))}
+              </>
+            )}
           </p>
         )}
 

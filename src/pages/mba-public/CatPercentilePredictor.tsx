@@ -36,6 +36,7 @@ import {
 import { MBA_PATHS, percentilePath } from "@/lib/mbaRoutes.mjs";
 import { whatsappShareUrl } from "@/lib/catScore";
 import { absoluteUrl } from "@/lib/siteUrl.mjs";
+import { ORGANIZATION_REF } from "@/lib/organizationSchema";
 import {
   PERCENTILE_ANCHORS,
   PREDICTOR_SECTIONS,
@@ -180,7 +181,11 @@ export default function CatPercentilePredictor() {
       description: "Approximate overall and sectional CAT raw scores that reached each percentile in CAT 2024 and 2025 results, combined from published analyses of real scorecards.",
       url: `${absoluteUrl(PATH)}#score-vs-percentile`,
       temporalCoverage: "2024/2025",
-      creator: { "@type": "Organization", name: "ProCounsel" },
+      creator: ORGANIZATION_REF,
+      license: absoluteUrl("/terms"),
+      isAccessibleForFree: true,
+      inLanguage: "en-IN",
+      measurementTechnique: "Average of the raw scores that reached each percentile in CAT 2024 and CAT 2025 scorecards, as reported after each result",
       variableMeasured: ["CAT percentile", "Overall raw score", "VARC raw score", "DILR raw score", "QA raw score"],
       ...(UPDATED_ISO ? { dateModified: UPDATED_ISO } : {}),
     },

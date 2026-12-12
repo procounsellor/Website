@@ -28,6 +28,7 @@ import {
   articleJsonLd,
   breadcrumbJsonLd,
   faqJsonLd,
+  formatDay,
   mbaCrumbs,
   type Faq,
 } from "@/lib/mbaPublic";
@@ -45,16 +46,24 @@ import {
 } from "@/content/cat2026AnswerKey";
 import PartnerCollegesWidget from "@/components/mba-public/PartnerCollegesWidget";
 import { BUILD_DATE } from "@/lib/clientReady";
-import { CAT_2026_OBJECTION_WINDOW, catPhase } from "@/lib/catSeason";
+import { CAT_2026_OBJECTION_WINDOW, catPageUpdated, catPhase } from "@/lib/catSeason";
+import { PERCENTILE_ANCHORS, TOTAL_MAX } from "@/lib/catPercentile";
+
+const P99 = PERCENTILE_ANCHORS.find((a) => a.percentile === 99)!;
 
 const PATH = MBA_PATHS.answerKey;
 const CRUMBS = mbaCrumbs({ name: "Entrance exams", to: "/mba-entrance-exams" }, { name: "CAT 2026 answer key" });
 const TITLE = "CAT 2026 Answer Key: Official & Memory-Based";
-const DESCRIPTION =
-  "CAT 2026 answer key: official provisional key and objection window (8–10 Dec), memory-based questions with solutions, slot analysis and your score.";
-
 /** Where the official key stands, by build date (so the prerender and the first render agree). */
 const PHASE = catPhase(BUILD_DATE);
+/** Objections closed on 10 Dec 2026; every "raise an objection" line must say so after that. */
+const OBJECTIONS_CLOSED = PHASE === "resultAwaited" || PHASE === "selection";
+const DESCRIPTION = OBJECTIONS_CLOSED
+  ? "CAT 2026 answer key: official provisional key (objections closed 10 Dec), final key status, memory-based questions with solutions and slot analysis."
+  : "CAT 2026 answer key: official provisional key and objection window (8–10 Dec), memory-based questions with solutions, slot analysis and your score.";
+/** The later of the key's last edit and the day the phase copy last changed. */
+const UPDATED_ISO = catPageUpdated(BUILD_DATE, KEY_UPDATED_ISO) ?? KEY_UPDATED_ISO;
+const UPDATED = UPDATED_ISO === KEY_UPDATED_ISO ? KEY_UPDATED : formatDay(UPDATED_ISO);
 const OBJECTIONS_STATUS =
   PHASE === "objections"
     ? `Open now: ${CAT_2026_OBJECTION_WINDOW}`
@@ -100,11 +109,17 @@ const FAQS: Faq[] = [
   },
   {
     q: "Has the official CAT 2026 answer key been released?",
-    a: `Yes, the provisional one. The CAT Centre released candidates' response sheets with the provisional answer key on 3 Dec 2026 on iimcat.ac.in, and objections to the key can be raised from ${CAT_2026_OBJECTION_WINDOW}. The final answer key comes after the objections are reviewed and has not been released yet; the result follows it.`,
+    a: OBJECTIONS_CLOSED
+      ? `Yes, the provisional one. The CAT Centre released candidates' response sheets with the provisional answer key on 3 Dec 2026 on iimcat.ac.in. The objection window ran ${CAT_2026_OBJECTION_WINDOW} and is now closed. The final answer key comes after the objections are reviewed; the result follows it.`
+      : `Yes, the provisional one. The CAT Centre released candidates' response sheets with the provisional answer key on 3 Dec 2026 on iimcat.ac.in, and objections to the key can be raised from ${CAT_2026_OBJECTION_WINDOW}. The final answer key comes after the objections are reviewed and has not been released yet; the result follows it.`,
   },
   {
-    q: "How do I raise an objection to the CAT 2026 answer key?",
-    a: `Log in at iimcat.ac.in with your CAT user ID and password during the objection window (${CAT_2026_OBJECTION_WINDOW}), open the answer key objection link, choose the question by its question ID, explain why the key is wrong and pay the fee shown on the form for each question. Check the exact closing time in your login: the window closes on time.`,
+    q: OBJECTIONS_CLOSED
+      ? "Can I still raise an objection to the CAT 2026 answer key?"
+      : "How do I raise an objection to the CAT 2026 answer key?",
+    a: OBJECTIONS_CLOSED
+      ? `No. The objection window ran ${CAT_2026_OBJECTION_WINDOW} and has closed; no new objections are accepted. The IIMs review the objections received and publish the final answer key, and scores are calculated from that final key.`
+      : `Log in at iimcat.ac.in with your CAT user ID and password during the objection window (${CAT_2026_OBJECTION_WINDOW}), open the answer key objection link, choose the question by its question ID, explain why the key is wrong and pay the fee shown on the form for each question. Check the exact closing time in your login: the window closes on time.`,
   },
   {
     q: "How do I calculate my CAT 2026 score from the answer key?",
@@ -116,7 +131,7 @@ const FAQS: Faq[] = [
   },
   {
     q: "What score is needed for 99 percentile in CAT 2026?",
-    a: "There is no official table. After Slot 1, candidates estimated around 90+ raw marks overall for 99 percentile, but that is a guess from one slot; the real figure is known only when results come out. No result date is announced; the CAT 2026 bulletin says it is likely by the first week of January 2027.",
+    a: `About ${P99.overall} marks out of ${TOTAL_MAX}. In CAT 2024 and 2025 results, about ${P99.overall} marks reached the 99th percentile overall, and after Slot 1 candidates estimated 90+ for CAT 2026, so the two agree. There is no official table; the real figure is known only when results come out. No result date is announced; the CAT 2026 bulletin says it is likely by the first week of January 2027.`,
   },
 ];
 
@@ -227,7 +242,7 @@ function WhatsAppAlert({ location }: { location: string }) {
 export default function Cat2026AnswerKey() {
   const qaCount = SLOT_1_QUESTIONS.filter((q) => q.section === "QA").length;
   const jsonLd = [
-    articleJsonLd({ headline: TITLE, description: DESCRIPTION, path: PATH, dateModified: KEY_UPDATED_ISO, datePublished: "2026-11-29" }),
+    articleJsonLd({ headline: TITLE, description: DESCRIPTION, path: PATH, dateModified: UPDATED_ISO, datePublished: "2026-11-29" }),
     faqJsonLd(FAQS),
     breadcrumbJsonLd(CRUMBS, PATH),
   ];
@@ -241,13 +256,13 @@ export default function Cat2026AnswerKey() {
           eyebrow="CAT 2026 · 29 Nov 2026 · all 3 slots"
           title="CAT 2026 Answer Key, Solutions and Slot-wise Analysis"
           officialData={false}
-          updated={KEY_UPDATED}
+          updated={UPDATED}
           leadHeading="Get your expected percentile and IIM call chances"
           leadSubheading="Tell us how your attempts went. An MBA counsellor will call you with your likely percentile range and the colleges to target. Free, no login needed."
           answer={
             // Status first: "is the CAT answer key out?" is the question this page is found for.
             <p>
-              Yes. The CAT Centre released the official provisional CAT 2026 answer key with each candidate&rsquo;s response
+              The official provisional CAT 2026 answer key is out: the CAT Centre released it with each candidate&rsquo;s response
               sheet on 3 Dec 2026 at{" "}
               <a href={CAT_EXAM.officialUrl} target="_blank" rel="noopener noreferrer" className="font-medium text-[#2F43F2] underline">
                 iimcat.ac.in
@@ -300,7 +315,7 @@ export default function Cat2026AnswerKey() {
             lead={
               <p>
                 The official key is the one that decides your score. Our memory-based key below helps you recheck questions,
-                but objections can only be raised against the CAT Centre&rsquo;s provisional key, in its own portal.
+                but objections could only be raised against the CAT Centre&rsquo;s provisional key, in its own portal.
               </p>
             }
           >
@@ -335,13 +350,26 @@ export default function Cat2026AnswerKey() {
                 Save a PDF copy of the response sheet, then work out your score from it (steps below).
               </li>
             </ol>
-            <h3 className="mb-2 mt-6 font-[Poppins] text-[16px] font-semibold">How to raise an objection</h3>
-            <ol className="list-decimal space-y-1.5 pl-5 text-[14px] leading-7 text-slate-700">
-              <li>During the window ({CAT_2026_OBJECTION_WINDOW}), log in and open the answer key objection link.</li>
-              <li>Pick the question by its question ID and explain, with your working or a reference, why the key is wrong.</li>
-              <li>Pay the fee shown on the form for each question you challenge, and keep the confirmation.</li>
-              <li>The IIMs review every objection and publish the final key; recalculate your score once it is out.</li>
-            </ol>
+            {OBJECTIONS_CLOSED ? (
+              <>
+                <h3 className="mb-2 mt-6 font-[Poppins] text-[16px] font-semibold">Objections are closed</h3>
+                <p className="text-[14px] leading-7 text-slate-700">
+                  The objection window ran {CAT_2026_OBJECTION_WINDOW} and no new objections are accepted. The IIMs review
+                  the objections received and publish the final answer key; your CAT score is calculated from that final
+                  key, so recalculate once it is out.
+                </p>
+              </>
+            ) : (
+              <>
+                <h3 className="mb-2 mt-6 font-[Poppins] text-[16px] font-semibold">How to raise an objection</h3>
+                <ol className="list-decimal space-y-1.5 pl-5 text-[14px] leading-7 text-slate-700">
+                  <li>During the window ({CAT_2026_OBJECTION_WINDOW}), log in and open the answer key objection link.</li>
+                  <li>Pick the question by its question ID and explain, with your working or a reference, why the key is wrong.</li>
+                  <li>Pay the fee shown on the form for each question you challenge, and keep the confirmation.</li>
+                  <li>The IIMs review every objection and publish the final key; recalculate your score once it is out.</li>
+                </ol>
+              </>
+            )}
             <p className="mt-4">
               <a
                 href={CAT_EXAM.officialUrl}

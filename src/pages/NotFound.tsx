@@ -14,7 +14,7 @@ export default function NotFound() {
           noindex page pointing at /404 asked Google to index a URL that does
           not exist as a document. */}
       <PageSEO
-        title="Page Not Found – ProCounsel"
+        title="404: Page Not Found – ProCounsel"
         description="The page you're looking for doesn't exist. Return to ProCounsel home."
         noIndex
         canonical={false}

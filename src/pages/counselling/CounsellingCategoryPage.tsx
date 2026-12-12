@@ -55,6 +55,11 @@ function categoryKeywords(category: CounsellingCategory): string {
     .join(", ");
 }
 
+
+/** "2026-12-12" -> "12 Dec 2026", fixed to UTC so the prerender and the browser agree. */
+const formatUpdated = (iso: string) =>
+  new Date(`${iso}T00:00:00Z`).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" });
+
 export default function CounsellingCategoryPage({ slug: slugProp }: { slug?: string } = {}) {
   // The route is registered per known slug (see AppRoutes) rather than as a
   // catch-all `/:category`, so an unknown top-level path still falls through to
@@ -138,6 +143,20 @@ export default function CounsellingCategoryPage({ slug: slugProp }: { slug?: str
   };
 
   const jsonLd = [
+    ...(category.updated
+      ? [
+          {
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            name: category.title,
+            url,
+            publisher: ORGANIZATION_REF,
+            author: { "@type": "Organization", name: "ProCounsel Editorial Team" },
+            dateModified: category.updated,
+            ...(category.sources?.length ? { citation: category.sources.map((s) => s.url) } : {}),
+          },
+        ]
+      : []),
     {
       "@context": "https://schema.org",
       "@type": "Service",
@@ -360,6 +379,8 @@ export default function CounsellingCategoryPage({ slug: slugProp }: { slug?: str
           faqs={category.faqs}
           accent={ACCENT}
           eyebrow={category.name}
+          updated={category.updated ? formatUpdated(category.updated) : undefined}
+          sources={category.sources}
         />
 
         <AdSenseUnit />

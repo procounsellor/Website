@@ -24,6 +24,7 @@ import {
   IIM_CUTOFFS_PATH,
   MBA_INSTITUTES,
   MBA_SNAPSHOT_NOT_PUBLISHED,
+  articleJsonLd,
   bandStatus,
   breadcrumbJsonLd,
   faqJsonLd,
@@ -178,7 +179,7 @@ const ENOUGH_DATA = 0.5;
 
 const pctWord = (p: number) => `${p} percentile`;
 /** When this page's copy last changed (the figures carry their own verified date). */
-const CONTENT_UPDATED = "2026-12-01";
+const CONTENT_UPDATED = "2026-12-12";
 
 export default function PercentileColleges({ p }: { p: number }) {
   const path = percentilePath(p);
@@ -263,6 +264,15 @@ export default function PercentileColleges({ p }: { p: number }) {
       : iimNames.length >= Math.ceil(iimsWithOverall * 0.75)
         ? `Yes, you can be considered: as a General-category candidate, ${p} percentile clears the published overall minimum at ${iimNames.length} of the ${iimCount} IIMs, if your sectional percentiles clear too.`
         : `Possibly, at some IIMs: as a General-category candidate, ${p} percentile clears the published overall minimum at ${iimNames.length} of the ${iimCount} IIMs${iimNames.length <= 6 ? ` (${joinNames(iimNames)})` : ""}, if your sectional percentiles clear too.`;
+  // A direct answer to "is it good?", from the same published minimums as the verdict.
+  const goodVerdict =
+    iimNames.length > 0 && iimNames.length >= Math.ceil(iimsWithOverall * 0.75)
+      ? `Yes. As a General-category candidate, ${p} percentile clears the published overall minimum at ${iimNames.length} of the ${iimCount} IIMs.`
+      : iimNames.length > 0
+        ? `It is good for some IIMs, not most: as a General-category candidate, ${p} percentile clears the published overall minimum at ${iimNames.length} of the ${iimCount} IIMs (${institutesMeeting} institutes in all).`
+        : institutesMeeting > 0
+          ? `Not for the IIMs in the General category, but it clears the published figure of ${institutesMeeting} other institute${institutesMeeting === 1 ? "" : "s"}, and reserved-category IIM minimums are lower.`
+          : `Not for the colleges in our data in the General category; reserved-category minimums are lower, and other exams open more colleges.`;
   const notACall =
     "A minimum is not a call: each IIM ranks eligible applicants on a composite of CAT, academics, work experience and diversity, and the percentile at which calls go out is usually higher.";
 
@@ -303,7 +313,7 @@ export default function PercentileColleges({ p }: { p: number }) {
     },
     {
       q: `Is ${pctWord(p)} a good CAT score?`,
-      a: `A ${p} percentile means you scored higher than about ${p}% of the candidates who took the test. Whether it is "good" depends on your category, sectional scores and the colleges you want: compare it with the official minimums below and with your academic and work-experience profile rather than with a single number.`,
+      a: `${goodVerdict} A ${p} percentile means you scored higher than about ${p}% of the candidates who took the test. Sectional minimums, your category and your academic and work-experience profile still decide calls, so check the official minimums below.`,
     },
     {
       q: `Which MBA colleges accept ${pctWord(p)} in CAT?`,
@@ -330,6 +340,7 @@ export default function PercentileColleges({ p }: { p: number }) {
         description={description}
         canonical={path}
         jsonLd={[
+          articleJsonLd({ headline: `MBA Colleges Accepting ${p} Percentile in CAT`, description, path, dateModified: CONTENT_UPDATED }),
           breadcrumbJsonLd(crumbs, path),
           itemListJsonLd(
             `Programmes whose General overall CAT minimum is at or below ${p}`,

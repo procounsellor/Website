@@ -572,6 +572,9 @@ export function routeToPriority(route) {
   ) return "0.85";
   if (
     route === "/mba-admission-2027" ||
+    route === "/cat-counselling" ||
+    route === "/mba-counselling" ||
+    route === "/xat-counselling" ||
     route === "/cat-college-predictor" ||
     route === "/cat-score-calculator" ||
     route === "/cat-2026-answer-key" ||

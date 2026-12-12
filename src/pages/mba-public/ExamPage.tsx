@@ -40,6 +40,7 @@ import { ExamKeyFacts, ExamTabNav, type ExamTab, type KeyFact } from "@/componen
 import { LeadHooks } from "@/components/mba-public/LeadHooks";
 import { officialBrochure } from "@/lib/mbaCollegeText";
 import { XAT_ANSWER_KEY_PATH } from "@/lib/xatRoutes.mjs";
+import { BUILD_DATE } from "@/lib/clientReady";
 
 /** The preparation guide for an exam, where one is written (src/content/mbaPrepGuides.ts). */
 const PREP_GUIDE: Record<string, string> = {
@@ -53,15 +54,50 @@ const ANSWER_KEY_PAGE: Record<string, { label: string; to: string }> = {
   xat: { label: "Answer key", to: XAT_ANSWER_KEY_PATH },
 };
 
+type ExamDate = ExamInfo["dates"][number];
+const EXAM_DAY = /exam|test date|\(CBT\)|delivery window/i;
+const NOT_EXAM_DAY = /admit|registration|answer|result|score ?card|application|correction/i;
+
+/**
+ * When the exam is, as of the build. The first matching row used to win, so a
+ * page could lead with last cycle's exam (CMAT, Jan 2026), a window's opening
+ * day (NMAT) or miss the slots entirely (SNAP 01/02/03). Now: the upcoming
+ * exam days in date order, or, if none is left, the last one held.
+ */
+function examSchedule(e: ExamInfo, today: string = BUILD_DATE): { upcoming: ExamDate[]; lastHeld: ExamDate | null } {
+  const rows = e.dates.filter((d) => EXAM_DAY.test(d.label) && !NOT_EXAM_DAY.test(d.label));
+  const dated = rows.filter((d) => d.iso);
+  if (!dated.length) return { upcoming: rows.slice(0, 1), lastHeld: null };
+  const sorted = [...dated].sort((a, b) => a.iso!.localeCompare(b.iso!));
+  const upcoming = sorted.filter((d) => d.iso! >= today);
+  const past = sorted.filter((d) => d.iso! < today);
+  return { upcoming, lastHeld: past.length ? past[past.length - 1] : null };
+}
+
+const tent = (d: ExamDate) => `${d.value}${d.tentative ? " (tentative)" : ""}`;
+
+/** One sentence on when the exam is: the next exam days, or the last one held. */
+function examWhen(e: ExamInfo, today: string = BUILD_DATE): string | null {
+  const { upcoming, lastHeld } = examSchedule(e, today);
+  if (upcoming.length) {
+    const [next, ...rest] = upcoming.slice(0, 3);
+    return `${next.label}: ${tent(next)}${rest.length ? `; then ${rest.map((d) => `${d.label}: ${tent(d)}`).join("; ")}` : ""}.`;
+  }
+  if (lastHeld) {
+    return `${lastHeld.label}: ${lastHeld.value} (already held; check ${e.officialUrl.replace(/^https?:\/\//, "").replace(/\/$/, "")} for the next exam's dates).`;
+  }
+  return null;
+}
+
 const factValue = (e: ExamInfo, label: string) => e.facts.find((f) => f.label === label)?.value ?? null;
 
 function buildFaqs(e: ExamInfo): Faq[] {
   const faqs: Faq[] = [];
-  const examDay = e.dates.find((d) => /exam|test date/i.test(d.label) && !/admit|registration/i.test(d.label));
-  if (examDay) {
+  const when = examWhen(e);
+  if (when) {
     faqs.push({
       q: `When is ${e.shortName}?`,
-      a: `${examDay.label}: ${examDay.value}${examDay.tentative ? " (tentative)" : ""}, per the official notice. Check ${e.officialUrl} for changes.`,
+      a: `${when} Dates are from the official notice; check ${e.officialUrl} for changes.`,
     });
   }
   if (e.sections.length) {
@@ -119,7 +155,9 @@ function Page({ e }: { e: ExamInfo }) {
   const overview = examOverview(e.id);
   const accepting = ALL_COLLEGES.filter((c) => c.acceptedExams.includes(e.id));
   const faqs = buildFaqs(e);
-  const examDay = e.dates.find((d) => /exam|test date/i.test(d.label) && !/admit|registration/i.test(d.label));
+  const schedule = examSchedule(e);
+  const examDay = schedule.upcoming[0] ?? null;
+  const when = examWhen(e);
   const fees = e.facts.filter((f) => f.label.startsWith("Fee"));
   const otherFacts = e.facts.filter((f) => !f.label.startsWith("Fee"));
   const siblings = MBA_EXAMS.filter((x) => x.id !== e.id && isPublished(examPath(x.id)));
@@ -159,7 +197,11 @@ function Page({ e }: { e: ExamInfo }) {
   const keyFacts: KeyFact[] = [
     { label: "Full name", value: e.name },
     ...(e.conductingBody || overview?.conductedBy ? [{ label: "Conducted by", value: (e.conductingBody ?? overview?.conductedBy)! }] : []),
-    ...(examDay ? [{ label: "Exam date", value: `${examDay.value}${examDay.tentative ? " (tentative)" : ""}` }] : []),
+    ...(examDay
+      ? [{ label: schedule.upcoming.length > 1 ? "Next exam date" : "Exam date", value: tent(examDay) }]
+      : schedule.lastHeld
+        ? [{ label: "Last exam held", value: schedule.lastHeld.value }]
+        : []),
     ...otherFacts.filter((f) => /^(Mode|How often it is held)$/.test(f.label)).map((f) => ({ label: f.label, value: f.value })),
     ...(e.totalDurationMinutes ? [{ label: "Duration", value: `${e.totalDurationMinutes} minutes` }] : []),
     ...(e.sections.length
@@ -180,7 +222,7 @@ function Page({ e }: { e: ExamInfo }) {
     <p>
       {e.shortName} ({e.name.replace(/ \(.*\)$/, "")}) is conducted by {e.conductingBody ?? overview?.conductedBy ?? "its exam body"}
       {overview ? ` and is used for ${lowerFirstWord(overview.usedFor)}` : ""}.{" "}
-      {examDay ? `${examDay.label}: ${examDay.value}${examDay.tentative ? " (tentative)" : ""}. ` : ""}
+      {when ? `${when} ` : ""}
       {e.sections.length ? `It has ${e.sections.length} sections${e.totalDurationMinutes ? ` in ${e.totalDurationMinutes} minutes` : ""}. ` : ""}
       Every detail below links to the official notice it comes from.
     </p>
