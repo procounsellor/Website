@@ -1483,7 +1483,7 @@ export const MBA_GUIDES: MbaGuide[] = [
 
   {
     path: "/mba-resources/good-cat-percentile",
-    seoTitle: "What Is a Good CAT Percentile?",
+    seoTitle: "What Is a Good CAT Score? Percentile for IIMs",
     description:
       "What is a good CAT percentile? Official IIM minimums by category, why a minimum is not the cut-off, sectional minimums, and which colleges fit your band.",
     h1: "What Is a Good CAT Percentile for IIMs and Top B-Schools?",

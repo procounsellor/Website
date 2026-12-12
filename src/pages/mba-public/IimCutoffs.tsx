@@ -85,7 +85,7 @@ const FAQS: Faq[] = [
     a: "Enter your overall and sectional percentiles, category and gender in the CAT college predictor. It runs the same official figures as this table and marks each IIM as meets, below or can't tell yet.",
   },
   {
-    q: "Which IIM has the highest minimum CAT percentile?",
+    q: "Which IIM has the lowest cutoff, and which the highest?",
     a: `Among the ${COUNT} IIMs listed, the highest overall minimum for a General, non-PwD candidate is ${GENERAL.max} (${joinNames(GENERAL.maxNames)}) and the lowest is ${GENERAL.min} (${joinNames(GENERAL.minNames)}). A higher minimum does not mean a harder interview call, because each IIM shortlists on its own composite score after this stage.`,
   },
   {
@@ -128,7 +128,7 @@ export default function IimCutoffs() {
       <PageSEO
         // "for CAT ${YEAR}" is the query; "latest official" because most IIMs
         // haven't published for CAT ${YEAR} yet. The description says how many have.
-        title={`IIM Cut-offs for CAT ${YEAR}: Official Minimums`}
+        title={`IIM Cutoff ${YEAR}: CAT Percentile by Category`}
         description={`Official minimum CAT percentiles of all ${COUNT} IIMs by category. CAT ${YEAR} cut-offs: ${ON_CURRENT} of ${COUNT} out so far; other rows are last year's, updated as IIMs publish.`}
         canonical={IIM_CUTOFFS_PATH}
         jsonLd={jsonLd}

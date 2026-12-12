@@ -38,7 +38,7 @@ import {
 
 const PATH = MBA_PATHS.catResult;
 const CRUMBS = mbaCrumbs({ name: "Entrance exams", to: MBA_PATHS.exams }, { name: "CAT 2026 result" });
-const TITLE = "CAT 2026 Result: Date, Scorecard & Next Steps";
+const TITLE = "CAT 2026 Result: Expected Date & Scorecard";
 const H1 = "CAT 2026 Result: Date, Scorecard Download and What to Do Next";
 const DESCRIPTION =
   "CAT 2026 result status, the official date window, how to download the scorecard, scaled score vs percentile, score validity and next steps after it.";

@@ -10,6 +10,7 @@ import { initialsOf, lakh } from "@/lib/partnerFacts";
 import { webPageJsonLd } from "@/lib/webPageSchema";
 import { absoluteUrl } from "@/lib/siteUrl.mjs";
 import { trackEvent } from "@/lib/analytics";
+import { nameWithCity } from "@/lib/placeName";
 
 /**
  * /international-campuses/<slug>: one international university's campus in
@@ -26,7 +27,7 @@ function campusTitle(c: IndiaCampus): string {
 
 function campusDescription(c: IndiaCampus): string {
   const levels = [...new Set(c.programmes.map((p) => LEVEL[p.level].toLowerCase()))].join(" and ");
-  return `${c.name} (${c.city}): ${levels || "degree"} programmes, fees in rupees, eligibility and how to apply, from the university's own pages. Free admission counselling with ProCounsel.`;
+  return `${nameWithCity(c.name, c.city, " (")}: ${levels || "degree"} programmes, fees in rupees, eligibility and how to apply, from the university's own pages. Free admission counselling with ProCounsel.`;
 }
 
 function feeText(p: IndiaCampus["programmes"][number]): string {

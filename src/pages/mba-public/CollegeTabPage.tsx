@@ -468,11 +468,11 @@ function CutoffPage({ inst, partner }: { inst: MbaCollege; partner: boolean }) {
     <TabLayout
       inst={inst}
       tab="cutoff"
-      h1={`${inst.shortName} Cut-off 2027: CAT Percentile by Category`}
+      h1={`${inst.shortName} Cut-off for CAT 2026: Percentile by Category`}
       seoTitle={fit([
-        `${inst.shortName} Cut-off 2027: CAT Percentile by Category`,
-        `${inst.shortName} CAT Cut-off 2027 by Category`,
-        `${inst.shortName} CAT Cut-off 2027`,
+        `${inst.shortName} Cutoff 2026: CAT Percentile by Category`,
+        `${inst.shortName} CAT Cutoff 2026 by Category`,
+        `${inst.shortName} CAT Cutoff 2026`,
         `${inst.shortName} Cut-off`,
       ])}
       description={

@@ -40,6 +40,7 @@ import {
   type PercentileRow,
 } from "@/lib/mbaPublic";
 import { MBA_PATHS, MBA_PERCENTILES, percentilePath } from "@/lib/mbaRoutes.mjs";
+import { PERCENTILE_ANCHORS, TOTAL_MAX } from "@/lib/catPercentile";
 import { CALL_PREDICTOR, GDPI_PLAN_PATH, LOW_ACADEMICS_PATH } from "@/content/mbaInterviewGuides";
 import PercentileFilterBar from "@/components/mba-public/PercentileFilterBar";
 import { trackEvent } from "@/lib/analytics";
@@ -180,6 +181,8 @@ const ENOUGH_DATA = 0.5;
 const pctWord = (p: number) => `${p} percentile`;
 /** When this page's copy last changed (the figures carry their own verified date). */
 const CONTENT_UPDATED = "2026-12-12";
+/** The CAT cycle students search for this season ("90 percentile in CAT 2026"). */
+const CAT_YEAR = 2026;
 
 export default function PercentileColleges({ p }: { p: number }) {
   const path = percentilePath(p);
@@ -296,6 +299,7 @@ export default function PercentileColleges({ p }: { p: number }) {
     </>
   );
 
+  const marks = PERCENTILE_ANCHORS.find((a) => a.percentile === p);
   const faqs: Faq[] = [
     {
       q: `Can I get an IIM with ${pctWord(p)}?`,
@@ -315,6 +319,14 @@ export default function PercentileColleges({ p }: { p: number }) {
       q: `Is ${pctWord(p)} a good CAT score?`,
       a: `${goodVerdict} A ${p} percentile means you scored higher than about ${p}% of the candidates who took the test. Sectional minimums, your category and your academic and work-experience profile still decide calls, so check the official minimums below.`,
     },
+    ...(marks
+      ? [
+          {
+            q: `How many marks are needed for ${p} percentile in CAT?`,
+            a: `About ${marks.overall} marks out of ${TOTAL_MAX}. In the CAT 2024 and 2025 results (averaged), roughly ${marks.overall} marks reached the ${p}th percentile overall, with about ${marks.VARC} in VARC, ${marks.DILR} in DILR and ${marks.QA} in QA for the ${p}th sectional percentile. It is an estimate from past scorecards: the IIMs publish percentiles only with the result, and the marks needed shift a little each year and between slots.`,
+          },
+        ]
+      : []),
     {
       q: `Which MBA colleges accept ${pctWord(p)} in CAT?`,
       a: meets.length
@@ -336,11 +348,11 @@ export default function PercentileColleges({ p }: { p: number }) {
   return (
     <>
       <PageSEO
-        title={`MBA Colleges Accepting ${p} Percentile in CAT`}
+        title={`MBA Colleges for ${p} Percentile in CAT ${CAT_YEAR}`}
         description={description}
         canonical={path}
         jsonLd={[
-          articleJsonLd({ headline: `MBA Colleges Accepting ${p} Percentile in CAT`, description, path, dateModified: CONTENT_UPDATED }),
+          articleJsonLd({ headline: `MBA Colleges for ${p} Percentile in CAT ${CAT_YEAR}`, description, path, dateModified: CONTENT_UPDATED }),
           breadcrumbJsonLd(crumbs, path),
           itemListJsonLd(
             `Programmes whose General overall CAT minimum is at or below ${p}`,
@@ -353,7 +365,7 @@ export default function PercentileColleges({ p }: { p: number }) {
         <Hero
           crumbs={crumbs}
           eyebrow="CAT percentile · college options"
-          title={`MBA Colleges Accepting ${p} Percentile in CAT`}
+          title={`MBA Colleges for ${p} Percentile in CAT ${CAT_YEAR}`}
           answer={answer}
           updated={formatDay(CONTENT_UPDATED)}
         >

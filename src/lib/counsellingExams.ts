@@ -881,7 +881,7 @@ export const COUNSELLING_EXAMS: CounsellingCategory[] = [
     ],
     cities: ["mumbai", "delhi", "bangalore", "pune"],
     priority: "core",
-    title: "CAT Counselling 2026–27: After CAT, IIM Calls, CAP, JAP & GD-PI | ProCounsel",
+    title: "CAT Counselling 2026: IIM Calls, CAP, JAP & GD-PI | ProCounsel",
     description:
       "What to do after CAT 2026: answer key and result, IIM shortlists, CAP and JAP for some newer IIMs, WAT-PI preparation and choosing between offers. Free counselling call.",
     h1: "CAT Counselling 2026–27: What to Do After CAT, from Answer Key to Admission Offer",
@@ -1071,7 +1071,7 @@ export const COUNSELLING_EXAMS: CounsellingCategory[] = [
       "Get expert XAT counselling 2027 guidance for MBA college selection, percentile-based shortlisting, XLRI admissions and the XAT admission process.",
     h1: "XAT Counselling 2027 – MBA College & Admission Guidance",
     intro:
-      "You spent months preparing. The exam is done, the result is out, and instead of feeling relieved you are staring at your score thinking: “so… which colleges should I apply to now?” Within an hour you have a dozen tabs open — cut-off lists, rankings, a YouTube video, a forum thread. One says one thing, another says the opposite. A friend tells you to apply somewhere. A parent asks about XLRI. This page is for that moment. Not to explain what XAT is, but to help you work out what to do with the score you have.",
+      "XAT 2027 is on 3 January 2027 (2:00 to 5:00 PM), and XLRI expects to declare the result in the last week of January 2027. When your score arrives, the real question starts: “so… which colleges should I apply to now?” Within an hour you have a dozen tabs open — cut-off lists, rankings, a YouTube video, a forum thread. One says one thing, another says the opposite. A friend tells you to apply somewhere. A parent asks about XLRI. This page is for that moment. Not to explain what XAT is, but to help you work out what to do with the score you have.",
     sections: [
       {
         heading: "Choosing a college is three decisions at once",

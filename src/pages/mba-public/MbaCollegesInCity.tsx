@@ -23,6 +23,8 @@ import {
   articleJsonLd,
   breadcrumbJsonLd,
   faqJsonLd,
+  flagship,
+  formatInr,
   getInstitute,
   institutePath,
   isPublished,
@@ -52,6 +54,13 @@ function CityPage({ slug }: { slug: string }) {
   const catLine = acceptCat.length
     ? `${acceptCat.length} of the ${profiles.length} MBA colleges in ${city.name} we have verified accept CAT scores${catNames.length <= 6 ? `: ${joinNames(catNames)}` : `, including ${joinNames(catNames.slice(0, 5))}`}.`
     : "";
+
+  /** Verified total programme fees, lowest first: "MBA colleges in <city> with low fees" is a top search. */
+  const byFee = profiles
+    .map((c) => ({ name: c.shortName || c.name, fee: flagship(c)?.feeTotal ?? null }))
+    .filter((x): x is { name: string; fee: number } => typeof x.fee === "number" && x.fee > 0)
+    .sort((a, b) => a.fee - b.fee);
+  const lowFees = byFee.length >= 3 ? byFee.slice(0, 3) : [];
 
   const answer = (
     <p>
@@ -98,6 +107,14 @@ function CityPage({ slug }: { slug: string }) {
           },
         ]
       : []),
+    ...(lowFees.length
+      ? [
+          {
+            q: `Which MBA colleges in ${city.name} have low fees?`,
+            a: `Of the ${byFee.length} MBA colleges in ${city.name} with a verified total fee, the lowest are ${joinNames(lowFees.map((x) => `${x.name} (${formatInr(x.fee)})`))}. These are total programme fees as each college publishes them; check what they include (hostel, laptop, exchange) before you compare.`,
+          },
+        ]
+      : []),
     {
       q: `Should I choose an MBA college in ${city.name} for placements?`,
       a: "Being near industry helps with internships and live projects, but placements depend most on the institute itself. Read each institute's official placement report for the median salary and the share of the batch placed.",
@@ -109,7 +126,7 @@ function CityPage({ slug }: { slug: string }) {
   return (
     <>
       <PageSEO
-        title={`MBA Colleges in ${city.name}: Fees & Cut-offs`}
+        title={lowFees.length ? `MBA Colleges in ${city.name}: Low Fees & Cut-offs` : `MBA Colleges in ${city.name}: Fees & Cut-offs`}
         description={description.length > 155 ? `${description.slice(0, 152)}…` : description}
         canonical={path}
         jsonLd={[

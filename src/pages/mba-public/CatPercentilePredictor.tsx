@@ -65,7 +65,7 @@ const CRUMBS = mbaCrumbs({ name: "Entrance exams", to: "/mba-entrance-exams" }, 
 const STEPS: HowToStep[] = [
   {
     name: "Check your answers",
-    text: "Match your answers against the CAT 2026 answer key (or the official key once released) and count right and wrong answers per section.",
+    text: "Match your answers against the CAT 2026 answer key (the official provisional key came out on 3 Dec 2026) and count right and wrong answers per section.",
   },
   {
     name: "Work out your raw score",
@@ -83,6 +83,8 @@ const STEPS: HowToStep[] = [
 
 /** The 99th-percentile row of the score-vs-percentile table, quoted in the FAQ. */
 const P99 = PERCENTILE_ANCHORS.find((a) => a.percentile === 99)!;
+const P95 = PERCENTILE_ANCHORS.find((a) => a.percentile === 95)!;
+const P90 = PERCENTILE_ANCHORS.find((a) => a.percentile === 90)!;
 
 const FAQS: Faq[] = [
   {
@@ -197,7 +199,7 @@ export default function CatPercentilePredictor() {
   return (
     <>
       <PageSEO
-        title="CAT 2026 Percentile Predictor: Free Estimate"
+        title="CAT 2026 Percentile Predictor & Calculator"
         description="Free CAT 2026 percentile predictor: enter expected VARC, DILR and QA scores to estimate your overall and sectional percentile range."
         canonical={PATH}
         jsonLd={jsonLd}
@@ -213,8 +215,9 @@ export default function CatPercentilePredictor() {
           title="CAT 2026 Percentile Predictor: Estimate Your Percentile"
           answer={
             <p>
-              Enter your expected raw score in VARC, DILR and QA. The predictor estimates your overall and sectional CAT 2026
-              percentile as a range, using how real scores mapped to percentiles in past CAT results. Not sure of your score?
+              In recent CAT results, about {P99.overall} marks out of {TOTAL_MAX} reached the 99th percentile, about{" "}
+              {P95.overall} the 95th and about {P90.overall} the 90th. Enter your expected raw score in VARC, DILR and QA and
+              the predictor estimates your overall and sectional CAT 2026 percentile as a range. Not sure of your score?
               Check the{" "}
               <Link to={MBA_PATHS.answerKey} className="font-medium text-[#2F43F2] underline">
                 CAT 2026 answer key

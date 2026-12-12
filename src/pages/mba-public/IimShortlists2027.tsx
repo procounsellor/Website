@@ -48,8 +48,8 @@ import { IIMA_POLICY_2027, IIM_INDORE_POLICY_2027 } from "@/content/cat2026Resul
 
 const PATH = MBA_PATHS.shortlists2027;
 const CRUMBS = mbaCrumbs({ name: "Colleges", to: MBA_PATHS.colleges }, { name: "IIM shortlists 2027" });
-const TITLE = "IIM Shortlists 2027: Interview Call Tracker";
-const H1 = "IIM Shortlists 2027: Interview Calls and Dates Tracker";
+const TITLE = "IIM Shortlists for CAT 2026: Calls Tracker";
+const H1 = "IIM Shortlists for CAT 2026: Interview Calls and Dates Tracker";
 const DESCRIPTION =
   "Live tracker of IIM interview shortlists for 2027: status, official dates, WAT-PI format and admission policy link for all 21 IIMs plus FMS, MDI, IIFT.";
 /** The guide on the common admission process; linked once its route is live. */
