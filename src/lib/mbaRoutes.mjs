@@ -111,7 +111,7 @@ export function percentileFromSlug(slug) {
 // ── Percentile pages ─────────────────────────────────────────────────────────
 
 /** Every percentile page the architecture allows, highest first. */
-export const MBA_PERCENTILES = [99, 95, 90, 85, 80, 70, 60];
+export const MBA_PERCENTILES = [99, 95, 90, 85, 80, 75, 70, 60];
 /**
  * A band publishes when at least MIN_INSTITUTES_PER_BAND institutes — IIMs and
  * others — have a published General overall CAT figure at or below it. With

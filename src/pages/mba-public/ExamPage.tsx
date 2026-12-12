@@ -76,11 +76,21 @@ function examSchedule(e: ExamInfo, today: string = BUILD_DATE): { upcoming: Exam
 
 const tent = (d: ExamDate) => `${d.value}${d.tentative ? " (tentative)" : ""}`;
 
+/** A testing-window exam (NMAT) whose next "exam" row is the day the window closes. */
+const isWindowClose = (d: ExamDate | null | undefined): boolean => !!d && /window closes/i.test(d.label);
+const region = (d: ExamDate) => d.label.match(/\(([^)]+)\)\s*$/)?.[1] ?? null;
+
 /** One sentence on when the exam is: the next exam days, or the last one held. */
 function examWhen(e: ExamInfo, today: string = BUILD_DATE): string | null {
   const { upcoming, lastHeld } = examSchedule(e, today);
   if (upcoming.length) {
     const [next, ...rest] = upcoming.slice(0, 3);
+    if (isWindowClose(next)) {
+      // "Exam date: 20 Dec" would be wrong: 20 Dec is the last day of a weeks-long window.
+      const where = region(next) ? ` in ${region(next)}` : "";
+      const opened = lastHeld && /window opens/i.test(lastHeld.label) ? `opened on ${lastHeld.value} and ` : "";
+      return `${e.shortName} is taken in a testing window, not on one day: the window${where} ${opened}closes on ${tent(next)}. Book a slot before it closes.`;
+    }
     return `${next.label}: ${tent(next)}${rest.length ? `; then ${rest.map((d) => `${d.label}: ${tent(d)}`).join("; ")}` : ""}.`;
   }
   if (lastHeld) {
@@ -110,7 +120,7 @@ function buildFaqs(e: ExamInfo): Faq[] {
   const elig = factValue(e, "Eligibility");
   if (elig) faqs.push({ q: `Who can take ${e.shortName}?`, a: elig });
   const validity = factValue(e, "Score validity");
-  if (validity) faqs.push({ q: `How long is a ${e.shortName} score valid?`, a: validity });
+  if (validity) faqs.push({ q: `How long is ${/^(NMAT|XAT)\b/.test(e.shortName) ? "an" : "a"} ${e.shortName} score valid?`, a: validity });
   if (e.resultAndCounselling) faqs.push({ q: `How are ${e.shortName} results used for admission?`, a: e.resultAndCounselling });
   return faqs;
 }
@@ -198,7 +208,12 @@ function Page({ e }: { e: ExamInfo }) {
     { label: "Full name", value: e.name },
     ...(e.conductingBody || overview?.conductedBy ? [{ label: "Conducted by", value: (e.conductingBody ?? overview?.conductedBy)! }] : []),
     ...(examDay
-      ? [{ label: schedule.upcoming.length > 1 ? "Next exam date" : "Exam date", value: tent(examDay) }]
+      ? [
+          {
+            label: isWindowClose(examDay) ? "Testing window closes" : schedule.upcoming.length > 1 ? "Next exam date" : "Exam date",
+            value: tent(examDay),
+          },
+        ]
       : schedule.lastHeld
         ? [{ label: "Last exam held", value: schedule.lastHeld.value }]
         : []),
@@ -216,7 +231,9 @@ function Page({ e }: { e: ExamInfo }) {
     ...otherFacts.filter((f) => f.label === "Score validity").map((f) => ({ label: f.label, value: f.value })),
     { label: "Official website", value: e.officialUrl.replace(/^https?:\/\//, "").replace(/\/$/, ""), href: e.officialUrl },
   ];
-  const description = `${e.name}: ${examDay ? `exam on ${examDay.value}, ` : ""}pattern, marking, eligibility, fees and the colleges that use it, from official notices.`;
+  const description = `${e.name}: ${
+    examDay ? (isWindowClose(examDay) ? `testing window open until ${examDay.value}, ` : `exam on ${examDay.value}, `) : ""
+  }pattern, marking, eligibility, fees and the colleges that use it, from official notices.`;
 
   const answer = (
     <p>

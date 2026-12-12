@@ -524,10 +524,10 @@ export const COUNSELLING_CATEGORIES: CounsellingCategory[] = [
     ],
     cities: ["pune", "mumbai"],
     priority: "growth",
-    title: "MBA Admission Counselling 2027 | ProCounsel",
+    title: "MBA Admission Counselling After CAT 2026 | ProCounsel",
     description:
       "MBA admission counselling for CAT, XAT, SNAP, NMAT, CMAT and MAH-CET: college selection, applications, interviews and direct-admission guidance.",
-    h1: "MBA Admission Counselling 2027",
+    h1: "MBA Admission Counselling After CAT 2026: Colleges, Calls and Interviews",
     intro:
       "ProCounsel's MBA admission counselling helps you decide which entrance exams to take, which colleges to apply to with your CAT, XAT, SNAP, NMAT, CMAT or MAH-CET score, and how to handle applications, interviews and offers. We also explain direct-admission routes at private colleges. We guide the decision; admission is always the institute's call.",
     sections: [

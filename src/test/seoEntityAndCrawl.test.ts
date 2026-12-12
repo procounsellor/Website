@@ -131,7 +131,8 @@ describe("IndexNow and llms.txt", () => {
     const text = readFileSync(resolve(__dirname, "../../public/llms.txt"), "utf8");
     const urls = [...text.matchAll(/\]\((https:\/\/[^)]+)\)/g)].map((m) => m[1]);
     expect(urls.length).toBeGreaterThanOrEqual(25);
-    expect(urls.length).toBeLessThanOrEqual(60);
+    // Focused, not a sitemap: the CAT-season pages (result, cut-offs, SNAP/NMAT/XAT) took it past 60.
+    expect(urls.length).toBeLessThanOrEqual(75);
     for (const u of urls) expect(u, u).toMatch(/^https:\/\/procounsel\.co\.in\/([a-z0-9-]+\/)*$/);
   });
 });

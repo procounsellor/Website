@@ -8,6 +8,7 @@ import { CLAT_CUTOFFS_2026, CLAT_CUTOFF_YEAR } from "@/data/clatCutoffs2026";
 import { initialsOf } from "@/lib/partnerFacts";
 import { feeLine, feeTotalLine } from "@/lib/lawFees";
 import { webPageJsonLd } from "@/lib/webPageSchema";
+import { nameWithCity } from "@/lib/placeName";
 import { absoluteUrl } from "@/lib/siteUrl.mjs";
 
 /**
@@ -25,7 +26,7 @@ function lawTitle(c: LawCollege): string {
 
 function lawDescription(c: LawCollege): string {
   const degrees = lawDegrees(c).replace(/^Law: /, "");
-  return `${c.name}, ${c.city}: ${degrees} fees, seats, eligibility and admission through ${c.exams.join(", ")}, from the college's own documents. Free admission counselling with ProCounsel.`;
+  return `${nameWithCity(c.name, c.city, ", ")}: ${degrees} fees, seats, eligibility and admission through ${c.exams.join(", ")}, from the college's own documents. Free admission counselling with ProCounsel.`;
 }
 
 export function LawLogo({ college, size = "lg" }: { college: LawCollege; size?: "lg" | "md" | "sm" }) {

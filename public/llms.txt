@@ -4,12 +4,17 @@
 
 ## After CAT 2026
 
-- [CAT 2026 answer key](https://procounsel.co.in/cat-2026-answer-key/): memory-based questions with solutions, slot by slot
+- [CAT 2026 answer key](https://procounsel.co.in/cat-2026-answer-key/): official provisional key status (released 3 Dec 2026, objections closed 10 Dec 2026), memory-based questions with solutions, slot by slot
+- [CAT 2026 result](https://procounsel.co.in/cat-2026-result/): expected result date (first week of January 2027 per the CAT bulletin), how to download the scorecard and what happens after
+- [CAT score calculator](https://procounsel.co.in/cat-score-calculator/): your exact CAT score from your response sheet link (+3, −1 for a wrong MCQ, 0 for a wrong TITA)
 - [CAT percentile predictor](https://procounsel.co.in/cat-percentile-predictor/): expected score to an estimated percentile range
 - [CAT 2026 response sheet](https://procounsel.co.in/mba-resources/cat-response-sheet/): how to download it and calculate your score
 - [IIM call predictor](https://procounsel.co.in/iim-call-predictor/): composite score against each IIM's published shortlisting formula and minimums
 - [IIM shortlisting criteria](https://procounsel.co.in/mba-resources/iim-shortlisting-criteria/): every IIM's shortlisting weights, from its admission policy
 - [IIM cut-offs](https://procounsel.co.in/mba-colleges/iim-cutoffs/): official minimum CAT percentiles by category
+- [IIM shortlists 2027](https://procounsel.co.in/iim-shortlists-2027/): interview call tracker: which IIMs have released their shortlists after the CAT 2026 result, with links to each
+- [MBA colleges at 99 percentile](https://procounsel.co.in/mba-colleges/mba-colleges-at-99-percentile/): IIMs and other programmes whose published minimums a 99 CAT percentile clears
+- [MBA colleges at 95 percentile](https://procounsel.co.in/mba-colleges/mba-colleges-at-95-percentile/): IIMs and other programmes whose published minimums a 95 CAT percentile clears
 - [XAT 2027 answer key](https://procounsel.co.in/xat-2027-answer-key/): response sheet and answer key status, 2025 and 2026 release dates, and a score calculator with the 2027 marking (+1, −0.25, −0.10 per unanswered question after 12)
 - [Good CAT percentile](https://procounsel.co.in/mba-resources/good-cat-percentile/): what a given percentile means for IIM and non-IIM options
 - [CAT 50 to 85 percentile options](https://procounsel.co.in/mba-resources/cat-50-to-85-percentile-options/): colleges whose published CAT figure falls in each band from 50 to 85, other exams still ahead, Maharashtra CAP and PGDM routes, and when to retake CAT
@@ -53,6 +58,10 @@
 - [CAT syllabus](https://procounsel.co.in/mba-resources/cat-syllabus/): VARC, DILR and Quant topics
 - [Free CAT mock tests](https://procounsel.co.in/free-cat-mock-test/): full-length and sectional, timed, with solutions
 - [Free XAT, SNAP, NMAT and CMAT mock tests](https://procounsel.co.in/free-xat-mock-test/): original full-length mocks in each exam's pattern, with solutions (also /free-snap-mock-test/, /free-nmat-mock-test/, /free-cmat-mock-test/)
+- [SNAP 2026 exam](https://procounsel.co.in/mba-entrance-exams/snap/): SNAP 01, 02 and 03 dates (13, 19 and 26 Dec 2026), pattern, marking and the Symbiosis institutes that use it
+- [NMAT exam](https://procounsel.co.in/mba-entrance-exams/nmat/): testing window (closes 20 Dec 2026 in India), pattern, scoring and the colleges that accept it
+- [XAT 2027 exam](https://procounsel.co.in/mba-entrance-exams/xat/): exam date (3 Jan 2027), pattern, marking and the colleges that accept it
+- [MBA admission deadlines](https://procounsel.co.in/mba-admission-deadlines/): B-school application and exam deadlines for 2027 admission
 - [SNAP 2026 answer key](https://procounsel.co.in/snap-2026-answer-key/): test-wise key status for SNAP 01, 02 and 03 (13, 19 and 26 Dec 2026), score calculator (+1/−0.25, out of 60), pattern and the 12 Jan 2027 result date
 - [CAT previous year papers](https://procounsel.co.in/cat-previous-year-papers/): actual papers as free timed tests
 

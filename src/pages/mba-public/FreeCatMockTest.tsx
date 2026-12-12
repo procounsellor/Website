@@ -29,7 +29,9 @@ import {
   PYQ_PAPERS_PATH,
   SCORE_CALCULATOR_PATH,
   breadcrumbJsonLd,
+  articleJsonLd,
   faqJsonLd,
+  formatDay,
   howToJsonLd,
   isPublished,
   mbaCrumbs,
@@ -48,6 +50,8 @@ const OTHER_EXAM_MOCKS = FREE_MOCK_EXAMS.filter((id) => isPublished(freeMockPath
 }));
 
 const YEAR = CAT_LATEST.year;
+/** Last content change: links to the XAT, SNAP, NMAT and CMAT mock pages (11 Dec 2026). */
+const CONTENT_UPDATED_ISO = "2026-12-11";
 /** After CAT 2026 the page targets the next cycle; the pattern stays CAT 2026's until a CAT 2027 notice says otherwise. */
 const HELD = catHeld(BUILD_DATE);
 const CYCLE = HELD ? YEAR + 1 : YEAR;
@@ -155,7 +159,10 @@ const FAQS: Faq[] = [
 ];
 
 export default function FreeCatMockTest() {
+  const title = `Free CAT Mock Tests ${CYCLE} with Solutions`;
+  const description = `${FULL_MOCKS} free full-length CAT ${CYCLE} mocks and ${SECTIONALS} sectionals in the official pattern: ${QUESTIONS} original questions with step-by-step solutions.`;
   const jsonLd = [
+    articleJsonLd({ headline: title, description, path: FREE_MOCKS_PATH, dateModified: CONTENT_UPDATED_ISO, datePublished: "2026-11-12" }),
     faqJsonLd(FAQS),
     howToJsonLd("How to take and analyse a CAT mock test", FREE_MOCKS_PATH, STEPS),
     breadcrumbJsonLd(CRUMBS, FREE_MOCKS_PATH),
@@ -164,14 +171,15 @@ export default function FreeCatMockTest() {
   return (
     <>
       <PageSEO
-        title={`Free CAT Mock Tests ${CYCLE} with Solutions`}
-        description={`${FULL_MOCKS} free full-length CAT ${CYCLE} mocks and ${SECTIONALS} sectionals in the official pattern: ${QUESTIONS} original questions with step-by-step solutions.`}
+        title={title}
+        description={description}
         canonical={FREE_MOCKS_PATH}
         jsonLd={jsonLd}
       />
       <PageShell>
         <Hero
           crumbs={CRUMBS}
+          updated={formatDay(CONTENT_UPDATED_ISO)}
           eyebrow={`Free CAT prep · CAT ${CYCLE}`}
           title={`Free CAT Mock Tests ${CYCLE}`}
           officialData={false}

@@ -3,6 +3,8 @@ import type { MbaGuide } from "@/content/mbaGuides";
 import { CAT_2026_KEY_DATES, CAT_EXAM, CAT_MARKING_SOURCE } from "@/lib/mbaPublic";
 import { PERCENTILE_ANCHORS } from "@/lib/catPercentile";
 import { MBA_PATHS, examPath } from "@/lib/mbaRoutes.mjs";
+import { BUILD_DATE } from "@/lib/clientReady";
+import { catPageUpdated, catPhase } from "@/lib/catSeason";
 
 /**
  * Post-CAT guides: the response sheet, answer key objections and what comes
@@ -12,7 +14,12 @@ import { MBA_PATHS, examPath } from "@/lib/mbaRoutes.mjs";
  * the copy asks readers to confirm exact times in their candidate login.
  */
 
-const UPDATED = "2026-12-03";
+const CONTENT_UPDATED = "2026-12-03";
+const PHASE = catPhase(BUILD_DATE);
+/** True once the 8–10 Dec 2026 objection window is over. */
+const OBJECTIONS_CLOSED = PHASE === "resultAwaited" || PHASE === "selection";
+/** The day the phase wording last changed, when that is later than the content review. */
+const UPDATED = catPageUpdated(BUILD_DATE, CONTENT_UPDATED) ?? CONTENT_UPDATED;
 const SCORE_CALCULATOR = "/cat-score-calculator";
 
 const bulletin = CAT_2026_KEY_DATES.find((d) => d.label === "Admit card download")?.source;
@@ -24,7 +31,7 @@ const CAT_WEBSITE: OfficialSource = {
   title: "CAT 2026 official website (iimcat.ac.in): candidate login, response sheet and objections",
   url: "https://iimcat.ac.in/",
   year: 2026,
-  retrievedAt: UPDATED,
+  retrievedAt: CONTENT_UPDATED,
 } as OfficialSource;
 
 const present = <T,>(xs: (T | null | undefined | false)[]): T[] => xs.filter(Boolean) as T[];
@@ -41,12 +48,19 @@ export const CAT_RESULT_GUIDES: MbaGuide[] = [
   {
     path: "/mba-resources/cat-response-sheet",
     seoTitle: "CAT 2026 Response Sheet: Download & Score",
-    description:
-      "CAT 2026 response sheet: how to download it from iimcat.ac.in, what it shows, how to calculate your score from it and how to object to the answer key.",
+    description: OBJECTIONS_CLOSED
+      ? "CAT 2026 response sheet: how to download it from iimcat.ac.in, what it shows and how to calculate your score. Objections closed on 10 Dec 2026."
+      : "CAT 2026 response sheet: how to download it from iimcat.ac.in, what it shows, how to calculate your score from it and how to object to the answer key.",
     h1: "CAT 2026 Response Sheet: How to Download It and Calculate Your Score",
     answer:
-      "The CAT 2026 response sheet shows every question you were given, the answer you marked and the provisional answer key. The CAT Centre released it on 3 December 2026 on iimcat.ac.in. Download it with your CAT login, paste its link into a score calculator for your exact score, and raise objections in the window from 8 to 10 December if a key looks wrong.",
-    cardDetail: "Download steps, what it shows, your exact score and the objection process",
+      `The CAT 2026 response sheet shows every question you were given, the answer you marked and the provisional answer key. The CAT Centre released it on 3 December 2026 on iimcat.ac.in. Download it with your CAT login, paste its link into a score calculator for your exact score${
+        OBJECTIONS_CLOSED
+          ? ". The objection window ran from 8 to 10 December and is closed; the final key and the result are awaited, likely by the first week of January 2027."
+          : ", and raise objections in the window from 8 to 10 December if a key looks wrong."
+      }`,
+    cardDetail: OBJECTIONS_CLOSED
+      ? "Download steps, what it shows, your exact score and what happens next"
+      : "Download steps, what it shows, your exact score and the objection process",
     updated: UPDATED,
     tool: {
       to: SCORE_CALCULATOR,
@@ -57,7 +71,9 @@ export const CAT_RESULT_GUIDES: MbaGuide[] = [
       "The response sheet is your own paper: each question, the answer you marked and the provisional answer key.",
       "Download it from iimcat.ac.in with your CAT user ID and password; save a PDF copy straight away.",
       "Scoring: +3 for a correct answer, −1 for a wrong MCQ, 0 for a wrong TITA or an unanswered question.",
-      "Objections to the provisional key: 8 to 10 December 2026, as announced on iimcat.ac.in.",
+      OBJECTIONS_CLOSED
+        ? "Objections to the provisional key ran from 8 to 10 December 2026 and are closed; the final key comes with the result."
+        : "Objections to the provisional key: 8 to 10 December 2026, as announced on iimcat.ac.in.",
     ],
     sections: [
       {
@@ -71,13 +87,15 @@ export const CAT_RESULT_GUIDES: MbaGuide[] = [
           rows: present([
             examDay ? ["CAT 2026 exam", examDay.value] : null,
             ["Response sheet and provisional answer key", "3 December 2026"],
-            ["Objection window for the answer key", "8 to 10 December 2026"],
+            ["Objection window for the answer key", OBJECTIONS_CLOSED ? "8 to 10 December 2026 (closed)" : "8 to 10 December 2026"],
             ["Final answer key", "After objections are reviewed"],
             result ? ["Result", "Likely by the first week of January 2027 (CAT 2026 bulletin)"] : null,
           ]),
         },
         notes: [
-          "The response sheet and objection dates are the CAT Centre's announcements on iimcat.ac.in. Check the exact closing time in your candidate login: windows close on time and are not usually extended.",
+          OBJECTIONS_CLOSED
+            ? "The response sheet and objection dates are the CAT Centre's announcements on iimcat.ac.in."
+            : "The response sheet and objection dates are the CAT Centre's announcements on iimcat.ac.in. Check the exact closing time in your candidate login: windows close on time and are not usually extended.",
         ],
       },
       {
@@ -147,23 +165,32 @@ export const CAT_RESULT_GUIDES: MbaGuide[] = [
           { to: MBA_PATHS.callPredictor, label: "IIM call predictor" },
         ],
       },
-      {
-        h2: "How do you object to the CAT 2026 answer key?",
-        paragraphs: [
-          "If you believe the provisional key is wrong for a question, you can challenge it during the objection window (8 to 10 December 2026, as announced). Check carefully first: the IIMs change a key only when the objection holds up.",
-        ],
-        bullets: [
-          "Log in at iimcat.ac.in during the window and open the answer key objection link.",
-          "Pick the question by its Question ID and state the answer you believe is correct.",
-          "Explain why, briefly and precisely, and attach supporting material if the form allows it.",
-          "Pay the objection fee for each question challenged (reported as ₹1,200 per question in recent years, refunded if the objection is accepted; check the fee on the form).",
-          "The IIMs review every objection; the final key is used for the result, so recalculate your score once it is out.",
-        ],
-      },
+      OBJECTIONS_CLOSED
+        ? {
+            h2: "Can you still object to the CAT 2026 answer key?",
+            paragraphs: [
+              "No. The objection window ran from 8 to 10 December 2026 and has closed; no new objections are accepted. The IIMs review the objections they received, fix the final answer key and use it for the result. If a question's key changes, every candidate's score for that question is recalculated, so recheck your score with the final key once it is out.",
+            ],
+          }
+        : {
+            h2: "How do you object to the CAT 2026 answer key?",
+            paragraphs: [
+              "If you believe the provisional key is wrong for a question, you can challenge it during the objection window (8 to 10 December 2026, as announced). Check carefully first: the IIMs change a key only when the objection holds up.",
+            ],
+            bullets: [
+              "Log in at iimcat.ac.in during the window and open the answer key objection link.",
+              "Pick the question by its Question ID and state the answer you believe is correct.",
+              "Explain why, briefly and precisely, and attach supporting material if the form allows it.",
+              "Pay the objection fee for each question challenged (reported as ₹1,200 per question in recent years, refunded if the objection is accepted; check the fee on the form).",
+              "The IIMs review every objection; the final key is used for the result, so recalculate your score once it is out.",
+            ],
+          },
       {
         h2: "What happens after the response sheet?",
         bullets: [
-          "Objections are reviewed and the final answer key is fixed.",
+          OBJECTIONS_CLOSED
+            ? "The objections received are reviewed and the final answer key is fixed."
+            : "Objections are reviewed and the final answer key is fixed.",
           "Scores are normalised across the three slots, so your scaled score can differ from the raw score on your sheet.",
           "The result and percentiles come out, likely by the first week of January 2027 according to the CAT 2026 bulletin.",
           "IIMs and other CAT colleges then shortlist for WAT, GD and PI rounds using percentiles, sectional minimums and academic profile.",
@@ -199,7 +226,9 @@ export const CAT_RESULT_GUIDES: MbaGuide[] = [
       },
       {
         q: "What is the fee to challenge the CAT answer key?",
-        a: "In recent years it was ₹1,200 per question, refunded if the objection is accepted. Check the fee shown on the objection form in your login.",
+        a: OBJECTIONS_CLOSED
+          ? "In recent years it was ₹1,200 per question, refunded if the objection is accepted. For CAT 2026 the objection window closed on 10 December 2026."
+          : "In recent years it was ₹1,200 per question, refunded if the objection is accepted. Check the fee shown on the objection form in your login.",
       },
     ],
     sources: present<OfficialSource | Source>([CAT_WEBSITE, bulletin, CAT_MARKING_SOURCE, CAT_EXAM.versions[0]?.source]),

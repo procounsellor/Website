@@ -75,7 +75,7 @@ describe("/cat-2026-result", () => {
     renderAt(MBA_PATHS.catResult, <Cat2026Result />);
     expect(screen.getAllByRole("heading", { level: 1 })).toHaveLength(1);
     await waitFor(() => expect(canonical()).toBe("https://procounsel.co.in/cat-2026-result/"));
-    expect(document.title).toBe("CAT 2026 Result: Date, Scorecard & Next Steps | ProCounsel");
+    expect(document.title).toBe("CAT 2026 Result: Expected Date & Scorecard | ProCounsel");
     const article = ld().find((n) => n?.["@type"] === "Article");
     expect(article.datePublished).toMatch(/^\d{4}-\d{2}-\d{2}$/);
     expect(article.dateModified).toMatch(/^\d{4}-\d{2}-\d{2}$/);

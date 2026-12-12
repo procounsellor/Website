@@ -84,6 +84,8 @@ export interface CityContent {
 
 export function buildCityContent(c: CounsellingCity): CityContent {
   const { city, state, stateExam } = c;
+  // Delhi is its own state: "Delhi, Delhi" reads like a template bug.
+  const cityState = state && state.toLowerCase() !== city.toLowerCase() ? `${city}, ${state}` : city;
   const examLine = stateExam
     ? `Alongside national exams like JEE Main, NEET and CUET, students here also navigate ${stateExam} for state-quota seats`
     : `Students here navigate national entrance exams like JEE Main, NEET and CUET`;
@@ -97,7 +99,7 @@ export function buildCityContent(c: CounsellingCity): CityContent {
 
   const intro =
     variant === 0
-      ? `Choosing the right college and career path in ${city} shouldn't come down to guesswork or well-meaning but generic advice. ProCounsel connects students and parents in ${city}, ${state} with experienced, verified education counsellors who give personalised college admission counselling — from shortlisting colleges and understanding cut-offs to entrance-exam strategy, form filling, document verification and counselling rounds. ${examLine}, and the right guidance makes all the difference.`
+      ? `Choosing the right college and career path in ${city} shouldn't come down to guesswork or well-meaning but generic advice. ProCounsel connects students and parents in ${cityState} with experienced, verified education counsellors who give personalised college admission counselling — from shortlisting colleges and understanding cut-offs to entrance-exam strategy, form filling, document verification and counselling rounds. ${examLine}, and the right guidance makes all the difference.`
       : `Every year, thousands of students across ${city} and ${state} face the same overwhelming question — which college, which course, and how to actually get in. ProCounsel gives you honest, one-on-one college admission counselling in ${city} from verified counsellors who know how admissions really work. ${instituteLine}, so having someone map a clear, realistic plan for you is invaluable.`;
 
   const sections: CityContent["sections"] = [
@@ -160,8 +162,8 @@ export function buildCityContent(c: CounsellingCity): CityContent {
   ];
 
   return {
-    metaTitle: `College Admission Counselling in ${city}`,
-    metaDescription: `Admission and career counselling in ${city}, ${state}: verified counsellors and college seniors for JEE, NEET${stateExam ? `, ${stateExam}` : ""}, CUET and study abroad, online.`,
+    metaTitle: `MBA & College Admission Counselling in ${city}`,
+    metaDescription: `Admission and career counselling in ${cityState}: verified counsellors and college seniors for JEE, NEET${stateExam ? `, ${stateExam}` : ""}, CUET and study abroad, online.`,
     keywords: [
       `college admission counselling in ${city}`,
       `career counselling in ${city}`,

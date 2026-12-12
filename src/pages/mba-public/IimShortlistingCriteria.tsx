@@ -97,7 +97,7 @@ export default function IimShortlistingCriteria() {
   }));
   const jsonLd = [
     articleJsonLd({
-      headline: "IIM Shortlisting Criteria 2027: Composite Score Weights of All IIMs",
+      headline: "IIM Shortlisting Criteria for CAT 2026: Composite Score Weights of All IIMs",
       description: "Every IIM's interview-shortlisting formula from its official admission policy, compared.",
       path: PATH,
       dateModified: POLICIES.map((c) => c.source.retrievedAt).sort().pop(),
@@ -108,7 +108,7 @@ export default function IimShortlistingCriteria() {
   return (
     <>
       <PageSEO
-        title={`IIM Shortlisting Criteria 2027: All ${MBA_INSTITUTES.length} IIMs`}
+        title={`IIM Shortlisting Criteria 2026: All ${MBA_INSTITUTES.length} IIMs`}
         description="Every IIM's official interview-shortlisting formula compared: weights for CAT, Class 10, 12, graduation, work experience and diversity, with sources."
         canonical={PATH}
         jsonLd={jsonLd}
@@ -117,7 +117,7 @@ export default function IimShortlistingCriteria() {
         <Hero
           crumbs={CRUMBS}
           eyebrow="IIM admissions"
-          title="IIM Shortlisting Criteria 2027: How Each IIM Builds Its Composite Score"
+          title="IIM Shortlisting Criteria for CAT 2026: How Each IIM Builds Its Composite Score"
           updated={UPDATED}
           answer={
             <p>

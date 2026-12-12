@@ -4,7 +4,9 @@ import { ADMISSION_YEAR } from "@/lib/admissionYear";
 import { type EventItem } from "@/api/deadlines";
 import { useDeadlinesList } from "@/hooks/useDeadlines";
 import CrawlableIndex from "@/components/SEO/CrawlableIndex";
-import { useNavigate } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
+import { BUILD_DATE } from "@/lib/clientReady";
+import { MBA_PATHS } from "@/lib/mbaRoutes.mjs";
 import { Search, SlidersHorizontal, X } from "lucide-react";
 import {
   Select,
@@ -50,6 +52,13 @@ export default function DeadlinesPage() {
     });
   })();
 
+  // Compared as ISO days, so the prerender and the browser agree on the build day.
+  const isPast = (event: EventItem): boolean => {
+    const iso = event.endDate ? new Date(event.endDate).toISOString().slice(0, 10) : "";
+    return !!iso && iso < BUILD_DATE;
+  };
+  const upcomingCount = activeEvents.filter((e) => !isPast(e)).length;
+
   const getEventFees = (event: EventItem): number | null => {
     const anyEvent = event as EventItem & {
       fees?: number;
@@ -71,6 +80,10 @@ export default function DeadlinesPage() {
       return matchesSearch && matchesType && matchesFee;
     })
     .sort((a, b) => {
+      // Upcoming deadlines first: a page that opens on last spring's exams answers nothing.
+      const pastA = isPast(a);
+      const pastB = isPast(b);
+      if (pastA !== pastB) return pastA ? 1 : -1;
       if (selectedSort === "date-asc") return new Date(a.endDate).getTime() - new Date(b.endDate).getTime();
       if (selectedSort === "date-desc") return new Date(b.endDate).getTime() - new Date(a.endDate).getTime();
       if (selectedSort === "title") return a.title.localeCompare(b.title);
@@ -160,7 +173,7 @@ export default function DeadlinesPage() {
              {/* Top Action Bar */}
              <div className="w-full bg-white border border-[#E3E8F4] rounded-[8px] px-5 h-[72px] flex items-center justify-between shadow-sm">
                 <h1 className="text-[20px] font-semibold text-[#0E1629] hidden sm:block">
-                  Deadlines
+                  Admission Deadlines
                 </h1>
                 
                 <div className="flex items-center gap-6 w-full sm:w-auto justify-between sm:justify-end">
@@ -195,6 +208,17 @@ export default function DeadlinesPage() {
                    </div>
                 </div>
              </div>
+
+             <p className="text-[14px] leading-6 text-[#525055]">
+               {upcomingCount > 0
+                 ? `${upcomingCount} upcoming exam and application deadline${upcomingCount === 1 ? "" : "s"}, soonest first; past ones are listed after them.`
+                 : "No upcoming deadlines are listed here right now; past ones are kept below for reference."}
+               {" "}For MBA 2027 (CAT, XAT, SNAP, NMAT and B-school application dates), see the{" "}
+               <Link to={MBA_PATHS.deadlines} className="font-semibold text-[#2F43F2] underline">
+                 MBA admission deadlines
+               </Link>
+               .
+             </p>
 
              {/* States: Loading, Error, Empty */}
              {isLoading && (
