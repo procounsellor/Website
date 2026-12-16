@@ -242,9 +242,13 @@ export default function CatEligibilityTool() {
           answer={
             <p>
               Enter your CAT percentile and category to see, for each of the {COUNT} IIMs, whether you meet the
-              minimum percentiles it published for its first shortlisting stage. For General candidates these minimums
-              run from {GENERAL.min} overall ({joinNames(GENERAL.minNames)}) to {GENERAL.max} (
-              {joinNames(GENERAL.maxNames)}). Clearing a minimum makes you eligible to be considered; it is not a
+              minimum percentiles it published for its first shortlisting stage.{" "}
+              {/* Phones: straight to the tool. */}
+              <span className="hidden md:inline">
+                For General candidates these minimums run from {GENERAL.min} overall ({joinNames(GENERAL.minNames)}) to{" "}
+                {GENERAL.max} ({joinNames(GENERAL.maxNames)}).{" "}
+              </span>
+              Clearing a minimum makes you eligible to be considered; it is not a
               cut-off and not a prediction of an interview call.
             </p>
           }

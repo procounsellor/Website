@@ -227,13 +227,19 @@ export default function CatScoreCalculator() {
           title={`CAT ${YEAR} Score Calculator: Your Score from the Response Sheet`}
           answer={
             <p>
-              Paste your CAT {YEAR} response sheet link and get your exact VARC, DILR, QA and total raw score: every
-              answer is checked against the official answer key in your sheet. No link? Enter your counts by hand below.
-              The calculator applies the official CAT marking scheme
-              {SCHEME
-                ? ` (${signed(SCHEME.mcqCorrect)} for a correct answer, ${signed(SCHEME.mcqWrong)} for a wrong MCQ, ${SCHEME.titaWrong} for a wrong TITA)`
-                : ""}{" "}
-              and shows an estimated percentile range; the IIMs publish official percentiles only with the result.
+              Paste your CAT {YEAR} response sheet link and get your exact VARC, DILR, QA and total raw score
+              {/* Phones: straight to the tool. The marking scheme has its own section below. */}
+              <span className="hidden md:inline">
+                : every answer is checked against the official answer key in your sheet
+              </span>
+              . No link? Enter your counts by hand below.
+              <span className="hidden md:inline">
+                {" "}The calculator applies the official CAT marking scheme
+                {SCHEME
+                  ? ` (${signed(SCHEME.mcqCorrect)} for a correct answer, ${signed(SCHEME.mcqWrong)} for a wrong MCQ, ${SCHEME.titaWrong} for a wrong TITA)`
+                  : ""}{" "}
+                and shows an estimated percentile range; the IIMs publish official percentiles only with the result.
+              </span>
             </p>
           }
         />

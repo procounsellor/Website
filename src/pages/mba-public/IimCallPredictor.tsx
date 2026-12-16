@@ -374,9 +374,14 @@ export default function IimCallPredictor() {
           answer={
             <p>
               Enter your CAT percentiles, category, academics and work experience. For each of the {COUNT} IIMs you see
-              whether you clear its official minimum percentiles (and if not, on which section), and your composite score under the
-              shortlisting formula in its own admission policy. It is an estimate: IIMs do not publish the composite at
-              which calls stop.
+              whether you clear its official minimum percentiles
+              {/* Phones: straight to the tool. The note under this line and "How is the estimate worked out?" say the rest. */}
+              <span className="hidden md:inline"> (and if not, on which section)</span>, and your composite score under the
+              shortlisting formula in its own admission policy.
+              <span className="hidden md:inline">
+                {" "}
+                It is an estimate: IIMs do not publish the composite at which calls stop.
+              </span>
             </p>
           }
         >

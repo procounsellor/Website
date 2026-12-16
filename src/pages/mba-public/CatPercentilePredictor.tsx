@@ -216,8 +216,12 @@ export default function CatPercentilePredictor() {
           title="CAT 2026 Percentile Predictor: Estimate Your Percentile"
           answer={
             <p>
-              In recent CAT results, about {P99.overall} marks out of {TOTAL_MAX} reached the 99th percentile, about{" "}
-              {P95.overall} the 95th and about {P90.overall} the 90th. Enter your expected raw score in VARC, DILR and QA and
+              {/* Phones: straight to the tool. The same figures are in the FAQ below. */}
+              <span className="hidden md:inline">
+                In recent CAT results, about {P99.overall} marks out of {TOTAL_MAX} reached the 99th percentile, about{" "}
+                {P95.overall} the 95th and about {P90.overall} the 90th.{" "}
+              </span>
+              Enter your expected raw score in VARC, DILR and QA and
               the predictor estimates your overall and sectional CAT 2026 percentile as a range. Not sure of your score?
               Check the{" "}
               <Link to={MBA_PATHS.answerKey} className="font-medium text-[#2F43F2] underline">

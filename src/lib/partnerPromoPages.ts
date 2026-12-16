@@ -43,6 +43,24 @@ export function partnerPromoMode(pathname: string): PartnerPromoMode | null {
   return null;
 }
 
+/**
+ * Tools that already show a partner card right after the tool on phones
+ * (PredictorApplyCard, `lg:hidden`). There the strip is left out on phones:
+ * it pushed the form 139px down, off the first screen.
+ */
+const CARD_AFTER_TOOL = new Set([
+  "/jee-rank-predictor",
+  "/jee-college-predictor",
+  "/cat-percentile-predictor",
+  "/cat-college-predictor",
+  "/cat-score-calculator",
+  "/iim-call-predictor",
+]);
+
+export function partnerPromoHiddenOnPhones(pathname: string): boolean {
+  return CARD_AFTER_TOOL.has(pathname.replace(/\/+$/, ""));
+}
+
 /** Analytics id for the page: "blogs", "mba_colleges", ... */
 export function partnerPromoPageId(pathname: string): string {
   const seg = pathname.split("/").filter(Boolean);

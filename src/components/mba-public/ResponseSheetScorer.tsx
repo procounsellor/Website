@@ -90,14 +90,15 @@ export default function ResponseSheetScorer({ year, resultDate }: { year: number
             <h2 className="font-[Poppins] text-[19px] font-semibold leading-snug text-[#0E1629]">
               Get your exact CAT {year} score from your response sheet
             </h2>
-            <p className="mt-1 text-[13.5px] leading-6 text-slate-600">
+            {/* Phones: the page intro right above says this, and the marking scheme has its own section. */}
+            <p className="mt-1 hidden text-[13.5px] leading-6 text-slate-600 md:block">
               Paste your response sheet link. We check every answer against the official answer key in your sheet and apply
               the CAT marking: +3 correct, −1 wrong MCQ, 0 for a wrong TITA or an unanswered question.
             </p>
           </div>
         </div>
 
-        <ol className="mt-5 grid gap-2 text-[13.5px] leading-6 text-slate-700 sm:grid-cols-3">
+        <ol className="mt-4 grid gap-1.5 text-[13.5px] md:mt-5 md:gap-2 leading-6 text-slate-700 sm:grid-cols-3">
           {[
             <>
               Log in at{" "}
@@ -111,7 +112,7 @@ export default function ResponseSheetScorer({ year, resultDate }: { year: number
             </>,
             <>Paste it below and press <strong>Get my score</strong>.</>,
           ].map((step, i) => (
-            <li key={i} className="flex gap-2 rounded-xl bg-slate-50 p-3">
+            <li key={i} className="flex gap-2 rounded-xl bg-slate-50 px-3 py-2 md:py-3">
               <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#2F43F2] text-[12px] font-semibold text-white">
                 {i + 1}
               </span>
