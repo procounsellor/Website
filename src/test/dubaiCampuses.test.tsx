@@ -106,11 +106,11 @@ describe("partner band pages", () => {
   });
 
   it("is left out on phones only on the tools that show a partner card after the tool", () => {
-    for (const path of ["/jee-rank-predictor/", "/jee-college-predictor", "/cat-percentile-predictor", "/cat-college-predictor", "/cat-score-calculator", "/iim-call-predictor/"]) {
+    for (const path of ["/jee-rank-predictor/", "/jee-college-predictor", "/cat-percentile-predictor", "/cat-college-predictor", "/cat-score-calculator", "/iim-call-predictor/", "/neet-rank-predictor/"]) {
       expect(partnerPromoMode(path), path).toBe("full"); // still there from md up
       expect(partnerPromoHiddenOnPhones(path), path).toBe(true);
     }
-    for (const path of ["/neet-rank-predictor", "/cat-2026-answer-key", "/mba-colleges/iim-cutoffs", "/admissions/blogs"]) {
+    for (const path of ["/neet-college-predictor", "/cat-2026-answer-key", "/mba-colleges/iim-cutoffs", "/admissions/blogs"]) {
       expect(partnerPromoHiddenOnPhones(path), path).toBe(false);
     }
   });

@@ -131,7 +131,10 @@ export default function NEETRankPredictorV2() {
               modelled on lakhs of past aspirants and verified NEET cutoff trends.
             </p>
             </div>
-            <PredictorApplyCard exam="neet" page="neet_rank_predictor" className="mx-auto mt-6 max-w-[560px] lg:mx-0 lg:mt-0 lg:max-w-none" />
+            {/* Desktop only: phones get the card after the tool, so the form is on the first screen. */}
+            <div className="hidden min-w-0 lg:block">
+              <PredictorApplyCard exam="neet" page="neet_rank_predictor" />
+            </div>
           </div>
         </div>
 
@@ -258,6 +261,10 @@ export default function NEETRankPredictorV2() {
               className="mt-6"
             />
           )}
+
+          <div className="mx-auto mt-8 max-w-[560px] lg:hidden">
+            <PredictorApplyCard exam="neet" page="neet_rank_predictor" />
+          </div>
 
           <section className="mt-10 bg-white rounded-2xl border border-emerald-100 p-6 sm:p-8">
             <h2 className="text-xl font-bold mb-5 text-gray-800">About the NEET Rank Predictor</h2>

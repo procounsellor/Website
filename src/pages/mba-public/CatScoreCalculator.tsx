@@ -402,12 +402,12 @@ export default function CatScoreCalculator() {
             </div>
           )}
 
-          <HowToSteps title="How do you use the CAT score calculator?" steps={STEPS} />
-
-          {/* Phones: the partner card comes after the tool instead of above it. */}
+          {/* Phones: the partner card comes right after the form and its result, not above the tool. */}
           <div className="mt-8 lg:hidden">
             <PredictorApplyCard exam="mba" page="score_calculator" />
           </div>
+
+          <HowToSteps title="How do you use the CAT score calculator?" steps={STEPS} />
 
           <Section id="how-to-read" title="How do you read your CAT score?">
             <ul className="max-w-3xl list-disc space-y-1.5 pl-5 text-[14.5px] leading-7 text-slate-700">

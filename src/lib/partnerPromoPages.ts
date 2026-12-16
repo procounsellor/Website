@@ -44,7 +44,8 @@ export function partnerPromoMode(pathname: string): PartnerPromoMode | null {
 }
 
 /**
- * Tools that already show a partner card right after the tool on phones
+ * Tools that show their own card right after the tool on phones: partner
+ * colleges, or the free counselling call on NEET
  * (PredictorApplyCard, `lg:hidden`). There the strip is left out on phones:
  * it pushed the form 139px down, off the first screen.
  */
@@ -55,6 +56,7 @@ const CARD_AFTER_TOOL = new Set([
   "/cat-college-predictor",
   "/cat-score-calculator",
   "/iim-call-predictor",
+  "/neet-rank-predictor",
 ]);
 
 export function partnerPromoHiddenOnPhones(pathname: string): boolean {
