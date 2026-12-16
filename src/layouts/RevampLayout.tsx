@@ -14,7 +14,7 @@ import { useChatStore } from "@/store/ChatStore";
 import EnquiryPopup from "@/components/Revamp/shared/EnquiryPopup";
 import LoginPromptPopup from "@/components/Revamp/shared/LoginPromptPopup";
 import AppInstallBanner from "@/components/shared/AppInstallBanner";
-import { partnerPromoMode, partnerPromoPageId } from "@/lib/partnerPromoPages";
+import { partnerPromoHiddenOnPhones, partnerPromoMode, partnerPromoPageId } from "@/lib/partnerPromoPages";
 import { PartnerPromoStrip } from "@/components/colleges/DubaiPartnerPromo";
 
 // Interaction-gated / conditional heavy components — lazy so they stay out of
@@ -309,7 +309,11 @@ export default function RevampLayout() {
         <RevampHeader />
         <RevampBreadcrumbs />
         {shouldShowFooter && partnerPromo && (
-            <PartnerPromoStrip key={location.pathname} page={partnerPromoPageId(location.pathname)} />
+            <PartnerPromoStrip
+                key={location.pathname}
+                page={partnerPromoPageId(location.pathname)}
+                hideOnPhones={partnerPromoHiddenOnPhones(location.pathname)}
+            />
         )}
         <div className="flex-1">
             <motion.div

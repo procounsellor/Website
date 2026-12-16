@@ -9,7 +9,7 @@ import { PARTNER_COLLEGES } from "@/data/partnerColleges";
 import { DUBAI_CAMPUS_ROUTES, DUBAI_CAMPUS_SLUGS, dubaiCampusPath } from "@/lib/dubaiCampusRoutes.mjs";
 import { partnerFacts, sortPartners } from "@/lib/partnerFacts";
 import { resolvePartnerList } from "@/lib/partnerLinks";
-import { partnerPromoMode } from "@/lib/partnerPromoPages";
+import { partnerPromoHiddenOnPhones, partnerPromoMode } from "@/lib/partnerPromoPages";
 import { searchSite } from "@/lib/siteSearch";
 import { getPrerenderRoutes } from "../../scripts/site-routes.mjs";
 import DubaiCampusPage from "@/pages/campuses/DubaiCampusPage";
@@ -103,6 +103,16 @@ describe("partner band pages", () => {
     expect(partnerPromoMode("/")).toBeNull();
     expect(partnerPromoMode("/dubai-colleges")).toBeNull();
     expect(partnerPromoMode("/mba/dashboard")).toBeNull();
+  });
+
+  it("is left out on phones only on the tools that show a partner card after the tool", () => {
+    for (const path of ["/jee-rank-predictor/", "/jee-college-predictor", "/cat-percentile-predictor", "/cat-college-predictor", "/cat-score-calculator", "/iim-call-predictor/"]) {
+      expect(partnerPromoMode(path), path).toBe("full"); // still there from md up
+      expect(partnerPromoHiddenOnPhones(path), path).toBe(true);
+    }
+    for (const path of ["/neet-rank-predictor", "/cat-2026-answer-key", "/mba-colleges/iim-cutoffs", "/admissions/blogs"]) {
+      expect(partnerPromoHiddenOnPhones(path), path).toBe(false);
+    }
   });
 
   it("lists the Dubai campuses first, then other partners", async () => {

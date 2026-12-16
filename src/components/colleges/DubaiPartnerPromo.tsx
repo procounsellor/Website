@@ -150,14 +150,26 @@ const CLOSED_SM = "inline-flex min-h-[40px] shrink-0 items-center justify-center
  * colleges. One row that scrolls sideways on phones, so it never pushes the
  * page's own tool far down.
  */
-export function PartnerPromoStrip({ page, dubaiOnly = false }: { page: string; dubaiOnly?: boolean }) {
+export function PartnerPromoStrip({
+  page,
+  dubaiOnly = false,
+  hideOnPhones = false,
+}: {
+  page: string;
+  dubaiOnly?: boolean;
+  /** From md up only, for tools that show a partner card after the tool on phones. */
+  hideOnPhones?: boolean;
+}) {
   const list = usePartnerList();
   const bySlug = useMemo(() => new Map(list.map((p) => [p.slug, p])), [list]);
   const others = useMemo(() => sortPartners(list).filter((p) => !isDubaiPartner(p.slug)), [list]);
   const shownOthers = dubaiOnly ? [] : others.slice(0, OTHERS_SHOWN);
 
   return (
-    <section aria-label="Partner colleges, admissions open" className="border-b border-[#E3E7F0] bg-[#F6F8FE]">
+    <section
+      aria-label="Partner colleges, admissions open"
+      className={`border-b border-[#E3E7F0] bg-[#F6F8FE] ${hideOnPhones ? "hidden md:block" : ""}`}
+    >
       <div className="mx-auto max-w-6xl px-4 py-3 md:px-8">
         <div className="flex items-center justify-between gap-3">
           <p className="font-[Poppins] text-[13px] font-semibold text-[#0E1629]">
@@ -170,7 +182,7 @@ export function PartnerPromoStrip({ page, dubaiOnly = false }: { page: string; d
             See all <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
           </Link>
         </div>
-        <ul className="scrollbar-hide -mx-4 mt-2 flex snap-x gap-2.5 overflow-x-auto px-4 pb-1 md:mx-0 md:px-0">
+        <ul className="scrollbar-hide -mx-4 mt-2 flex snap-x scroll-px-4 gap-2.5 overflow-x-auto px-4 pb-1 md:mx-0 md:scroll-px-0 md:px-0">
           {DUBAI_CAMPUSES.map((c) => (
             <StripDubaiItem key={c.slug} campus={c} partner={bySlug.get(c.slug)} page={page} />
           ))}

@@ -114,7 +114,8 @@ export function Hero({
   const formId = `mba-top-${title.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "")}`;
   return (
     <section className="border-b border-slate-200 bg-white">
-      <Container className="pb-9 pt-7 md:pb-12 md:pt-9">
+      {/* Tool-first pages (asideOnPhones = false) are tighter on phones, so the form starts on the first screen. */}
+      <Container className={`${asideOnPhones ? "pb-9 pt-7" : "pb-5 pt-4"} md:pb-12 md:pt-9`}>
         <Crumbs items={crumbs} />
         <div
           className={
@@ -126,7 +127,7 @@ export function Hero({
           }
         >
           <div className="min-w-0">
-            <p className="mt-6 text-[11px] font-bold uppercase tracking-[0.14em] text-[#2F43F2]">{eyebrow}</p>
+            <p className={`${asideOnPhones ? "mt-6" : "mt-4 md:mt-6"} text-[11px] font-bold uppercase tracking-[0.14em] text-[#2F43F2]`}>{eyebrow}</p>
             <h1 className="mt-2 max-w-3xl font-[Poppins] text-[28px] font-semibold leading-tight sm:text-[36px]">
               {title}
             </h1>
