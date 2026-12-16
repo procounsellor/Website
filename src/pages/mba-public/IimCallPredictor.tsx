@@ -523,12 +523,12 @@ export default function IimCallPredictor() {
             </div>
           )}
 
-          <HowToSteps title="How do you use the IIM call predictor?" steps={STEPS} />
-
-          {/* Phones: the partner card comes after the tool instead of above it. */}
+          {/* Phones: the partner card comes right after the form and its result, not above the tool. */}
           <div className="mt-8 lg:hidden">
             <PredictorApplyCard exam="mba" page="iim_call_predictor" />
           </div>
+
+          <HowToSteps title="How do you use the IIM call predictor?" steps={STEPS} />
 
           <Section id="method" title="How is the estimate worked out?">
             <Card>

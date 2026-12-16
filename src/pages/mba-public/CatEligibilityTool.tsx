@@ -313,12 +313,12 @@ export default function CatEligibilityTool() {
             </div>
           )}
 
-          <HowToSteps title="How do you use the CAT college predictor?" steps={STEPS} />
-
-          {/* Phones: the partner card comes after the tool instead of above it. */}
+          {/* Phones: the partner card comes right after the form and its result, not above the tool. */}
           <div className="mt-8 lg:hidden">
             <PredictorApplyCard exam="mba" page="cat_college_predictor" />
           </div>
+
+          <HowToSteps title="How do you use the CAT college predictor?" steps={STEPS} />
 
           <Section id="how-to-read" title="How do you read your result?">
             <ul className="grid gap-3 md:grid-cols-3">
