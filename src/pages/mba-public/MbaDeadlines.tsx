@@ -1,5 +1,5 @@
 import { useEffect, useId, useState } from "react";
-import { IS_PRERENDER } from "@/lib/clientReady";
+import { BUILD_DATE, IS_PRERENDER } from "@/lib/clientReady";
 import { Link, Navigate } from "react-router-dom";
 import { ArrowDownUp, CalendarPlus } from "lucide-react";
 import PageSEO from "@/components/SEO/PageSEO";
@@ -26,6 +26,8 @@ import {
   articleJsonLd,
   breadcrumbJsonLd,
   faqJsonLd,
+  formatDay,
+  joinNames,
   institutePath,
   isPublished,
   mbaCrumbs,
@@ -42,8 +44,10 @@ const examShort = (id: string) => MBA_EXAMS.find((e) => e.id === id)?.short ?? i
 const EXAMS_PRESENT = MBA_EXAMS.filter((e) => ROWS.some((r) => r.exams.includes(e.id)));
 const COLLEGE_ROWS = ROWS.filter((r) => r.kind === "college");
 const DEADLINES = COLLEGE_ROWS.filter((r) => r.event === "Application deadline");
-const TODAY_AT_BUILD = MBA_SNAPSHOT.retrievedAt ?? "";
-const NEXT = DEADLINES.filter((r) => !isPast(r, TODAY_AT_BUILD));
+// As of the build day (the site is rebuilt daily). Exact days come before month-only dates, which name no day to apply by.
+const AHEAD = DEADLINES.filter((r) => !isPast(r, BUILD_DATE));
+const DATED = AHEAD.filter((r) => r.precision === "day");
+const NEXT = (DATED.length ? DATED : AHEAD).filter((r, _, all) => r.date === all[0].date);
 
 const FAQS: Faq[] = [
   {
@@ -199,8 +203,8 @@ function Page() {
           answer={
             <p>
               We track {ROWS.length} dated events for the 2027 MBA intake: {DEADLINES.length} institutes&rsquo; own application
-              deadlines and the entrance exams&rsquo; registration, test and result dates. As of {LAST_VERIFIED},{" "}
-              {NEXT.length ? `the next college deadline is ${NEXT[0].name}'s, ${NEXT[0].precision === "day" ? "on" : "in"} ${deadlineLabel(NEXT[0])}` : "the college deadlines we track have passed"}.
+              deadlines and the entrance exams&rsquo; registration, test and result dates. As of {formatDay(BUILD_DATE)},{" "}
+              {NEXT.length ? `the next college deadline is ${NEXT[0].precision === "day" ? "on" : "in"} ${deadlineLabel(NEXT[0])} (${joinNames(NEXT.map((r) => r.name))})` : "the college deadlines we track have passed"}.
               Every row links to the official page; dates the source calls tentative are flagged.
             </p>
           }

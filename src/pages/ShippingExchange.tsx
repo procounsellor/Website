@@ -48,23 +48,23 @@ export default function ShippingExchangePage() {
 
               <div className="space-y-4">
                 <div className="bg-orange-50 p-5 rounded-lg">
-                  <h4 className="font-semibold text-gray-800 mb-2">🎓 Online Counseling Sessions</h4>
+                  <h3 className="font-semibold text-gray-800 mb-2">🎓 Online Counseling Sessions</h3>
                   <p className="text-gray-700">Connect with verified education counselors through chat, voice, or video calls for personalized admission guidance.</p>
                 </div>
                 <div className="bg-orange-50 p-5 rounded-lg">
-                  <h4 className="font-semibold text-gray-800 mb-2">💬 Digital Chat Support</h4>
+                  <h3 className="font-semibold text-gray-800 mb-2">💬 Digital Chat Support</h3>
                   <p className="text-gray-700">Real-time messaging with counselors to get your queries answered instantly.</p>
                 </div>
                 <div className="bg-orange-50 p-5 rounded-lg">
-                  <h4 className="font-semibold text-gray-800 mb-2">📅 Appointment Booking</h4>
+                  <h3 className="font-semibold text-gray-800 mb-2">📅 Appointment Booking</h3>
                   <p className="text-gray-700">Schedule counseling sessions at your convenience through our digital platform.</p>
                 </div>
                 <div className="bg-orange-50 p-5 rounded-lg">
-                  <h4 className="font-semibold text-gray-800 mb-2">📚 Educational Information</h4>
+                  <h3 className="font-semibold text-gray-800 mb-2">📚 Educational Information</h3>
                   <p className="text-gray-700">Access comprehensive information about colleges, courses, and entrance exams across India.</p>
                 </div>
                 <div className="bg-orange-50 p-5 rounded-lg">
-                  <h4 className="font-semibold text-gray-800 mb-2">💰 ProCoins (Digital Currency)</h4>
+                  <h3 className="font-semibold text-gray-800 mb-2">💰 ProCoins (Digital Currency)</h3>
                   <p className="text-gray-700">Purchase digital credits (ProCoins) to subscribe to counseling services within the app.</p>
                 </div>
               </div>
@@ -164,7 +164,7 @@ export default function ShippingExchangePage() {
               </ul>
 
               <div className="bg-gradient-to-r from-orange-50 to-orange-100 p-6 rounded-lg">
-                <h4 className="font-semibold text-gray-800 mb-3">Contact Our Support Team</h4>
+                <h3 className="font-semibold text-gray-800 mb-3">Contact Our Support Team</h3>
                 <div className="flex items-center mb-2">
                   <AlertCircle className="h-5 w-5 text-orange-600 mr-2" />
                   <span className="text-gray-700">We're here to help! Reach out to us at:</span>

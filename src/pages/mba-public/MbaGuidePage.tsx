@@ -100,6 +100,13 @@ function Guide({ g }: { g: MbaGuide }) {
                       <blockquote className="mt-2 text-[14.5px] leading-7 text-slate-800">&ldquo;{x.text}&rdquo;</blockquote>
                     </figure>
                   ))}
+                  {s.steps && (
+                    <ol className="list-decimal space-y-1.5 pl-5">
+                      {s.steps.map((b) => (
+                        <li key={b}>{b}</li>
+                      ))}
+                    </ol>
+                  )}
                   {s.bullets && (
                     <ul className="list-disc space-y-1.5 pl-5">
                       {s.bullets.map((b) => (

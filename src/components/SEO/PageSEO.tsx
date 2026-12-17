@@ -54,7 +54,7 @@ function brandedTitle(rawTitle: string): string {
   return branded.length <= MAX_BRANDED_TITLE ? branded : title;
 }
 
-const MAX_DESCRIPTION = 160;
+const MAX_DESCRIPTION = 155;
 
 /**
  * Search results show about 155–160 characters of a description and cut the
@@ -62,7 +62,7 @@ const MAX_DESCRIPTION = 160;
  * word boundary with an ellipsis, so the snippet always reads cleanly.
  */
 function clampDescription(text: string): string {
-  const t = text.trim();
+  const t = text.replace(/\s+/g, " ").trim();
   if (t.length <= MAX_DESCRIPTION) return t;
   const head = t.slice(0, MAX_DESCRIPTION);
   const sentence = Math.max(head.lastIndexOf(". "), head.endsWith(".") ? head.length - 1 : -1);

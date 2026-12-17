@@ -702,7 +702,8 @@ export function adaptResearchExam(data) {
   }
   const dates = [];
   for (const d of Array.isArray(data.keyDates) ? data.keyDates : []) {
-    const value = dayLabel(d?.date) ?? strOrNull(d?.dateText);
+    // A range ("28 Jan 2027 to 30 Jan 2027") may carry its first day in `date` too, so it can be sorted.
+    const value = strOrNull(d?.dateText) ?? dayLabel(d?.date);
     if (!value || !strOrNull(d?.event)) continue;
     dates.push({
       label: d.event,
@@ -1556,6 +1557,15 @@ export async function main({ dataDir = process.env.MBA_DATA_DIR || DEFAULT_DATA_
   const { __cap: cap, ...bundled } = snapshot;
   snapshot = bundled;
   const moduleText = renderSnapshotModule(snapshot);
+  // An out-of-date data folder once overwrote newer figures (Dec 2026: IIM Lucknow, JBIMS and CMAT
+  // went back a fortnight). Never replace a snapshot with one built from older documents.
+  const committed = /"retrievedAt": "(\d{4}-\d{2}-\d{2})"/.exec(await fs.readFile(tsPath, "utf8").catch(() => ""))?.[1];
+  if (committed && snapshot.retrievedAt && snapshot.retrievedAt < committed && !process.env.MBA_ALLOW_OLDER) {
+    console.warn(
+      `[mba-snapshot] The data folder is older (${snapshot.retrievedAt}) than the committed snapshot (${committed}); keeping the committed one. Pull the backend data first.`,
+    );
+    return { written: false };
+  }
   // The CAP module always exists so the pages can import it; empty when there is no data.
   const capText = renderCapModule(cap ?? { meta: null, rows: [] });
   let previousCap = "";

@@ -24,7 +24,7 @@ import { MBA_EXAM_OVERVIEW } from "@/content/mbaExamsOverview";
 import { MBA_GUIDES } from "@/content/mbaGuides";
 import { GDPI_PLAN_PATH, IIMA_POLICY } from "@/content/mbaInterviewGuides";
 import { BUILD_DATE } from "@/lib/clientReady";
-import { CAT_2026_AFTER_EXAM, CAT_2026_OBJECTION_WINDOW, catHeld, catPhase, type CatDateRow, catPageUpdated } from "@/lib/catSeason";
+import { CAT_2026_AFTER_EXAM, CAT_2026_OBJECTION_WINDOW, catHeld, catPhase, catResultClause, type CatDateRow, catPageUpdated } from "@/lib/catSeason";
 import {
   ALL_COLLEGES,
   CAT_2026_KEY_DATES,
@@ -115,7 +115,7 @@ const STEPS = [
   {
     title: "Take an entrance exam",
     text: HELD
-      ? `CAT for the IIMs and most top B-schools; XAT, SNAP, NMAT, CMAT or MAH-CET for the institutes that use them. CAT ${CAT_LATEST.year} was held on ${examDay}; its result is awaited.`
+      ? `CAT for the IIMs and most top B-schools; XAT, SNAP, NMAT, CMAT or MAH-CET for the institutes that use them. CAT ${CAT_LATEST.year} was held on ${examDay}; its result ${catResultClause()}.`
       : `CAT for the IIMs and most top B-schools; XAT, SNAP, NMAT, CMAT or MAH-CET for the institutes that use them. CAT ${CAT_LATEST.year} is on ${examDay}.`,
   },
   {
@@ -198,7 +198,7 @@ export default function MbaAdmissionGuide() {
               MBA admission for the 2027–29 batch starts with an entrance exam &mdash; CAT for the {COUNT} IIMs and most top
               B-schools, or XAT, SNAP, NMAT, CMAT and MAH-CET for the institutes that use them.{" "}
               {HELD
-                ? `CAT ${CAT_LATEST.year} was held on ${examDay}; the result is awaited, and IIM shortlists follow from January 2027.`
+                ? `CAT ${CAT_LATEST.year} was held on ${examDay}; the result ${catResultClause()}, and IIM shortlists follow from January 2027.`
                 : `CAT ${CAT_LATEST.year} is on ${examDay}.`}{" "}
               Clearing an institute&rsquo;s minimum percentile gets you considered; a composite score, written test and
               interview decide the offer.
@@ -253,6 +253,16 @@ export default function MbaAdmissionGuide() {
                 <li>
                   <Link to={MBA_PATHS.mockInterview} className="font-medium text-[#2F43F2] underline">
                     Take a free AI mock interview
+                  </Link>
+                </li>
+                <li>
+                  <Link to={MBA_PATHS.shortlists2027} className="font-medium text-[#2F43F2] underline">
+                    Follow the IIM shortlist tracker
+                  </Link>
+                </li>
+                <li>
+                  <Link to={MBA_PATHS.examCalendar} className="font-medium text-[#2F43F2] underline">
+                    See every MBA exam date after CAT
                   </Link>
                 </li>
               </ul>

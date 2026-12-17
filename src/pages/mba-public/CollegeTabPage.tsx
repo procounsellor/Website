@@ -33,8 +33,8 @@ import type { OfficialSource } from "@/api/mba";
 import type { MbaCollege } from "@/data/mbaSnapshotTypes";
 import {
   ALL_COLLEGES,
-  LAST_VERIFIED,
-  LAST_VERIFIED_ISO,
+  formatDay,
+  lastCheckedIso,
   articleJsonLd,
   breadcrumbJsonLd,
   describeMinimum,
@@ -52,7 +52,7 @@ import {
   type Faq,
   isCombinedIntake,
 } from "@/lib/mbaPublic";
-import { buildFaqs, dayOrMonth, examShort, listJoin, officialBrochure, programmeLabel, publishedCatCutoffs } from "@/lib/mbaCollegeText";
+import { buildFaqs, dayOrMonth, deadlinePassed, examShort, listJoin, officialBrochure, programmeLabel, publishedCatCutoffs } from "@/lib/mbaCollegeText";
 import { usePartner } from "@/lib/partnerLinks";
 import { applicationsClosed } from "@/lib/partnerApply";
 import { COLLEGE_TABS, MBA_PATHS, citySlugFor, collegeTabPath, examPath } from "@/lib/mbaRoutes.mjs";
@@ -151,10 +151,10 @@ function TabLayout({
     <>
       <PageSEO
         title={seoTitle}
-        description={description.length > 155 ? `${description.slice(0, 152)}…` : description}
+        description={description}
         canonical={path}
         jsonLd={[
-          articleJsonLd({ headline: h1, description, path, dateModified: LAST_VERIFIED_ISO }),
+          articleJsonLd({ headline: h1, description, path, dateModified: lastCheckedIso(inst.sources) }),
           breadcrumbJsonLd(crumbs, path),
           ...(faqs.length ? [faqJsonLd(faqs)] : []),
         ]}
@@ -166,6 +166,7 @@ function TabLayout({
           eyebrow={[inst.city, inst.state].filter(Boolean).join(", ") || inst.name}
           title={h1}
           answer={answer}
+          updated={formatDay(lastCheckedIso(inst.sources))}
           leadExam={acceptsCat ? "CAT" : (inst.acceptedExams[0] ? examShort(inst.acceptedExams[0]) : "CAT")}
           leadHeading={`Get help with ${inst.shortName}`}
           leadSubheading="A ProCounsel MBA counsellor will call you back about your chances, fees and the application. Free, no login needed."
@@ -192,7 +193,7 @@ function TabLayout({
 
           <SourcesList
             sources={sources}
-            intro={<>Official documents used on this page, all checked on {LAST_VERIFIED}. Every figure links to its source.</>}
+            intro={<>Official documents used on this page, last checked on {formatDay(lastCheckedIso(inst.sources))}. Every figure links to its source.</>}
           />
 
           <Section id="more" title={`More about ${inst.shortName}`}>
@@ -516,7 +517,7 @@ function CutoffPage({ inst, partner }: { inst: MbaCollege; partner: boolean }) {
               leadCut.batch ? ` (${leadCut.batch})` : ""
             }, from the official cut-off list. Every figure links to its source.`
           : generalText
-          ? `${inst.shortName} CAT cut-off: minimum ${generalText} for General (${general!.policyBatch} policy), with every category and sectional, from the admission policy.`
+          ? `${inst.shortName} CAT cut-off: minimum ${generalText} for General (${general!.policyBatch} policy). Every category and section, with sources.`
           : `${inst.shortName} CAT cut-off${genPublished ? `: ${genPublished.overall} overall for General (${genPublished.label})` : ""}, by stage and category, from the institute's own document.`
       }
       answer={
@@ -641,12 +642,20 @@ function AdmissionPage({ inst, partner }: { inst: MbaCollege; partner: boolean }
         `${inst.shortName} Admission`,
       ])}
       description={`${inst.shortName} admission 2027: accepts ${listJoin(exams.map(examShort), "or")}${
-        kd?.applicationDeadline ? `, apply by ${dayOrMonth(kd.applicationDeadline)}` : ""
-      }${inst.selectionProcess.length ? `, ${inst.selectionProcess.length}-step selection` : ""}. From the official admission page.`}
+        kd?.applicationDeadline
+          ? deadlinePassed(kd.applicationDeadline)
+            ? `, applications closed ${dayOrMonth(kd.applicationDeadline)}`
+            : `, apply by ${dayOrMonth(kd.applicationDeadline)}`
+          : ""
+      }${inst.selectionProcess.length ? `, ${inst.selectionProcess.length}-step selection` : ""}. Dates, eligibility and each step, from the official admission page.`}
       answer={
         <p>
           {inst.shortName} admits students to its {programmeLabel(inst, main)} through {listJoin(exams.map(examShort), "or")}.{" "}
-          {kd?.applicationDeadline ? `The last date to apply is ${dayOrMonth(kd.applicationDeadline)}${kd.tentative ? " (tentative)" : ""}. ` : ""}
+          {kd?.applicationDeadline
+            ? deadlinePassed(kd.applicationDeadline)
+              ? `The last date to apply for 2027 was ${dayOrMonth(kd.applicationDeadline)}${kd.tentative ? " (tentative)" : ""}, so applications have closed unless the institute extends them. `
+              : `The last date to apply is ${dayOrMonth(kd.applicationDeadline)}${kd.tentative ? " (tentative)" : ""}. `
+            : ""}
           {inst.selectionProcess.length
             ? `Selection runs in ${inst.selectionProcess.length} ${inst.selectionProcess.length === 1 ? "step" : "steps"}: ${inst.selectionProcess
                 .map((s) => s.name)

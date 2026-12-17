@@ -4,7 +4,7 @@ import { CAT_2026_KEY_DATES, CAT_EXAM, CAT_MARKING_SOURCE } from "@/lib/mbaPubli
 import { PERCENTILE_ANCHORS } from "@/lib/catPercentile";
 import { MBA_PATHS, examPath } from "@/lib/mbaRoutes.mjs";
 import { BUILD_DATE } from "@/lib/clientReady";
-import { catPageUpdated, catPhase } from "@/lib/catSeason";
+import { RESULT_DECLARED_ON, catPageUpdated, catPhase, catResultSentence } from "@/lib/catSeason";
 
 /**
  * Post-CAT guides: the response sheet, answer key objections and what comes
@@ -55,7 +55,7 @@ export const CAT_RESULT_GUIDES: MbaGuide[] = [
     answer:
       `The CAT 2026 response sheet shows every question you were given, the answer you marked and the provisional answer key. The CAT Centre released it on 3 December 2026 on iimcat.ac.in. Download it with your CAT login, paste its link into a score calculator for your exact score${
         OBJECTIONS_CLOSED
-          ? ". The objection window ran from 8 to 10 December and is closed; the final key and the result are awaited, likely by the first week of January 2027."
+          ? `. The objection window ran from 8 to 10 December and is closed; the final key follows. ${catResultSentence()}`
           : ", and raise objections in the window from 8 to 10 December if a key looks wrong."
       }`,
     cardDetail: OBJECTIONS_CLOSED
@@ -89,7 +89,7 @@ export const CAT_RESULT_GUIDES: MbaGuide[] = [
             ["Response sheet and provisional answer key", "3 December 2026"],
             ["Objection window for the answer key", OBJECTIONS_CLOSED ? "8 to 10 December 2026 (closed)" : "8 to 10 December 2026"],
             ["Final answer key", "After objections are reviewed"],
-            result ? ["Result", "Likely by the first week of January 2027 (CAT 2026 bulletin)"] : null,
+            result ? ["Result", RESULT_DECLARED_ON ? result.value : "Likely by the first week of January 2027 (CAT 2026 bulletin)"] : null,
           ]),
         },
         notes: [
@@ -100,11 +100,13 @@ export const CAT_RESULT_GUIDES: MbaGuide[] = [
       },
       {
         h2: "How do you download the CAT 2026 response sheet?",
-        bullets: [
+        steps: [
           "Go to iimcat.ac.in and log in with the CAT user ID and password you used to register.",
           "Open the response sheet link in your candidate dashboard. The sheet opens as a web page on cdn.digialm.com, the CAT Centre's exam platform.",
           "Save a copy: print the page to PDF (Ctrl + P, then Save as PDF on a computer, or Share then Print on a phone).",
           "Copy the page's link from the address bar too. You need it for an automatic score check, and it is the quickest way back to your sheet.",
+        ],
+        bullets: [
           "Forgotten password? Use the password recovery option on the login page; the CAT helpdesk details are on iimcat.ac.in.",
         ],
         links: [{ to: SCORE_CALCULATOR, label: "Paste your response sheet link into the CAT score calculator" }],
@@ -192,7 +194,7 @@ export const CAT_RESULT_GUIDES: MbaGuide[] = [
             ? "The objections received are reviewed and the final answer key is fixed."
             : "Objections are reviewed and the final answer key is fixed.",
           "Scores are normalised across the three slots, so your scaled score can differ from the raw score on your sheet.",
-          "The result and percentiles come out, likely by the first week of January 2027 according to the CAT 2026 bulletin.",
+          `The result and percentiles come out. ${catResultSentence()}`,
           "IIMs and other CAT colleges then shortlist for WAT, GD and PI rounds using percentiles, sectional minimums and academic profile.",
           "Use the time now: shortlist colleges for your likely percentile and start GD-PI preparation.",
         ],

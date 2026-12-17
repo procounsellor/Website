@@ -237,17 +237,8 @@ function UniversitiesPage({ country }: { country?: AbroadCountry }) {
             itemListElement: all.map((u, i) => ({
               "@type": "ListItem",
               position: i + 1,
-              item: {
-                "@type": "CollegeOrUniversity",
-                name: u.name,
-                url: absoluteUrl(universityPath(u)),
-                ...(u.logoUrl ? { logo: u.logoUrl } : {}),
-                address: {
-                  "@type": "PostalAddress",
-                  addressCountry: country.name,
-                  ...(u.city ? { addressLocality: u.city } : {}),
-                },
-              },
+              name: u.name,
+              url: absoluteUrl(universityPath(u)),
             })),
           },
         ],
@@ -328,6 +319,7 @@ function UniversitiesPage({ country }: { country?: AbroadCountry }) {
             )}
           </div>
 
+          <h2 className="sr-only">Universities</h2>
           <ul className="mt-4 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3 lg:gap-6">
             {shown.slice(0, limit).map((u) => (
               <UniversityCard key={`${u.country}/${u.slug}`} u={u} onApply={() => openApply(u)} />

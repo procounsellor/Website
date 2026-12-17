@@ -157,7 +157,8 @@ async function mainSharded(routes, shards) {
   }
   rmSync(SHARD_ROOT, { recursive: true, force: true });
   if (!existsSync("dist/404.html")) {
-    console.error("[react-snap] ERROR: dist/404.html was not written; unknown URLs will answer 200 (soft 404s).");
+    // Stop the deploy: the last good site stays live, instead of soft 404s everywhere.
+    throw new Error("dist/404.html was not written; unknown URLs would answer 200 (soft 404s).");
   }
   console.log(`[react-snap] Prerendered ${routes.length} public routes`);
 }

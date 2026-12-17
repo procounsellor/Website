@@ -24,7 +24,7 @@ export interface CounsellingCity {
 }
 
 export const COUNSELLING_CITIES: CounsellingCity[] = [
-  { slug: "delhi", city: "Delhi", state: "Delhi", region: "North", stateExam: "CUET", institutes: ["Delhi University", "IIT Delhi", "AIIMS Delhi"], aliases: ["New Delhi", "NCR"] },
+  { slug: "delhi", city: "Delhi", state: "Delhi", region: "North", institutes: ["Delhi University", "IIT Delhi", "AIIMS Delhi"], aliases: ["New Delhi", "NCR"] },
   { slug: "mumbai", city: "Mumbai", state: "Maharashtra", region: "West", stateExam: "MHT-CET", institutes: ["IIT Bombay", "Grant Medical College", "VJTI"], aliases: ["Navi Mumbai", "Thane"] },
   { slug: "bangalore", city: "Bangalore", state: "Karnataka", region: "South", stateExam: "KCET", institutes: ["IISc Bangalore", "Bangalore Medical College", "RV College of Engineering"], aliases: ["Bengaluru"] },
   { slug: "pune", city: "Pune", state: "Maharashtra", region: "West", stateExam: "MHT-CET", institutes: ["COEP Pune", "BJ Medical College", "Symbiosis"], aliases: ["Pimpri-Chinchwad"] },

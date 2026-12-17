@@ -63,7 +63,7 @@ function FeesOrPlacements({ mode }: { mode: Mode }) {
   const iimLo = iims[iims.length - 1];
   const title = fees ? "MBA Fees in India: IIMs and Top B-Schools Compared" : "MBA Placements in India: Median Salaries Compared";
   const description = fees
-    ? `Total MBA fees at ${list.length} programmes, from ${formatLakh(lo.value)} to ${formatLakh(hi.value)}, from each institute's own fee document.`
+    ? `Total MBA fees at ${list.length} programmes, from ${formatLakh(lo.value)} to ${formatLakh(hi.value)}, from each institute's own fee document. Compare IIMs and other B-schools.`
     : `Median MBA salaries at ${list.length} programmes from official placement reports, ${formatLakh(lo.value)} to ${formatLakh(hi.value)} a year, with year and source.`;
 
   const answer = fees ? (

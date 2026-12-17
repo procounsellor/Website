@@ -64,7 +64,7 @@ import { absoluteUrl } from "@/lib/siteUrl.mjs";
 import PredictorApplyCard from "@/components/predictors/PredictorApplyCard";
 import ResponseSheetScorer from "@/components/mba-public/ResponseSheetScorer";
 import { BUILD_DATE } from "@/lib/clientReady";
-import { CAT_2026_DATES, catPageUpdated } from "@/lib/catSeason";
+import { CAT_2026_DATES, RESULT_DECLARED_ON, catPageUpdated, catResultSentence } from "@/lib/catSeason";
 
 /** Response sheets and the provisional key are out (the copy below says so once they are). */
 const KEY_OUT = BUILD_DATE >= CAT_2026_DATES.keyReleased;
@@ -126,7 +126,7 @@ const FAQS: Faq[] = [
   },
   {
     q: "Can this calculator predict my CAT percentile?",
-    a: `Only as an estimate. With the response sheet link, the result shows an estimated percentile range based on CAT 2024 and 2025 scorecard data, the same method as our percentile predictor. The IIMs do not publish a score-to-percentile table, and your real percentile depends on every candidate's performance after normalisation across slots. The official percentiles come with the result, which the CAT ${YEAR} bulletin says is likely in the first week of January 2027.`,
+    a: `Only as an estimate. With the response sheet link, the result shows an estimated percentile range based on CAT 2024 and 2025 scorecard data, the same method as our percentile predictor. The IIMs do not publish a score-to-percentile table, and your real percentile depends on every candidate's performance after normalisation across slots. ${catResultSentence()}`,
   },
   {
     q: "Why does the calculator not ask for wrong TITA answers?",
@@ -245,7 +245,7 @@ export default function CatScoreCalculator() {
         />
 
         <Container className="mt-6 space-y-12">
-          <ResponseSheetScorer year={YEAR} resultDate={resultDate ? "tentatively in the first week of January 2027" : null} />
+          <ResponseSheetScorer year={YEAR} resultDate={resultDate && !RESULT_DECLARED_ON ? "tentatively in the first week of January 2027" : null} />
 
           <Card>
             <h2 className="font-[Poppins] text-[18px] font-semibold">No link? Enter your answers by section</h2>
@@ -370,7 +370,7 @@ export default function CatScoreCalculator() {
                 </p>
                 <p className="mt-3 max-w-3xl text-[14px] leading-7 text-slate-700">
                   This is a raw score, not your percentile. The IIMs publish percentiles with the result
-                  {resultDate ? ", tentatively in the first week of January 2027" : ""}. Once you have yours, check it
+                  {resultDate && !RESULT_DECLARED_ON ? ", tentatively in the first week of January 2027" : ""}. Once you have yours, check it
                   against IIM minimums with the{" "}
                   <Link to={ELIGIBILITY_TOOL_PATH} className="font-medium text-[#2F43F2] underline">
                     CAT college predictor
@@ -534,7 +534,7 @@ export default function CatScoreCalculator() {
             <div className="rounded-2xl border border-amber-200 bg-amber-50 p-5 text-[14px] leading-7 text-amber-900">
               Not reliably. No official table maps a CAT raw score to a percentile: the percentile depends on how every
               candidate scored, after normalisation across the three sessions, and the IIMs publish it only with the
-              result{resultDate ? `, which the CAT ${YEAR} bulletin says is ${resultDate.value}` : ""}. Score-to-percentile
+              result{resultDate ? (RESULT_DECLARED_ON ? `, ${resultDate.value.charAt(0).toLowerCase()}${resultDate.value.slice(1)}` : `, which the CAT ${YEAR} bulletin says is ${resultDate.value}`) : ""}. Score-to-percentile
               charts you see online are estimates from past years, not official figures.
             </div>
             <p className="mt-3 text-[14px] leading-7 text-slate-700">

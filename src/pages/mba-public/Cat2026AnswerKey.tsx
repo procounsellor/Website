@@ -46,7 +46,7 @@ import {
 } from "@/content/cat2026AnswerKey";
 import PartnerCollegesWidget from "@/components/mba-public/PartnerCollegesWidget";
 import { BUILD_DATE } from "@/lib/clientReady";
-import { CAT_2026_OBJECTION_WINDOW, catPageUpdated, catPhase } from "@/lib/catSeason";
+import { CAT_2026_OBJECTION_WINDOW, RESULT_DECLARED_ON, catPageUpdated, catPhase, catResultSentence } from "@/lib/catSeason";
 import { PERCENTILE_ANCHORS, TOTAL_MAX } from "@/lib/catPercentile";
 
 const P99 = PERCENTILE_ANCHORS.find((a) => a.percentile === 99)!;
@@ -72,7 +72,9 @@ const OBJECTIONS_STATUS =
       : CAT_2026_OBJECTION_WINDOW;
 const RESULT_STATUS =
   PHASE === "selection"
-    ? "Check iimcat.ac.in: the bulletin said likely by the first week of January 2027"
+    ? RESULT_DECLARED_ON
+      ? `Declared on ${formatDay(RESULT_DECLARED_ON)}; scorecards are on iimcat.ac.in`
+      : "Check iimcat.ac.in: the bulletin said likely by the first week of January 2027"
     : "Awaited; no date announced (the bulletin says likely by the first week of January 2027)";
 
 /** The lead's second sentence: where objections and the result stand. */
@@ -80,7 +82,7 @@ const LEAD_OBJECTIONS =
   PHASE === "objections"
     ? `Objections are open, ${CAT_2026_OBJECTION_WINDOW}; the final key and the result follow.`
     : PHASE === "selection"
-      ? "Objections closed on 10 Dec 2026. The bulletin said the result would come by the first week of January 2027; scorecards are on iimcat.ac.in."
+      ? `Objections closed on 10 Dec 2026. ${RESULT_DECLARED_ON ? catResultSentence() : "The bulletin said the result would come by the first week of January 2027; scorecards are on iimcat.ac.in."}`
       : PHASE === "resultAwaited"
         ? "Objections closed on 10 Dec 2026 (11:55 PM). The final key and the result are awaited, likely by the first week of January 2027 per the bulletin."
         : `Objections: ${CAT_2026_OBJECTION_WINDOW}.`;

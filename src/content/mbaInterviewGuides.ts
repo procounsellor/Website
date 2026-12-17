@@ -1,3 +1,4 @@
+import { RESULT_DECLARED_ON } from "@/lib/catSeason";
 import type { OfficialSource, Source } from "@/api/mba";
 import type { GuideTable, MbaGuide } from "@/content/mbaGuides";
 import type { MbaCollege } from "@/data/mbaSnapshotTypes";
@@ -150,7 +151,7 @@ const SCMHRD_WINDOW = stageDetail("scmhrd-pune", /GE-PI 30-31 Jan and 2-12 Feb 2
 const SIBM_WINDOW = stageDetail("sibm-pune", /3-7 and 10-14 Feb 2027/);
 
 const CAT_RESULT = CAT_2026_KEY_DATES.find((d) => d.label === "Result");
-const CAT_RESULT_PHRASE = CAT_RESULT?.value.includes("First week of January")
+const CAT_RESULT_PHRASE = RESULT_DECLARED_ON ? "out" : CAT_RESULT?.value.includes("First week of January")
   ? "expected in the first week of January 2027 (the CAT Centre has published no exact date)"
   : "due in January 2027";
 const CAT_ELIGIBILITY = examInfo("cat")?.facts.find((f) => f.label === "Eligibility") ?? null;

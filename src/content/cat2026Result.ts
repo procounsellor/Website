@@ -1,4 +1,5 @@
 import type { Source } from "@/api/mba";
+import { RESULT_DECLARED_ON } from "@/lib/catSeason";
 import { CAT_2026_KEY_DATES } from "@/lib/mbaPublic";
 import { MBA_PATHS } from "@/lib/mbaRoutes.mjs";
 
@@ -8,7 +9,7 @@ import { MBA_PATHS } from "@/lib/mbaRoutes.mjs";
  * When something happens (objection window opens, final key, result, IIM
  * shortlists):
  *   1. change that milestone's `status` (and `when` once the date is official),
- *   2. when the result is declared, set RESULT_DECLARED_ON to the day it came
+ *   2. when the result is declared, set RESULT_DECLARED_ON (lib/catSeason.ts) to the day it came
  *      out (YYYY-MM-DD) — the page's opening answer switches automatically,
  *   3. set CAT_2026_RESULT_UPDATED to today (YYYY-MM-DD).
  *
@@ -44,8 +45,7 @@ export interface ResultMilestone {
 export const CAT_2026_RESULT_UPDATED = "2026-12-10";
 /** First publication of /cat-2026-result. Do not change. */
 export const CAT_2026_RESULT_PUBLISHED = "2026-12-07";
-/** The day the CAT Centre declared the result (YYYY-MM-DD), or null while it is awaited. */
-export const RESULT_DECLARED_ON: string | null = null;
+export { RESULT_DECLARED_ON };
 
 const keyDate = (label: string) => CAT_2026_KEY_DATES.find((d) => d.label === label);
 const BULLETIN = keyDate("Admit card download")!.source;

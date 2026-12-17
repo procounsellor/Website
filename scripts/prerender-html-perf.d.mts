@@ -1,3 +1,3 @@
 export function moveQueryStateToBodyEnd(html: string): { html: string; moved: boolean };
-export function shieldEmailLinks(html: string): { html: string; count: number };
+export function shieldEmails(html: string): { html: string; shielded: boolean };
 export function dropRuntimeModulePreloads(html: string): { html: string; count: number };

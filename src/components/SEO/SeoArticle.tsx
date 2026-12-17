@@ -219,6 +219,7 @@ function FaqRow({ faq, accent }: { faq: SeoFaqItem; accent: string }) {
       className="rounded-xl border bg-white overflow-hidden transition-colors"
       style={{ borderColor: open ? accent : "#E5E7EB" }}
     >
+      <h4 className="m-0">
       <button
         type="button"
         onClick={() => setOpen((o) => !o)}
@@ -233,6 +234,7 @@ function FaqRow({ faq, accent }: { faq: SeoFaqItem; accent: string }) {
           style={{ color: accent }}
         />
       </button>
+      </h4>
       {/* Answer stays in the DOM (crawlable); visually collapsed when closed */}
       <div
         className={`px-4 sm:px-6 transition-all duration-300 ${

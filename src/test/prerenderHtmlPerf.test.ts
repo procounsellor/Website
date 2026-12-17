@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { dropRuntimeModulePreloads, moveQueryStateToBodyEnd, shieldEmailLinks } from "../../scripts/prerender-html-perf.mjs";
+import { dropRuntimeModulePreloads, moveQueryStateToBodyEnd, shieldEmails } from "../../scripts/prerender-html-perf.mjs";
 
 const STATE = `<script type="text/javascript">window["__PC_QUERY_STATE__"]={"mutations":[],"queries":[{"queryKey":["x"]}]};</script>`;
 const page = (head: string, body: string) =>
@@ -18,12 +18,17 @@ describe("prerendered HTML post-processing", () => {
     expect(moveQueryStateToBodyEnd(plain)).toEqual({ html: plain, moved: false });
   });
 
-  it("wraps mailto links so Cloudflare leaves them alone, once", () => {
-    const link = `<a class="x" href="mailto:support@procounsel.co.in">support@procounsel.co.in</a>`;
-    const once = shieldEmailLinks(page("", `<div><img src="/m.svg">${link}</div><a href="/about">About</a>`));
-    expect(once.count).toBe(1);
-    expect(once.html).toContain(`<img src="/m.svg"><!--email_off-->${link}<!--email_on--></div><a href="/about">About</a>`);
-    expect(shieldEmailLinks(once.html)).toEqual({ html: once.html, count: 0 });
+  it("marks the whole body so Cloudflare leaves linked and plain-text emails alone, once and outside #root", () => {
+    for (const inner of [`<a href="mailto:support@procounsel.co.in">Email us</a>`, "Write to support@procounsel.co.in today"]) {
+      const once = shieldEmails(page("", `<div id="root">${inner}</div>`));
+      expect(once.shielded).toBe(true);
+      expect(once.html).toMatch(/<body[^>]*><!--email_off-->/);
+      expect(once.html).toContain("<!--/email_off--></body>");
+      expect(once.html).toContain(`<div id="root">${inner}</div>`);
+      expect(shieldEmails(once.html)).toEqual({ html: once.html, shielded: false });
+    }
+    const none = page("", "<p>No address</p>");
+    expect(shieldEmails(none)).toEqual({ html: none, shielded: false });
   });
 
   it("drops the modulepreloads react-snap copied in after the stylesheet, keeping the build's own", () => {

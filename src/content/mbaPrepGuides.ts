@@ -970,7 +970,7 @@ export const CAT_PREP_GUIDES: MbaGuide[] = [
       {
         h2: "When is XAT and how does it fit with CAT?",
         paragraphs: present([
-          XAT_REG_CLOSE ? `Registration closes on ${XAT_REG_CLOSE.value}.` : null,
+          XAT_REG_CLOSE ? `Registration ${XAT_REG_CLOSE.iso && XAT_REG_CLOSE.iso < BUILD_DATE ? "closed" : "closes"} on ${XAT_REG_CLOSE.value}.` : null,
           XAT_DATE ? `The exam is on ${XAT_DATE.value}, after CAT, so most of your preparation overlaps. Use the weeks after CAT for decision-making practice, GK revision and XAT-style mocks.` : null,
         ]),
         links: [L.deadlines, L.mocks],
@@ -1043,7 +1043,7 @@ export const CAT_PREP_GUIDES: MbaGuide[] = [
           ? { caption: "SNAP test dates (official)", head: ["Test", "Date"], rows: SNAP_TESTS.map((d) => [d.label, d.value]) }
           : undefined,
         paragraphs: present([
-          SNAP_REG_CLOSE ? `Registration and payment close on ${SNAP_REG_CLOSE.value}.` : null,
+          SNAP_REG_CLOSE ? `Registration and payment ${SNAP_REG_CLOSE.iso && SNAP_REG_CLOSE.iso < BUILD_DATE ? "closed" : "close"} on ${SNAP_REG_CLOSE.value}.` : null,
           SNAP_BEST_SCORE ? "If you take more than one test, the higher score is used for your percentile." : null,
           SNAP_RESULT ? `The result is announced on ${SNAP_RESULT.value}.` : null,
         ]),

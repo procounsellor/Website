@@ -113,6 +113,10 @@ export default function RevampHeader() {
         // asset server drop in-flight modules and fail an otherwise valid build.
         if (navigator.userAgent === 'ReactSnap') return;
 
+        // Phones tap through one page at a time, and data saver means no extras.
+        const saveData = (navigator as Navigator & { connection?: { saveData?: boolean } }).connection?.saveData;
+        if (saveData || window.matchMedia?.('(max-width: 767px)').matches) return;
+
         // Warm the next pages only once this one has loaded and the browser is
         // idle. Doing it straight away made a slow phone download three other
         // pages while still building the one the student opened.

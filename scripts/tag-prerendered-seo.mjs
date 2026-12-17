@@ -20,7 +20,7 @@
 
 import fs from "node:fs/promises";
 import path from "node:path";
-import { dropRuntimeModulePreloads, moveQueryStateToBodyEnd, shieldEmailLinks } from "./prerender-html-perf.mjs";
+import { dropRuntimeModulePreloads, moveQueryStateToBodyEnd, shieldEmails } from "./prerender-html-perf.mjs";
 
 const DIST = path.resolve(process.cwd(), "dist");
 
@@ -97,9 +97,9 @@ async function main() {
     const state = moveQueryStateToBodyEnd(html);
     html = state.html;
     if (state.moved) statesMoved += 1;
-    const emails = shieldEmailLinks(html);
+    const emails = shieldEmails(html);
     html = emails.html;
-    emailsShielded += emails.count;
+    if (emails.shielded) emailsShielded += 1;
     const preloads = dropRuntimeModulePreloads(html);
     html = preloads.html;
     preloadsDropped += preloads.count;
@@ -110,7 +110,7 @@ async function main() {
     }
   }
 
-  console.log(`[prerender-seo] Tagged ${stamped} prerendered SEO tags across ${files} prerendered pages; pointed ${slashed} internal links at their served (trailing-slash) URL; moved ${statesMoved} query-state scripts to the end of <body>; kept ${emailsShielded} mailto links out of Cloudflare email obfuscation; dropped ${preloadsDropped} runtime modulepreloads.`);
+  console.log(`[prerender-seo] Tagged ${stamped} prerendered SEO tags across ${files} prerendered pages; pointed ${slashed} internal links at their served (trailing-slash) URL; moved ${statesMoved} query-state scripts to the end of <body>; kept the email addresses of ${emailsShielded} pages out of Cloudflare email obfuscation; dropped ${preloadsDropped} runtime modulepreloads.`);
 }
 
 main().catch((error) => {

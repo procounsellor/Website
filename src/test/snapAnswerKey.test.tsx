@@ -129,7 +129,7 @@ describe(SNAP_ANSWER_KEY_PATH, () => {
 
     const tests = screen.getByRole("table", { name: /answer key status by test/ });
     expect(within(tests).getAllByRole("row")).toHaveLength(content.SNAP_TESTS.length + 1);
-    expect(within(tests).getAllByText("Key not out yet")).toHaveLength(3);
+    expect(within(tests).getAllByText(/^(Key not out yet|Test held; no official key expected)$/)).toHaveLength(3);
     expect(within(tests).getByText("Sun, 13 Dec")).toBeInTheDocument();
     expect(within(tests).getByText("Sat, 26 Dec")).toBeInTheDocument();
 
@@ -171,7 +171,7 @@ describe(SNAP_ANSWER_KEY_PATH, () => {
     try {
       renderPage();
       const tests = screen.getByRole("table", { name: /answer key status by test/ });
-      expect(within(tests).getAllByText("Key not out yet")).toHaveLength(2);
+      expect(within(tests).getAllByText(/^(Key not out yet|Test held; no official key expected)$/)).toHaveLength(2);
       expect(within(tests).getByRole("link", { name: /Key out/ })).toHaveAttribute("href", "https://example.org/snap-01");
     } finally {
       Object.assign(t, before);

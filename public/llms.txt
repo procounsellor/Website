@@ -5,7 +5,7 @@
 ## After CAT 2026
 
 - [CAT 2026 answer key](https://procounsel.co.in/cat-2026-answer-key/): official provisional key status (released 3 Dec 2026, objections closed 10 Dec 2026), memory-based questions with solutions, slot by slot
-- [CAT 2026 result](https://procounsel.co.in/cat-2026-result/): expected result date (first week of January 2027 per the CAT bulletin), how to download the scorecard and what happens after
+- [CAT 2026 result](https://procounsel.co.in/cat-2026-result/): result date and status, how to download the scorecard and what happens after
 - [CAT score calculator](https://procounsel.co.in/cat-score-calculator/): your exact CAT score from your response sheet link (+3, −1 for a wrong MCQ, 0 for a wrong TITA)
 - [CAT percentile predictor](https://procounsel.co.in/cat-percentile-predictor/): expected score to an estimated percentile range
 - [CAT 2026 response sheet](https://procounsel.co.in/mba-resources/cat-response-sheet/): how to download it and calculate your score

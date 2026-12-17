@@ -1,6 +1,6 @@
 import type { MbaCategory, OfficialSource } from "@/api/mba";
 import type { SourcedFact } from "@/data/mbaSnapshotTypes";
-import { examInfo, getInstitute, isPublished, percentileRows, institutePath, type PercentileRow } from "@/lib/mbaPublic";
+import { examInfo, getInstitute, isPublished, lastDayIso, percentileRows, institutePath, type PercentileRow } from "@/lib/mbaPublic";
 import { MBA_PERCENTILES, percentilePath } from "@/lib/mbaRoutes.mjs";
 
 /**
@@ -131,12 +131,14 @@ export interface OtherExamRow {
 }
 
 const find = (dates: SourcedFact[], re: RegExp) => dates.filter((d) => re.test(d.label));
-const lastIso = (facts: SourcedFact[]) => facts.map((f) => f.iso).filter((x): x is string => !!x).sort().pop() ?? null;
+const lastIso = (facts: SourcedFact[]) => facts.map(lastDayIso).filter((x): x is string => !!x).sort().pop() ?? null;
 /** "PBT 20 Dec 2026, CBT 27 Dec 2026": several dates get the slot or mode their label names. */
 const worded = (facts: SourcedFact[]): string | null => {
   if (facts.length === 0) return null;
   if (facts.length === 1) return facts[0].value;
-  return facts.map((f) => `${/\b(PBT|CBT|SNAP 0\d)\b/.exec(f.label)?.[1] ?? ""} ${f.value}`.trim()).join(", ");
+  return facts
+    .map((f) => `${/\b(PBT|CBT|SNAP 0\d)\b/.exec(f.label)?.[1] ?? ""} ${f.value}${/late fee/i.test(f.label) ? " with a late fee" : ""}`.trim())
+    .join(", ");
 };
 
 interface ExamPick {
@@ -153,13 +155,12 @@ const PICKS: ExamPick[] = [
   { id: "snap", short: "SNAP", exam: /^SNAP 0\d/i, registration: /registration and payment closes/i },
   { id: "nmat", short: "NMAT", exam: /^Exam delivery window closes/i, registration: /^Registration closes/i },
   { id: "mat", short: "MAT", exam: /test date/i, registration: /registration closes/i },
-  { id: "cmat", short: "CMAT", exam: /examination/i, registration: /^Last date for online application/i, notYet: /CMAT 2027/i },
+  { id: "cmat", short: "CMAT", exam: /^CMAT 2027 examination/i, registration: /^CMAT 2027 last date to apply/i },
   {
     id: "mah-mba-cet",
     short: "MAH-MBA/MMS CET",
-    exam: /^Exam, first attempt/i,
-    registration: /online registration \(original window\)/i,
-    notYet: /CET 2027/i,
+    exam: /CET 2027 exam/i,
+    registration: /CET 2027 registration/i,
   },
 ];
 
@@ -191,14 +192,17 @@ export function otherExamRows(today: string): OtherExamRow[] {
     } else if (regEnd && regEnd < today) {
       status = "registered-only";
       note = `Registration closed (${regText}), so it is open only to candidates who registered.`;
+    } else if (!regText) {
+      status = "next-cycle";
+      note = "Registration dates are not announced yet; check the exam website.";
     } else {
       status = "open";
-      note = regText ? `Registration still open: last date ${regText}.` : "Check the exam website for the registration dates.";
+      note = `Registration still open: last date ${regText}.`;
     }
     out.push({
       id: p.id,
       short: p.short,
-      exam: status === "next-cycle" ? null : examText,
+      exam: notYet && status === "next-cycle" ? null : examText,
       registration: status === "next-cycle" ? null : regText,
       status,
       note,

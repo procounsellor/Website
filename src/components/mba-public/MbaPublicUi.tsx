@@ -13,6 +13,7 @@ import {
   FREE_MOCKS_PATH,
   IIM_CUTOFFS_PATH,
   LAST_VERIFIED,
+  lastCheckedIso,
   MBA_COUNSELLING_PATH,
   MBA_HUB_PATH,
   REVIEWER,
@@ -450,7 +451,7 @@ export function SourcesList({ sources, intro }: { sources: (OfficialSource | Sou
     <Section id="sources" title="Sources">
       <Card>
         <p className="text-[13.5px] text-slate-600">
-          {intro ?? <>Official documents used on this page, last checked on {LAST_VERIFIED}.</>}
+          {intro ?? <>Official documents used on this page, last checked on {formatDay(lastCheckedIso(unique))}.</>}
         </p>
         <ul className="mt-3 space-y-1.5 text-[13px] leading-6">
           {unique.map((s) => (

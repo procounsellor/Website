@@ -32,6 +32,26 @@ export const CAT_2026_DATES = {
   seasonEnds: "2027-01-28",
 } as const;
 
+/**
+ * THE RESULT SWITCH: the day the CAT Centre declared the CAT 2026 result
+ * (YYYY-MM-DD), or null while it is awaited. Setting it moves every page at
+ * once: the result page, home strip, answer key, predictor, calendar and guides.
+ */
+export const RESULT_DECLARED_ON: string | null = null;
+
+const dayWords = (iso: string) =>
+  new Date(`${iso}T00:00:00Z`).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" });
+
+/** Where the result stands, as one full sentence. */
+export const catResultSentence = (declared: string | null = RESULT_DECLARED_ON): string =>
+  declared
+    ? `The CAT 2026 result was declared on ${dayWords(declared)}; scorecards are in the candidate login on iimcat.ac.in.`
+    : "The CAT 2026 result date is not announced; the CAT 2026 bulletin says it is likely by the first week of January 2027.";
+
+/** The same, to follow "its result" or "the result" mid-sentence. */
+export const catResultClause = (declared: string | null = RESULT_DECLARED_ON): string =>
+  declared ? `was declared on ${dayWords(declared)}` : "is awaited";
+
 export const CAT_2026_WEBSITE: Source = {
   kind: "official",
   title: "CAT 2026 official website (iimcat.ac.in): response sheet, provisional answer key and objections",
@@ -49,11 +69,12 @@ export type CatPhase =
   | "keyOut"
   | "objections"
   | "resultAwaited"
-  /** Past the bulletin's "first week of January": result may or may not be out. */
+  /** The result is declared, or we are past the bulletin's "first week of January". */
   | "selection";
 
-export function catPhase(today: string): CatPhase {
+export function catPhase(today: string, declared: string | null = RESULT_DECLARED_ON): CatPhase {
   const d = CAT_2026_DATES;
+  if (declared && today >= declared) return "selection";
   if (today < d.exam) return "before";
   if (today === d.exam) return "examDay";
   if (today < d.keyReleased) return "held";
@@ -89,7 +110,7 @@ export function catPhaseSince(today: string): string | null {
     case "resultAwaited":
       return nextDay(d.objectionsClose);
     case "selection":
-      return nextDay(d.resultAwaitedUntil);
+      return RESULT_DECLARED_ON ?? nextDay(d.resultAwaitedUntil);
   }
 }
 

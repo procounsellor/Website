@@ -49,6 +49,7 @@ export default function BlogsPage() {
         </div>
       </div>
 
+      <h2 className="sr-only">Latest articles</h2>
       <Blogs variant="full" />
     </div>
     </>

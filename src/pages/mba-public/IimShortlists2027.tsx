@@ -31,6 +31,8 @@ import {
   type Faq,
 } from "@/lib/mbaPublic";
 import { MBA_PATHS, collegePath } from "@/lib/mbaRoutes.mjs";
+import { ResultAlertCard } from "@/components/mba-public/ResultAlertCard";
+import { catResultSentence } from "@/lib/catSeason";
 import { compositeFor } from "@/lib/iimCallPredictor";
 import type { CompositePolicy } from "@/data/mbaSnapshotTypes";
 import type { OfficialSource, Source } from "@/api/mba";
@@ -121,7 +123,7 @@ const names = (list: CompositePolicy[]) => joinNames(list.map((c) => c.shortName
 const FAQS: Faq[] = [
   {
     q: "When will IIMs release interview shortlists for 2027?",
-    a: "After the CAT 2026 result, which the CAT Centre expects by the first week of January 2027. IIM Ahmedabad's 2027-29 policy says its shortlist will be out tentatively by the second week of January 2027, and IIM Indore's says shortlisted candidates will be informed in January 2027. Other IIMs have not published dates.",
+    a: `After the CAT 2026 result. ${catResultSentence()} IIM Ahmedabad's 2027-29 policy says its shortlist will be out tentatively by the second week of January 2027, and IIM Indore's says shortlisted candidates will be informed in January 2027. Other IIMs have not published dates.`,
   },
   {
     q: "How will I know if an IIM has shortlisted me?",
@@ -176,7 +178,7 @@ export default function IimShortlists2027() {
       <PageShell>
         <Hero
           crumbs={CRUMBS}
-          eyebrow="IIM admissions 2027 · updated daily"
+          eyebrow="IIM admissions 2027 · all 21 IIMs"
           title={H1}
           officialData={false}
           updated={formatDay(IIM_SHORTLISTS_UPDATED)}
@@ -185,8 +187,8 @@ export default function IimShortlists2027() {
           answer={
             released.length === 0 ? (
               <p>
-                No IIM has released its 2027 interview shortlist yet: shortlists follow the CAT 2026 result, expected by the
-                first week of January 2027. IIM Ahmedabad plans its list tentatively by the second week of January and IIM
+                No IIM has released its 2027 interview shortlist yet: shortlists follow the CAT 2026 result.{" "}
+                {catResultSentence()} IIM Ahmedabad plans its list tentatively by the second week of January and IIM
                 Indore in January. The table tracks all {IIM_SHORTLIST_ROWS.length} IIMs, with each official link.
               </p>
             ) : (
@@ -325,6 +327,8 @@ export default function IimShortlists2027() {
               </tbody>
             </TableWrap>
           </Section>
+
+          <ResultAlertCard />
 
           <Section id="how-shortlists-work" title="How do IIM shortlists work?">
             <ol className="grid gap-3 md:grid-cols-3">

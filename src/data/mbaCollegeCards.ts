@@ -1184,6 +1184,6 @@ export const MBA_COLLEGE_CARDS: Record<string, MbaCollegeCard> = {
       "XAT",
       "GMAT"
     ],
-    "deadline": "2026-12-06"
+    "deadline": "2026-12-11"
   }
 };

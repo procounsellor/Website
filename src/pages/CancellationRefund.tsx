@@ -33,7 +33,7 @@ export default function CancellationRefundPage() {
               <div className="flex items-start">
                 <Mail className="h-6 w-6 text-orange-500 mr-3 flex-shrink-0 mt-1" />
                 <div>
-                  <h3 className="text-xl font-semibold text-gray-800 mb-2">How to Request a Refund</h3>
+                  <h2 className="text-xl font-semibold text-gray-800 mb-2">How to Request a Refund</h2>
                   <p className="text-gray-700 mb-3">
                     To request a cancellation or refund, please send an email to:
                   </p>

@@ -6,9 +6,9 @@ import type { MbaSnapshot } from "@/data/mbaSnapshotTypes";
 export type { MbaSnapshot } from "@/data/mbaSnapshotTypes";
 
 export const MBA_SNAPSHOT: MbaSnapshot = {
-  "retrievedAt": "2026-12-02",
+  "retrievedAt": "2026-12-17",
   "dataFreshness": {
-    "retrievedAt": "2026-12-01",
+    "retrievedAt": "2026-12-13",
     "cutoffPolicyBatches": [
       "2026-28",
       "2027-29"
@@ -3664,15 +3664,15 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       ],
       "hasCutoffs": true,
       "dataFreshness": {
-        "retrievedAt": "2026-11-11",
+        "retrievedAt": "2026-12-13",
         "cutoffPolicyBatches": [
-          "2026-28"
+          "2027-29"
         ],
         "note": "Official data retrieved on the date shown. Thresholds are minimum shortlisting criteria from each IIM's admission policy for the batch shown."
       },
       "cutoffs": [
         {
-          "policyBatch": "2026-28",
+          "policyBatch": "2027-29",
           "stage": "shortlisting",
           "programCode": "MBA",
           "category": "General",
@@ -3682,17 +3682,17 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "varc": 85,
           "dilr": 85,
           "qa": 85,
-          "notes": "From the 2026-28 policy (CAT 2025); the 2027-29 policy was not found on iiml.ac.in on 2026-11-11.",
+          "notes": "From the 2027-29 policy (CAT 2026); the minimums are unchanged from the 2026-28 policy.",
           "source": {
             "kind": "official",
-            "title": "IIM Lucknow — Admission Policy Batch 2026-2028, Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
-            "url": "https://www.iiml.ac.in/sites/default/files/upload/news/2143004504IIML%20Admission%20Policy%20Batch%202026-2028.pdf",
-            "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
+            "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
+            "year": 2026,
+            "retrievedAt": "2026-12-13"
           }
         },
         {
-          "policyBatch": "2026-28",
+          "policyBatch": "2027-29",
           "stage": "shortlisting",
           "programCode": "MBA",
           "category": "EWS",
@@ -3702,17 +3702,17 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "varc": 77,
           "dilr": 77,
           "qa": 77,
-          "notes": "From the 2026-28 policy (CAT 2025); the 2027-29 policy was not found on iiml.ac.in on 2026-11-11.",
+          "notes": "From the 2027-29 policy (CAT 2026); the minimums are unchanged from the 2026-28 policy.",
           "source": {
             "kind": "official",
-            "title": "IIM Lucknow — Admission Policy Batch 2026-2028, Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
-            "url": "https://www.iiml.ac.in/sites/default/files/upload/news/2143004504IIML%20Admission%20Policy%20Batch%202026-2028.pdf",
-            "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
+            "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
+            "year": 2026,
+            "retrievedAt": "2026-12-13"
           }
         },
         {
-          "policyBatch": "2026-28",
+          "policyBatch": "2027-29",
           "stage": "shortlisting",
           "programCode": "MBA",
           "category": "NC-OBC",
@@ -3722,17 +3722,17 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "varc": 77,
           "dilr": 77,
           "qa": 77,
-          "notes": "From the 2026-28 policy (CAT 2025); the 2027-29 policy was not found on iiml.ac.in on 2026-11-11.",
+          "notes": "From the 2027-29 policy (CAT 2026); the minimums are unchanged from the 2026-28 policy.",
           "source": {
             "kind": "official",
-            "title": "IIM Lucknow — Admission Policy Batch 2026-2028, Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
-            "url": "https://www.iiml.ac.in/sites/default/files/upload/news/2143004504IIML%20Admission%20Policy%20Batch%202026-2028.pdf",
-            "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
+            "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
+            "year": 2026,
+            "retrievedAt": "2026-12-13"
           }
         },
         {
-          "policyBatch": "2026-28",
+          "policyBatch": "2027-29",
           "stage": "shortlisting",
           "programCode": "MBA",
           "category": "SC",
@@ -3742,17 +3742,17 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "varc": 55,
           "dilr": 55,
           "qa": 55,
-          "notes": "From the 2026-28 policy (CAT 2025); the 2027-29 policy was not found on iiml.ac.in on 2026-11-11.",
+          "notes": "From the 2027-29 policy (CAT 2026); the minimums are unchanged from the 2026-28 policy.",
           "source": {
             "kind": "official",
-            "title": "IIM Lucknow — Admission Policy Batch 2026-2028, Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
-            "url": "https://www.iiml.ac.in/sites/default/files/upload/news/2143004504IIML%20Admission%20Policy%20Batch%202026-2028.pdf",
-            "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
+            "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
+            "year": 2026,
+            "retrievedAt": "2026-12-13"
           }
         },
         {
-          "policyBatch": "2026-28",
+          "policyBatch": "2027-29",
           "stage": "shortlisting",
           "programCode": "MBA",
           "category": "ST",
@@ -3762,17 +3762,17 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "varc": 50,
           "dilr": 50,
           "qa": 50,
-          "notes": "From the 2026-28 policy (CAT 2025); the 2027-29 policy was not found on iiml.ac.in on 2026-11-11.",
+          "notes": "From the 2027-29 policy (CAT 2026); the minimums are unchanged from the 2026-28 policy.",
           "source": {
             "kind": "official",
-            "title": "IIM Lucknow — Admission Policy Batch 2026-2028, Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
-            "url": "https://www.iiml.ac.in/sites/default/files/upload/news/2143004504IIML%20Admission%20Policy%20Batch%202026-2028.pdf",
-            "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
+            "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
+            "year": 2026,
+            "retrievedAt": "2026-12-13"
           }
         },
         {
-          "policyBatch": "2026-28",
+          "policyBatch": "2027-29",
           "stage": "shortlisting",
           "programCode": "MBA",
           "category": "General",
@@ -3782,17 +3782,17 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "varc": 50,
           "dilr": 50,
           "qa": 50,
-          "notes": "From the 2026-28 policy (CAT 2025); the 2027-29 policy was not found on iiml.ac.in on 2026-11-11.",
+          "notes": "From the 2027-29 policy (CAT 2026); the minimums are unchanged from the 2026-28 policy.",
           "source": {
             "kind": "official",
-            "title": "IIM Lucknow — Admission Policy Batch 2026-2028, Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
-            "url": "https://www.iiml.ac.in/sites/default/files/upload/news/2143004504IIML%20Admission%20Policy%20Batch%202026-2028.pdf",
-            "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
+            "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
+            "year": 2026,
+            "retrievedAt": "2026-12-13"
           }
         },
         {
-          "policyBatch": "2026-28",
+          "policyBatch": "2027-29",
           "stage": "shortlisting",
           "programCode": "MBA",
           "category": "EWS",
@@ -3802,17 +3802,17 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "varc": 50,
           "dilr": 50,
           "qa": 50,
-          "notes": "From the 2026-28 policy (CAT 2025); the 2027-29 policy was not found on iiml.ac.in on 2026-11-11.",
+          "notes": "From the 2027-29 policy (CAT 2026); the minimums are unchanged from the 2026-28 policy.",
           "source": {
             "kind": "official",
-            "title": "IIM Lucknow — Admission Policy Batch 2026-2028, Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
-            "url": "https://www.iiml.ac.in/sites/default/files/upload/news/2143004504IIML%20Admission%20Policy%20Batch%202026-2028.pdf",
-            "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
+            "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
+            "year": 2026,
+            "retrievedAt": "2026-12-13"
           }
         },
         {
-          "policyBatch": "2026-28",
+          "policyBatch": "2027-29",
           "stage": "shortlisting",
           "programCode": "MBA",
           "category": "NC-OBC",
@@ -3822,17 +3822,17 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "varc": 50,
           "dilr": 50,
           "qa": 50,
-          "notes": "From the 2026-28 policy (CAT 2025); the 2027-29 policy was not found on iiml.ac.in on 2026-11-11.",
+          "notes": "From the 2027-29 policy (CAT 2026); the minimums are unchanged from the 2026-28 policy.",
           "source": {
             "kind": "official",
-            "title": "IIM Lucknow — Admission Policy Batch 2026-2028, Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
-            "url": "https://www.iiml.ac.in/sites/default/files/upload/news/2143004504IIML%20Admission%20Policy%20Batch%202026-2028.pdf",
-            "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
+            "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
+            "year": 2026,
+            "retrievedAt": "2026-12-13"
           }
         },
         {
-          "policyBatch": "2026-28",
+          "policyBatch": "2027-29",
           "stage": "shortlisting",
           "programCode": "MBA",
           "category": "SC",
@@ -3842,17 +3842,17 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "varc": 50,
           "dilr": 50,
           "qa": 50,
-          "notes": "From the 2026-28 policy (CAT 2025); the 2027-29 policy was not found on iiml.ac.in on 2026-11-11.",
+          "notes": "From the 2027-29 policy (CAT 2026); the minimums are unchanged from the 2026-28 policy.",
           "source": {
             "kind": "official",
-            "title": "IIM Lucknow — Admission Policy Batch 2026-2028, Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
-            "url": "https://www.iiml.ac.in/sites/default/files/upload/news/2143004504IIML%20Admission%20Policy%20Batch%202026-2028.pdf",
-            "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
+            "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
+            "year": 2026,
+            "retrievedAt": "2026-12-13"
           }
         },
         {
-          "policyBatch": "2026-28",
+          "policyBatch": "2027-29",
           "stage": "shortlisting",
           "programCode": "MBA",
           "category": "ST",
@@ -3862,17 +3862,17 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "varc": 50,
           "dilr": 50,
           "qa": 50,
-          "notes": "From the 2026-28 policy (CAT 2025); the 2027-29 policy was not found on iiml.ac.in on 2026-11-11.",
+          "notes": "From the 2027-29 policy (CAT 2026); the minimums are unchanged from the 2026-28 policy.",
           "source": {
             "kind": "official",
-            "title": "IIM Lucknow — Admission Policy Batch 2026-2028, Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
-            "url": "https://www.iiml.ac.in/sites/default/files/upload/news/2143004504IIML%20Admission%20Policy%20Batch%202026-2028.pdf",
-            "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
+            "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
+            "year": 2026,
+            "retrievedAt": "2026-12-13"
           }
         },
         {
-          "policyBatch": "2026-28",
+          "policyBatch": "2027-29",
           "stage": "shortlisting",
           "programCode": "MBA-ABM",
           "category": "General",
@@ -3882,17 +3882,17 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "varc": 80,
           "dilr": 80,
           "qa": 80,
-          "notes": "From the 2026-28 policy (CAT 2025); the 2027-29 policy was not found on iiml.ac.in on 2026-11-11.",
+          "notes": "From the 2027-29 policy (CAT 2026); the minimums are unchanged from the 2026-28 policy.",
           "source": {
             "kind": "official",
-            "title": "IIM Lucknow — Admission Policy Batch 2026-2028, Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
-            "url": "https://www.iiml.ac.in/sites/default/files/upload/news/2143004504IIML%20Admission%20Policy%20Batch%202026-2028.pdf",
-            "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
+            "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
+            "year": 2026,
+            "retrievedAt": "2026-12-13"
           }
         },
         {
-          "policyBatch": "2026-28",
+          "policyBatch": "2027-29",
           "stage": "shortlisting",
           "programCode": "MBA-ABM",
           "category": "EWS",
@@ -3902,17 +3902,17 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "varc": 72,
           "dilr": 72,
           "qa": 72,
-          "notes": "From the 2026-28 policy (CAT 2025); the 2027-29 policy was not found on iiml.ac.in on 2026-11-11.",
+          "notes": "From the 2027-29 policy (CAT 2026); the minimums are unchanged from the 2026-28 policy.",
           "source": {
             "kind": "official",
-            "title": "IIM Lucknow — Admission Policy Batch 2026-2028, Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
-            "url": "https://www.iiml.ac.in/sites/default/files/upload/news/2143004504IIML%20Admission%20Policy%20Batch%202026-2028.pdf",
-            "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
+            "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
+            "year": 2026,
+            "retrievedAt": "2026-12-13"
           }
         },
         {
-          "policyBatch": "2026-28",
+          "policyBatch": "2027-29",
           "stage": "shortlisting",
           "programCode": "MBA-ABM",
           "category": "NC-OBC",
@@ -3922,17 +3922,17 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "varc": 72,
           "dilr": 72,
           "qa": 72,
-          "notes": "From the 2026-28 policy (CAT 2025); the 2027-29 policy was not found on iiml.ac.in on 2026-11-11.",
+          "notes": "From the 2027-29 policy (CAT 2026); the minimums are unchanged from the 2026-28 policy.",
           "source": {
             "kind": "official",
-            "title": "IIM Lucknow — Admission Policy Batch 2026-2028, Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
-            "url": "https://www.iiml.ac.in/sites/default/files/upload/news/2143004504IIML%20Admission%20Policy%20Batch%202026-2028.pdf",
-            "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
+            "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
+            "year": 2026,
+            "retrievedAt": "2026-12-13"
           }
         },
         {
-          "policyBatch": "2026-28",
+          "policyBatch": "2027-29",
           "stage": "shortlisting",
           "programCode": "MBA-ABM",
           "category": "SC",
@@ -3942,17 +3942,17 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "varc": 55,
           "dilr": 55,
           "qa": 55,
-          "notes": "From the 2026-28 policy (CAT 2025); the 2027-29 policy was not found on iiml.ac.in on 2026-11-11.",
+          "notes": "From the 2027-29 policy (CAT 2026); the minimums are unchanged from the 2026-28 policy.",
           "source": {
             "kind": "official",
-            "title": "IIM Lucknow — Admission Policy Batch 2026-2028, Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
-            "url": "https://www.iiml.ac.in/sites/default/files/upload/news/2143004504IIML%20Admission%20Policy%20Batch%202026-2028.pdf",
-            "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
+            "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
+            "year": 2026,
+            "retrievedAt": "2026-12-13"
           }
         },
         {
-          "policyBatch": "2026-28",
+          "policyBatch": "2027-29",
           "stage": "shortlisting",
           "programCode": "MBA-ABM",
           "category": "ST",
@@ -3962,17 +3962,17 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "varc": 50,
           "dilr": 50,
           "qa": 50,
-          "notes": "From the 2026-28 policy (CAT 2025); the 2027-29 policy was not found on iiml.ac.in on 2026-11-11.",
+          "notes": "From the 2027-29 policy (CAT 2026); the minimums are unchanged from the 2026-28 policy.",
           "source": {
             "kind": "official",
-            "title": "IIM Lucknow — Admission Policy Batch 2026-2028, Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
-            "url": "https://www.iiml.ac.in/sites/default/files/upload/news/2143004504IIML%20Admission%20Policy%20Batch%202026-2028.pdf",
-            "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
+            "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
+            "year": 2026,
+            "retrievedAt": "2026-12-13"
           }
         },
         {
-          "policyBatch": "2026-28",
+          "policyBatch": "2027-29",
           "stage": "shortlisting",
           "programCode": "MBA-ABM",
           "category": "General",
@@ -3982,17 +3982,17 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "varc": 50,
           "dilr": 50,
           "qa": 50,
-          "notes": "From the 2026-28 policy (CAT 2025); the 2027-29 policy was not found on iiml.ac.in on 2026-11-11.",
+          "notes": "From the 2027-29 policy (CAT 2026); the minimums are unchanged from the 2026-28 policy.",
           "source": {
             "kind": "official",
-            "title": "IIM Lucknow — Admission Policy Batch 2026-2028, Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
-            "url": "https://www.iiml.ac.in/sites/default/files/upload/news/2143004504IIML%20Admission%20Policy%20Batch%202026-2028.pdf",
-            "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
+            "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
+            "year": 2026,
+            "retrievedAt": "2026-12-13"
           }
         },
         {
-          "policyBatch": "2026-28",
+          "policyBatch": "2027-29",
           "stage": "shortlisting",
           "programCode": "MBA-ABM",
           "category": "EWS",
@@ -4002,17 +4002,17 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "varc": 50,
           "dilr": 50,
           "qa": 50,
-          "notes": "From the 2026-28 policy (CAT 2025); the 2027-29 policy was not found on iiml.ac.in on 2026-11-11.",
+          "notes": "From the 2027-29 policy (CAT 2026); the minimums are unchanged from the 2026-28 policy.",
           "source": {
             "kind": "official",
-            "title": "IIM Lucknow — Admission Policy Batch 2026-2028, Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
-            "url": "https://www.iiml.ac.in/sites/default/files/upload/news/2143004504IIML%20Admission%20Policy%20Batch%202026-2028.pdf",
-            "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
+            "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
+            "year": 2026,
+            "retrievedAt": "2026-12-13"
           }
         },
         {
-          "policyBatch": "2026-28",
+          "policyBatch": "2027-29",
           "stage": "shortlisting",
           "programCode": "MBA-ABM",
           "category": "NC-OBC",
@@ -4022,17 +4022,17 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "varc": 50,
           "dilr": 50,
           "qa": 50,
-          "notes": "From the 2026-28 policy (CAT 2025); the 2027-29 policy was not found on iiml.ac.in on 2026-11-11.",
+          "notes": "From the 2027-29 policy (CAT 2026); the minimums are unchanged from the 2026-28 policy.",
           "source": {
             "kind": "official",
-            "title": "IIM Lucknow — Admission Policy Batch 2026-2028, Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
-            "url": "https://www.iiml.ac.in/sites/default/files/upload/news/2143004504IIML%20Admission%20Policy%20Batch%202026-2028.pdf",
-            "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
+            "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
+            "year": 2026,
+            "retrievedAt": "2026-12-13"
           }
         },
         {
-          "policyBatch": "2026-28",
+          "policyBatch": "2027-29",
           "stage": "shortlisting",
           "programCode": "MBA-ABM",
           "category": "SC",
@@ -4042,17 +4042,17 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "varc": 50,
           "dilr": 50,
           "qa": 50,
-          "notes": "From the 2026-28 policy (CAT 2025); the 2027-29 policy was not found on iiml.ac.in on 2026-11-11.",
+          "notes": "From the 2027-29 policy (CAT 2026); the minimums are unchanged from the 2026-28 policy.",
           "source": {
             "kind": "official",
-            "title": "IIM Lucknow — Admission Policy Batch 2026-2028, Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
-            "url": "https://www.iiml.ac.in/sites/default/files/upload/news/2143004504IIML%20Admission%20Policy%20Batch%202026-2028.pdf",
-            "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
+            "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
+            "year": 2026,
+            "retrievedAt": "2026-12-13"
           }
         },
         {
-          "policyBatch": "2026-28",
+          "policyBatch": "2027-29",
           "stage": "shortlisting",
           "programCode": "MBA-ABM",
           "category": "ST",
@@ -4062,17 +4062,17 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "varc": 50,
           "dilr": 50,
           "qa": 50,
-          "notes": "From the 2026-28 policy (CAT 2025); the 2027-29 policy was not found on iiml.ac.in on 2026-11-11.",
+          "notes": "From the 2027-29 policy (CAT 2026); the minimums are unchanged from the 2026-28 policy.",
           "source": {
             "kind": "official",
-            "title": "IIM Lucknow — Admission Policy Batch 2026-2028, Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
-            "url": "https://www.iiml.ac.in/sites/default/files/upload/news/2143004504IIML%20Admission%20Policy%20Batch%202026-2028.pdf",
-            "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
+            "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
+            "year": 2026,
+            "retrievedAt": "2026-12-13"
           }
         },
         {
-          "policyBatch": "2026-28",
+          "policyBatch": "2027-29",
           "stage": "shortlisting",
           "programCode": "MBA-SM",
           "category": "General",
@@ -4082,17 +4082,17 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "varc": 80,
           "dilr": 80,
           "qa": 80,
-          "notes": "From the 2026-28 policy (CAT 2025); the 2027-29 policy was not found on iiml.ac.in on 2026-11-11.",
+          "notes": "From the 2027-29 policy (CAT 2026); the minimums are unchanged from the 2026-28 policy.",
           "source": {
             "kind": "official",
-            "title": "IIM Lucknow — Admission Policy Batch 2026-2028, Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
-            "url": "https://www.iiml.ac.in/sites/default/files/upload/news/2143004504IIML%20Admission%20Policy%20Batch%202026-2028.pdf",
-            "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
+            "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
+            "year": 2026,
+            "retrievedAt": "2026-12-13"
           }
         },
         {
-          "policyBatch": "2026-28",
+          "policyBatch": "2027-29",
           "stage": "shortlisting",
           "programCode": "MBA-SM",
           "category": "EWS",
@@ -4102,17 +4102,17 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "varc": 72,
           "dilr": 72,
           "qa": 72,
-          "notes": "From the 2026-28 policy (CAT 2025); the 2027-29 policy was not found on iiml.ac.in on 2026-11-11.",
+          "notes": "From the 2027-29 policy (CAT 2026); the minimums are unchanged from the 2026-28 policy.",
           "source": {
             "kind": "official",
-            "title": "IIM Lucknow — Admission Policy Batch 2026-2028, Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
-            "url": "https://www.iiml.ac.in/sites/default/files/upload/news/2143004504IIML%20Admission%20Policy%20Batch%202026-2028.pdf",
-            "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
+            "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
+            "year": 2026,
+            "retrievedAt": "2026-12-13"
           }
         },
         {
-          "policyBatch": "2026-28",
+          "policyBatch": "2027-29",
           "stage": "shortlisting",
           "programCode": "MBA-SM",
           "category": "NC-OBC",
@@ -4122,17 +4122,17 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "varc": 72,
           "dilr": 72,
           "qa": 72,
-          "notes": "From the 2026-28 policy (CAT 2025); the 2027-29 policy was not found on iiml.ac.in on 2026-11-11.",
+          "notes": "From the 2027-29 policy (CAT 2026); the minimums are unchanged from the 2026-28 policy.",
           "source": {
             "kind": "official",
-            "title": "IIM Lucknow — Admission Policy Batch 2026-2028, Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
-            "url": "https://www.iiml.ac.in/sites/default/files/upload/news/2143004504IIML%20Admission%20Policy%20Batch%202026-2028.pdf",
-            "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
+            "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
+            "year": 2026,
+            "retrievedAt": "2026-12-13"
           }
         },
         {
-          "policyBatch": "2026-28",
+          "policyBatch": "2027-29",
           "stage": "shortlisting",
           "programCode": "MBA-SM",
           "category": "SC",
@@ -4142,17 +4142,17 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "varc": 55,
           "dilr": 55,
           "qa": 55,
-          "notes": "From the 2026-28 policy (CAT 2025); the 2027-29 policy was not found on iiml.ac.in on 2026-11-11.",
+          "notes": "From the 2027-29 policy (CAT 2026); the minimums are unchanged from the 2026-28 policy.",
           "source": {
             "kind": "official",
-            "title": "IIM Lucknow — Admission Policy Batch 2026-2028, Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
-            "url": "https://www.iiml.ac.in/sites/default/files/upload/news/2143004504IIML%20Admission%20Policy%20Batch%202026-2028.pdf",
-            "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
+            "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
+            "year": 2026,
+            "retrievedAt": "2026-12-13"
           }
         },
         {
-          "policyBatch": "2026-28",
+          "policyBatch": "2027-29",
           "stage": "shortlisting",
           "programCode": "MBA-SM",
           "category": "ST",
@@ -4162,17 +4162,17 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "varc": 50,
           "dilr": 50,
           "qa": 50,
-          "notes": "From the 2026-28 policy (CAT 2025); the 2027-29 policy was not found on iiml.ac.in on 2026-11-11.",
+          "notes": "From the 2027-29 policy (CAT 2026); the minimums are unchanged from the 2026-28 policy.",
           "source": {
             "kind": "official",
-            "title": "IIM Lucknow — Admission Policy Batch 2026-2028, Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
-            "url": "https://www.iiml.ac.in/sites/default/files/upload/news/2143004504IIML%20Admission%20Policy%20Batch%202026-2028.pdf",
-            "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
+            "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
+            "year": 2026,
+            "retrievedAt": "2026-12-13"
           }
         },
         {
-          "policyBatch": "2026-28",
+          "policyBatch": "2027-29",
           "stage": "shortlisting",
           "programCode": "MBA-SM",
           "category": "General",
@@ -4182,17 +4182,17 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "varc": 50,
           "dilr": 50,
           "qa": 50,
-          "notes": "From the 2026-28 policy (CAT 2025); the 2027-29 policy was not found on iiml.ac.in on 2026-11-11.",
+          "notes": "From the 2027-29 policy (CAT 2026); the minimums are unchanged from the 2026-28 policy.",
           "source": {
             "kind": "official",
-            "title": "IIM Lucknow — Admission Policy Batch 2026-2028, Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
-            "url": "https://www.iiml.ac.in/sites/default/files/upload/news/2143004504IIML%20Admission%20Policy%20Batch%202026-2028.pdf",
-            "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
+            "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
+            "year": 2026,
+            "retrievedAt": "2026-12-13"
           }
         },
         {
-          "policyBatch": "2026-28",
+          "policyBatch": "2027-29",
           "stage": "shortlisting",
           "programCode": "MBA-SM",
           "category": "EWS",
@@ -4202,17 +4202,17 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "varc": 50,
           "dilr": 50,
           "qa": 50,
-          "notes": "From the 2026-28 policy (CAT 2025); the 2027-29 policy was not found on iiml.ac.in on 2026-11-11.",
+          "notes": "From the 2027-29 policy (CAT 2026); the minimums are unchanged from the 2026-28 policy.",
           "source": {
             "kind": "official",
-            "title": "IIM Lucknow — Admission Policy Batch 2026-2028, Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
-            "url": "https://www.iiml.ac.in/sites/default/files/upload/news/2143004504IIML%20Admission%20Policy%20Batch%202026-2028.pdf",
-            "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
+            "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
+            "year": 2026,
+            "retrievedAt": "2026-12-13"
           }
         },
         {
-          "policyBatch": "2026-28",
+          "policyBatch": "2027-29",
           "stage": "shortlisting",
           "programCode": "MBA-SM",
           "category": "NC-OBC",
@@ -4222,17 +4222,17 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "varc": 50,
           "dilr": 50,
           "qa": 50,
-          "notes": "From the 2026-28 policy (CAT 2025); the 2027-29 policy was not found on iiml.ac.in on 2026-11-11.",
+          "notes": "From the 2027-29 policy (CAT 2026); the minimums are unchanged from the 2026-28 policy.",
           "source": {
             "kind": "official",
-            "title": "IIM Lucknow — Admission Policy Batch 2026-2028, Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
-            "url": "https://www.iiml.ac.in/sites/default/files/upload/news/2143004504IIML%20Admission%20Policy%20Batch%202026-2028.pdf",
-            "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
+            "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
+            "year": 2026,
+            "retrievedAt": "2026-12-13"
           }
         },
         {
-          "policyBatch": "2026-28",
+          "policyBatch": "2027-29",
           "stage": "shortlisting",
           "programCode": "MBA-SM",
           "category": "SC",
@@ -4242,17 +4242,17 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "varc": 50,
           "dilr": 50,
           "qa": 50,
-          "notes": "From the 2026-28 policy (CAT 2025); the 2027-29 policy was not found on iiml.ac.in on 2026-11-11.",
+          "notes": "From the 2027-29 policy (CAT 2026); the minimums are unchanged from the 2026-28 policy.",
           "source": {
             "kind": "official",
-            "title": "IIM Lucknow — Admission Policy Batch 2026-2028, Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
-            "url": "https://www.iiml.ac.in/sites/default/files/upload/news/2143004504IIML%20Admission%20Policy%20Batch%202026-2028.pdf",
-            "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
+            "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
+            "year": 2026,
+            "retrievedAt": "2026-12-13"
           }
         },
         {
-          "policyBatch": "2026-28",
+          "policyBatch": "2027-29",
           "stage": "shortlisting",
           "programCode": "MBA-SM",
           "category": "ST",
@@ -4262,13 +4262,13 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "varc": 50,
           "dilr": 50,
           "qa": 50,
-          "notes": "From the 2026-28 policy (CAT 2025); the 2027-29 policy was not found on iiml.ac.in on 2026-11-11.",
+          "notes": "From the 2027-29 policy (CAT 2026); the minimums are unchanged from the 2026-28 policy.",
           "source": {
             "kind": "official",
-            "title": "IIM Lucknow — Admission Policy Batch 2026-2028, Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
-            "url": "https://www.iiml.ac.in/sites/default/files/upload/news/2143004504IIML%20Admission%20Policy%20Batch%202026-2028.pdf",
-            "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
+            "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
+            "year": 2026,
+            "retrievedAt": "2026-12-13"
           }
         }
       ],
@@ -4297,10 +4297,10 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
         },
         {
           "kind": "official",
-          "title": "IIM Lucknow — Admission Policy Batch 2026-2028, Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
-          "url": "https://www.iiml.ac.in/sites/default/files/upload/news/2143004504IIML%20Admission%20Policy%20Batch%202026-2028.pdf",
-          "year": 2025,
-          "retrievedAt": "2026-11-11"
+          "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
+          "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
+          "year": 2026,
+          "retrievedAt": "2026-12-13"
         }
       ],
       "group": "IIM",
@@ -4310,10 +4310,10 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       ],
       "acceptedExamsSource": {
         "kind": "official",
-        "title": "IIM Lucknow — Admission Policy Batch 2026-2028, Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
-        "url": "https://www.iiml.ac.in/sites/default/files/upload/news/2143004504IIML%20Admission%20Policy%20Batch%202026-2028.pdf",
-        "year": 2025,
-        "retrievedAt": "2026-11-11"
+        "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
+        "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
+        "year": 2026,
+        "retrievedAt": "2026-12-13"
       },
       "specialisations": [],
       "facts": [],
@@ -8221,7 +8221,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "intake": 60,
           "medianSalary": null,
           "medianSalaryYear": null,
-          "feeNote": "Fee for the 2027-29 (admissions for AY 2027-28) batch. ALARD University admissions page ('Admissions Opened For Academic Year 2027-28') lists this MBA at Rs 4,05,000 'Fees Per Year' for 2 years; feeTotal is 2 x the per-year figure (a separate second-year amount is not published). The university's earlier fee notification for students admitted in AY 2026-27 (Notification No. AUP/RO/Fees Structure/2025/123, 08/12/2025) listed tuition Rs 1,75,000 + other fees Rs 75,000 = academic fees Rs 2,50,000 (examination fees excluded); that notice does not say 'per annum' explicitly.",
+          "feeNote": "Fee for the 2027-29 (admissions for AY 2027-28) batch. ALARD University admissions page ('Admissions Opened For Academic Year 2027-28') lists this MBA at Rs 4,05,000 'Fees Per Year' for 2 years; the total shown is 2 x the per-year figure (a separate second-year amount is not published). The university's earlier fee notification for students admitted in AY 2026-27 (Notification No. AUP/RO/Fees Structure/2025/123, 08/12/2025) listed tuition Rs 1,75,000 + other fees Rs 75,000 = academic fees Rs 2,50,000 (examination fees excluded); that notice does not say 'per annum' explicitly.",
           "feeSource": {
             "kind": "official",
             "title": "ALARD University - Admissions (Academic Year 2027-28), PG programme fee table",
@@ -8248,7 +8248,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "intake": 60,
           "medianSalary": null,
           "medianSalaryYear": null,
-          "feeNote": "Fee for the 2027-28 (conflicting official figures) batch. Official pages conflict: the admissions page (AY 2027-28) lists Rs 4,05,000 'Fees Per Year', while the programme page (mba-digital-marketing) shows 'INR 2,50,000 per year'. The AY 2026-27 fee notification lists academic fees Rs 2,50,000 (tuition 1,75,000 + other 75,000). Left null until the university confirms.",
+          "feeNote": "Fee for the 2027-28 (conflicting official figures) batch. Official pages conflict: the admissions page (AY 2027-28) lists Rs 4,05,000 'Fees Per Year', while the programme page (mba-digital-marketing) shows 'INR 2,50,000 per year'. The AY 2026-27 fee notification lists academic fees Rs 2,50,000 (tuition 1,75,000 + other 75,000). No single figure is shown until the university confirms it.",
           "feeSource": null,
           "intakeNote": "Intake 60 per the AY 2026-27 'Programwise Intake, Fees Structure' (Annexure A).",
           "intakeSource": {
@@ -8685,7 +8685,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "intake": 180,
           "medianSalary": 765000,
           "medianSalaryYear": 2024,
-          "feeNote": "Fee for the 2026-27 batch. BVDU MBA (BMAT 2026) information brochure, 'Fee structure only for 2026-27', IMED Pune: Rs 4,00,000 per annum (regular merit category); Rs 5,60,000 per annum (institutional quota); US $8,800 per annum (Foreign/NRI/PIO/OCI). The brochure adds that 'The fees shall be revised upwards @ 5% per annum' plus a dress code fee Rs 3,000 and alumni registration Rs 500 for IMED Pune; books, university examination fees, industrial visits etc. are extra. A whole-programme total is not published (and whether the 5% revision applies to a running batch's second year is not stated), so feeTotal is left null. 2027-28 fees not yet published.",
+          "feeNote": "Fee for the 2026-27 batch. BVDU MBA (BMAT 2026) information brochure, 'Fee structure only for 2026-27', IMED Pune: Rs 4,00,000 per annum (regular merit category); Rs 5,60,000 per annum (institutional quota); US $8,800 per annum (Foreign/NRI/PIO/OCI). The brochure adds that 'The fees shall be revised upwards @ 5% per annum' plus a dress code fee Rs 3,000 and alumni registration Rs 500 for IMED Pune; books, university examination fees, industrial visits etc. are extra. A whole-programme total is not published (and whether the 5% revision applies to a running batch's second year is not stated), so no total is shown. 2027-28 fees not yet published.",
           "feeSource": null,
           "intakeNote": "AICTE EoA 2026-27 and BMAT 2026 brochure: MBA 180 (plus MBA (HR) 60, listed separately). Brochure: 15% of seats are under the Foreign/NRI/PIO/OCI/Institutional Quota Merit category.",
           "intakeSource": {
@@ -8868,7 +8868,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           },
           "intakeNote": "Not stated on the official admission or fee pages.",
           "intakeSource": null,
-          "salaryNote": "Official placement page states 'Average Salary Package INR 7.45 to 7.96 Lakhs Per Annum' and an international placement of Rs 25 LPA, with no batch year; a range is not a single average, so averageSalary is null. No median published.",
+          "salaryNote": "Official placement page states 'Average Salary Package INR 7.45 to 7.96 Lakhs Per Annum' and an international placement of Rs 25 LPA, with no batch year; a range is not a single average, so no average is shown. No median published.",
           "salarySource": null
         }
       ],
@@ -9893,7 +9893,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           },
           "intakeNote": "Not published on the pages used.",
           "intakeSource": null,
-          "salaryNote": "Class of 2026 final placements. IBS Final Placements page, Class of 2026, Hyderabad campus: 93% placed, highest CTC Rs 33.00 LPA, top-10% average Rs 15.58 LPA, top-25% average Rs 13.66 LPA. Batch-wide average and median not published, so both are null.",
+          "salaryNote": "Class of 2026 final placements. IBS Final Placements page, Class of 2026, Hyderabad campus: 93% placed, highest CTC Rs 33.00 LPA, top-10% average Rs 15.58 LPA, top-25% average Rs 13.66 LPA. Batch-wide average and median are not published.",
           "salarySource": null
         }
       ],
@@ -9954,7 +9954,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
         {
           "label": "Application deadline",
           "value": "22 Dec 2026",
-          "note": "IBSAT 2026 applications 1 Jul - 22 Dec 2026; eight IBSAT test dates: 5-6, 12-13, 19-20, 26-27 Dec 2026 (examDate = first test date); selection briefings in January 2027; selection process (Micro Presentation + PI) 2nd-3rd week of February 2027 at IBS Hyderabad.",
+          "note": "IBSAT 2026 applications 1 Jul - 22 Dec 2026; eight IBSAT test dates: 5-6, 12-13, 19-20, 26-27 Dec 2026; selection briefings in January 2027; selection process (Micro Presentation + PI) 2nd-3rd week of February 2027 at IBS Hyderabad.",
           "tentative": false,
           "source": {
             "kind": "official",
@@ -9992,7 +9992,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
         "applicationOpens": "2026-07-01",
         "applicationDeadline": "2026-12-22",
         "examDate": "2026-12-05",
-        "notes": "IBSAT 2026 applications 1 Jul - 22 Dec 2026; eight IBSAT test dates: 5-6, 12-13, 19-20, 26-27 Dec 2026 (examDate = first test date); selection briefings in January 2027; selection process (Micro Presentation + PI) 2nd-3rd week of February 2027 at IBS Hyderabad.",
+        "notes": "IBSAT 2026 applications 1 Jul - 22 Dec 2026; eight IBSAT test dates: 5-6, 12-13, 19-20, 26-27 Dec 2026; selection briefings in January 2027; selection process (Micro Presentation + PI) 2nd-3rd week of February 2027 at IBS Hyderabad.",
         "tentative": false,
         "source": {
           "kind": "official",
@@ -10030,7 +10030,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           },
           "intakeNote": "Not published on the IBS pages used.",
           "intakeSource": null,
-          "salaryNote": "Class of 2026 final placements. Campus-specific. IBS Mumbai campus page and the IBS Final Placements page, Class of 2026: 95% students placed, highest salary Rs 32.50 lakh, average of top 10% Rs 14.89 lakh, average of top 25% Rs 10.68 lakh ('Rs. In lakhs'). Batch-wide average and median not published, so both are null.",
+          "salaryNote": "Class of 2026 final placements. Campus-specific. IBS Mumbai campus page and the IBS Final Placements page, Class of 2026: 95% students placed, highest salary Rs 32.50 lakh, average of top 10% Rs 14.89 lakh, average of top 25% Rs 10.68 lakh ('Rs. In lakhs'). Batch-wide average and median are not published.",
           "salarySource": null
         }
       ],
@@ -10091,7 +10091,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
         {
           "label": "Application deadline",
           "value": "22 Dec 2026",
-          "note": "Common to all IBS campuses: IBSAT 2026 applications 1 Jul - 22 Dec 2026 (deadline per test pair: 1, 8, 15 and 22 Dec 2026); eight remote-proctored IBSAT test dates on 5-6, 12-13, 19-20 and 26-27 Dec 2026 (examDate = first test date); selection briefings January 2027 (tentative); selection process 2nd-3rd week of February 2027 (tentative).",
+          "note": "Common to all IBS campuses: IBSAT 2026 applications 1 Jul - 22 Dec 2026 (deadline per test pair: 1, 8, 15 and 22 Dec 2026); eight remote-proctored IBSAT test dates on 5-6, 12-13, 19-20 and 26-27 Dec 2026; selection briefings January 2027 (tentative); selection process 2nd-3rd week of February 2027 (tentative).",
           "tentative": false,
           "source": {
             "kind": "official",
@@ -10129,7 +10129,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
         "applicationOpens": "2026-07-01",
         "applicationDeadline": "2026-12-22",
         "examDate": "2026-12-05",
-        "notes": "Common to all IBS campuses: IBSAT 2026 applications 1 Jul - 22 Dec 2026 (deadline per test pair: 1, 8, 15 and 22 Dec 2026); eight remote-proctored IBSAT test dates on 5-6, 12-13, 19-20 and 26-27 Dec 2026 (examDate = first test date); selection briefings January 2027 (tentative); selection process 2nd-3rd week of February 2027 (tentative).",
+        "notes": "Common to all IBS campuses: IBSAT 2026 applications 1 Jul - 22 Dec 2026 (deadline per test pair: 1, 8, 15 and 22 Dec 2026); eight remote-proctored IBSAT test dates on 5-6, 12-13, 19-20 and 26-27 Dec 2026; selection briefings January 2027 (tentative); selection process 2nd-3rd week of February 2027 (tentative).",
         "tentative": true,
         "source": {
           "kind": "official",
@@ -10167,7 +10167,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           },
           "intakeNote": "Not published on the IBS pages used.",
           "intakeSource": null,
-          "salaryNote": "Class of 2026 final placements. Campus-specific. IBS Pune campus page and the IBS Final Placements page, Class of 2026: 99% students placed, highest salary Rs 17.22 lakh, average of top 10% Rs 10.82 lakh, average of top 25% Rs 9.78 lakh ('Rs. In lakhs'). Batch-wide average and median not published, so both are null.",
+          "salaryNote": "Class of 2026 final placements. Campus-specific. IBS Pune campus page and the IBS Final Placements page, Class of 2026: 99% students placed, highest salary Rs 17.22 lakh, average of top 10% Rs 10.82 lakh, average of top 25% Rs 9.78 lakh ('Rs. In lakhs'). Batch-wide average and median are not published.",
           "salarySource": null
         }
       ],
@@ -10228,7 +10228,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
         {
           "label": "Application deadline",
           "value": "22 Dec 2026",
-          "note": "Common to all IBS campuses: IBSAT 2026 applications 1 Jul - 22 Dec 2026 (deadline per test pair: 1, 8, 15 and 22 Dec 2026); eight remote-proctored IBSAT test dates on 5-6, 12-13, 19-20 and 26-27 Dec 2026 (examDate = first test date); selection briefings January 2027 (tentative); selection process 2nd-3rd week of February 2027 (tentative).",
+          "note": "Common to all IBS campuses: IBSAT 2026 applications 1 Jul - 22 Dec 2026 (deadline per test pair: 1, 8, 15 and 22 Dec 2026); eight remote-proctored IBSAT test dates on 5-6, 12-13, 19-20 and 26-27 Dec 2026; selection briefings January 2027 (tentative); selection process 2nd-3rd week of February 2027 (tentative).",
           "tentative": false,
           "source": {
             "kind": "official",
@@ -10266,7 +10266,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
         "applicationOpens": "2026-07-01",
         "applicationDeadline": "2026-12-22",
         "examDate": "2026-12-05",
-        "notes": "Common to all IBS campuses: IBSAT 2026 applications 1 Jul - 22 Dec 2026 (deadline per test pair: 1, 8, 15 and 22 Dec 2026); eight remote-proctored IBSAT test dates on 5-6, 12-13, 19-20 and 26-27 Dec 2026 (examDate = first test date); selection briefings January 2027 (tentative); selection process 2nd-3rd week of February 2027 (tentative).",
+        "notes": "Common to all IBS campuses: IBSAT 2026 applications 1 Jul - 22 Dec 2026 (deadline per test pair: 1, 8, 15 and 22 Dec 2026); eight remote-proctored IBSAT test dates on 5-6, 12-13, 19-20 and 26-27 Dec 2026; selection briefings January 2027 (tentative); selection process 2nd-3rd week of February 2027 (tentative).",
         "tentative": true,
         "source": {
           "kind": "official",
@@ -10901,7 +10901,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "year": null,
             "retrievedAt": "2026-12-02"
           },
-          "salaryNote": "2023-25 batch (graduating year 2024-25). Median from the institute's NIRF 2026 data submission (PG 2-year programmes combined, not PGDM alone): 2024-25 graduating year, 238 graduated in minimum time, 233 placed, median salary Rs. 6,50,000 (2023-24: Rs. 5,25,000). Separately, the institute's PGDM Placements 2024-26 page states highest package Rs. 26.10 LPA and average package Rs. 7.50 LPA for the 2024-26 cycle, with '300+ campus placements' (averageSalary left null because it is a different batch from the median; no audit stated).",
+          "salaryNote": "2023-25 batch (graduating year 2024-25). Median from the institute's NIRF 2026 data submission (PG 2-year programmes combined, not PGDM alone): 2024-25 graduating year, 238 graduated in minimum time, 233 placed, median salary Rs. 6,50,000 (2023-24: Rs. 5,25,000). Separately, the institute's PGDM Placements 2024-26 page states highest package Rs. 26.10 LPA and average package Rs. 7.50 LPA for the 2024-26 cycle, with '300+ campus placements' (not shown as the average because it is a different batch from the median; no audit stated).",
           "salarySource": {
             "kind": "official",
             "title": "IIMS Pune - NIRF 2026 submitted institute data (Management) (PDF)",
@@ -11649,7 +11649,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "year": null,
             "retrievedAt": "2026-11-12"
           },
-          "salaryNote": "Official Nirma Placement Report 2024-25 gives only specialisation-wise average CTC (Finance 11.50 LPA, Marketing 11.30 LPA, HR 11.10 LPA; highest 20.00/20.00/70.00 LPA) for a pool that combines MBA FT and B.Tech-MBA (602 students); no batch-wide average or median published, so salary fields are null.",
+          "salaryNote": "Official Nirma Placement Report 2024-25 gives only specialisation-wise average CTC (Finance 11.50 LPA, Marketing 11.30 LPA, HR 11.10 LPA; highest 20.00/20.00/70.00 LPA) for a pool that combines MBA FT and B.Tech-MBA (602 students); no batch-wide average or median published, so neither is shown.",
           "salarySource": null
         },
         {
@@ -12234,7 +12234,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "year": null,
             "retrievedAt": "2026-12-02"
           },
-          "salaryNote": "No batch-labelled median or average is published. The PGDM course page shows undated tiles (the institute states: highest CTC 16.3 LPA, average CTC 7.6 LPA, median CTC 6.78 LPA, 350+ recruiters) without naming the batch; median left null because the year is not stated. The final-placement page lists student-wise top placements for batch 2023-25 (highest listed Rs 21 lakh), which does not match the 16.3 LPA tile. The latest NIRF data on the site is the NIRF 2021 submission (graduating year 2019-20, median Rs 4,50,000 for all PG two-year programmes), which is too old to use.",
+          "salaryNote": "No batch-labelled median or average is published. The PGDM course page shows undated tiles (the institute states: highest CTC 16.3 LPA, average CTC 7.6 LPA, median CTC 6.78 LPA, 350+ recruiters) without naming the batch; the median is not shown because the year is not stated. The final-placement page lists student-wise top placements for batch 2023-25 (highest listed Rs 21 lakh), which does not match the 16.3 LPA tile. The latest NIRF data on the site is the NIRF 2021 submission (graduating year 2019-20, median Rs 4,50,000 for all PG two-year programmes), which is too old to use.",
           "salarySource": null
         },
         {
@@ -12801,7 +12801,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
         "applicationOpens": null,
         "applicationDeadline": null,
         "examDate": "2026-11-29",
-        "notes": "Admissions open for 2027-29. Entrance tests per brochure: CAT 29 Nov 2026; MAT 20 & 27 Dec 2026; XAT 3 Jan 2027; CMAT 7 Feb 2027 (examDate = CAT). IPE application deadline not published in the brochure.",
+        "notes": "Admissions open for 2027-29. Entrance tests per brochure: CAT 29 Nov 2026; MAT 20 & 27 Dec 2026; XAT 3 Jan 2027; CMAT 7 Feb 2027 (NTA has since set 11 Feb 2027). IPE application deadline not published in the brochure.",
         "tentative": false,
         "source": {
           "kind": "official",
@@ -12942,7 +12942,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "intake": null,
           "medianSalary": null,
           "medianSalaryYear": 2026,
-          "feeNote": "Fee for the 2027-28 batch. One-year programme. ISB fees page: programme fee for academic year 2027-28 is Rs 34,48,000 + GST for shared accommodation, single-instalment payment, plus a refundable security deposit of Rs 20,000; covers admission, commitment and tuition fees. Indicative and subject to change. GST not included in feeTotal. Same fee page covers both Hyderabad and Mohali campuses.",
+          "feeNote": "Fee for the 2027-28 batch. One-year programme. ISB fees page: programme fee for academic year 2027-28 is Rs 34,48,000 + GST for shared accommodation, single-instalment payment, plus a refundable security deposit of Rs 20,000; covers admission, commitment and tuition fees. Indicative and subject to change. GST is not included in the total shown. Same fee page covers both Hyderabad and Mohali campuses.",
           "feeSource": {
             "kind": "official",
             "title": "ISB PGP Fees & Scholarships",
@@ -13187,7 +13187,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "intake": 190,
           "medianSalary": 2615000,
           "medianSalaryYear": 2026,
-          "feeNote": "Fee for the 2026-28 batch. Only the first-year fee is published: total fee for A.Y. 2026-27 (first year, 2026-28 batch) is INR 4,34,289 for Open / J&K Migrant category (ST/SC INR 10,000; OBC/EWS/SEBC female INR 2,63,664, male INR 3,48,977; VJ/DT-NT/SBC/Orphan INR 2,63,664; TFWS INR 2,68,914), plus eligibility-cum-enrolment fee of INR 0-3,000 depending on university of graduation. Second-year fee not published, so two-year total left null. Hostel not included.",
+          "feeNote": "Fee for the 2026-28 batch. Only the first-year fee is published: total fee for A.Y. 2026-27 (first year, 2026-28 batch) is INR 4,34,289 for Open / J&K Migrant category (ST/SC INR 10,000; OBC/EWS/SEBC female INR 2,63,664, male INR 3,48,977; VJ/DT-NT/SBC/Orphan INR 2,63,664; TFWS INR 2,68,914), plus eligibility-cum-enrolment fee of INR 0-3,000 depending on university of graduation. Second-year fee not published, so no two-year total is shown. Hostel not included.",
           "feeSource": null,
           "intakeNote": "NIRF 2026 data submitted by JBIMS (hosted on jbims.edu): sanctioned intake 190 for all 2-year PG programmes combined (A.Y. 2024-25). The MMS course page states an MMS intake of 150-160 students; the 2024-26 MMS batch strength was 155.",
           "intakeSource": {
@@ -13239,6 +13239,13 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
         },
         {
           "kind": "official",
+          "title": "State CET Cell Maharashtra: Cut Off Merit for Maharashtra & Minority Seats, CAP Round-I, MBA/MMS A.Y. 2025-26 (31-07-2025)",
+          "url": "https://mba2025.mahacet.org.in/cetmba25/mba25/downloaddoc.php?fname=UEdfTUJBX0NBUDFfQ3V0b2ZmX01IXzIwMjVfMjYwODAxMjAyNTEzMDc1MS5wZGY=&flag=Tk9U",
+          "year": 2025,
+          "retrievedAt": "2026-12-12"
+        },
+        {
+          "kind": "official",
           "title": "JBIMS MMS course page",
           "url": "https://jbims.edu/courses-details/master-of-management-studies/",
           "year": null,
@@ -13276,6 +13283,201 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "url": "https://mbaproject26api.4pindia.com/platform_api_26/common/getFile?filename=PG_MBA_CAP1_Cutoff_All_Institutes_2025_26.pdf&flag=11&round=cap1&course_name=mba",
             "year": 2026,
             "retrievedAt": "2026-11-11"
+          }
+        },
+        {
+          "label": "Closing MAH-MBA/MMS CET figure, General (OPEN), State Level seats (GOPENS), CAP Round I (2025-27)",
+          "value": "99.94",
+          "note": "State CET Cell CAP, MAH-CET basis; not a CAT percentile. Closing figure, CAP Round I, Maharashtra State Level seats, A.Y. 2025-26 (closing state merit no. 47); the CET Cell prints it in brackets as the merit score. Published by State CET Cell, Maharashtra, not by JBIMS.",
+          "tentative": false,
+          "source": {
+            "kind": "official",
+            "title": "State CET Cell Maharashtra: Cut Off Merit for Maharashtra & Minority Seats, CAP Round-I, MBA/MMS A.Y. 2025-26 (31-07-2025)",
+            "url": "https://mba2025.mahacet.org.in/cetmba25/mba25/downloaddoc.php?fname=UEdfTUJBX0NBUDFfQ3V0b2ZmX01IXzIwMjVfMjYwODAxMjAyNTEzMDc1MS5wZGY=&flag=Tk9U",
+            "year": 2025,
+            "retrievedAt": "2026-12-12"
+          }
+        },
+        {
+          "label": "Closing MAH-MBA/MMS CET figure, SC, State Level seats (GSCS), CAP Round I (2025-27)",
+          "value": "99.51",
+          "note": "State CET Cell CAP, MAH-CET basis; not a CAT percentile. Closing figure, CAP Round I, Maharashtra State Level seats, A.Y. 2025-26 (closing state merit no. 397); the CET Cell prints it in brackets as the merit score. Published by State CET Cell, Maharashtra, not by JBIMS.",
+          "tentative": false,
+          "source": {
+            "kind": "official",
+            "title": "State CET Cell Maharashtra: Cut Off Merit for Maharashtra & Minority Seats, CAP Round-I, MBA/MMS A.Y. 2025-26 (31-07-2025)",
+            "url": "https://mba2025.mahacet.org.in/cetmba25/mba25/downloaddoc.php?fname=UEdfTUJBX0NBUDFfQ3V0b2ZmX01IXzIwMjVfMjYwODAxMjAyNTEzMDc1MS5wZGY=&flag=Tk9U",
+            "year": 2025,
+            "retrievedAt": "2026-12-12"
+          }
+        },
+        {
+          "label": "Closing MAH-MBA/MMS CET figure, ST, State Level seats (GSTS), CAP Round I (2025-27)",
+          "value": "97.33",
+          "note": "State CET Cell CAP, MAH-CET basis; not a CAT percentile. Closing figure, CAP Round I, Maharashtra State Level seats, A.Y. 2025-26 (closing state merit no. 1739); the CET Cell prints it in brackets as the merit score. Published by State CET Cell, Maharashtra, not by JBIMS.",
+          "tentative": false,
+          "source": {
+            "kind": "official",
+            "title": "State CET Cell Maharashtra: Cut Off Merit for Maharashtra & Minority Seats, CAP Round-I, MBA/MMS A.Y. 2025-26 (31-07-2025)",
+            "url": "https://mba2025.mahacet.org.in/cetmba25/mba25/downloaddoc.php?fname=UEdfTUJBX0NBUDFfQ3V0b2ZmX01IXzIwMjVfMjYwODAxMjAyNTEzMDc1MS5wZGY=&flag=Tk9U",
+            "year": 2025,
+            "retrievedAt": "2026-12-12"
+          }
+        },
+        {
+          "label": "Closing MAH-MBA/MMS CET figure, NT-A, State Level seats (GNTAS), CAP Round I (2025-27)",
+          "value": "99.75",
+          "note": "State CET Cell CAP, MAH-CET basis; not a CAT percentile. Closing figure, CAP Round I, Maharashtra State Level seats, A.Y. 2025-26 (closing state merit no. 211); the CET Cell prints it in brackets as the merit score. Published by State CET Cell, Maharashtra, not by JBIMS.",
+          "tentative": false,
+          "source": {
+            "kind": "official",
+            "title": "State CET Cell Maharashtra: Cut Off Merit for Maharashtra & Minority Seats, CAP Round-I, MBA/MMS A.Y. 2025-26 (31-07-2025)",
+            "url": "https://mba2025.mahacet.org.in/cetmba25/mba25/downloaddoc.php?fname=UEdfTUJBX0NBUDFfQ3V0b2ZmX01IXzIwMjVfMjYwODAxMjAyNTEzMDc1MS5wZGY=&flag=Tk9U",
+            "year": 2025,
+            "retrievedAt": "2026-12-12"
+          }
+        },
+        {
+          "label": "Closing MAH-MBA/MMS CET figure, NT-B, State Level seats (GNTBS), CAP Round I (2025-27)",
+          "value": "99.5",
+          "note": "State CET Cell CAP, MAH-CET basis; not a CAT percentile. Closing figure, CAP Round I, Maharashtra State Level seats, A.Y. 2025-26 (closing state merit no. 406); the CET Cell prints it in brackets as the merit score. Published by State CET Cell, Maharashtra, not by JBIMS.",
+          "tentative": false,
+          "source": {
+            "kind": "official",
+            "title": "State CET Cell Maharashtra: Cut Off Merit for Maharashtra & Minority Seats, CAP Round-I, MBA/MMS A.Y. 2025-26 (31-07-2025)",
+            "url": "https://mba2025.mahacet.org.in/cetmba25/mba25/downloaddoc.php?fname=UEdfTUJBX0NBUDFfQ3V0b2ZmX01IXzIwMjVfMjYwODAxMjAyNTEzMDc1MS5wZGY=&flag=Tk9U",
+            "year": 2025,
+            "retrievedAt": "2026-12-12"
+          }
+        },
+        {
+          "label": "Closing MAH-MBA/MMS CET figure, NT-C, State Level seats (GNTCS), CAP Round I (2025-27)",
+          "value": "99.74",
+          "note": "State CET Cell CAP, MAH-CET basis; not a CAT percentile. Closing figure, CAP Round I, Maharashtra State Level seats, A.Y. 2025-26 (closing state merit no. 217); the CET Cell prints it in brackets as the merit score. Published by State CET Cell, Maharashtra, not by JBIMS.",
+          "tentative": false,
+          "source": {
+            "kind": "official",
+            "title": "State CET Cell Maharashtra: Cut Off Merit for Maharashtra & Minority Seats, CAP Round-I, MBA/MMS A.Y. 2025-26 (31-07-2025)",
+            "url": "https://mba2025.mahacet.org.in/cetmba25/mba25/downloaddoc.php?fname=UEdfTUJBX0NBUDFfQ3V0b2ZmX01IXzIwMjVfMjYwODAxMjAyNTEzMDc1MS5wZGY=&flag=Tk9U",
+            "year": 2025,
+            "retrievedAt": "2026-12-12"
+          }
+        },
+        {
+          "label": "Closing MAH-MBA/MMS CET figure, NT-D, State Level seats (GNTDS), CAP Round I (2025-27)",
+          "value": "99.9",
+          "note": "State CET Cell CAP, MAH-CET basis; not a CAT percentile. Closing figure, CAP Round I, Maharashtra State Level seats, A.Y. 2025-26 (closing state merit no. 82); the CET Cell prints it in brackets as the merit score. Published by State CET Cell, Maharashtra, not by JBIMS.",
+          "tentative": false,
+          "source": {
+            "kind": "official",
+            "title": "State CET Cell Maharashtra: Cut Off Merit for Maharashtra & Minority Seats, CAP Round-I, MBA/MMS A.Y. 2025-26 (31-07-2025)",
+            "url": "https://mba2025.mahacet.org.in/cetmba25/mba25/downloaddoc.php?fname=UEdfTUJBX0NBUDFfQ3V0b2ZmX01IXzIwMjVfMjYwODAxMjAyNTEzMDc1MS5wZGY=&flag=Tk9U",
+            "year": 2025,
+            "retrievedAt": "2026-12-12"
+          }
+        },
+        {
+          "label": "Closing MAH-MBA/MMS CET figure, OBC, State Level seats (GOBCS), CAP Round I (2025-27)",
+          "value": "99.81",
+          "note": "State CET Cell CAP, MAH-CET basis; not a CAT percentile. Closing figure, CAP Round I, Maharashtra State Level seats, A.Y. 2025-26 (closing state merit no. 154); the CET Cell prints it in brackets as the merit score. Published by State CET Cell, Maharashtra, not by JBIMS.",
+          "tentative": false,
+          "source": {
+            "kind": "official",
+            "title": "State CET Cell Maharashtra: Cut Off Merit for Maharashtra & Minority Seats, CAP Round-I, MBA/MMS A.Y. 2025-26 (31-07-2025)",
+            "url": "https://mba2025.mahacet.org.in/cetmba25/mba25/downloaddoc.php?fname=UEdfTUJBX0NBUDFfQ3V0b2ZmX01IXzIwMjVfMjYwODAxMjAyNTEzMDc1MS5wZGY=&flag=Tk9U",
+            "year": 2025,
+            "retrievedAt": "2026-12-12"
+          }
+        },
+        {
+          "label": "Closing MAH-MBA/MMS CET figure, SEBC, State Level seats (GSEBCS), CAP Round I (2025-27)",
+          "value": "99.78",
+          "note": "State CET Cell CAP, MAH-CET basis; not a CAT percentile. Closing figure, CAP Round I, Maharashtra State Level seats, A.Y. 2025-26 (closing state merit no. 179); the CET Cell prints it in brackets as the merit score. Published by State CET Cell, Maharashtra, not by JBIMS.",
+          "tentative": false,
+          "source": {
+            "kind": "official",
+            "title": "State CET Cell Maharashtra: Cut Off Merit for Maharashtra & Minority Seats, CAP Round-I, MBA/MMS A.Y. 2025-26 (31-07-2025)",
+            "url": "https://mba2025.mahacet.org.in/cetmba25/mba25/downloaddoc.php?fname=UEdfTUJBX0NBUDFfQ3V0b2ZmX01IXzIwMjVfMjYwODAxMjAyNTEzMDc1MS5wZGY=&flag=Tk9U",
+            "year": 2025,
+            "retrievedAt": "2026-12-12"
+          }
+        },
+        {
+          "label": "Closing MAH-MBA/MMS CET figure, PwD (OPEN), State Level seats (PWDOPENS), CAP Round I (2025-27)",
+          "value": "98.34",
+          "note": "State CET Cell CAP, MAH-CET basis; not a CAT percentile. Closing figure, CAP Round I, Maharashtra State Level seats, A.Y. 2025-26 (closing state merit no. 1162); the CET Cell prints it in brackets as the merit score. Published by State CET Cell, Maharashtra, not by JBIMS.",
+          "tentative": false,
+          "source": {
+            "kind": "official",
+            "title": "State CET Cell Maharashtra: Cut Off Merit for Maharashtra & Minority Seats, CAP Round-I, MBA/MMS A.Y. 2025-26 (31-07-2025)",
+            "url": "https://mba2025.mahacet.org.in/cetmba25/mba25/downloaddoc.php?fname=UEdfTUJBX0NBUDFfQ3V0b2ZmX01IXzIwMjVfMjYwODAxMjAyNTEzMDc1MS5wZGY=&flag=Tk9U",
+            "year": 2025,
+            "retrievedAt": "2026-12-12"
+          }
+        },
+        {
+          "label": "Closing MAH-MBA/MMS CET figure, PwD (SC), State Level seats (PWDRSCS), CAP Round I (2025-27)",
+          "value": "95.42",
+          "note": "State CET Cell CAP, MAH-CET basis; not a CAT percentile. Closing figure, CAP Round I, Maharashtra State Level seats, A.Y. 2025-26 (closing state merit no. 2835); the CET Cell prints it in brackets as the merit score. Published by State CET Cell, Maharashtra, not by JBIMS.",
+          "tentative": false,
+          "source": {
+            "kind": "official",
+            "title": "State CET Cell Maharashtra: Cut Off Merit for Maharashtra & Minority Seats, CAP Round-I, MBA/MMS A.Y. 2025-26 (31-07-2025)",
+            "url": "https://mba2025.mahacet.org.in/cetmba25/mba25/downloaddoc.php?fname=UEdfTUJBX0NBUDFfQ3V0b2ZmX01IXzIwMjVfMjYwODAxMjAyNTEzMDc1MS5wZGY=&flag=Tk9U",
+            "year": 2025,
+            "retrievedAt": "2026-12-12"
+          }
+        },
+        {
+          "label": "Closing MAH-MBA/MMS CET figure, PwD (NT-C), State Level seats (PWDRNTCS), CAP Round I (2025-27)",
+          "value": "97.15",
+          "note": "State CET Cell CAP, MAH-CET basis; not a CAT percentile. Closing figure, CAP Round I, Maharashtra State Level seats, A.Y. 2025-26 (closing state merit no. 1893); the CET Cell prints it in brackets as the merit score. Published by State CET Cell, Maharashtra, not by JBIMS.",
+          "tentative": false,
+          "source": {
+            "kind": "official",
+            "title": "State CET Cell Maharashtra: Cut Off Merit for Maharashtra & Minority Seats, CAP Round-I, MBA/MMS A.Y. 2025-26 (31-07-2025)",
+            "url": "https://mba2025.mahacet.org.in/cetmba25/mba25/downloaddoc.php?fname=UEdfTUJBX0NBUDFfQ3V0b2ZmX01IXzIwMjVfMjYwODAxMjAyNTEzMDc1MS5wZGY=&flag=Tk9U",
+            "year": 2025,
+            "retrievedAt": "2026-12-12"
+          }
+        },
+        {
+          "label": "Closing MAH-MBA/MMS CET figure, PwD (NT-D), State Level seats (PWDRNTDS), CAP Round I (2025-27)",
+          "value": "98.14",
+          "note": "State CET Cell CAP, MAH-CET basis; not a CAT percentile. Closing figure, CAP Round I, Maharashtra State Level seats, A.Y. 2025-26 (closing state merit no. 1266); the CET Cell prints it in brackets as the merit score. Published by State CET Cell, Maharashtra, not by JBIMS.",
+          "tentative": false,
+          "source": {
+            "kind": "official",
+            "title": "State CET Cell Maharashtra: Cut Off Merit for Maharashtra & Minority Seats, CAP Round-I, MBA/MMS A.Y. 2025-26 (31-07-2025)",
+            "url": "https://mba2025.mahacet.org.in/cetmba25/mba25/downloaddoc.php?fname=UEdfTUJBX0NBUDFfQ3V0b2ZmX01IXzIwMjVfMjYwODAxMjAyNTEzMDc1MS5wZGY=&flag=Tk9U",
+            "year": 2025,
+            "retrievedAt": "2026-12-12"
+          }
+        },
+        {
+          "label": "Closing MAH-MBA/MMS CET figure, EWS, State Level seats (EWS), CAP Round I (2025-27)",
+          "value": "99.87",
+          "note": "State CET Cell CAP, MAH-CET basis; not a CAT percentile. Closing figure, CAP Round I, Maharashtra State Level seats, A.Y. 2025-26 (closing state merit no. 107); the CET Cell prints it in brackets as the merit score. Published by State CET Cell, Maharashtra, not by JBIMS.",
+          "tentative": false,
+          "source": {
+            "kind": "official",
+            "title": "State CET Cell Maharashtra: Cut Off Merit for Maharashtra & Minority Seats, CAP Round-I, MBA/MMS A.Y. 2025-26 (31-07-2025)",
+            "url": "https://mba2025.mahacet.org.in/cetmba25/mba25/downloaddoc.php?fname=UEdfTUJBX0NBUDFfQ3V0b2ZmX01IXzIwMjVfMjYwODAxMjAyNTEzMDc1MS5wZGY=&flag=Tk9U",
+            "year": 2025,
+            "retrievedAt": "2026-12-12"
+          }
+        },
+        {
+          "label": "Closing MAH-MBA/MMS CET figure, TFWS (tuition fee waiver), State Level seats (TFWS), CAP Round I (2025-27)",
+          "value": "99.93",
+          "note": "State CET Cell CAP, MAH-CET basis; not a CAT percentile. Closing figure, CAP Round I, Maharashtra State Level seats, A.Y. 2025-26 (closing state merit no. 57); the CET Cell prints it in brackets as the merit score. Published by State CET Cell, Maharashtra, not by JBIMS.",
+          "tentative": false,
+          "source": {
+            "kind": "official",
+            "title": "State CET Cell Maharashtra: Cut Off Merit for Maharashtra & Minority Seats, CAP Round-I, MBA/MMS A.Y. 2025-26 (31-07-2025)",
+            "url": "https://mba2025.mahacet.org.in/cetmba25/mba25/downloaddoc.php?fname=UEdfTUJBX0NBUDFfQ3V0b2ZmX01IXzIwMjVfMjYwODAxMjAyNTEzMDc1MS5wZGY=&flag=Tk9U",
+            "year": 2025,
+            "retrievedAt": "2026-12-12"
           }
         }
       ],
@@ -13319,6 +13521,246 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "year": 2026,
             "retrievedAt": "2026-11-11"
           }
+        },
+        {
+          "examId": "mah-mba-cet",
+          "exam": "MAH-MBA/MMS CET",
+          "batch": "2025-27",
+          "category": "General (OPEN), State Level seats (GOPENS), CAP Round I",
+          "overall": 99.94,
+          "stage": "final",
+          "notes": "Closing figure, CAP Round I, Maharashtra State Level seats, A.Y. 2025-26 (closing state merit no. 47); the CET Cell prints it in brackets as the merit score. Published by State CET Cell, Maharashtra, not by JBIMS.",
+          "source": {
+            "kind": "official",
+            "title": "State CET Cell Maharashtra: Cut Off Merit for Maharashtra & Minority Seats, CAP Round-I, MBA/MMS A.Y. 2025-26 (31-07-2025)",
+            "url": "https://mba2025.mahacet.org.in/cetmba25/mba25/downloaddoc.php?fname=UEdfTUJBX0NBUDFfQ3V0b2ZmX01IXzIwMjVfMjYwODAxMjAyNTEzMDc1MS5wZGY=&flag=Tk9U",
+            "year": 2025,
+            "retrievedAt": "2026-12-12"
+          }
+        },
+        {
+          "examId": "mah-mba-cet",
+          "exam": "MAH-MBA/MMS CET",
+          "batch": "2025-27",
+          "category": "SC, State Level seats (GSCS), CAP Round I",
+          "overall": 99.51,
+          "stage": "final",
+          "notes": "Closing figure, CAP Round I, Maharashtra State Level seats, A.Y. 2025-26 (closing state merit no. 397); the CET Cell prints it in brackets as the merit score. Published by State CET Cell, Maharashtra, not by JBIMS.",
+          "source": {
+            "kind": "official",
+            "title": "State CET Cell Maharashtra: Cut Off Merit for Maharashtra & Minority Seats, CAP Round-I, MBA/MMS A.Y. 2025-26 (31-07-2025)",
+            "url": "https://mba2025.mahacet.org.in/cetmba25/mba25/downloaddoc.php?fname=UEdfTUJBX0NBUDFfQ3V0b2ZmX01IXzIwMjVfMjYwODAxMjAyNTEzMDc1MS5wZGY=&flag=Tk9U",
+            "year": 2025,
+            "retrievedAt": "2026-12-12"
+          }
+        },
+        {
+          "examId": "mah-mba-cet",
+          "exam": "MAH-MBA/MMS CET",
+          "batch": "2025-27",
+          "category": "ST, State Level seats (GSTS), CAP Round I",
+          "overall": 97.33,
+          "stage": "final",
+          "notes": "Closing figure, CAP Round I, Maharashtra State Level seats, A.Y. 2025-26 (closing state merit no. 1739); the CET Cell prints it in brackets as the merit score. Published by State CET Cell, Maharashtra, not by JBIMS.",
+          "source": {
+            "kind": "official",
+            "title": "State CET Cell Maharashtra: Cut Off Merit for Maharashtra & Minority Seats, CAP Round-I, MBA/MMS A.Y. 2025-26 (31-07-2025)",
+            "url": "https://mba2025.mahacet.org.in/cetmba25/mba25/downloaddoc.php?fname=UEdfTUJBX0NBUDFfQ3V0b2ZmX01IXzIwMjVfMjYwODAxMjAyNTEzMDc1MS5wZGY=&flag=Tk9U",
+            "year": 2025,
+            "retrievedAt": "2026-12-12"
+          }
+        },
+        {
+          "examId": "mah-mba-cet",
+          "exam": "MAH-MBA/MMS CET",
+          "batch": "2025-27",
+          "category": "NT-A, State Level seats (GNTAS), CAP Round I",
+          "overall": 99.75,
+          "stage": "final",
+          "notes": "Closing figure, CAP Round I, Maharashtra State Level seats, A.Y. 2025-26 (closing state merit no. 211); the CET Cell prints it in brackets as the merit score. Published by State CET Cell, Maharashtra, not by JBIMS.",
+          "source": {
+            "kind": "official",
+            "title": "State CET Cell Maharashtra: Cut Off Merit for Maharashtra & Minority Seats, CAP Round-I, MBA/MMS A.Y. 2025-26 (31-07-2025)",
+            "url": "https://mba2025.mahacet.org.in/cetmba25/mba25/downloaddoc.php?fname=UEdfTUJBX0NBUDFfQ3V0b2ZmX01IXzIwMjVfMjYwODAxMjAyNTEzMDc1MS5wZGY=&flag=Tk9U",
+            "year": 2025,
+            "retrievedAt": "2026-12-12"
+          }
+        },
+        {
+          "examId": "mah-mba-cet",
+          "exam": "MAH-MBA/MMS CET",
+          "batch": "2025-27",
+          "category": "NT-B, State Level seats (GNTBS), CAP Round I",
+          "overall": 99.5,
+          "stage": "final",
+          "notes": "Closing figure, CAP Round I, Maharashtra State Level seats, A.Y. 2025-26 (closing state merit no. 406); the CET Cell prints it in brackets as the merit score. Published by State CET Cell, Maharashtra, not by JBIMS.",
+          "source": {
+            "kind": "official",
+            "title": "State CET Cell Maharashtra: Cut Off Merit for Maharashtra & Minority Seats, CAP Round-I, MBA/MMS A.Y. 2025-26 (31-07-2025)",
+            "url": "https://mba2025.mahacet.org.in/cetmba25/mba25/downloaddoc.php?fname=UEdfTUJBX0NBUDFfQ3V0b2ZmX01IXzIwMjVfMjYwODAxMjAyNTEzMDc1MS5wZGY=&flag=Tk9U",
+            "year": 2025,
+            "retrievedAt": "2026-12-12"
+          }
+        },
+        {
+          "examId": "mah-mba-cet",
+          "exam": "MAH-MBA/MMS CET",
+          "batch": "2025-27",
+          "category": "NT-C, State Level seats (GNTCS), CAP Round I",
+          "overall": 99.74,
+          "stage": "final",
+          "notes": "Closing figure, CAP Round I, Maharashtra State Level seats, A.Y. 2025-26 (closing state merit no. 217); the CET Cell prints it in brackets as the merit score. Published by State CET Cell, Maharashtra, not by JBIMS.",
+          "source": {
+            "kind": "official",
+            "title": "State CET Cell Maharashtra: Cut Off Merit for Maharashtra & Minority Seats, CAP Round-I, MBA/MMS A.Y. 2025-26 (31-07-2025)",
+            "url": "https://mba2025.mahacet.org.in/cetmba25/mba25/downloaddoc.php?fname=UEdfTUJBX0NBUDFfQ3V0b2ZmX01IXzIwMjVfMjYwODAxMjAyNTEzMDc1MS5wZGY=&flag=Tk9U",
+            "year": 2025,
+            "retrievedAt": "2026-12-12"
+          }
+        },
+        {
+          "examId": "mah-mba-cet",
+          "exam": "MAH-MBA/MMS CET",
+          "batch": "2025-27",
+          "category": "NT-D, State Level seats (GNTDS), CAP Round I",
+          "overall": 99.9,
+          "stage": "final",
+          "notes": "Closing figure, CAP Round I, Maharashtra State Level seats, A.Y. 2025-26 (closing state merit no. 82); the CET Cell prints it in brackets as the merit score. Published by State CET Cell, Maharashtra, not by JBIMS.",
+          "source": {
+            "kind": "official",
+            "title": "State CET Cell Maharashtra: Cut Off Merit for Maharashtra & Minority Seats, CAP Round-I, MBA/MMS A.Y. 2025-26 (31-07-2025)",
+            "url": "https://mba2025.mahacet.org.in/cetmba25/mba25/downloaddoc.php?fname=UEdfTUJBX0NBUDFfQ3V0b2ZmX01IXzIwMjVfMjYwODAxMjAyNTEzMDc1MS5wZGY=&flag=Tk9U",
+            "year": 2025,
+            "retrievedAt": "2026-12-12"
+          }
+        },
+        {
+          "examId": "mah-mba-cet",
+          "exam": "MAH-MBA/MMS CET",
+          "batch": "2025-27",
+          "category": "OBC, State Level seats (GOBCS), CAP Round I",
+          "overall": 99.81,
+          "stage": "final",
+          "notes": "Closing figure, CAP Round I, Maharashtra State Level seats, A.Y. 2025-26 (closing state merit no. 154); the CET Cell prints it in brackets as the merit score. Published by State CET Cell, Maharashtra, not by JBIMS.",
+          "source": {
+            "kind": "official",
+            "title": "State CET Cell Maharashtra: Cut Off Merit for Maharashtra & Minority Seats, CAP Round-I, MBA/MMS A.Y. 2025-26 (31-07-2025)",
+            "url": "https://mba2025.mahacet.org.in/cetmba25/mba25/downloaddoc.php?fname=UEdfTUJBX0NBUDFfQ3V0b2ZmX01IXzIwMjVfMjYwODAxMjAyNTEzMDc1MS5wZGY=&flag=Tk9U",
+            "year": 2025,
+            "retrievedAt": "2026-12-12"
+          }
+        },
+        {
+          "examId": "mah-mba-cet",
+          "exam": "MAH-MBA/MMS CET",
+          "batch": "2025-27",
+          "category": "SEBC, State Level seats (GSEBCS), CAP Round I",
+          "overall": 99.78,
+          "stage": "final",
+          "notes": "Closing figure, CAP Round I, Maharashtra State Level seats, A.Y. 2025-26 (closing state merit no. 179); the CET Cell prints it in brackets as the merit score. Published by State CET Cell, Maharashtra, not by JBIMS.",
+          "source": {
+            "kind": "official",
+            "title": "State CET Cell Maharashtra: Cut Off Merit for Maharashtra & Minority Seats, CAP Round-I, MBA/MMS A.Y. 2025-26 (31-07-2025)",
+            "url": "https://mba2025.mahacet.org.in/cetmba25/mba25/downloaddoc.php?fname=UEdfTUJBX0NBUDFfQ3V0b2ZmX01IXzIwMjVfMjYwODAxMjAyNTEzMDc1MS5wZGY=&flag=Tk9U",
+            "year": 2025,
+            "retrievedAt": "2026-12-12"
+          }
+        },
+        {
+          "examId": "mah-mba-cet",
+          "exam": "MAH-MBA/MMS CET",
+          "batch": "2025-27",
+          "category": "PwD (OPEN), State Level seats (PWDOPENS), CAP Round I",
+          "overall": 98.34,
+          "stage": "final",
+          "notes": "Closing figure, CAP Round I, Maharashtra State Level seats, A.Y. 2025-26 (closing state merit no. 1162); the CET Cell prints it in brackets as the merit score. Published by State CET Cell, Maharashtra, not by JBIMS.",
+          "source": {
+            "kind": "official",
+            "title": "State CET Cell Maharashtra: Cut Off Merit for Maharashtra & Minority Seats, CAP Round-I, MBA/MMS A.Y. 2025-26 (31-07-2025)",
+            "url": "https://mba2025.mahacet.org.in/cetmba25/mba25/downloaddoc.php?fname=UEdfTUJBX0NBUDFfQ3V0b2ZmX01IXzIwMjVfMjYwODAxMjAyNTEzMDc1MS5wZGY=&flag=Tk9U",
+            "year": 2025,
+            "retrievedAt": "2026-12-12"
+          }
+        },
+        {
+          "examId": "mah-mba-cet",
+          "exam": "MAH-MBA/MMS CET",
+          "batch": "2025-27",
+          "category": "PwD (SC), State Level seats (PWDRSCS), CAP Round I",
+          "overall": 95.42,
+          "stage": "final",
+          "notes": "Closing figure, CAP Round I, Maharashtra State Level seats, A.Y. 2025-26 (closing state merit no. 2835); the CET Cell prints it in brackets as the merit score. Published by State CET Cell, Maharashtra, not by JBIMS.",
+          "source": {
+            "kind": "official",
+            "title": "State CET Cell Maharashtra: Cut Off Merit for Maharashtra & Minority Seats, CAP Round-I, MBA/MMS A.Y. 2025-26 (31-07-2025)",
+            "url": "https://mba2025.mahacet.org.in/cetmba25/mba25/downloaddoc.php?fname=UEdfTUJBX0NBUDFfQ3V0b2ZmX01IXzIwMjVfMjYwODAxMjAyNTEzMDc1MS5wZGY=&flag=Tk9U",
+            "year": 2025,
+            "retrievedAt": "2026-12-12"
+          }
+        },
+        {
+          "examId": "mah-mba-cet",
+          "exam": "MAH-MBA/MMS CET",
+          "batch": "2025-27",
+          "category": "PwD (NT-C), State Level seats (PWDRNTCS), CAP Round I",
+          "overall": 97.15,
+          "stage": "final",
+          "notes": "Closing figure, CAP Round I, Maharashtra State Level seats, A.Y. 2025-26 (closing state merit no. 1893); the CET Cell prints it in brackets as the merit score. Published by State CET Cell, Maharashtra, not by JBIMS.",
+          "source": {
+            "kind": "official",
+            "title": "State CET Cell Maharashtra: Cut Off Merit for Maharashtra & Minority Seats, CAP Round-I, MBA/MMS A.Y. 2025-26 (31-07-2025)",
+            "url": "https://mba2025.mahacet.org.in/cetmba25/mba25/downloaddoc.php?fname=UEdfTUJBX0NBUDFfQ3V0b2ZmX01IXzIwMjVfMjYwODAxMjAyNTEzMDc1MS5wZGY=&flag=Tk9U",
+            "year": 2025,
+            "retrievedAt": "2026-12-12"
+          }
+        },
+        {
+          "examId": "mah-mba-cet",
+          "exam": "MAH-MBA/MMS CET",
+          "batch": "2025-27",
+          "category": "PwD (NT-D), State Level seats (PWDRNTDS), CAP Round I",
+          "overall": 98.14,
+          "stage": "final",
+          "notes": "Closing figure, CAP Round I, Maharashtra State Level seats, A.Y. 2025-26 (closing state merit no. 1266); the CET Cell prints it in brackets as the merit score. Published by State CET Cell, Maharashtra, not by JBIMS.",
+          "source": {
+            "kind": "official",
+            "title": "State CET Cell Maharashtra: Cut Off Merit for Maharashtra & Minority Seats, CAP Round-I, MBA/MMS A.Y. 2025-26 (31-07-2025)",
+            "url": "https://mba2025.mahacet.org.in/cetmba25/mba25/downloaddoc.php?fname=UEdfTUJBX0NBUDFfQ3V0b2ZmX01IXzIwMjVfMjYwODAxMjAyNTEzMDc1MS5wZGY=&flag=Tk9U",
+            "year": 2025,
+            "retrievedAt": "2026-12-12"
+          }
+        },
+        {
+          "examId": "mah-mba-cet",
+          "exam": "MAH-MBA/MMS CET",
+          "batch": "2025-27",
+          "category": "EWS, State Level seats (EWS), CAP Round I",
+          "overall": 99.87,
+          "stage": "final",
+          "notes": "Closing figure, CAP Round I, Maharashtra State Level seats, A.Y. 2025-26 (closing state merit no. 107); the CET Cell prints it in brackets as the merit score. Published by State CET Cell, Maharashtra, not by JBIMS.",
+          "source": {
+            "kind": "official",
+            "title": "State CET Cell Maharashtra: Cut Off Merit for Maharashtra & Minority Seats, CAP Round-I, MBA/MMS A.Y. 2025-26 (31-07-2025)",
+            "url": "https://mba2025.mahacet.org.in/cetmba25/mba25/downloaddoc.php?fname=UEdfTUJBX0NBUDFfQ3V0b2ZmX01IXzIwMjVfMjYwODAxMjAyNTEzMDc1MS5wZGY=&flag=Tk9U",
+            "year": 2025,
+            "retrievedAt": "2026-12-12"
+          }
+        },
+        {
+          "examId": "mah-mba-cet",
+          "exam": "MAH-MBA/MMS CET",
+          "batch": "2025-27",
+          "category": "TFWS (tuition fee waiver), State Level seats (TFWS), CAP Round I",
+          "overall": 99.93,
+          "stage": "final",
+          "notes": "Closing figure, CAP Round I, Maharashtra State Level seats, A.Y. 2025-26 (closing state merit no. 57); the CET Cell prints it in brackets as the merit score. Published by State CET Cell, Maharashtra, not by JBIMS.",
+          "source": {
+            "kind": "official",
+            "title": "State CET Cell Maharashtra: Cut Off Merit for Maharashtra & Minority Seats, CAP Round-I, MBA/MMS A.Y. 2025-26 (31-07-2025)",
+            "url": "https://mba2025.mahacet.org.in/cetmba25/mba25/downloaddoc.php?fname=UEdfTUJBX0NBUDFfQ3V0b2ZmX01IXzIwMjVfMjYwODAxMjAyNTEzMDc1MS5wZGY=&flag=Tk9U",
+            "year": 2025,
+            "retrievedAt": "2026-12-12"
+          }
         }
       ]
     },
@@ -13354,7 +13796,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "year": null,
             "retrievedAt": "2026-11-11"
           },
-          "salaryNote": "2024-26 batch final placements. MBA 2024-26 per KJSIM placement highlights page: median CTC INR 12 LPA, highest INR 29.30 LPA, 210 recruiters. Placement brochure 2026-27 gives top 10% avg 19.88 LPA, top 20% 17.85 LPA, top 30% 16.86 LPA and says the audited report is awaited. Overall average not clearly stated for this batch, so left null. Earlier batches audited by CRISIL.",
+          "salaryNote": "2024-26 batch final placements. MBA 2024-26 per KJSIM placement highlights page: median CTC INR 12 LPA, highest INR 29.30 LPA, 210 recruiters. Placement brochure 2026-27 gives top 10% avg 19.88 LPA, top 20% 17.85 LPA, top 30% 16.86 LPA and says the audited report is awaited. The overall average is not clearly stated for this batch, so it is not shown. Earlier batches audited by CRISIL.",
           "salarySource": {
             "kind": "official",
             "title": "KJSIM Current Placement Highlights",
@@ -14606,7 +15048,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "intake": null,
           "medianSalary": 800000,
           "medianSalaryYear": 2025,
-          "feeNote": "Fee for the 2025-26 batch. PIBM's 'Fee structure for MBA Program 2025-2026' page lists Tuition Fees 136522, Development Fees 20478, Management Seat Fees 450000, caution money (refundable, one time) 10,000; NRI seat fees NA. The page does not state whether these are per-year amounts, and no 2-year total is given, so feeTotal is left null. No 2026-27 or 2027-28 MBA fee page found.",
+          "feeNote": "Fee for the 2025-26 batch. PIBM's 'Fee structure for MBA Program 2025-2026' page lists Tuition Fees 136522, Development Fees 20478, Management Seat Fees 450000, caution money (refundable, one time) 10,000; NRI seat fees NA. The page does not state whether these are per-year amounts, and no 2-year total is given, so no total is shown. No 2026-27 or 2027-28 MBA fee page found.",
           "feeSource": null,
           "intakeNote": "No current intake found on the official site. The institute's NIRF 2026 submission for 'Pune Institute of Business Management' [IR-M-C-41604] gives a sanctioned PG intake of 360 for 2024-25.",
           "intakeSource": null,
@@ -17349,7 +17791,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           },
           "intakeNote": "Programme seats not stated in Admission Prospectus 2027; XLRI's own NIRF data/mandatory disclosure could not be retrieved.",
           "intakeSource": null,
-          "salaryNote": "2024-26 batch final placements. Official prospectus confirms 145 recruiting organisations (25 first-time) in final placements for 2024-26 BM+HRM batch (Jamshedpur + Delhi-NCR) and 42.5% PPOs, but gives no salary figures. XLRI's placement-report page is rendered client-side and its figures could not be read from an official URL, so median/average left null.",
+          "salaryNote": "2024-26 batch final placements. Official prospectus confirms 145 recruiting organisations (25 first-time) in final placements for 2024-26 BM+HRM batch (Jamshedpur + Delhi-NCR) and 42.5% PPOs, but gives no salary figures. XLRI's placement report figures could not be confirmed on the official page, so no median or average is shown.",
           "salarySource": null
         },
         {
@@ -17389,6 +17831,13 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "url": "https://cloud-server.xlri.ac.in/file/6ae1febe65cd3e58180bb565",
           "year": 2027,
           "retrievedAt": "2026-11-11"
+        },
+        {
+          "kind": "official",
+          "title": "XAT official website (xatonline.in): important timelines",
+          "url": "https://xatonline.in/",
+          "year": null,
+          "retrievedAt": "2026-12-17"
         }
       ],
       "group": "Other",
@@ -17423,15 +17872,15 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       "facts": [
         {
           "label": "Application deadline",
-          "value": "6 Dec 2026",
-          "note": "XAT 2027 online on 3 Jan 2027; last date for online registration of XAT-XLRI programmes 6 Dec 2026. XAT fee Rs 2,300 + Rs 200 per XLRI programme. Final exams must be completed by 11 June 2027; orientation June 2027.",
+          "value": "11 Dec 2026",
+          "note": "XAT 2027 online on 3 Jan 2027; last date for online registration of XAT-XLRI programmes 11 Dec 2026 (extended from 6 Dec). XAT fee Rs 2,300 + Rs 200 per XLRI programme. Final exams must be completed by 11 June 2027; orientation June 2027.",
           "tentative": false,
           "source": {
             "kind": "official",
-            "title": "XLRI Admission Prospectus 2027 (linked as 'Admission Prospectus' from xlri.ac.in)",
-            "url": "https://cloud-server.xlri.ac.in/file/6ae1febe65cd3e58180bb565",
+            "title": "XAT official website (xatonline.in): important timelines",
+            "url": "https://xatonline.in/",
             "year": null,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-17"
           }
         }
       ],
@@ -17460,16 +17909,16 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       "nirfInstituteId": "IR-M-S-132",
       "keyDates": {
         "applicationOpens": null,
-        "applicationDeadline": "2026-12-06",
+        "applicationDeadline": "2026-12-11",
         "examDate": "2027-01-03",
-        "notes": "XAT 2027 online on 3 Jan 2027; last date for online registration of XAT-XLRI programmes 6 Dec 2026. XAT fee Rs 2,300 + Rs 200 per XLRI programme. Final exams must be completed by 11 June 2027; orientation June 2027.",
+        "notes": "XAT 2027 online on 3 Jan 2027; last date for online registration of XAT-XLRI programmes 11 Dec 2026 (extended from 6 Dec). XAT fee Rs 2,300 + Rs 200 per XLRI programme. Final exams must be completed by 11 June 2027; orientation June 2027.",
         "tentative": false,
         "source": {
           "kind": "official",
-          "title": "XLRI Admission Prospectus 2027 (linked as 'Admission Prospectus' from xlri.ac.in)",
-          "url": "https://cloud-server.xlri.ac.in/file/6ae1febe65cd3e58180bb565",
+          "title": "XAT official website (xatonline.in): important timelines",
+          "url": "https://xatonline.in/",
           "year": null,
-          "retrievedAt": "2026-11-11"
+          "retrievedAt": "2026-12-17"
         }
       },
       "examCutoffs": []
@@ -17713,9 +18162,9 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
         "IIM Jammu"
       ],
       "acceptedByUrl": "https://iimcat.ac.in",
-      "acceptedByNote": "The bulletin lists all IIMs and their programmes; only the first entries are reproduced here. Non-IIM member institutions may use CAT 2026 scores, and their list is on iimcat.ac.in (a JS site that was not readable). In Maharashtra, CAT percentile is one of the merit bases for MBA/MMS CAP (see mah-mba-cet.json).",
+      "acceptedByNote": "The bulletin lists all IIMs and their programmes; only the first entries are reproduced here. Non-IIM member institutions may use CAT 2026 scores, and their list is on iimcat.ac.in. In Maharashtra, CAT percentile is one of the merit bases for MBA/MMS CAP.",
       "markingText": "MCQ: +3 correct, -1 wrong, 0 unattempted. Non-MCQ (type-in, 'TITA'): +3 correct, 0 wrong (no negative marking). This scheme was stated explicitly in the official CAT 2023 result release and has not been restated in the CAT 2024-2026 documents retrieved, so it is carried forward.",
-      "patternNotes": "Exactly 40 minutes per section; candidates cannot switch between sections. Question counts for CAT 2026 are null because the CAT Centre publishes them only after the exam. CAT 2025 and CAT 2024 had VARC 24, DILR 22, QA 22 (68 in total). PwD candidates get 160 minutes. See data/mba/cat_exam.json for year-wise versions.",
+      "patternNotes": "Exactly 40 minutes per section; candidates cannot switch between sections. The CAT Centre does not publish question counts before the exam. CAT 2025 and CAT 2024 had VARC 24, DILR 22, QA 22 (68 in total). PwD candidates get 160 minutes.",
       "syllabusAreas": [
         "Verbal Ability and Reading Comprehension",
         "Data Interpretation and Logical Reasoning",
@@ -17753,7 +18202,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       "shortName": "CMAT",
       "conductingBody": "National Testing Agency (NTA), Ministry of Education, Government of India",
       "officialUrl": "https://cmat.nta.nic.in/",
-      "year": null,
+      "year": 2027,
       "sections": [
         {
           "id": "Quantitative Techniques and Data Interpretation",
@@ -17790,23 +18239,23 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       "marking": [],
       "patternSource": {
         "kind": "official",
-        "title": "CMAT 2026 Information Bulletin (NTA)",
-        "url": "https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2025/10/202510171049586023.pdf",
+        "title": "CMAT 2027 Information Bulletin (NTA)",
+        "url": "https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2026/11/202611251159357847.pdf",
         "year": null,
-        "retrievedAt": "2026-11-11"
+        "retrievedAt": "2026-12-17"
       },
       "facts": [
         {
           "label": "Exam cycle",
-          "value": "CMAT 2026 (latest completed cycle; exam held 25 Jan 2026, result 17 Feb 2026). As of 2026-11-11 the CMAT site's About page mentions CMAT-2027 for Academic Session 2027-28, but no CMAT 2027 information bulletin or public notice has been released; the Information Bulletin link still points to the CMAT 2026 bulletin.",
+          "value": "CMAT 2027",
           "note": null,
           "tentative": false,
           "source": {
             "kind": "official",
-            "title": "CMAT 2026 Information Bulletin (NTA)",
-            "url": "https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2025/10/202510171049586023.pdf",
+            "title": "CMAT 2027 Information Bulletin (NTA)",
+            "url": "https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2026/11/202611251159357847.pdf",
             "year": null,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-17"
           }
         },
         {
@@ -17816,10 +18265,10 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "tentative": false,
           "source": {
             "kind": "official",
-            "title": "CMAT official website - About CMAT",
-            "url": "https://cmat.nta.nic.in/about-cmat/",
+            "title": "CMAT 2027 Information Bulletin (NTA)",
+            "url": "https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2026/11/202611251159357847.pdf",
             "year": null,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-17"
           }
         },
         {
@@ -17829,36 +18278,36 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "tentative": false,
           "source": {
             "kind": "official",
-            "title": "CMAT 2026 Information Bulletin (NTA)",
-            "url": "https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2025/10/202510171049586023.pdf",
+            "title": "CMAT 2027 Information Bulletin (NTA)",
+            "url": "https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2026/11/202611251159357847.pdf",
             "year": null,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-17"
           }
         },
         {
           "label": "How often it is held",
-          "value": "Once a year (single exam date). CMAT 2026 was held on 25 January 2026 in a single shift (09:00 AM to 12:00 PM). The bulletin notes the exam may be held in multiple shifts depending on candidate numbers.",
+          "value": "Once a year (single exam date). CMAT 2027 is on 11 February 2027. The last one, CMAT 2026, was held on 25 January 2026 in a single shift (09:00 AM to 12:00 PM). The bulletin notes the exam may be held in multiple shifts depending on candidate numbers.",
           "note": null,
           "tentative": false,
           "source": {
             "kind": "official",
-            "title": "CMAT 2026 Information Bulletin (NTA)",
-            "url": "https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2025/10/202510171049586023.pdf",
+            "title": "CMAT 2027 Information Bulletin (NTA)",
+            "url": "https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2026/11/202611251159357847.pdf",
             "year": null,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-17"
           }
         },
         {
           "label": "Eligibility",
-          "value": "The candidate must hold a Bachelor's Degree in any discipline. Candidates appearing for the final year of Bachelor's Degree, whose result will be declared before commencement of admission for academic year 2026-27, can also apply. The candidate must be a citizen of India. There is no age restriction.",
+          "value": "The candidate must hold a Bachelor's Degree in any discipline. Candidates appearing for the final year of Bachelor's Degree, whose result will be declared before commencement of admission for academic year 2027-28, can also apply. The candidate must be a citizen of India. There is no age restriction.",
           "note": null,
           "tentative": false,
           "source": {
             "kind": "official",
-            "title": "CMAT 2026 Information Bulletin (NTA)",
-            "url": "https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2025/10/202510171049586023.pdf",
+            "title": "CMAT 2027 Information Bulletin (NTA)",
+            "url": "https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2026/11/202611251159357847.pdf",
             "year": null,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-17"
           }
         },
         {
@@ -17868,10 +18317,10 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "tentative": false,
           "source": {
             "kind": "official",
-            "title": "CMAT 2026 Information Bulletin (NTA)",
-            "url": "https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2025/10/202510171049586023.pdf",
+            "title": "CMAT 2027 Information Bulletin (NTA)",
+            "url": "https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2026/11/202611251159357847.pdf",
             "year": null,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-17"
           }
         },
         {
@@ -17881,10 +18330,10 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "tentative": false,
           "source": {
             "kind": "official",
-            "title": "CMAT 2026 Information Bulletin (NTA)",
-            "url": "https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2025/10/202510171049586023.pdf",
+            "title": "CMAT 2027 Information Bulletin (NTA)",
+            "url": "https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2026/11/202611251159357847.pdf",
             "year": null,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-17"
           }
         },
         {
@@ -17894,10 +18343,10 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "tentative": false,
           "source": {
             "kind": "official",
-            "title": "CMAT 2026 Information Bulletin (NTA)",
-            "url": "https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2025/10/202510171049586023.pdf",
+            "title": "CMAT 2027 Information Bulletin (NTA)",
+            "url": "https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2026/11/202611251159357847.pdf",
             "year": null,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-17"
           }
         },
         {
@@ -17907,10 +18356,10 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "tentative": false,
           "source": {
             "kind": "official",
-            "title": "CMAT 2026 Information Bulletin (NTA)",
-            "url": "https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2025/10/202510171049586023.pdf",
+            "title": "CMAT 2027 Information Bulletin (NTA)",
+            "url": "https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2026/11/202611251159357847.pdf",
             "year": null,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-17"
           }
         },
         {
@@ -17920,10 +18369,10 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "tentative": false,
           "source": {
             "kind": "official",
-            "title": "CMAT 2026 Information Bulletin (NTA)",
-            "url": "https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2025/10/202510171049586023.pdf",
+            "title": "CMAT 2027 Information Bulletin (NTA)",
+            "url": "https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2026/11/202611251159357847.pdf",
             "year": null,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-17"
           }
         }
       ],
@@ -17935,10 +18384,10 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "tentative": false,
           "source": {
             "kind": "official",
-            "title": "CMAT 2026 Information Bulletin (NTA)",
-            "url": "https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2025/10/202510171049586023.pdf",
+            "title": "CMAT 2027 Information Bulletin (NTA)",
+            "url": "https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2026/11/202611251159357847.pdf",
             "year": null,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-17"
           },
           "iso": "2025-10-17"
         },
@@ -17949,10 +18398,10 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "tentative": false,
           "source": {
             "kind": "official",
-            "title": "CMAT 2026 Information Bulletin (NTA)",
-            "url": "https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2025/10/202510171049586023.pdf",
+            "title": "CMAT 2027 Information Bulletin (NTA)",
+            "url": "https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2026/11/202611251159357847.pdf",
             "year": null,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-17"
           },
           "iso": "2025-11-24"
         },
@@ -17963,10 +18412,10 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "tentative": false,
           "source": {
             "kind": "official",
-            "title": "CMAT 2026 Information Bulletin (NTA)",
-            "url": "https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2025/10/202510171049586023.pdf",
+            "title": "CMAT 2027 Information Bulletin (NTA)",
+            "url": "https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2026/11/202611251159357847.pdf",
             "year": null,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-17"
           },
           "iso": "2025-11-25"
         },
@@ -17977,10 +18426,10 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "tentative": false,
           "source": {
             "kind": "official",
-            "title": "CMAT 2026 Information Bulletin (NTA)",
-            "url": "https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2025/10/202510171049586023.pdf",
+            "title": "CMAT 2027 Information Bulletin (NTA)",
+            "url": "https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2026/11/202611251159357847.pdf",
             "year": null,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-17"
           }
         },
         {
@@ -17990,10 +18439,10 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "tentative": false,
           "source": {
             "kind": "official",
-            "title": "CMAT 2026 Information Bulletin (NTA)",
-            "url": "https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2025/10/202510171049586023.pdf",
+            "title": "CMAT 2027 Information Bulletin (NTA)",
+            "url": "https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2026/11/202611251159357847.pdf",
             "year": null,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-17"
           },
           "iso": "2026-01-21"
         },
@@ -18004,10 +18453,10 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "tentative": false,
           "source": {
             "kind": "official",
-            "title": "CMAT 2026 Information Bulletin (NTA)",
-            "url": "https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2025/10/202510171049586023.pdf",
+            "title": "CMAT 2027 Information Bulletin (NTA)",
+            "url": "https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2026/11/202611251159357847.pdf",
             "year": null,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-17"
           },
           "iso": "2026-01-25"
         },
@@ -18018,10 +18467,10 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "tentative": false,
           "source": {
             "kind": "official",
-            "title": "CMAT 2026 Information Bulletin (NTA)",
-            "url": "https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2025/10/202510171049586023.pdf",
+            "title": "CMAT 2027 Information Bulletin (NTA)",
+            "url": "https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2026/11/202611251159357847.pdf",
             "year": null,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-17"
           }
         },
         {
@@ -18031,32 +18480,157 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "tentative": false,
           "source": {
             "kind": "official",
-            "title": "CMAT 2026 Information Bulletin (NTA)",
-            "url": "https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2025/10/202510171049586023.pdf",
+            "title": "CMAT 2027 Information Bulletin (NTA)",
+            "url": "https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2026/11/202611251159357847.pdf",
             "year": null,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-17"
           },
           "iso": "2026-02-17"
         },
         {
-          "label": "CMAT 2027 registration / exam dates",
-          "value": "Not yet announced by NTA as of 2026-11-11",
+          "label": "CMAT 2027 application form opens",
+          "value": "23 Nov 2026",
+          "note": null,
+          "tentative": false,
+          "source": {
+            "kind": "official",
+            "title": "NTA Public Notice, 23 November 2026 - Inviting Online Applications for CMAT-2027",
+            "url": "https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2026/11/20261123570110228.pdf",
+            "year": null,
+            "retrievedAt": "2026-12-17"
+          },
+          "iso": "2026-11-23"
+        },
+        {
+          "label": "CMAT 2027 last date to apply (up to 11:50 PM)",
+          "value": "20 Dec 2026",
+          "note": null,
+          "tentative": false,
+          "source": {
+            "kind": "official",
+            "title": "NTA Public Notice, 23 November 2026 - Inviting Online Applications for CMAT-2027",
+            "url": "https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2026/11/20261123570110228.pdf",
+            "year": null,
+            "retrievedAt": "2026-12-17"
+          },
+          "iso": "2026-12-20"
+        },
+        {
+          "label": "CMAT 2027 last date to pay the application fee",
+          "value": "21 Dec 2026",
+          "note": null,
+          "tentative": false,
+          "source": {
+            "kind": "official",
+            "title": "NTA Public Notice, 23 November 2026 - Inviting Online Applications for CMAT-2027",
+            "url": "https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2026/11/20261123570110228.pdf",
+            "year": null,
+            "retrievedAt": "2026-12-17"
+          },
+          "iso": "2026-12-21"
+        },
+        {
+          "label": "CMAT 2027 last date to apply with a late fee of Rs 500 (late window opens 22 Dec)",
+          "value": "25 Dec 2026",
+          "note": null,
+          "tentative": false,
+          "source": {
+            "kind": "official",
+            "title": "NTA Public Notice, 23 November 2026 - Inviting Online Applications for CMAT-2027",
+            "url": "https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2026/11/20261123570110228.pdf",
+            "year": null,
+            "retrievedAt": "2026-12-17"
+          },
+          "iso": "2026-12-25"
+        },
+        {
+          "label": "CMAT 2027 correction window for application particulars",
+          "value": "26 Dec 2026 to 28 Dec 2026",
+          "note": null,
+          "tentative": false,
+          "source": {
+            "kind": "official",
+            "title": "NTA Public Notice, 23 November 2026 - Inviting Online Applications for CMAT-2027",
+            "url": "https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2026/11/20261123570110228.pdf",
+            "year": null,
+            "retrievedAt": "2026-12-17"
+          }
+        },
+        {
+          "label": "CMAT 2027 test city announced",
+          "value": "21 Jan 2027",
           "note": null,
           "tentative": true,
           "source": {
             "kind": "official",
-            "title": "CMAT 2026 Information Bulletin (NTA)",
-            "url": "https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2025/10/202510171049586023.pdf",
+            "title": "NTA Public Notice, 23 November 2026 - Inviting Online Applications for CMAT-2027",
+            "url": "https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2026/11/20261123570110228.pdf",
             "year": null,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-17"
+          },
+          "iso": "2027-01-21"
+        },
+        {
+          "label": "CMAT 2027 admit card download",
+          "value": "4 Feb 2027",
+          "note": null,
+          "tentative": true,
+          "source": {
+            "kind": "official",
+            "title": "NTA Public Notice, 23 November 2026 - Inviting Online Applications for CMAT-2027",
+            "url": "https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2026/11/20261123570110228.pdf",
+            "year": null,
+            "retrievedAt": "2026-12-17"
+          },
+          "iso": "2027-02-04"
+        },
+        {
+          "label": "CMAT 2027 examination",
+          "value": "11 Feb 2027",
+          "note": null,
+          "tentative": true,
+          "source": {
+            "kind": "official",
+            "title": "NTA Public Notice, 23 November 2026 - Inviting Online Applications for CMAT-2027",
+            "url": "https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2026/11/20261123570110228.pdf",
+            "year": null,
+            "retrievedAt": "2026-12-17"
+          },
+          "iso": "2027-02-11"
+        },
+        {
+          "label": "CMAT 2027 recorded responses and provisional answer key, with challenge window",
+          "value": "19 Feb 2027 to 21 Feb 2027",
+          "note": null,
+          "tentative": true,
+          "source": {
+            "kind": "official",
+            "title": "NTA Public Notice, 23 November 2026 - Inviting Online Applications for CMAT-2027",
+            "url": "https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2026/11/20261123570110228.pdf",
+            "year": null,
+            "retrievedAt": "2026-12-17"
           }
+        },
+        {
+          "label": "CMAT 2027 result",
+          "value": "25 Feb 2027",
+          "note": null,
+          "tentative": true,
+          "source": {
+            "kind": "official",
+            "title": "NTA Public Notice, 23 November 2026 - Inviting Online Applications for CMAT-2027",
+            "url": "https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2026/11/20261123570110228.pdf",
+            "year": null,
+            "retrievedAt": "2026-12-17"
+          },
+          "iso": "2027-02-25"
         }
       ],
       "acceptedBy": [],
       "acceptedByUrl": null,
       "acceptedByNote": null,
       "markingText": "Each question carries 4 marks (+4 for a correct response); 1 mark deducted for each incorrect response; no marks for unanswered questions. Each section has a maximum of 80 marks, 400 in total (100 questions).",
-      "patternNotes": "Medium of question paper: English only. No section-wise time limits are stated in the bulletin (minutes: null). For multi-shift papers, raw marks are converted to NTA scores (normalization, Appendix VIII). Tie-break: same score ranked by date of birth (older first). Figures are from the CMAT 2026 information bulletin.",
+      "patternNotes": "Medium of question paper: English only. No section-wise time limits are stated in the bulletin. For multi-shift papers, raw marks are converted to NTA scores (normalisation). Tie-break: same score ranked by date of birth (older first).",
       "syllabusAreas": [
         "Quantitative Techniques and Data Interpretation",
         "Logical Reasoning",
@@ -18069,17 +18643,17 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       "sources": [
         {
           "kind": "official",
-          "title": "CMAT 2026 Information Bulletin (NTA)",
-          "url": "https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2025/10/202510171049586023.pdf",
+          "title": "CMAT 2027 Information Bulletin (NTA)",
+          "url": "https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2026/11/202611251159357847.pdf",
           "year": null,
-          "retrievedAt": "2026-11-11"
+          "retrievedAt": "2026-12-17"
         },
         {
           "kind": "official",
-          "title": "CMAT official website - About CMAT",
-          "url": "https://cmat.nta.nic.in/about-cmat/",
+          "title": "NTA Public Notice, 23 November 2026 - Inviting Online Applications for CMAT-2027",
+          "url": "https://cdnbbsr.s3waas.gov.in/s3a381c2c35c9157f6b67fd07d5a200ae1/uploads/2026/11/20261123570110228.pdf",
           "year": null,
-          "retrievedAt": "2026-11-11"
+          "retrievedAt": "2026-12-17"
         }
       ]
     },
@@ -18300,58 +18874,58 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
     },
     {
       "id": "mah-mba-cet",
-      "name": "Maharashtra Common Entrance Test for MBA/MMS (MAH-MBA/MMS-CET) (MAH-MBA/MMS-CET)",
+      "name": "Maharashtra Common Entrance Test for MBA/MMS (MAH-MBA/MMS-CET)",
       "shortName": "MAH-MBA/MMS-CET",
       "conductingBody": "State Common Entrance Test Cell, Maharashtra State, Mumbai (Competent Authority: Commissioner, State CET Cell)",
       "officialUrl": "https://cetcell.mahacet.org/",
-      "year": null,
+      "year": 2027,
       "sections": [
         {
           "id": "Logical Reasoning",
           "name": "Logical Reasoning",
-          "questionCount": 75,
+          "questionCount": 60,
           "durationMinutes": null
         },
         {
           "id": "Abstract Reasoning",
           "name": "Abstract Reasoning",
-          "questionCount": 25,
+          "questionCount": 10,
           "durationMinutes": null
         },
         {
           "id": "Quantitative Aptitude",
           "name": "Quantitative Aptitude",
-          "questionCount": 50,
+          "questionCount": 40,
           "durationMinutes": null
         },
         {
           "id": "Verbal Ability / Reading Comprehension",
           "name": "Verbal Ability / Reading Comprehension",
-          "questionCount": 50,
+          "questionCount": 40,
           "durationMinutes": null
         }
       ],
-      "totalDurationMinutes": 150,
+      "totalDurationMinutes": 120,
       "marking": [],
       "patternSource": {
         "kind": "official",
-        "title": "Information Brochure MAH-MBA/MMS-CET 2026",
-        "url": "https://cetcell.mahacet.org/wp-content/uploads/2023/12/MAH-MBA-MMS-CET-2026-Information-Brochure.pdf",
+        "title": "CET Syllabus and its Marking Scheme for First Year of MBA/MMS/PGDM/PGCM, MAH-MBA/MMS/PGDM/PGCM CET 2027 (State CET Cell)",
+        "url": "https://cetcell.mahacet.org/wp-content/uploads/2026/11/Cet_2027_28.pdf",
         "year": null,
-        "retrievedAt": "2026-11-11"
+        "retrievedAt": "2026-12-17"
       },
       "facts": [
         {
           "label": "Exam cycle",
-          "value": "MAH-MBA/MMS-CET 2026 (for admissions in A.Y. 2026-27). The MAH-MBA/MMS-CET 2027 notification had not been published by 2026-11-11.",
+          "value": "MAH-MBA/MMS-CET 2027",
           "note": null,
           "tentative": false,
           "source": {
             "kind": "official",
-            "title": "Public Notice: Second attempt exam date (26/04/2026)",
-            "url": "https://cetcell.mahacet.org/wp-content/uploads/2026/04/PUBLIC-NOTICE-for-MBA_MHT_Second-Attmp.-Exam-Date-1.pdf",
+            "title": "State CET Cell press note, 16 November 2026: tentative dates of the 2027 CETs (in Marathi)",
+            "url": "https://cetcell.mahacet.org/wp-content/uploads/2026/11/DATES-OF-COMMENCEMENT-OF-MAHA-CET-2027-16-NOV-2026.pdf",
             "year": null,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-17"
           }
         },
         {
@@ -18361,10 +18935,10 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "tentative": false,
           "source": {
             "kind": "official",
-            "title": "Information Brochure MAH-MBA/MMS-CET 2026",
-            "url": "https://cetcell.mahacet.org/wp-content/uploads/2023/12/MAH-MBA-MMS-CET-2026-Information-Brochure.pdf",
+            "title": "CET Syllabus and its Marking Scheme for First Year of MBA/MMS/PGDM/PGCM, MAH-MBA/MMS/PGDM/PGCM CET 2027 (State CET Cell)",
+            "url": "https://cetcell.mahacet.org/wp-content/uploads/2026/11/Cet_2027_28.pdf",
             "year": null,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-17"
           }
         },
         {
@@ -18374,23 +18948,23 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "tentative": false,
           "source": {
             "kind": "official",
-            "title": "Information Brochure MAH-MBA/MMS-CET 2026",
-            "url": "https://cetcell.mahacet.org/wp-content/uploads/2023/12/MAH-MBA-MMS-CET-2026-Information-Brochure.pdf",
+            "title": "CET Syllabus and its Marking Scheme for First Year of MBA/MMS/PGDM/PGCM, MAH-MBA/MMS/PGDM/PGCM CET 2027 (State CET Cell)",
+            "url": "https://cetcell.mahacet.org/wp-content/uploads/2026/11/Cet_2027_28.pdf",
             "year": null,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-17"
           }
         },
         {
           "label": "How often it is held",
-          "value": "Two attempts in the 2026 cycle (first attempt 06-08 Apr 2026, second attempt 09 May 2026). Candidates may take one or both; if both, the better of the two percentiles is used for admission.",
+          "value": "Two attempts in the 2027 cycle, on tentative dates: 28 to 30 January 2027 and 1 to 3 April 2027. The CET Cell says the first attempt is compulsory and the second is optional; if you take both, the better percentile is used. PGDM and PGCM admissions come under the same test for the first time.",
           "note": null,
           "tentative": false,
           "source": {
             "kind": "official",
-            "title": "Information Brochure MAH-MBA/MMS-CET 2026",
-            "url": "https://cetcell.mahacet.org/wp-content/uploads/2023/12/MAH-MBA-MMS-CET-2026-Information-Brochure.pdf",
+            "title": "State CET Cell press note, 16 November 2026: tentative dates of the 2027 CETs (in Marathi)",
+            "url": "https://cetcell.mahacet.org/wp-content/uploads/2026/11/DATES-OF-COMMENCEMENT-OF-MAHA-CET-2027-16-NOV-2026.pdf",
             "year": null,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-17"
           }
         },
         {
@@ -18413,14 +18987,14 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "tentative": false,
           "source": {
             "kind": "official",
-            "title": "Information Brochure MAH-MBA/MMS-CET 2026",
-            "url": "https://cetcell.mahacet.org/wp-content/uploads/2023/12/MAH-MBA-MMS-CET-2026-Information-Brochure.pdf",
+            "title": "CET Syllabus and its Marking Scheme for First Year of MBA/MMS/PGDM/PGCM, MAH-MBA/MMS/PGDM/PGCM CET 2027 (State CET Cell)",
+            "url": "https://cetcell.mahacet.org/wp-content/uploads/2026/11/Cet_2027_28.pdf",
             "year": null,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-17"
           }
         },
         {
-          "label": "Fee: Open category (Maharashtra State, Outside Maharashtra State, J&K Migrant), one attempt",
+          "label": "Fee: Open category (Maharashtra State, Outside Maharashtra State, J&K Migrant), one attempt, 2026 fee",
           "value": "₹1,500",
           "note": null,
           "tentative": false,
@@ -18433,7 +19007,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           }
         },
         {
-          "label": "Fee: Backward class categories [SC, ST, VJ/DT-NT(A), NT(B), NT(C), NT(D), OBC, SBC, SEBC, EWS] and PwD of Maharashtra State only, and Orphan/Transgender candidates, one attempt",
+          "label": "Fee: Backward class categories [SC, ST, VJ/DT-NT(A), NT(B), NT(C), NT(D), OBC, SBC, SEBC, EWS] and PwD of Maharashtra State only, and Orphan/Transgender candidates, one attempt, 2026 fee",
           "value": "₹1,300",
           "note": null,
           "tentative": false,
@@ -18446,7 +19020,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           }
         },
         {
-          "label": "Fee: Open/General category, both attempts",
+          "label": "Fee: Open/General category, both attempts, 2026 fee",
           "value": "₹3,000",
           "note": null,
           "tentative": false,
@@ -18459,7 +19033,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           }
         },
         {
-          "label": "Fee: Reserved category (Maharashtra State), both attempts",
+          "label": "Fee: Reserved category (Maharashtra State), both attempts, 2026 fee",
           "value": "₹2,600",
           "note": null,
           "tentative": false,
@@ -18480,10 +19054,10 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "tentative": false,
           "source": {
             "kind": "official",
-            "title": "Registration Extension Notice MBA/MMS & MHT CET 2026 (11/02/2026)",
-            "url": "https://cetcell.mahacet.org/wp-content/uploads/2023/12/CET-Registration-Extension-Notice-MBA-MHT-CET-CET-2026.pdf",
+            "title": "State CET Cell press note, 16 November 2026: tentative dates of the 2027 CETs (in Marathi)",
+            "url": "https://cetcell.mahacet.org/wp-content/uploads/2026/11/DATES-OF-COMMENCEMENT-OF-MAHA-CET-2027-16-NOV-2026.pdf",
             "year": null,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-17"
           }
         },
         {
@@ -18493,10 +19067,10 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "tentative": false,
           "source": {
             "kind": "official",
-            "title": "Registration Extension Notice MBA/MMS & MHT CET 2026 (11/02/2026)",
-            "url": "https://cetcell.mahacet.org/wp-content/uploads/2023/12/CET-Registration-Extension-Notice-MBA-MHT-CET-CET-2026.pdf",
+            "title": "State CET Cell press note, 16 November 2026: tentative dates of the 2027 CETs (in Marathi)",
+            "url": "https://cetcell.mahacet.org/wp-content/uploads/2026/11/DATES-OF-COMMENCEMENT-OF-MAHA-CET-2027-16-NOV-2026.pdf",
             "year": null,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-17"
           }
         },
         {
@@ -18506,23 +19080,23 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "tentative": false,
           "source": {
             "kind": "official",
-            "title": "Registration Extension Notice MBA/MMS & MHT CET 2026 (11/02/2026)",
-            "url": "https://cetcell.mahacet.org/wp-content/uploads/2023/12/CET-Registration-Extension-Notice-MBA-MHT-CET-CET-2026.pdf",
+            "title": "State CET Cell press note, 16 November 2026: tentative dates of the 2027 CETs (in Marathi)",
+            "url": "https://cetcell.mahacet.org/wp-content/uploads/2026/11/DATES-OF-COMMENCEMENT-OF-MAHA-CET-2027-16-NOV-2026.pdf",
             "year": null,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-17"
           }
         },
         {
-          "label": "Exam, first attempt",
+          "label": "MAH-MBA/MMS-CET 2026 exam, first attempt",
           "value": "06 Apr 2026 to 08 Apr 2026",
           "note": null,
           "tentative": false,
           "source": {
             "kind": "official",
-            "title": "Registration Extension Notice MBA/MMS & MHT CET 2026 (11/02/2026)",
-            "url": "https://cetcell.mahacet.org/wp-content/uploads/2023/12/CET-Registration-Extension-Notice-MBA-MHT-CET-CET-2026.pdf",
+            "title": "State CET Cell press note, 16 November 2026: tentative dates of the 2027 CETs (in Marathi)",
+            "url": "https://cetcell.mahacet.org/wp-content/uploads/2026/11/DATES-OF-COMMENCEMENT-OF-MAHA-CET-2027-16-NOV-2026.pdf",
             "year": null,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-17"
           }
         },
         {
@@ -18532,23 +19106,23 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "tentative": false,
           "source": {
             "kind": "official",
-            "title": "Registration Extension Notice MBA/MMS & MHT CET 2026 (11/02/2026)",
-            "url": "https://cetcell.mahacet.org/wp-content/uploads/2023/12/CET-Registration-Extension-Notice-MBA-MHT-CET-CET-2026.pdf",
+            "title": "State CET Cell press note, 16 November 2026: tentative dates of the 2027 CETs (in Marathi)",
+            "url": "https://cetcell.mahacet.org/wp-content/uploads/2026/11/DATES-OF-COMMENCEMENT-OF-MAHA-CET-2027-16-NOV-2026.pdf",
             "year": null,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-17"
           }
         },
         {
-          "label": "Exam, second attempt",
+          "label": "MAH-MBA/MMS-CET 2026 exam, second attempt",
           "value": "9 May 2026",
           "note": null,
           "tentative": false,
           "source": {
             "kind": "official",
-            "title": "Registration Extension Notice MBA/MMS & MHT CET 2026 (11/02/2026)",
-            "url": "https://cetcell.mahacet.org/wp-content/uploads/2023/12/CET-Registration-Extension-Notice-MBA-MHT-CET-CET-2026.pdf",
+            "title": "State CET Cell press note, 16 November 2026: tentative dates of the 2027 CETs (in Marathi)",
+            "url": "https://cetcell.mahacet.org/wp-content/uploads/2026/11/DATES-OF-COMMENCEMENT-OF-MAHA-CET-2027-16-NOV-2026.pdf",
             "year": null,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-17"
           },
           "iso": "2026-05-09"
         },
@@ -18559,10 +19133,10 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "tentative": false,
           "source": {
             "kind": "official",
-            "title": "Registration Extension Notice MBA/MMS & MHT CET 2026 (11/02/2026)",
-            "url": "https://cetcell.mahacet.org/wp-content/uploads/2023/12/CET-Registration-Extension-Notice-MBA-MHT-CET-CET-2026.pdf",
+            "title": "State CET Cell press note, 16 November 2026: tentative dates of the 2027 CETs (in Marathi)",
+            "url": "https://cetcell.mahacet.org/wp-content/uploads/2026/11/DATES-OF-COMMENCEMENT-OF-MAHA-CET-2027-16-NOV-2026.pdf",
             "year": null,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-17"
           },
           "iso": "2026-05-30"
         },
@@ -18573,10 +19147,10 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "tentative": false,
           "source": {
             "kind": "official",
-            "title": "Registration Extension Notice MBA/MMS & MHT CET 2026 (11/02/2026)",
-            "url": "https://cetcell.mahacet.org/wp-content/uploads/2023/12/CET-Registration-Extension-Notice-MBA-MHT-CET-CET-2026.pdf",
+            "title": "State CET Cell press note, 16 November 2026: tentative dates of the 2027 CETs (in Marathi)",
+            "url": "https://cetcell.mahacet.org/wp-content/uploads/2026/11/DATES-OF-COMMENCEMENT-OF-MAHA-CET-2027-16-NOV-2026.pdf",
             "year": null,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-17"
           },
           "iso": "2026-06-12"
         },
@@ -18587,10 +19161,10 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "tentative": false,
           "source": {
             "kind": "official",
-            "title": "Registration Extension Notice MBA/MMS & MHT CET 2026 (11/02/2026)",
-            "url": "https://cetcell.mahacet.org/wp-content/uploads/2023/12/CET-Registration-Extension-Notice-MBA-MHT-CET-CET-2026.pdf",
+            "title": "State CET Cell press note, 16 November 2026: tentative dates of the 2027 CETs (in Marathi)",
+            "url": "https://cetcell.mahacet.org/wp-content/uploads/2026/11/DATES-OF-COMMENCEMENT-OF-MAHA-CET-2027-16-NOV-2026.pdf",
             "year": null,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-17"
           }
         },
         {
@@ -18600,32 +19174,47 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "tentative": false,
           "source": {
             "kind": "official",
-            "title": "Registration Extension Notice MBA/MMS & MHT CET 2026 (11/02/2026)",
-            "url": "https://cetcell.mahacet.org/wp-content/uploads/2023/12/CET-Registration-Extension-Notice-MBA-MHT-CET-CET-2026.pdf",
+            "title": "State CET Cell press note, 16 November 2026: tentative dates of the 2027 CETs (in Marathi)",
+            "url": "https://cetcell.mahacet.org/wp-content/uploads/2026/11/DATES-OF-COMMENCEMENT-OF-MAHA-CET-2027-16-NOV-2026.pdf",
             "year": null,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-17"
           },
           "iso": "2026-09-14"
         },
         {
-          "label": "MAH-MBA/MMS-CET 2027",
-          "value": "Not yet notified as of 2026-11-11",
+          "label": "MAH-MBA/MMS-CET 2027 exam, first attempt (compulsory)",
+          "value": "28 Jan 2027 to 30 Jan 2027",
           "note": null,
           "tentative": true,
           "source": {
             "kind": "official",
-            "title": "Registration Extension Notice MBA/MMS & MHT CET 2026 (11/02/2026)",
-            "url": "https://cetcell.mahacet.org/wp-content/uploads/2023/12/CET-Registration-Extension-Notice-MBA-MHT-CET-CET-2026.pdf",
+            "title": "State CET Cell press note, 16 November 2026: tentative dates of the 2027 CETs (in Marathi)",
+            "url": "https://cetcell.mahacet.org/wp-content/uploads/2026/11/DATES-OF-COMMENCEMENT-OF-MAHA-CET-2027-16-NOV-2026.pdf",
             "year": null,
-            "retrievedAt": "2026-11-11"
-          }
+            "retrievedAt": "2026-12-17"
+          },
+          "iso": "2027-01-28"
+        },
+        {
+          "label": "MAH-MBA/MMS-CET 2027 exam, second attempt (optional)",
+          "value": "1 Apr 2027 to 3 Apr 2027",
+          "note": null,
+          "tentative": true,
+          "source": {
+            "kind": "official",
+            "title": "State CET Cell press note, 16 November 2026: tentative dates of the 2027 CETs (in Marathi)",
+            "url": "https://cetcell.mahacet.org/wp-content/uploads/2026/11/DATES-OF-COMMENCEMENT-OF-MAHA-CET-2027-16-NOV-2026.pdf",
+            "year": null,
+            "retrievedAt": "2026-12-17"
+          },
+          "iso": "2027-04-01"
         }
       ],
       "acceptedBy": [],
       "acceptedByUrl": "https://mba2026.mahacet.org.in/mba_26/home",
-      "acceptedByNote": "The brochure says CET scores are used by all Government of Maharashtra management education institutes, university departments of management education, university-managed management institutes, and all un-aided management education institutes covered by the Act. The CAP portal lists the participating institutes and choice codes. Institute-wise CAP Round I closing percentiles are in mah-mba-cap-cutoffs.json.",
-      "markingText": "1 mark per question, 200 marks in total. There is no negative marking.",
-      "patternNotes": "MCQs with five options. There are no sectional time limits: candidates may attempt any question at any point within the 150 minutes. Percentile scores are calculated from raw marks for each attempt, and the exam is held in multiple shifts.",
+      "acceptedByNote": "The brochure says CET scores are used by all Government of Maharashtra management education institutes, university departments of management education, university-managed management institutes, and all un-aided management education institutes covered by the Act. The CAP portal lists the participating institutes and choice codes. Institute-wise CAP Round I closing percentiles are in the cut-off table on this page.",
+      "markingText": "1 mark per question, 150 marks in total. There is no negative marking.",
+      "patternNotes": "MCQs with five options. This is the 2027 pattern in the CET Cell's syllabus and marking scheme; the 2026 test had 200 questions in 150 minutes. Scores are reported as percentiles.",
       "syllabusAreas": [
         "Logical / Abstract Reasoning: how quickly and accurately you can think; questions on figures and diagrams and on verbal reasoning",
         "Quantitative Aptitude: numerical calculations, arithmetic (ratio and proportion, percentage, etc.), quantitative reasoning, interpretation of tables, common graphs and charts",
@@ -18636,22 +19225,22 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       "sources": [
         {
           "kind": "official",
+          "title": "CET Syllabus and its Marking Scheme for First Year of MBA/MMS/PGDM/PGCM, MAH-MBA/MMS/PGDM/PGCM CET 2027 (State CET Cell)",
+          "url": "https://cetcell.mahacet.org/wp-content/uploads/2026/11/Cet_2027_28.pdf",
+          "year": null,
+          "retrievedAt": "2026-12-17"
+        },
+        {
+          "kind": "official",
+          "title": "State CET Cell press note, 16 November 2026: tentative dates of the 2027 CETs (in Marathi)",
+          "url": "https://cetcell.mahacet.org/wp-content/uploads/2026/11/DATES-OF-COMMENCEMENT-OF-MAHA-CET-2027-16-NOV-2026.pdf",
+          "year": null,
+          "retrievedAt": "2026-12-17"
+        },
+        {
+          "kind": "official",
           "title": "Information Brochure MAH-MBA/MMS-CET 2026",
           "url": "https://cetcell.mahacet.org/wp-content/uploads/2023/12/MAH-MBA-MMS-CET-2026-Information-Brochure.pdf",
-          "year": null,
-          "retrievedAt": "2026-11-11"
-        },
-        {
-          "kind": "official",
-          "title": "Public Notice: Second attempt exam date (26/04/2026)",
-          "url": "https://cetcell.mahacet.org/wp-content/uploads/2026/04/PUBLIC-NOTICE-for-MBA_MHT_Second-Attmp.-Exam-Date-1.pdf",
-          "year": null,
-          "retrievedAt": "2026-11-11"
-        },
-        {
-          "kind": "official",
-          "title": "Registration Extension Notice MBA/MMS & MHT CET 2026 (11/02/2026)",
-          "url": "https://cetcell.mahacet.org/wp-content/uploads/2023/12/CET-Registration-Extension-Notice-MBA-MHT-CET-CET-2026.pdf",
           "year": null,
           "retrievedAt": "2026-11-11"
         },
@@ -18741,7 +19330,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
         },
         {
           "label": "Mode",
-          "value": "Paper Based Test (PBT) and Computer Based Test (CBT); candidates may take one mode or both (PBT+CBT, best score used). Internet Based Test (IBT) is not listed among current official test modes (null).",
+          "value": "Paper Based Test (PBT) and Computer Based Test (CBT); candidates may take one mode or both (PBT+CBT, best score used). Internet Based Test (IBT) is not listed among current official test modes.",
           "note": null,
           "tentative": false,
           "source": {
@@ -18985,7 +19574,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       ],
       "acceptedByUrl": "https://aima.in/mat/participating-b-schools/",
       "acceptedByNote": null,
-      "markingText": "Objective multiple-choice; negative marking of -0.25 marks for every incorrect answer. Marks per correct answer are not stated officially (null).",
+      "markingText": "Objective multiple-choice; negative marking of -0.25 marks for every incorrect answer. Marks per correct answer are not stated officially.",
       "patternNotes": "150 questions in 120 minutes; no section-wise time limits stated. All five sections count toward the score. Score report: five sectional scores on a 0-100 scale and a Composite Score on a 200-800 scale (equal weight to all five sections), each with a percentile; raw scores normalized across sessions since Feb 2021.",
       "syllabusAreas": [
         "Language Comprehension",
@@ -19856,18 +20445,18 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "iso": "2026-07-15"
         },
         {
-          "label": "XAT & XLRI registration closes (last date for online registration)",
-          "value": "6 Dec 2026",
+          "label": "XAT & XLRI registration closes (extended from 6 Dec 2026)",
+          "value": "11 Dec 2026",
           "note": null,
           "tentative": false,
           "source": {
             "kind": "official",
-            "title": "XAT 2027 Bulletin",
-            "url": "https://xatonline.in/assets/pdf/xat-bulletin-2027.pdf",
+            "title": "XAT official website home page",
+            "url": "https://xatonline.in/",
             "year": null,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-17"
           },
-          "iso": "2026-12-06"
+          "iso": "2026-12-11"
         },
         {
           "label": "Admit card download from",
@@ -19995,6 +20584,13 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "url": "https://xatonline.in/faq",
           "year": null,
           "retrievedAt": "2026-11-11"
+        },
+        {
+          "kind": "official",
+          "title": "XAT official website home page",
+          "url": "https://xatonline.in/",
+          "year": null,
+          "retrievedAt": "2026-12-17"
         }
       ]
     }
@@ -23675,14 +24271,14 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
     {
       "slug": "iim-lucknow",
       "shortName": "IIM Lucknow",
-      "policyBatch": "2026-28",
-      "catYear": 2025,
+      "policyBatch": "2027-29",
+      "catYear": 2026,
       "stage": "shortlisting",
       "stageLabel": "Stage 1b: Composite score for shortlisting for the Writing Ability Test (WAT) - Personal Interview (PI) stage (MBA programme)",
-      "status": "previous_policy",
-      "statusReason": "No 2027-29 (CAT 2026) admission policy found on iiml.ac.in on 2026-12-01: the /admissions, /admissions-guidelines, /master-business-administration, MBA-ABM and MBA-SM pages still link only 'IIML Admission Policy Batch 2026-2028.pdf' (identical file to the URL used here), and a web search found no 2027-29 policy. Encoded for the MBA programme only; MBA-ABM and MBA-SM use different work-experience and diversity rules.",
+      "status": "published",
+      "statusReason": null,
       "commonProcess": null,
-      "formulaSummary": "MBA composite (out of 100) = 60 x (candidate's CAT score / highest CAT 2025 score) + Class 12 score 10 x [max(P, 80) - 80]/20 (P = Class 12 percentile among CAT applicants of the same board and discipline over five years) + graduation score up to 10 (normalised within academic discipline using mean and SD) + work experience min{(x - 6) x 0.5, 10} for x > 6 months + 5 for a non-engineering bachelor's degree + 5 for female candidates; only candidates clearing the sectional and total percentile minimums are scored.",
+      "formulaSummary": "MBA composite (out of 100) = 60 x (candidate's CAT score / highest CAT 2026 score) + Class 12 score 10 x [max(P, 80) - 80]/20 (P = Class 12 percentile among CAT applicants of the same board and discipline over five years) + graduation score up to 10 (normalised within academic discipline using mean and SD) + work experience min{(x - 6) x 0.5, 10} for x > 6 months + 5 for a non-engineering bachelor's degree + 5 for female candidates; only candidates clearing the sectional and total percentile minimums are scored.",
       "parts": [
         {
           "id": "cat",
@@ -23699,7 +24295,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
               "maxPoints": 60,
               "rule": {
                 "type": "unknown",
-                "reason": "CS = (Candidate's CAT score / Highest CAT score of 2025) x 60; the highest CAT score is not published."
+                "reason": "CS = (Candidate's CAT score / Highest CAT score of 2026) x 60; the highest CAT score is not published."
               },
               "computable": false,
               "note": "The component is called 'Scaled CAT score'; the formula says 'Candidate's CAT score' without specifying raw/scaled/percentile."
@@ -23760,7 +24356,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "components": [
             {
               "id": "workex",
-              "label": "Work experience (completed months as of 31 July 2025)",
+              "label": "Work experience (completed months as of 31 July 2026)",
               "input": "workexMonths",
               "maxPoints": 10,
               "rule": {
@@ -23829,10 +24425,10 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       "conflicts": [],
       "source": {
         "kind": "official",
-        "title": "IIM Lucknow - Admission Policy for the MBA, MBA-ABM, and MBA-SM, Academic Year 2026-28 (CAT-2025)",
-        "url": "https://www.iiml.ac.in/sites/default/files/2025-07/IIML%20Admission%20Policy%20Batch%202026-2028.pdf",
-        "year": 2025,
-        "retrievedAt": "2026-12-01"
+        "title": "IIM Lucknow - Admission Policy for the MBA, MBA-ABM, and MBA-SM, Academic Year 2027-29 (CAT-2026)",
+        "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
+        "year": 2026,
+        "retrievedAt": "2026-12-13"
       },
       "extraSources": []
     },

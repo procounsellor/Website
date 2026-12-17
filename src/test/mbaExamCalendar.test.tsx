@@ -112,12 +112,17 @@ describe("events come from the data already in the app", () => {
     expect(byId("xat-admit-card").certainty).toBe("expected");
   });
 
-  it("steps without a published day stay expected, and CMAT / MAH-CET 2027 are not announced with last cycle's months", () => {
+  it("steps without a published day stay expected, and CMAT / MAH-CET 2027 carry the exam bodies' dates", () => {
     expect(byId("cat-result")).toMatchObject({ start: null, month: "2027-01", certainty: "expected" });
     expect(byId("xat-result")).toMatchObject({ start: null, month: "2027-01", certainty: "expected" });
-    expect(byId("cmat-next-cycle").certainty).toBe("not-announced");
-    expect(byId("cmat-next-cycle").lastCycle).toMatch(/October 2025.*January 2026/);
-    expect(byId("mah-mba-cet-next-cycle").lastCycle).toMatch(/January 2026.*April 2026/);
+    // NTA public notice, 23 Nov 2026 (not the tentative 7 Feb of its October calendar).
+    expect(byId("cmat-registration").start).toBe("2026-12-20");
+    expect(byId("cmat-late-registration").start).toBe("2026-12-25");
+    expect(byId("cmat-exam")).toMatchObject({ start: "2027-02-11", certainty: "expected" });
+    expect(byId("cmat-result").start).toBe("2027-02-25");
+    // State CET Cell press note, 16 Nov 2026.
+    expect(byId("mah-mba-cet-first")).toMatchObject({ start: "2027-01-28", end: "2027-01-30", certainty: "expected" });
+    expect(byId("mah-mba-cet-second")).toMatchObject({ start: "2027-04-01", end: "2027-04-03" });
   });
 
   it("every step has a source, something to do, and only published internal links", () => {
@@ -134,13 +139,13 @@ describe("events come from the data already in the app", () => {
   });
 
   it("the view filters by exam, groups by month in order, and separates done and unannounced", () => {
-    const v = plannerView(EVENTS, ["xat"], "2026-12-11");
+    const v = plannerView(EVENTS, ["xat"], "2026-12-12");
     const ahead = v.months.flatMap((m) => m.events.map((x) => x.event));
     expect(ahead.every((e) => e.exam === "xat")).toBe(true);
     expect(v.months.map((m) => m.month)).toEqual([...v.months.map((m) => m.month)].sort());
     expect(v.done.map((x) => x.event.id)).toContain("xat-registration");
     expect(v.notAnnounced).toHaveLength(0);
-    expect(plannerView(EVENTS, ["cmat"], "2026-12-11").notAnnounced.map((x) => x.event.id)).toEqual(["cmat-next-cycle"]);
+    expect(plannerView(EVENTS, PLANNER_EXAM_IDS, "2026-12-11").notAnnounced).toHaveLength(0);
   });
 
   it("orders a month's expected steps by the week the source names", () => {
@@ -156,7 +161,7 @@ describe("events come from the data already in the app", () => {
 
 describe("calendar file", () => {
   it("has one all-day entry per future dated step, splits long windows, and skips expected months", () => {
-    const entries = calendarEntries(EVENTS, "2026-12-11");
+    const entries = calendarEntries(EVENTS, "2026-12-12");
     const uids = entries.map((e) => e.uid);
     expect(uids).toContain("xat-exam");
     expect(uids).toContain("snap-01");
@@ -218,7 +223,7 @@ describe("page", () => {
     renderPage();
     expect(screen.getAllByText("XAT 2027 exam").length).toBeGreaterThan(0);
     expect(screen.getAllByText("3 Jan 2027").length).toBeGreaterThan(0);
-    expect(screen.getByText("CMAT 2027")).toBeTruthy();
+    expect(screen.getAllByText("CMAT 2027 exam").length).toBeGreaterThan(0);
     expect(hrefs()).toEqual(
       expect.arrayContaining([
         "/mba-entrance-exams/xat",
