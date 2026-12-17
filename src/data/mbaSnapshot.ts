@@ -8,7 +8,7 @@ export type { MbaSnapshot } from "@/data/mbaSnapshotTypes";
 export const MBA_SNAPSHOT: MbaSnapshot = {
   "retrievedAt": "2026-12-17",
   "dataFreshness": {
-    "retrievedAt": "2026-12-13",
+    "retrievedAt": "2026-12-17",
     "cutoffPolicyBatches": [
       "2026-28",
       "2027-29"
@@ -3325,15 +3325,15 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       ],
       "hasCutoffs": true,
       "dataFreshness": {
-        "retrievedAt": "2026-11-11",
+        "retrievedAt": "2026-12-17",
         "cutoffPolicyBatches": [
-          "2026-28"
+          "2027-29"
         ],
         "note": "Official data retrieved on the date shown. Thresholds are minimum shortlisting criteria from each IIM's admission policy for the batch shown."
       },
       "cutoffs": [
         {
-          "policyBatch": "2026-28",
+          "policyBatch": "2027-29",
           "stage": "shortlisting",
           "programCode": "PGP",
           "category": "General",
@@ -3343,17 +3343,17 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "varc": 75,
           "dilr": 75,
           "qa": 75,
-          "notes": "Also requires Class X and XII at least 60% and graduation at least 60% (CA/CMA/CS 50%), and a positive scaled score in every CAT section. From the 2026-28 policy (CAT 2025); the 2027-29 policy was not found on iimk.ac.in on 2026-11-11.",
+          "notes": "Also requires Class X and XII at least 60% and graduation at least 60% (CA/CMA/CS 50%), and a positive scaled score in every CAT section. From the 2027-29 policy (CAT 2026).",
           "source": {
             "kind": "official",
-            "title": "IIM Kozhikode — PGP Admissions Policy and Procedure for 2026-2028 Batch, Table 1: Minimum Eligibility Criteria",
-            "url": "https://iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%2026-28_20251209102809.pdf",
-            "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "title": "IIM Kozhikode — PGP Admissions Policy and Procedure for 2027-2029 Batch, Table 1: Minimum Eligibility Criteria",
+            "url": "https://www.iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%2027-29%20(1)_20261208042925.pdf",
+            "year": 2026,
+            "retrievedAt": "2026-12-17"
           }
         },
         {
-          "policyBatch": "2026-28",
+          "policyBatch": "2027-29",
           "stage": "shortlisting",
           "programCode": "PGP",
           "category": "EWS",
@@ -3363,17 +3363,17 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "varc": 65,
           "dilr": 65,
           "qa": 65,
-          "notes": "Also requires Class X and XII at least 60% and graduation at least 60% (CA/CMA/CS 50%), and a positive scaled score in every CAT section. From the 2026-28 policy (CAT 2025); the 2027-29 policy was not found on iimk.ac.in on 2026-11-11.",
+          "notes": "Also requires Class X and XII at least 60% and graduation at least 60% (CA/CMA/CS 50%), and a positive scaled score in every CAT section. From the 2027-29 policy (CAT 2026).",
           "source": {
             "kind": "official",
-            "title": "IIM Kozhikode — PGP Admissions Policy and Procedure for 2026-2028 Batch, Table 1: Minimum Eligibility Criteria",
-            "url": "https://iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%2026-28_20251209102809.pdf",
-            "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "title": "IIM Kozhikode — PGP Admissions Policy and Procedure for 2027-2029 Batch, Table 1: Minimum Eligibility Criteria",
+            "url": "https://www.iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%2027-29%20(1)_20261208042925.pdf",
+            "year": 2026,
+            "retrievedAt": "2026-12-17"
           }
         },
         {
-          "policyBatch": "2026-28",
+          "policyBatch": "2027-29",
           "stage": "shortlisting",
           "programCode": "PGP",
           "category": "NC-OBC",
@@ -3383,17 +3383,17 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "varc": 65,
           "dilr": 65,
           "qa": 65,
-          "notes": "Also requires Class X and XII at least 60% and graduation at least 60% (CA/CMA/CS 50%), and a positive scaled score in every CAT section. From the 2026-28 policy (CAT 2025); the 2027-29 policy was not found on iimk.ac.in on 2026-11-11.",
+          "notes": "Also requires Class X and XII at least 60% and graduation at least 60% (CA/CMA/CS 50%), and a positive scaled score in every CAT section. From the 2027-29 policy (CAT 2026).",
           "source": {
             "kind": "official",
-            "title": "IIM Kozhikode — PGP Admissions Policy and Procedure for 2026-2028 Batch, Table 1: Minimum Eligibility Criteria",
-            "url": "https://iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%2026-28_20251209102809.pdf",
-            "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "title": "IIM Kozhikode — PGP Admissions Policy and Procedure for 2027-2029 Batch, Table 1: Minimum Eligibility Criteria",
+            "url": "https://www.iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%2027-29%20(1)_20261208042925.pdf",
+            "year": 2026,
+            "retrievedAt": "2026-12-17"
           }
         },
         {
-          "policyBatch": "2026-28",
+          "policyBatch": "2027-29",
           "stage": "shortlisting",
           "programCode": "PGP",
           "category": "SC",
@@ -3403,17 +3403,17 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "varc": 55,
           "dilr": 55,
           "qa": 55,
-          "notes": "Also requires Class X and XII at least 55% and graduation at least 60% (CA/CMA/CS 50%), and a positive scaled score in every CAT section. From the 2026-28 policy (CAT 2025); the 2027-29 policy was not found on iimk.ac.in on 2026-11-11.",
+          "notes": "Also requires Class X and XII at least 55% and graduation at least 60% (CA/CMA/CS 50%), and a positive scaled score in every CAT section. From the 2027-29 policy (CAT 2026).",
           "source": {
             "kind": "official",
-            "title": "IIM Kozhikode — PGP Admissions Policy and Procedure for 2026-2028 Batch, Table 1: Minimum Eligibility Criteria",
-            "url": "https://iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%2026-28_20251209102809.pdf",
-            "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "title": "IIM Kozhikode — PGP Admissions Policy and Procedure for 2027-2029 Batch, Table 1: Minimum Eligibility Criteria",
+            "url": "https://www.iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%2027-29%20(1)_20261208042925.pdf",
+            "year": 2026,
+            "retrievedAt": "2026-12-17"
           }
         },
         {
-          "policyBatch": "2026-28",
+          "policyBatch": "2027-29",
           "stage": "shortlisting",
           "programCode": "PGP",
           "category": "ST",
@@ -3423,17 +3423,17 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "varc": 45,
           "dilr": 45,
           "qa": 45,
-          "notes": "Also requires Class X and XII at least 55% and graduation at least 60% (CA/CMA/CS 50%), and a positive scaled score in every CAT section. From the 2026-28 policy (CAT 2025); the 2027-29 policy was not found on iimk.ac.in on 2026-11-11.",
+          "notes": "Also requires Class X and XII at least 55% and graduation at least 60% (CA/CMA/CS 50%), and a positive scaled score in every CAT section. From the 2027-29 policy (CAT 2026).",
           "source": {
             "kind": "official",
-            "title": "IIM Kozhikode — PGP Admissions Policy and Procedure for 2026-2028 Batch, Table 1: Minimum Eligibility Criteria",
-            "url": "https://iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%2026-28_20251209102809.pdf",
-            "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "title": "IIM Kozhikode — PGP Admissions Policy and Procedure for 2027-2029 Batch, Table 1: Minimum Eligibility Criteria",
+            "url": "https://www.iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%2027-29%20(1)_20261208042925.pdf",
+            "year": 2026,
+            "retrievedAt": "2026-12-17"
           }
         },
         {
-          "policyBatch": "2026-28",
+          "policyBatch": "2027-29",
           "stage": "shortlisting",
           "programCode": "PGP",
           "category": "General",
@@ -3443,17 +3443,17 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "varc": 45,
           "dilr": 45,
           "qa": 45,
-          "notes": "Also requires Class X and XII at least 55% and graduation at least 60% (CA/CMA/CS 50%), and a positive scaled score in every CAT section. From the 2026-28 policy (CAT 2025); the 2027-29 policy was not found on iimk.ac.in on 2026-11-11.",
+          "notes": "Also requires Class X and XII at least 55% and graduation at least 60% (CA/CMA/CS 50%), and a positive scaled score in every CAT section. From the 2027-29 policy (CAT 2026).",
           "source": {
             "kind": "official",
-            "title": "IIM Kozhikode — PGP Admissions Policy and Procedure for 2026-2028 Batch, Table 1: Minimum Eligibility Criteria",
-            "url": "https://iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%2026-28_20251209102809.pdf",
-            "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "title": "IIM Kozhikode — PGP Admissions Policy and Procedure for 2027-2029 Batch, Table 1: Minimum Eligibility Criteria",
+            "url": "https://www.iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%2027-29%20(1)_20261208042925.pdf",
+            "year": 2026,
+            "retrievedAt": "2026-12-17"
           }
         },
         {
-          "policyBatch": "2026-28",
+          "policyBatch": "2027-29",
           "stage": "shortlisting",
           "programCode": "PGP",
           "category": "EWS",
@@ -3463,17 +3463,17 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "varc": 45,
           "dilr": 45,
           "qa": 45,
-          "notes": "Also requires Class X and XII at least 55% and graduation at least 60% (CA/CMA/CS 50%), and a positive scaled score in every CAT section. From the 2026-28 policy (CAT 2025); the 2027-29 policy was not found on iimk.ac.in on 2026-11-11.",
+          "notes": "Also requires Class X and XII at least 55% and graduation at least 60% (CA/CMA/CS 50%), and a positive scaled score in every CAT section. From the 2027-29 policy (CAT 2026).",
           "source": {
             "kind": "official",
-            "title": "IIM Kozhikode — PGP Admissions Policy and Procedure for 2026-2028 Batch, Table 1: Minimum Eligibility Criteria",
-            "url": "https://iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%2026-28_20251209102809.pdf",
-            "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "title": "IIM Kozhikode — PGP Admissions Policy and Procedure for 2027-2029 Batch, Table 1: Minimum Eligibility Criteria",
+            "url": "https://www.iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%2027-29%20(1)_20261208042925.pdf",
+            "year": 2026,
+            "retrievedAt": "2026-12-17"
           }
         },
         {
-          "policyBatch": "2026-28",
+          "policyBatch": "2027-29",
           "stage": "shortlisting",
           "programCode": "PGP",
           "category": "NC-OBC",
@@ -3483,17 +3483,17 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "varc": 45,
           "dilr": 45,
           "qa": 45,
-          "notes": "Also requires Class X and XII at least 55% and graduation at least 60% (CA/CMA/CS 50%), and a positive scaled score in every CAT section. From the 2026-28 policy (CAT 2025); the 2027-29 policy was not found on iimk.ac.in on 2026-11-11.",
+          "notes": "Also requires Class X and XII at least 55% and graduation at least 60% (CA/CMA/CS 50%), and a positive scaled score in every CAT section. From the 2027-29 policy (CAT 2026).",
           "source": {
             "kind": "official",
-            "title": "IIM Kozhikode — PGP Admissions Policy and Procedure for 2026-2028 Batch, Table 1: Minimum Eligibility Criteria",
-            "url": "https://iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%2026-28_20251209102809.pdf",
-            "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "title": "IIM Kozhikode — PGP Admissions Policy and Procedure for 2027-2029 Batch, Table 1: Minimum Eligibility Criteria",
+            "url": "https://www.iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%2027-29%20(1)_20261208042925.pdf",
+            "year": 2026,
+            "retrievedAt": "2026-12-17"
           }
         },
         {
-          "policyBatch": "2026-28",
+          "policyBatch": "2027-29",
           "stage": "shortlisting",
           "programCode": "PGP",
           "category": "SC",
@@ -3503,17 +3503,17 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "varc": 45,
           "dilr": 45,
           "qa": 45,
-          "notes": "Also requires Class X and XII at least 55% and graduation at least 60% (CA/CMA/CS 50%), and a positive scaled score in every CAT section. From the 2026-28 policy (CAT 2025); the 2027-29 policy was not found on iimk.ac.in on 2026-11-11.",
+          "notes": "Also requires Class X and XII at least 55% and graduation at least 60% (CA/CMA/CS 50%), and a positive scaled score in every CAT section. From the 2027-29 policy (CAT 2026).",
           "source": {
             "kind": "official",
-            "title": "IIM Kozhikode — PGP Admissions Policy and Procedure for 2026-2028 Batch, Table 1: Minimum Eligibility Criteria",
-            "url": "https://iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%2026-28_20251209102809.pdf",
-            "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "title": "IIM Kozhikode — PGP Admissions Policy and Procedure for 2027-2029 Batch, Table 1: Minimum Eligibility Criteria",
+            "url": "https://www.iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%2027-29%20(1)_20261208042925.pdf",
+            "year": 2026,
+            "retrievedAt": "2026-12-17"
           }
         },
         {
-          "policyBatch": "2026-28",
+          "policyBatch": "2027-29",
           "stage": "shortlisting",
           "programCode": "PGP",
           "category": "ST",
@@ -3523,13 +3523,13 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "varc": 45,
           "dilr": 45,
           "qa": 45,
-          "notes": "Also requires Class X and XII at least 55% and graduation at least 60% (CA/CMA/CS 50%), and a positive scaled score in every CAT section. From the 2026-28 policy (CAT 2025); the 2027-29 policy was not found on iimk.ac.in on 2026-11-11.",
+          "notes": "Also requires Class X and XII at least 55% and graduation at least 60% (CA/CMA/CS 50%), and a positive scaled score in every CAT section. From the 2027-29 policy (CAT 2026).",
           "source": {
             "kind": "official",
-            "title": "IIM Kozhikode — PGP Admissions Policy and Procedure for 2026-2028 Batch, Table 1: Minimum Eligibility Criteria",
-            "url": "https://iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%2026-28_20251209102809.pdf",
-            "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "title": "IIM Kozhikode — PGP Admissions Policy and Procedure for 2027-2029 Batch, Table 1: Minimum Eligibility Criteria",
+            "url": "https://www.iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%2027-29%20(1)_20261208042925.pdf",
+            "year": 2026,
+            "retrievedAt": "2026-12-17"
           }
         }
       ],
@@ -3558,10 +3558,10 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
         },
         {
           "kind": "official",
-          "title": "IIM Kozhikode — PGP Admissions Policy and Procedure for 2026-2028 Batch, Table 1: Minimum Eligibility Criteria",
-          "url": "https://iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%2026-28_20251209102809.pdf",
-          "year": 2025,
-          "retrievedAt": "2026-11-11"
+          "title": "IIM Kozhikode — PGP Admissions Policy and Procedure for 2027-2029 Batch, Table 1: Minimum Eligibility Criteria",
+          "url": "https://www.iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%2027-29%20(1)_20261208042925.pdf",
+          "year": 2026,
+          "retrievedAt": "2026-12-17"
         }
       ],
       "group": "IIM",
@@ -3571,10 +3571,10 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       ],
       "acceptedExamsSource": {
         "kind": "official",
-        "title": "IIM Kozhikode — PGP Admissions Policy and Procedure for 2026-2028 Batch, Table 1: Minimum Eligibility Criteria",
-        "url": "https://iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%2026-28_20251209102809.pdf",
-        "year": 2025,
-        "retrievedAt": "2026-11-11"
+        "title": "IIM Kozhikode — PGP Admissions Policy and Procedure for 2027-2029 Batch, Table 1: Minimum Eligibility Criteria",
+        "url": "https://www.iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%2027-29%20(1)_20261208042925.pdf",
+        "year": 2026,
+        "retrievedAt": "2026-12-17"
       },
       "specialisations": [],
       "facts": [],
@@ -13232,8 +13232,8 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
         },
         {
           "kind": "official",
-          "title": "State CET Cell Maharashtra: Cut Off Merit for Maharashtra & Minority Seats, CAP Round-I, MBA/MMS A.Y. 2026-27",
-          "url": "https://mbaproject26api.4pindia.com/platform_api_26/common/getFile?filename=PG_MBA_CAP1_Cutoff_All_Institutes_2025_26.pdf&flag=11&round=cap1&course_name=mba",
+          "title": "State CET Cell Maharashtra: Cut Off Merit for Maharashtra & Minority Seats, CAP Round-I, MBA/MMS A.Y. 2026-27 (on the CAP portal under Seat Matrix & Cut Off, CAP Round 1)",
+          "url": "https://mba2026.mahacet.org.in/mba_26/home",
           "year": 2026,
           "retrievedAt": "2026-11-11"
         },
@@ -13279,8 +13279,8 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "tentative": false,
           "source": {
             "kind": "official",
-            "title": "State CET Cell Maharashtra: Cut Off Merit for Maharashtra & Minority Seats, CAP Round-I, MBA/MMS A.Y. 2026-27",
-            "url": "https://mbaproject26api.4pindia.com/platform_api_26/common/getFile?filename=PG_MBA_CAP1_Cutoff_All_Institutes_2025_26.pdf&flag=11&round=cap1&course_name=mba",
+            "title": "State CET Cell Maharashtra: Cut Off Merit for Maharashtra & Minority Seats, CAP Round-I, MBA/MMS A.Y. 2026-27 (on the CAP portal under Seat Matrix & Cut Off, CAP Round 1)",
+            "url": "https://mba2026.mahacet.org.in/mba_26/home",
             "year": 2026,
             "retrievedAt": "2026-11-11"
           }
@@ -13516,8 +13516,8 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "notes": "Closing percentile, CAP Round I, Maharashtra State seats, A.Y. 2026-27 (closing state merit no. 41). Published by State CET Cell, Maharashtra (CAP authority), not by JBIMS.",
           "source": {
             "kind": "official",
-            "title": "State CET Cell Maharashtra: Cut Off Merit for Maharashtra & Minority Seats, CAP Round-I, MBA/MMS A.Y. 2026-27",
-            "url": "https://mbaproject26api.4pindia.com/platform_api_26/common/getFile?filename=PG_MBA_CAP1_Cutoff_All_Institutes_2025_26.pdf&flag=11&round=cap1&course_name=mba",
+            "title": "State CET Cell Maharashtra: Cut Off Merit for Maharashtra & Minority Seats, CAP Round-I, MBA/MMS A.Y. 2026-27 (on the CAP portal under Seat Matrix & Cut Off, CAP Round 1)",
+            "url": "https://mba2026.mahacet.org.in/mba_26/home",
             "year": 2026,
             "retrievedAt": "2026-11-11"
           }
@@ -23839,18 +23839,18 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
     {
       "slug": "iim-kozhikode",
       "shortName": "IIM Kozhikode",
-      "policyBatch": "2026-28",
-      "catYear": 2025,
+      "policyBatch": "2027-29",
+      "catYear": 2026,
       "stage": "shortlisting",
-      "stageLabel": "Stage 2: Aggregate Index Score (AIS) for the shortlist for Written Ability Test (WAT) and Personal Interview (PI)",
-      "status": "previous_policy",
-      "statusReason": "No 2027-29 (CAT 2026) PGP admissions policy found on iimk.ac.in on 2026-12-01: the PGP admission pages (/academic-programmes/pgp, /academic-programmes/pgp/admission, /academic-programmes/pgp/admission-pgp) still link only 'PGP Admissions Policy 26-28' (uploaded 9 Dec 2025, i.e. after CAT 2025), and a web search found no 2027-29 document.",
+      "stageLabel": "Stage 2: Aggregate Index Score (AIS) for the Personal Interview (PI) shortlist",
+      "status": "published",
+      "statusReason": null,
       "commonProcess": null,
-      "formulaSummary": "Aggregate Index Score (out of 100) = CAT Index Score 50 (from the three CAT section scaled scores, equally weighted) + Class X 15 x (your % / highest % of your board) + Class XII 20 x (your % / highest % in your board and stream) + diversity (10 for female/transgender or 5 for a non-engineering bachelor's, only one of the two) + work experience up to 5 (table by completed months, peak 5.00 at 35-36 months); only candidates meeting the Stage 1 CAT/Class X/XII minimums with positive scaled scores in all sections are scored, and the shortlist is made per category.",
+      "formulaSummary": "Aggregate Index Score (out of 100) = CAT Index Score 50 (from the three CAT section scaled scores, equally weighted) + Class X 15 x (your % / highest % of your board) + Class XII 20 x (your % / highest % in your board and stream) + diversity (7 for female candidates or 5 for a non-engineering bachelor's, only one of the two) + work experience up to 8 (table by completed months, peak 8 at 25-30 months, 0 below 13 or above 48); only candidates meeting the Stage 1 CAT/Class X/XII minimums with positive scaled scores in all sections are scored, and the shortlist is made per category.",
       "parts": [
         {
           "id": "cat",
-          "label": "CAT 2025 Index Score",
+          "label": "CAT 2026 Index Score",
           "weight": 50,
           "maxRaw": 50,
           "poolNormalisation": null,
@@ -23917,8 +23917,8 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
         {
           "id": "diversity",
           "label": "Gender / academic diversity score",
-          "weight": 10,
-          "maxRaw": 10,
+          "weight": 7,
+          "maxRaw": 7,
           "poolNormalisation": null,
           "combine": "oneOf",
           "components": [
@@ -23926,17 +23926,17 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
               "id": "gender",
               "label": "Gender diversity",
               "input": "gender",
-              "maxPoints": 10,
+              "maxPoints": 7,
               "rule": {
                 "type": "categorical",
                 "map": {
                   "male": 0,
-                  "female": 10,
-                  "transgender": 10
+                  "female": 7,
+                  "transgender": 0
                 }
               },
               "computable": true,
-              "note": "Only female and transgender candidates get 10. A candidate may receive only one of the gender or academic diversity scores, not both, so this part never exceeds 10."
+              "note": "The 2027-29 policy gives the 7 points to female candidates only (the 2026-28 policy gave 10 to female and transgender candidates). A candidate may receive only one of the gender or academic diversity scores, not both, so this part never exceeds 7."
             },
             {
               "id": "academic_diversity",
@@ -23958,301 +23958,56 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
         {
           "id": "workex",
           "label": "Work experience score",
-          "weight": 5,
-          "maxRaw": 5,
+          "weight": 8,
+          "maxRaw": 8,
           "poolNormalisation": null,
           "combine": "sum",
           "components": [
             {
               "id": "workex",
-              "label": "Work experience (completed months as of 31 Dec 2025)",
+              "label": "Work experience (completed months as of 31 Dec 2026)",
               "input": "workexMonths",
-              "maxPoints": 5,
+              "maxPoints": 8,
               "rule": {
                 "type": "bands",
                 "bands": [
                   {
-                    "lt": 6,
+                    "lt": 13,
                     "points": 0
                   },
                   {
-                    "gte": 6,
-                    "lt": 7,
-                    "points": 0.17
-                  },
-                  {
-                    "gte": 7,
-                    "lt": 8,
-                    "points": 0.33
-                  },
-                  {
-                    "gte": 8,
-                    "lt": 9,
-                    "points": 0.5
-                  },
-                  {
-                    "gte": 9,
-                    "lt": 10,
-                    "points": 0.67
-                  },
-                  {
-                    "gte": 10,
-                    "lt": 11,
-                    "points": 0.83
-                  },
-                  {
-                    "gte": 11,
-                    "lt": 12,
-                    "points": 1
-                  },
-                  {
-                    "gte": 12,
-                    "lt": 13,
-                    "points": 1.17
-                  },
-                  {
                     "gte": 13,
-                    "lt": 14,
-                    "points": 1.33
-                  },
-                  {
-                    "gte": 14,
-                    "lt": 15,
-                    "points": 1.5
-                  },
-                  {
-                    "gte": 15,
-                    "lt": 16,
-                    "points": 1.67
-                  },
-                  {
-                    "gte": 16,
-                    "lt": 17,
-                    "points": 1.83
-                  },
-                  {
-                    "gte": 17,
-                    "lt": 18,
-                    "points": 2
-                  },
-                  {
-                    "gte": 18,
                     "lt": 19,
-                    "points": 2.17
-                  },
-                  {
-                    "gte": 19,
-                    "lt": 20,
-                    "points": 2.33
-                  },
-                  {
-                    "gte": 20,
-                    "lt": 21,
-                    "points": 2.5
-                  },
-                  {
-                    "gte": 21,
-                    "lt": 22,
-                    "points": 2.67
-                  },
-                  {
-                    "gte": 22,
-                    "lt": 23,
-                    "points": 2.83
-                  },
-                  {
-                    "gte": 23,
-                    "lt": 24,
                     "points": 3
                   },
                   {
-                    "gte": 24,
+                    "gte": 19,
                     "lt": 25,
-                    "points": 3.17
+                    "points": 6
                   },
                   {
                     "gte": 25,
-                    "lt": 26,
-                    "points": 3.33
-                  },
-                  {
-                    "gte": 26,
-                    "lt": 27,
-                    "points": 3.5
-                  },
-                  {
-                    "gte": 27,
-                    "lt": 28,
-                    "points": 3.67
-                  },
-                  {
-                    "gte": 28,
-                    "lt": 29,
-                    "points": 3.83
-                  },
-                  {
-                    "gte": 29,
-                    "lt": 30,
-                    "points": 4
-                  },
-                  {
-                    "gte": 30,
                     "lt": 31,
-                    "points": 4.17
+                    "points": 8
                   },
                   {
                     "gte": 31,
-                    "lt": 32,
-                    "points": 4.33
-                  },
-                  {
-                    "gte": 32,
-                    "lt": 33,
-                    "points": 4.5
-                  },
-                  {
-                    "gte": 33,
-                    "lt": 34,
-                    "points": 4.67
-                  },
-                  {
-                    "gte": 34,
-                    "lt": 35,
-                    "points": 4.83
-                  },
-                  {
-                    "gte": 35,
                     "lt": 37,
                     "points": 5
                   },
                   {
                     "gte": 37,
-                    "lt": 38,
-                    "points": 4.8
-                  },
-                  {
-                    "gte": 38,
-                    "lt": 39,
-                    "points": 4.6
-                  },
-                  {
-                    "gte": 39,
-                    "lt": 40,
-                    "points": 4.4
-                  },
-                  {
-                    "gte": 40,
-                    "lt": 41,
-                    "points": 4.2
-                  },
-                  {
-                    "gte": 41,
-                    "lt": 42,
-                    "points": 4
-                  },
-                  {
-                    "gte": 42,
-                    "lt": 43,
-                    "points": 3.8
-                  },
-                  {
-                    "gte": 43,
-                    "lt": 44,
-                    "points": 3.6
-                  },
-                  {
-                    "gte": 44,
-                    "lt": 45,
-                    "points": 3.4
-                  },
-                  {
-                    "gte": 45,
-                    "lt": 46,
-                    "points": 3.2
-                  },
-                  {
-                    "gte": 46,
-                    "lt": 47,
-                    "points": 3
-                  },
-                  {
-                    "gte": 47,
-                    "lt": 48,
-                    "points": 2.8
-                  },
-                  {
-                    "gte": 48,
                     "lt": 49,
-                    "points": 2.6
-                  },
-                  {
-                    "gte": 49,
-                    "lt": 50,
-                    "points": 2.4
-                  },
-                  {
-                    "gte": 50,
-                    "lt": 51,
-                    "points": 2.2
-                  },
-                  {
-                    "gte": 51,
-                    "lt": 52,
                     "points": 2
                   },
                   {
-                    "gte": 52,
-                    "lt": 53,
-                    "points": 1.8
-                  },
-                  {
-                    "gte": 53,
-                    "lt": 54,
-                    "points": 1.6
-                  },
-                  {
-                    "gte": 54,
-                    "lt": 55,
-                    "points": 1.4
-                  },
-                  {
-                    "gte": 55,
-                    "lt": 56,
-                    "points": 1.2
-                  },
-                  {
-                    "gte": 56,
-                    "lt": 57,
-                    "points": 1
-                  },
-                  {
-                    "gte": 57,
-                    "lt": 58,
-                    "points": 0.8
-                  },
-                  {
-                    "gte": 58,
-                    "lt": 59,
-                    "points": 0.6
-                  },
-                  {
-                    "gte": 59,
-                    "lt": 60,
-                    "points": 0.4
-                  },
-                  {
-                    "gte": 60,
-                    "lt": 61,
-                    "points": 0.2
-                  },
-                  {
-                    "gte": 61,
+                    "gte": 49,
                     "points": 0
                   }
                 ]
               },
               "computable": true,
-              "note": "Annexure 1 table (completed months): 0 below 6 months, rising to 5.00 at 35-36 months, then falling to 0.00 at 61+ months. Full-time remunerative experience after graduation (or CA/CMA/CS) only."
+              "note": "Annexure 1 table (completed months): 0 below 13 months, 3 for 13-18, 6 for 19-24, 8 for 25-30, 5 for 31-36, 2 for 37-48 and 0 above 48. Full-time remunerative experience after graduation (or CA/CMA/CS) only."
             }
           ]
         }
@@ -24261,10 +24016,10 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       "conflicts": [],
       "source": {
         "kind": "official",
-        "title": "IIM Kozhikode - PGP Admissions Policy and Procedure for 2026-2028 Batch",
-        "url": "https://iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%2026-28_20251209102809.pdf",
-        "year": 2025,
-        "retrievedAt": "2026-12-01"
+        "title": "IIM Kozhikode — PGP Admissions Policy and Procedure for 2027-2029 Batch",
+        "url": "https://www.iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%2027-29%20(1)_20261208042925.pdf",
+        "year": 2026,
+        "retrievedAt": "2026-12-17"
       },
       "extraSources": []
     },

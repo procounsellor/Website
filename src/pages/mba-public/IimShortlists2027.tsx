@@ -123,7 +123,7 @@ const names = (list: CompositePolicy[]) => joinNames(list.map((c) => c.shortName
 const FAQS: Faq[] = [
   {
     q: "When will IIMs release interview shortlists for 2027?",
-    a: `After the CAT 2026 result. ${catResultSentence()} IIM Ahmedabad's 2027-29 policy says its shortlist will be out tentatively by the second week of January 2027, and IIM Indore's says shortlisted candidates will be informed in January 2027. Other IIMs have not published dates.`,
+    a: `After the CAT 2026 result. ${catResultSentence()} IIM Ahmedabad's 2027-29 policy says its shortlist will be out tentatively by the second week of January 2027, IIM Kozhikode's says around the second week of January, and IIM Indore's says shortlisted candidates will be informed in January 2027. Other IIMs have not published dates.`,
   },
   {
     q: "How will I know if an IIM has shortlisted me?",
@@ -188,8 +188,8 @@ export default function IimShortlists2027() {
             released.length === 0 ? (
               <p>
                 No IIM has released its 2027 interview shortlist yet: shortlists follow the CAT 2026 result.{" "}
-                {catResultSentence()} IIM Ahmedabad plans its list tentatively by the second week of January and IIM
-                Indore in January. The table tracks all {IIM_SHORTLIST_ROWS.length} IIMs, with each official link.
+                {catResultSentence()} IIM Ahmedabad and IIM Kozhikode plan their lists for around the second week of
+                January, and IIM Indore in January. The table tracks all {IIM_SHORTLIST_ROWS.length} IIMs, with each official link.
               </p>
             ) : (
               <p>

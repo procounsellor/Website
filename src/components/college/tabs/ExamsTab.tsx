@@ -1,4 +1,5 @@
 import ExamCard from './ExamCard';
+import { acceptedExamName } from "@/lib/collegeDetailsText";
 import type { CourseOffered } from '@/types/academic';
 
 interface ExamsTabProps {
@@ -13,7 +14,7 @@ const ExamsTab = ({ courses = [], fallbackImage }: ExamsTabProps) => {
 
   for (const course of courses) {
     for (const exam of course?.examsAccepted || []) {
-      const title = exam?.examName?.trim();
+      const title = acceptedExamName(exam);
       if (!title) continue;
       const key = exam.examId?.trim() || title.toLowerCase();
       if (!byExam.has(key)) {

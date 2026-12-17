@@ -52,7 +52,18 @@ import {
   type Faq,
   isCombinedIntake,
 } from "@/lib/mbaPublic";
-import { buildFaqs, dayOrMonth, deadlinePassed, examShort, listJoin, officialBrochure, programmeLabel, publishedCatCutoffs } from "@/lib/mbaCollegeText";
+import {
+  buildFaqs,
+  catYearOf,
+  dayOrMonth,
+  deadlinePassed,
+  examShort,
+  lastCycleNote,
+  listJoin,
+  officialBrochure,
+  programmeLabel,
+  publishedCatCutoffs,
+} from "@/lib/mbaCollegeText";
 import { usePartner } from "@/lib/partnerLinks";
 import { applicationsClosed } from "@/lib/partnerApply";
 import { COLLEGE_TABS, MBA_PATHS, citySlugFor, collegeTabPath, examPath } from "@/lib/mbaRoutes.mjs";
@@ -447,6 +458,7 @@ function CutoffPage({ inst, partner }: { inst: MbaCollege; partner: boolean }) {
   const policy = programsWithCutoffs(inst).length > 0;
   const general = policy ? thresholdRows(inst, "General", false)[0] : undefined;
   const generalText = general && general.records.length ? describeMinimum(general.records) : null;
+  const cycle = generalText ? lastCycleNote(inst, general!.policyBatch) : null;
   const generalOverall = general ? Math.min(...general.records.map((r) => r.overall ?? Infinity)) : null;
   // Published cut-offs (cat-cutoffs/): for an IIM they repeat its policy minimums, so only non-IIMs show them.
   // With a policy on the page, its minimum is already shown: only other stages (shortlisting, closing, final) add anything.
@@ -517,7 +529,7 @@ function CutoffPage({ inst, partner }: { inst: MbaCollege; partner: boolean }) {
               leadCut.batch ? ` (${leadCut.batch})` : ""
             }, from the official cut-off list. Every figure links to its source.`
           : generalText
-          ? `${inst.shortName} CAT cut-off: minimum ${generalText} for General (${general!.policyBatch} policy). Every category and section, with sources.`
+          ? `${inst.shortName} CAT cut-off: minimum ${generalText} for General (${cycle ? `CAT ${catYearOf(general!.policyBatch)}, ` : ""}${general!.policyBatch} policy). Every category and section, with sources.`
           : `${inst.shortName} CAT cut-off${genPublished ? `: ${genPublished.overall} overall for General (${genPublished.label})` : ""}, by stage and category, from the institute's own document.`
       }
       answer={
@@ -525,7 +537,7 @@ function CutoffPage({ inst, partner }: { inst: MbaCollege; partner: boolean }) {
           {generalText ? (
             <>
               {inst.shortName}&rsquo;s {general!.policyBatch} admission policy sets a minimum CAT percentile of {generalText} for General,
-              non-PwD candidates to be considered for shortlisting.{" "}
+              non-PwD candidates to be considered for shortlisting. {cycle ? `${cycle} ` : ""}
             </>
           ) : genPublished ? (
             <>

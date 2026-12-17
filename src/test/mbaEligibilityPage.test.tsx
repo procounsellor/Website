@@ -9,7 +9,7 @@ import { procounselApi } from "@/api/procounselApi";
 import { mbaApi, type EligibilityResponse } from "@/api/mba";
 import CatEligibilityTool from "@/pages/mba-public/CatEligibilityTool";
 import { MBA_SNAPSHOT } from "@/data/mbaSnapshot";
-import { ELIGIBILITY_LIMITATIONS, ELIGIBILITY_METHODOLOGY, LAST_VERIFIED } from "@/lib/mbaPublic";
+import { ELIGIBILITY_LIMITATIONS, ELIGIBILITY_METHODOLOGY } from "@/lib/mbaPublic";
 
 /**
  * /cat-college-predictor is prerendered by react-snap, which blocks
@@ -53,7 +53,7 @@ describe("CAT percentile eligibility tool — static content", () => {
     expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent("CAT College Predictor");
     expect(screen.getByText(ELIGIBILITY_METHODOLOGY)).toBeInTheDocument();
     expect(screen.getByText(ELIGIBILITY_LIMITATIONS)).toBeInTheDocument();
-    expect(screen.getAllByText(new RegExp(`last verified ${LAST_VERIFIED}`, "i")).length).toBeGreaterThan(0);
+    expect(screen.getByText(/each source shows the day we checked it/i)).toBeInTheDocument();
     expect(screen.getByText(/Reviewed by ProCounsel counselling team/)).toBeInTheDocument();
 
     const table = screen.getByRole("table", { name: /General category, non-PwD/i });

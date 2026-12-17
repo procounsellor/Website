@@ -270,7 +270,7 @@ export default function Cat2026AnswerKey() {
                 iimcat.ac.in
               </a>
               . {LEAD_OBJECTIONS} Below: {SLOT_1_QUESTIONS.length} questions recalled from the exam ({qaCount} Quant and 2
-              VARC) with answers and step-by-step solutions, and section-wise analysis of all 3 slots.
+              VARC), with answers and step-by-step solutions on a free login, and section-wise analysis of all 3 slots.
             </p>
           }
         >

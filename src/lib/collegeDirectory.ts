@@ -1,6 +1,7 @@
 import { MBA_COLLEGE_CARDS, type MbaCollegeCard } from "@/data/mbaCollegeCards";
 import { MBA_PROFILE_FOR_COLLEGE } from "@/lib/collegeProfileAlias.mjs";
 import { NICKNAMES } from "@/lib/searchMatch";
+import { acceptedExamName } from "@/lib/collegeDetailsText";
 import { LAW_COLLEGES, flagship, lawDegrees, type LawCollege } from "@/data/lawColleges";
 import { lawCollegePath } from "@/lib/lawCollegeRoutes.mjs";
 
@@ -26,7 +27,7 @@ export interface DirectorySource {
   establishedYear?: string | null;
   collegeType?: string | null;
   popularityCount?: number | null;
-  coursesOffered?: { courseName?: string | null; examsAccepted?: { examName?: string | null }[] | null }[] | null;
+  coursesOffered?: { courseName?: string | null; examsAccepted?: { examName?: string | null; examId?: string | null }[] | null }[] | null;
 }
 
 export interface DirectoryCollege {
@@ -145,7 +146,7 @@ function fromLawCollege(c: LawCollege): DirectoryCollege {
 function fromDirectory(d: DirectorySource): DirectoryCollege {
   const courses = (d.coursesOffered ?? []).map((x) => x.courseName ?? "").join(" ");
   const stream: Stream = /engineering|b\.?\s?tech|m\.?\s?tech|\bm\.?e\b/i.test(courses) ? "engineering" : "mba";
-  const exams = [...new Set((d.coursesOffered ?? []).flatMap((x) => (x.examsAccepted ?? []).map((e) => (e.examName ?? "").trim())).filter(Boolean))];
+  const exams = [...new Set((d.coursesOffered ?? []).flatMap((x) => (x.examsAccepted ?? []).map(acceptedExamName)).filter(Boolean))];
   const degree = stream === "engineering" ? (/m\.?\s?tech|\bm\.?e\b/i.test(courses) ? "Engineering, M.Tech" : "Engineering") : "MBA / PGDM";
   const city = d.collegesLocationCity?.trim() || null;
   const type = d.collegeType ? TYPE_LABEL[d.collegeType] ?? d.collegeType : null;

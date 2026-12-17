@@ -84,7 +84,7 @@ export function catPhase(today: string, declared: string | null = RESULT_DECLARE
   return "selection";
 }
 
-const nextDay = (iso: string): string => {
+export const nextDay = (iso: string): string => {
   const d = new Date(`${iso}T00:00:00Z`);
   d.setUTCDate(d.getUTCDate() + 1);
   return d.toISOString().slice(0, 10);

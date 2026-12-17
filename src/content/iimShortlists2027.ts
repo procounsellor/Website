@@ -41,10 +41,17 @@ export interface ShortlistRow {
 }
 
 /** Last full check of the table (YYYY-MM-DD). */
-export const IIM_SHORTLISTS_UPDATED = "2026-12-07";
+export const IIM_SHORTLISTS_UPDATED = "2026-12-17";
 /** First publication of /iim-shortlists-2027. Do not change. */
 export const IIM_SHORTLISTS_PUBLISHED = "2026-12-07";
 
+export const IIMK_POLICY_2027: Source = {
+  kind: "official",
+  title: "IIM Kozhikode — PGP Admissions Policy and Procedure for 2027-2029 Batch",
+  url: "https://www.iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%2027-29%20(1)_20261208042925.pdf",
+  year: 2026,
+  retrievedAt: "2026-12-17",
+};
 const FMS_PORTAL: Source = {
   kind: "official",
   title: "FMS / University of Delhi Online Admissions 2027 portal: important dates",
@@ -78,7 +85,7 @@ export const IIM_SHORTLIST_ROWS: ShortlistRow[] = [
   awaited("iim-indore", { text: "Shortlisted candidates informed in January 2027", source: IIM_INDORE_POLICY_2027 }),
   awaited("iim-jammu"),
   awaited("iim-kashipur"),
-  awaited("iim-kozhikode"),
+  { ...awaited("iim-kozhikode", { text: "Interview shortlist around the 2nd week of January 2027", source: IIMK_POLICY_2027 }), updatedOn: "2026-12-17" },
   awaited("iim-lucknow"),
   awaited("iim-mumbai"),
   awaited("iim-nagpur"),

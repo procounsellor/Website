@@ -22,8 +22,9 @@ import ImportantDatesTab from '@/components/college/tabs/ImportantDatesTab';
 import { absoluteUrl } from "@/lib/siteUrl.mjs";
 import { mbaProfilePathFor } from "@/lib/collegeProfileAlias.mjs";
 import { ADMISSION_YEAR } from "@/lib/admissionYear";
+import { pastCycleYear } from "@/lib/pastCycle";
 import { EXAM_GUIDE_FOR_EXAM_ID } from "@/lib/examGuideColleges";
-import { collegeDetailsDescription, collegeDetailsTitle, type CollegeSerpFacts } from "@/lib/collegeDetailsText";
+import { acceptedExamName, collegeDetailsDescription, collegeDetailsTitle, type CollegeSerpFacts } from "@/lib/collegeDetailsText";
 
 const COLLEGES_SEED = COLLEGES_SNAPSHOT as unknown as CollegeApiResponse[];
 
@@ -221,8 +222,9 @@ const CollegeDetailsPageNew = () => {
     naacGrade: collegeData.naacGrade,
     nirfOverallRank: collegeData.nirfOverallRank,
     establishedYear: collegeData.establishedYear,
-    exams: coursesOffered.flatMap((course) => (course.examsAccepted ?? []).map((exam) => exam.examName)),
-    hasImportantDates: Boolean(collegeData.importantDates?.length),
+    exams: coursesOffered.flatMap((course) => (course.examsAccepted ?? []).map(acceptedExamName)).filter(Boolean),
+    // Only dates for the coming cycle earn the "2027 admission dates" wording.
+    hasImportantDates: Boolean(collegeData.importantDates?.some((d) => pastCycleYear(d) === null)),
     admissionYear: ADMISSION_YEAR,
   };
   // Colleges that also have a verified MBA profile canonicalise to it, so the
@@ -272,7 +274,7 @@ const CollegeDetailsPageNew = () => {
         <div className="mb-6 md:mb-8">
           <h1 className="font-semibold text-[#0E1629] text-[22px] md:text-[32px] leading-[130%]">
             {collegeData.collegeName}
-            {location ? ` — Admissions ${ADMISSION_YEAR}` : ''}
+            {location ? (serpFacts.hasImportantDates ? ` — Admissions ${ADMISSION_YEAR}` : ' — Courses, Fees and Admission') : ''}
           </h1>
           <p
             className="text-[#8C8CA1] font-medium mt-1 md:mt-2 text-[14px] md:text-[18px] leading-[135%] md:leading-[125%]"

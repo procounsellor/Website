@@ -29,7 +29,6 @@ import {
   CAT_MARKING_SOURCE,
   CAT_PATTERN_PATH,
   ELIGIBILITY_TOOL_PATH,
-  LAST_VERIFIED,
   LAST_VERIFIED_ISO,
   formatDay,
   articleJsonLd,
@@ -472,7 +471,7 @@ export default function CatExamPattern() {
               ...DATE_ROWS.map((d) => d.source),
               ...CAT_FACTS.map((f) => f.source),
             ]}
-            intro={<>Official CAT Centre documents ({CAT_EXAM.officialUrl}), last checked on {LAST_VERIFIED}.</>}
+            intro={<>Official CAT Centre documents ({CAT_EXAM.officialUrl}), last checked on {formatDay(UPDATED_ISO)}.</>}
           />
 
           <RelatedMbaPages current={CAT_PATTERN_PATH} />

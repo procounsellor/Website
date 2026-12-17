@@ -289,6 +289,7 @@ function Page({ inst }: { inst: MbaCollege }) {
             eyebrow={[inst.city, inst.state].filter(Boolean).join(", ") || inst.name}
             title={title}
             answer={answer}
+            updated={checked}
           >
             <div className="mt-6 flex flex-wrap gap-3">{secondaryActions}</div>
           </Hero>

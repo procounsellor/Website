@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import {
   DESCRIPTION_BUDGET,
+  acceptedExamName,
   TITLE_BUDGET,
   collegeDetailsDescription,
   collegeDetailsTitle,
@@ -33,6 +34,15 @@ const RAIT: CollegeSerpFacts = {
   hasImportantDates: true,
   admissionYear: 2027,
 };
+
+describe("accepted exams without a name", () => {
+  it("falls back to the id, so a record without examName cannot crash the page", () => {
+    expect(acceptedExamName({ examId: "CAT", examName: undefined })).toBe("CAT");
+    expect(acceptedExamName({ examId: "MAH_MBA_CET", examName: null })).toBe("MAH MBA CET");
+    expect(acceptedExamName({ examId: "ATMA", examName: " ATMA " })).toBe("ATMA");
+    expect(acceptedExamName(undefined)).toBe("");
+  });
+});
 
 describe("college-details titles carry the figures the record has", () => {
   it("puts the short name, city, NAAC grade and NIRF band in the title", () => {
@@ -69,7 +79,7 @@ describe("college-details titles carry the figures the record has", () => {
   it("writes one sentence with the figures and a reason to click", () => {
     const d = collegeDetailsDescription(RAIT)!;
     expect(d).toBe(
-      "RAIT Navi Mumbai: NIRF 2023 Engineering band 201-250, NAAC A, admission via MHT-CET or JEE Main. See 2027 admission dates and courses, and talk to a counsellor.",
+      "RAIT Navi Mumbai: NIRF 2023 Engineering band 201-250, NAAC A, admission via MHT-CET or JEE Main. See 2027 admission dates and courses, or ask a counsellor.",
     );
     expect(d.length).toBeLessThanOrEqual(DESCRIPTION_BUDGET);
     expect(collegeDetailsDescription(DJSCE)!.length).toBeLessThanOrEqual(DESCRIPTION_BUDGET);

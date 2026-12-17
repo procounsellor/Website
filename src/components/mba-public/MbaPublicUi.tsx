@@ -181,7 +181,7 @@ export function VerifiedNote({ className = "" }: { className?: string }) {
   return (
     <p className={`inline-flex items-center gap-1.5 text-[12px] text-slate-500 ${className}`}>
       <ShieldCheck className="h-4 w-4 text-emerald-600" aria-hidden />
-      Official sources only · last verified {LAST_VERIFIED}
+      Official sources only · each source shows the day we checked it
     </p>
   );
 }

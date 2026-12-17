@@ -34,7 +34,7 @@
  * status to "released" in SNAP_TESTS (with its link if there is one).
  */
 
-export const UPDATED = { iso: "2026-12-11", label: "11 Dec 2026" };
+export const UPDATED = { iso: "2026-12-17", label: "17 Dec 2026" };
 
 export const TITLE = "SNAP 2026 Answer Key Test-wise: 13, 19, 26 Dec";
 export const DESCRIPTION =

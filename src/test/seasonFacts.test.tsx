@@ -31,6 +31,35 @@ describe("exam facts from the exam bodies' own documents", () => {
   });
 });
 
+describe("last cycle's figures are labelled", () => {
+  it("says which CAT a 2026-28 minimum used, and stays quiet for a 2027-29 one", async () => {
+    const { lastCycleNote } = await import("@/lib/mbaCollegeText");
+    const iim = (slug: string) => ({ slug, shortName: slug, group: "IIM" as const });
+    expect(lastCycleNote(iim("iim-raipur"), "2026-28")).toMatch(/last cycle's figure \(CAT 2025\)/);
+    expect(lastCycleNote(iim("iim-bangalore"), "2026-28")).toMatch(/policy is out but sets no CAT 2026 minimums/);
+    expect(lastCycleNote(iim("iim-kozhikode"), "2027-29")).toBeNull();
+  });
+
+  it("uses IIM Kozhikode's 2027-29 policy everywhere", async () => {
+    const { compositeFor } = await import("@/lib/iimCallPredictor");
+    const { MBA_SNAPSHOT } = await import("@/data/mbaSnapshot");
+    const k = compositeFor("iim-kozhikode")!;
+    expect(k.policyBatch).toBe("2027-29");
+    expect(k.parts.map((p) => p.weight)).toEqual([50, 15, 20, 7, 8]);
+    expect(JSON.stringify(MBA_SNAPSHOT)).not.toContain("20251209102809");
+    expect(JSON.stringify(MBA_SNAPSHOT)).not.toContain("4pindia");
+  });
+
+  it("treats a block whose months are all over as past while students apply for 2027", async () => {
+    const { pastCycleYear } = await import("@/lib/pastCycle");
+    const block = { event: "MBA Admissions 2026", details: [{ date: "March 2026", stage: "Interviews" }] };
+    expect(pastCycleYear(block, "2026-12-17", 2027)).toBe(2026);
+    expect(pastCycleYear({ ...block, event: "CAT 2025" }, "2026-12-17", 2027)).toBe(2026);
+    expect(pastCycleYear({ ...block, event: "MBA Admissions 2027" }, "2026-12-17", 2027)).toBeNull();
+    expect(pastCycleYear({ event: "CAT 2026", details: [{ date: "December 2026", stage: "Form" }] }, "2026-12-17", 2027)).toBeNull();
+  });
+});
+
 describe("other exams beside a CAT score", () => {
   it("CMAT is open with both last dates; MAH-CET has exam dates but is not called open", async () => {
     const { otherExamRows } = await import("@/lib/catPercentileOptions");
@@ -39,6 +68,8 @@ describe("other exams beside a CAT score", () => {
     expect(row("mah-mba-cet").status).toBe("next-cycle");
     expect(row("mah-mba-cet").exam).toContain("28 Jan 2027 to 30 Jan 2027");
     expect(row("xat").note).toContain("11 Dec 2026");
+    // MAT's paper test closed on 14 Dec; only the computer test is still open.
+    expect(row("mat").registration).toBe("CBT 21 Dec 2026");
   });
 });
 

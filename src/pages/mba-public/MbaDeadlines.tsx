@@ -21,7 +21,6 @@ import {
 } from "@/components/mba-public/MbaPublicUi";
 import { MBA_SNAPSHOT } from "@/data/mbaSnapshot";
 import {
-  LAST_VERIFIED,
   LAST_VERIFIED_ISO,
   articleJsonLd,
   breadcrumbJsonLd,
@@ -95,9 +94,9 @@ function NameCell({ row }: { row: DeadlineRow }) {
   );
 }
 
-function DeadlineTable({ rows, today }: { rows: DeadlineRow[]; today: string }) {
+function DeadlineTable({ rows, today, caption }: { rows: DeadlineRow[]; today: string; caption: string }) {
   return (
-    <TableWrap caption="MBA 2027 admission dates from official sources">
+    <TableWrap caption={caption}>
       <thead>
         <tr>
           <Th>Date</Th>
@@ -111,7 +110,7 @@ function DeadlineTable({ rows, today }: { rows: DeadlineRow[]; today: string }) 
       </thead>
       <tbody>
         {rows.map((r) => {
-          const past = today ? isPast(r, today) : false;
+          const past = isPast(r, today);
           return (
             <tr key={r.id} className={past ? "text-slate-400" : undefined}>
               <Td className="whitespace-nowrap font-semibold tabular-nums">
@@ -141,7 +140,7 @@ function DeadlineTable({ rows, today }: { rows: DeadlineRow[]; today: string }) 
                 </span>
               </Td>
               <Td>
-                {r.precision === "day" && (
+                {r.precision === "day" && !past && (
                   <button
                     type="button"
                     onClick={() => downloadIcs([r], `${r.id}.ics`)}
@@ -165,19 +164,21 @@ function Page() {
   const uid = useId();
   const [exam, setExam] = useState("all");
   const [direction, setDirection] = useState<"asc" | "desc">("asc");
-  // "Today" and sign-in state are read after mount, so the prerendered HTML matches the first render.
-  const [today, setToday] = useState("");
+  // The build day until mount (the site is rebuilt daily), then the visitor's own day; sign-in state is read after mount
+  // too, so the prerendered HTML matches the first render.
+  const [today, setToday] = useState(BUILD_DATE);
   const [mounted, setMounted] = useState(false);
   const { isAuthenticated, role } = useAuthStore();
   useEffect(() => {
-    // Not during the prerender: react-snap runs effects before saving, so the
-    // build day's "Passed" labels were saved and the browser's first render
-    // (no "today" yet) no longer matched; hydration failed.
+    // Not during the prerender: react-snap runs effects before saving, and the
+    // saved HTML must match the browser's first render or hydration fails.
     if (IS_PRERENDER) return;
     setToday(new Date().toISOString().slice(0, 10));
     setMounted(true);
   }, []);
   const rows = sortByDate(filterByExam(ROWS, exam), direction);
+  const ahead = rows.filter((r) => !isPast(r, today));
+  const passed = rows.filter((r) => isPast(r, today));
   const sources = ROWS.map((r) => r.source);
   const title = "MBA Admission Deadlines 2027: Applications, Exams and Interviews";
   const description = `${ROWS.length} official MBA 2027 admission dates: college application deadlines and CAT, XAT, SNAP, NMAT and MAT dates, each linked to its source.`;
@@ -216,7 +217,7 @@ function Page() {
             lead={
               <p>
                 Institutes&rsquo; application windows and entrance-exam dates, sorted by date. Filter by exam to see only the
-                institutes and dates that apply to it. Greyed rows have passed.
+                institutes and dates that apply to it. Dates that have passed are in a second table below.
               </p>
             }
           >
@@ -250,11 +251,11 @@ function Page() {
                 </button>
                 <button
                   type="button"
-                  onClick={() => downloadIcs(rows, `mba-2027-deadlines${exam === "all" ? "" : `-${exam}`}.ics`)}
+                  onClick={() => downloadIcs(ahead, `mba-2027-deadlines${exam === "all" ? "" : `-${exam}`}.ics`)}
                   className="inline-flex h-11 cursor-pointer items-center gap-2 rounded-xl bg-[#2F43F2] px-4 text-[13.5px] font-semibold text-white hover:bg-[#2335d0]"
                 >
                   <CalendarPlus className="h-4 w-4" aria-hidden />
-                  Add these {rows.filter((r) => r.precision === "day").length} dates to your calendar
+                  Add these {ahead.filter((r) => r.precision === "day").length} dates to your calendar
                 </button>
               </div>
               {showShortlist && (
@@ -267,12 +268,22 @@ function Page() {
                 </p>
               )}
             </Card>
-            <DeadlineTable rows={rows} today={today} />
+            {ahead.length > 0 ? (
+              <DeadlineTable rows={ahead} today={today} caption="Upcoming MBA 2027 admission dates from official sources" />
+            ) : (
+              <p className="text-[14px] text-slate-700">Every date we track for this exam has passed.</p>
+            )}
             <p className="mt-2 text-[12.5px] text-slate-500">
               &ldquo;Official&rdquo; = stated in the institute&rsquo;s or exam body&rsquo;s own document; &ldquo;tentative&rdquo; = that
-              document calls the date tentative or likely. Last verified {LAST_VERIFIED}.
+              document calls the date tentative or likely.
             </p>
           </Section>
+
+          {passed.length > 0 && (
+            <Section id="passed" title="Which MBA 2027 dates have already passed?" lead={<p>Closed for this cycle unless the institute extends them; check its page.</p>}>
+              <DeadlineTable rows={passed} today={today} caption="MBA 2027 admission dates that have passed" />
+            </Section>
+          )}
 
           <Section id="how-to-use" title="How should you plan around these dates?">
             <ul className="max-w-3xl list-disc space-y-2 pl-5 text-[14px] leading-7 text-slate-700">

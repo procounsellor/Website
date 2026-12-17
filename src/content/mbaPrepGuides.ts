@@ -26,6 +26,8 @@ import { SNAP_ANSWER_KEY_PATH } from "@/lib/snapAnswerKeyRoutes.mjs";
  */
 
 const UPDATED = "2026-11-13";
+/** XAT and SNAP: registration moved to the past tense. */
+const UPDATED_SEASON = "2026-12-17";
 
 // ── Official facts, phrased once ──────────────────────────────────────────────
 
@@ -916,7 +918,7 @@ export const CAT_PREP_GUIDES: MbaGuide[] = [
     h1: "XAT Preparation: Pattern, Decision Making and Strategy",
     answer: `Prepare for XAT on top of your CAT preparation, adding three things: decision-making practice, more reading of critical-reasoning passages, and general knowledge for the separate GK part. XAT's marking${XAT_MARKING_KNOWN ? " also penalises leaving more than 12 questions unattempted" : " has its own rules"}, which changes how you should attempt.${XAT_DATE ? ` XAT is on ${XAT_DATE.value}.` : ""}`,
     cardDetail: "Pattern, decision making, GK and marking",
-    updated: UPDATED,
+    updated: UPDATED_SEASON,
     takeaways: present([
       XAT_DM ? `Decision making (${XAT_DM.questionCount ?? "about 20"} questions) has no CAT equivalent — practise it separately.` : null,
       XAT_PART1_MIN ? `Part 1 has ${XAT_PART1_MIN} minutes with no sectional time limits, so you choose how to split time.` : null,
@@ -1002,7 +1004,7 @@ export const CAT_PREP_GUIDES: MbaGuide[] = [
     h1: "SNAP Preparation: Pattern, Speed and Strategy",
     answer: `SNAP is a speed test${SNAP_Q && SNAP?.totalDurationMinutes ? ` — ${SNAP_Q} questions in ${SNAP.totalDurationMinutes} minutes` : ""} — for the Symbiosis institutes. Prepare with your CAT basics, then practise answering quickly and accurately under SNAP timing. ${SNAP_TESTS.length > 1 && SNAP_BEST_SCORE ? `You can take up to ${SNAP_TESTS.length} tests and the higher score counts. ` : ""}The SNAP score is only part of the final merit, which also includes a group exercise and an interview.`,
     cardDetail: "Pattern, speed, attempts and GE-PI",
-    updated: UPDATED,
+    updated: UPDATED_SEASON,
     takeaways: present([
       SNAP_Q && SNAP?.totalDurationMinutes ? `${SNAP_Q} questions in ${SNAP.totalDurationMinutes} minutes: about ${Math.round((SNAP.totalDurationMinutes * 60) / SNAP_Q)} seconds a question.` : null,
       SNAP_QUARTER_NEGATIVE ? "Each wrong answer costs a quarter of a mark." : null,
