@@ -81,6 +81,8 @@ const YEAR = CAT_LATEST.year;
 /** Most recent version whose question counts have been published. */
 const COUNTED: ExamVersion | undefined = CAT_EXAM.versions.find((v) => v.sections.every((s) => s.questionCount !== null));
 const countedTotal = COUNTED ? COUNTED.sections.reduce((n, s) => n + (s.questionCount ?? 0), 0) : null;
+/** The section's question count in the last CAT whose counts are published. */
+const lastCount = (id: string): number | null => COUNTED?.sections.find((s) => s.id === id)?.questionCount ?? null;
 const countsAnnounced = CAT_LATEST.sections.every((s) => s.questionCount !== null);
 const mcq = CAT_LATEST.marking.find((m) => m.type === "MCQ");
 const tita = CAT_LATEST.marking.find((m) => m.type === "TITA");
@@ -235,7 +237,12 @@ export default function CatExamPattern() {
                     </Td>
                     <Td className="text-right tabular-nums">{s.durationMinutes} min</Td>
                     <Td className="text-right">
-                      {s.questionCount ?? <span className="text-slate-500">Not announced yet</span>}
+                      {s.questionCount ?? (
+                        <span className="text-slate-500">
+                          Not published yet
+                          {lastCount(s.id) !== null && <span className="block text-[12.5px]">CAT {COUNTED!.year}: {lastCount(s.id)}</span>}
+                        </span>
+                      )}
                     </Td>
                   </tr>
                 ))}
@@ -335,7 +342,7 @@ export default function CatExamPattern() {
             {HELD && (
               <p className="mt-3 text-[13.5px]">
                 <Link to={MBA_PATHS.answerKey} className="font-medium text-[#2F43F2] hover:underline">
-                  CAT {YEAR} answer key: check your responses and raise objections
+                  CAT {YEAR} answer key: check your responses and work out your score
                 </Link>
                 {" · "}
                 <Link to={MBA_PATHS.percentilePredictor} className="font-medium text-[#2F43F2] hover:underline">

@@ -64,6 +64,7 @@ import {
   cap,
   dayOrMonth,
   deadlinePassed,
+  isLastCycleDeadline,
   degreeKinds,
   examShort,
   listJoin,
@@ -116,7 +117,7 @@ function keyStats(inst: MbaCollege, main: ProgramDetail | undefined): KeyStat[] 
   }
   const deadline = inst.keyDates?.applicationDeadline;
   if (deadline) {
-    stats.push({ icon: "deadline", label: deadlinePassed(deadline) ? "Closed on" : "Apply by", value: dayOrMonth(deadline), hint: inst.keyDates?.tentative ? "Tentative" : "Per the admission page" });
+    stats.push({ icon: "deadline", label: isLastCycleDeadline(deadline) ? "Last cycle closed" : deadlinePassed(deadline) ? "Closed on" : "Apply by", value: dayOrMonth(deadline), hint: inst.keyDates?.tentative ? "Tentative" : "Per the admission page" });
   }
   return stats;
 }

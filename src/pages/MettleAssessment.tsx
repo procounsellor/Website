@@ -298,8 +298,6 @@ const CSS = `
   }
 `;
 
-const DEV = typeof window !== "undefined" && (window.location.hostname === "localhost" || new URLSearchParams(window.location.search).get("dev") === "true");
-
 // ── Score ring ────────────────────────────────────────────────────────────────
 function Ring({ pct, color, size = 72 }: { pct: number; color: string; size?: number }) {
   const r = size * .37, cx = size / 2, c = 2 * Math.PI * r;
@@ -625,17 +623,6 @@ export default function MettleAssessment({ flow }: { flow: MettleFlow }) {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [screen, report]);
 
-  async function devSkip() {
-    const n = name.trim() || "Test User"; setName(n); setScreen("loading");
-    try {
-      const res = await fetch(`${API}/assess`, {
-        method: "POST", headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ name: n, answers: QUESTIONS.map(q => ({ question: q.text, category: q.category, answer: "Strongly Agree", score: 5 })) }),
-      });
-      setReport(await res.json()); setScreen("report");
-    } catch { setErr("Dev skip error"); setScreen("error"); }
-  }
-
   // ────────────────────────────────── START ──────────────────────────────────
   if (screen === "start") return (
     <div ref={top} className="ma" style={{ minHeight: "100vh", background: "linear-gradient(145deg, #f0f4ff 0%, #fdf4ff 45%, #fff8f0 100%)", position: "relative", overflow: "hidden", display: "flex", flexDirection: "column" }}>
@@ -658,13 +645,6 @@ export default function MettleAssessment({ flow }: { flow: MettleFlow }) {
           ← Back to {flow.homeLabel}
         </a>
       </nav>
-
-      {DEV && (
-        <div style={{ margin: "0 28px 8px", background: "rgba(251,191,36,.15)", border: "1px solid rgba(251,191,36,.4)", borderRadius: 8, padding: "7px 14px", fontSize: 13, color: "#92400e", display: "flex", gap: 10, alignItems: "center" }} className="ma-np">
-          <span style={{ background: "#fbbf24", color: "#000", padding: "1px 8px", borderRadius: 4, fontWeight: 700, fontSize: 11 }}>DEV</span>
-          <button onClick={devSkip} style={{ background: "none", border: "none", cursor: "pointer", color: "#b45309", fontWeight: 600, textDecoration: "underline", fontFamily: F }}>Skip → AI Report</button>
-        </div>
-      )}
 
       <div style={{ flex: 1, display: "flex", alignItems: "center", justifyContent: "center", padding: "28px 20px 48px" }}>
         <div className="ma-in" style={{ width: "100%", maxWidth: 980, display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(310px, 1fr))", gap: 28, alignItems: "center", textAlign: "left" }}>

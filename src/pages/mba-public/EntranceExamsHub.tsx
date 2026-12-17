@@ -27,6 +27,7 @@ import {
   mbaCrumbs,
   type Faq,
 } from "@/lib/mbaPublic";
+import { catHeld } from "@/lib/catSeason";
 import { MBA_EXAMS, MBA_PATHS, examPath } from "@/lib/mbaRoutes.mjs";
 import { BUILD_DATE } from "@/lib/clientReady";
 
@@ -52,7 +53,11 @@ function lastDateIn(value: string): string | null {
  * column showed CMAT 25 Jan 2026 and MAH-CET April 2026 in November 2026).
  */
 function examDay(id: string): string | null {
-  if (id === "cat") return CAT_2026_KEY_DATES.find((d) => d.label === "Exam date")?.value.split(",").slice(0, 2).join(",") ?? null;
+  if (id === "cat") {
+    const day = CAT_2026_KEY_DATES.find((d) => d.label === "Exam date")?.value.split(",").slice(0, 2).join(",") ?? null;
+    if (!day || !catHeld(BUILD_DATE)) return day;
+    return `CAT ${CAT_LATEST.year + 1} dates not announced yet (CAT ${CAT_LATEST.year} was held on ${day})`;
+  }
   const e = examInfo(id);
   const candidates = (e?.dates ?? []).filter(
     (x) => /exam|test date|test window|slot|SNAP 0\d|CBT/i.test(x.label) && !/admit|registration|result/i.test(x.label),
@@ -61,7 +66,11 @@ function examDay(id: string): string | null {
     const end = lastDateIn(x.value);
     return !end || end >= BUILD_DATE;
   });
-  if (next) return `${next.value}${next.tentative ? " (tentative)" : ""}`;
+  if (next) {
+    // NMAT lists the two ends of its testing window, so a bare end date would read as a test day.
+    const until = /window closes/i.test(next.label) ? "Testing window open until " : "";
+    return `${until}${next.value}${next.tentative ? " (tentative)" : ""}`;
+  }
   return candidates.length ? "Next dates not announced yet" : null;
 }
 

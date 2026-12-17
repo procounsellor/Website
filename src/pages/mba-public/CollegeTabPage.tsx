@@ -57,6 +57,9 @@ import {
   catYearOf,
   dayOrMonth,
   deadlinePassed,
+  capRound,
+  isLastCycleDeadline,
+  lastCycleDeadlineText,
   examShort,
   lastCycleNote,
   listJoin,
@@ -474,7 +477,7 @@ function CutoffPage({ inst, partner }: { inst: MbaCollege; partner: boolean }) {
   const leadSentence = leadCut
     ? `${inst.shortName}'s latest published ${searchExam(leadCut.examId)} cut-off is ${pct2(leadCut.overall)} percentile for ${leadCut.category}${
         leadCut.batch ? ` (${leadCut.batch} batch)` : ""
-      }${leadCut.stage === "final" ? ": the closing percentile of the last candidate admitted" : ""}. It is a ${searchExam(
+      }${leadCut.stage === "final" ? `: the closing percentile of the last candidate allotted a seat${capRound(leadCut) ? ` in ${capRound(leadCut)}` : ""}` : ""}. It is a ${searchExam(
         leadCut.examId,
       )} percentile, not a CAT percentile.`
     : "";
@@ -635,7 +638,7 @@ function AdmissionPage({ inst, partner }: { inst: MbaCollege; partner: boolean }
   const dateRows = kd
     ? ([
         ["Applications open", kd.applicationOpens],
-        ["Last date to apply", kd.applicationDeadline],
+        [kd.applicationDeadline && isLastCycleDeadline(kd.applicationDeadline) ? "Last date to apply (last cycle)" : "Last date to apply", kd.applicationDeadline],
         ["Exam / test date", kd.examDate],
       ].filter(([, v]) => !!v) as [string, string][])
     : [];
@@ -654,7 +657,7 @@ function AdmissionPage({ inst, partner }: { inst: MbaCollege; partner: boolean }
         `${inst.shortName} Admission`,
       ])}
       description={`${inst.shortName} admission 2027: accepts ${listJoin(exams.map(examShort), "or")}${
-        kd?.applicationDeadline
+        kd?.applicationDeadline && !isLastCycleDeadline(kd.applicationDeadline)
           ? deadlinePassed(kd.applicationDeadline)
             ? `, applications closed ${dayOrMonth(kd.applicationDeadline)}`
             : `, apply by ${dayOrMonth(kd.applicationDeadline)}`
@@ -664,7 +667,9 @@ function AdmissionPage({ inst, partner }: { inst: MbaCollege; partner: boolean }
         <p>
           {inst.shortName} admits students to its {programmeLabel(inst, main)} through {listJoin(exams.map(examShort), "or")}.{" "}
           {kd?.applicationDeadline
-            ? deadlinePassed(kd.applicationDeadline)
+            ? isLastCycleDeadline(kd.applicationDeadline)
+              ? `${lastCycleDeadlineText(inst.shortName, kd.applicationDeadline)} `
+              : deadlinePassed(kd.applicationDeadline)
               ? `The last date to apply for 2027 was ${dayOrMonth(kd.applicationDeadline)}${kd.tentative ? " (tentative)" : ""}, so applications have closed unless the institute extends them. `
               : `The last date to apply is ${dayOrMonth(kd.applicationDeadline)}${kd.tentative ? " (tentative)" : ""}. `
             : ""}

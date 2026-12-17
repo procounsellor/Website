@@ -1,5 +1,6 @@
-import type { CatCutoffRecord, MbaCollege } from "@/data/mbaSnapshotTypes";
+import type { CatCutoffRecord, ExamCutoff, MbaCollege } from "@/data/mbaSnapshotTypes";
 import { MBA_SNAPSHOT } from "@/data/mbaSnapshot";
+import { ADMISSION_YEAR } from "@/lib/admissionYear";
 import { BUILD_DATE } from "@/lib/clientReady";
 import { isPast } from "@/lib/mbaDeadlines";
 import {
@@ -29,6 +30,10 @@ import { MBA_EXAMS, PHASE1_PERCENTILES, percentilePath } from "@/lib/mbaRoutes.m
 
 export const examShort = (id: string) => MBA_EXAMS.find((e) => e.id === id)?.short ?? id.toUpperCase();
 export const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
+
+/** "CAP Round I": a closing figure is one round's, and later rounds can close lower. */
+export const capRound = (r: Pick<ExamCutoff, "notes" | "category">): string | null =>
+  `${r.notes ?? ""} ${r.category}`.match(/CAP Round[ -](?:I{1,3}|IV|\d)\b/i)?.[0] ?? null;
 
 /** The percentile page whose band holds this General overall minimum. */
 export function bandFor(overall: number | null): number | null {
@@ -155,6 +160,17 @@ export function dayOrMonth(value: string): string {
 export const deadlinePassed = (value: string, today: string = BUILD_DATE): boolean =>
   isPast({ date: value, precision: value.length === 10 ? "day" : "month" }, today);
 
+/**
+ * A deadline from before the 2027 intake's applications opened (they start in
+ * July 2026): the institute has not published this cycle's dates, so it must
+ * never be called the 2027 deadline.
+ */
+export const isLastCycleDeadline = (value: string): boolean => value < `${ADMISSION_YEAR - 1}-07`;
+
+/** "IIEST ... has not published its 2027 application dates yet. Last cycle's deadline was 30 Mar 2026." */
+export const lastCycleDeadlineText = (shortName: string, value: string): string =>
+  `${shortName} has not published its ${ADMISSION_YEAR} application dates yet; last cycle's deadline was ${dayOrMonth(value)}.`;
+
 export function sentence(text: string): string {
   const t = text.trim();
   return /[.!?]$/.test(t) ? t : `${t}.`;
@@ -236,7 +252,9 @@ export function buildFaqs(inst: MbaCollege, isPartner = false): Faq[] {
     ].filter(Boolean);
     faqs.push({
       q: `What is the last date to apply to ${inst.shortName}?`,
-      a: `According to ${inst.shortName}'s admission page, ${parts.join(" and ")}${kd.tentative ? " (tentative)" : ""}. ${
+      a: kd.applicationDeadline && isLastCycleDeadline(kd.applicationDeadline)
+        ? `${lastCycleDeadlineText(inst.shortName, kd.applicationDeadline)} Check the official site for the new dates.`
+        : `According to ${inst.shortName}'s admission page, ${parts.join(" and ")}${kd.tentative ? " (tentative)" : ""}. ${
         closed ? "That date has passed. " : ""
       }Institutes can extend or add rounds, so confirm on the official site.`,
     });
