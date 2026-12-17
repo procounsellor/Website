@@ -27,7 +27,6 @@ import type { MbaCollege } from "@/data/mbaSnapshotTypes";
 import {
   ALL_COLLEGES,
   CUTOFF_KIND_LABEL,
-  LAST_VERIFIED,
   LAST_VERIFIED_ISO,
   MBA_SNAPSHOT_NOT_PUBLISHED,
   NIRF,
@@ -438,7 +437,7 @@ export default function MbaCompare() {
               <>
                 <CompareTable colleges={colleges} />
                 <p className="mt-2 text-[12.5px] text-slate-500">
-                  &ldquo;source&rdquo; links open the official document behind each figure. Last verified {LAST_VERIFIED}.
+                  &ldquo;source&rdquo; links open the official document behind each figure. Each source shows the day we checked it.
                 </p>
                 <a
                   href={`https://wa.me/?text=${encodeURIComponent(`${shareText} ${compareShareUrl(selected)}`)}`}

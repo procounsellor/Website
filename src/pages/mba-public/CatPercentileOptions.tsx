@@ -47,7 +47,7 @@ import {
 
 const PATH = MBA_PATHS.catPercentileOptions;
 /** When this page's copy last changed (each figure carries its own verified date). */
-const UPDATED = "2026-12-11";
+const UPDATED = "2026-12-17";
 const TITLE = "MBA Colleges for 50–85 Percentile in CAT";
 const H1 = "CAT Percentile Between 50 and 85: Colleges and Your Options";
 const DESCRIPTION =
@@ -257,7 +257,7 @@ export default function CatPercentileOptions() {
         canonical={PATH}
         type="article"
         jsonLd={[
-          articleJsonLd({ headline: H1, description: DESCRIPTION, path: PATH, dateModified: UPDATED, datePublished: UPDATED }),
+          articleJsonLd({ headline: H1, description: DESCRIPTION, path: PATH, dateModified: UPDATED, datePublished: "2026-12-11" }),
           breadcrumbJsonLd(CRUMBS, PATH),
           itemListJsonLd(
             "Programmes with a published General overall CAT figure between 50 and 85",

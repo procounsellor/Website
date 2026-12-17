@@ -3,6 +3,8 @@ import { MBA_SNAPSHOT } from "@/data/mbaSnapshot";
 import { BUILD_DATE } from "@/lib/clientReady";
 import { isPast } from "@/lib/mbaDeadlines";
 import {
+  INSTITUTES_WITH_LATEST_POLICY,
+  LATEST_POLICY_REPRINTS_MINIMUMS,
   NIRF,
   describeMinimum,
   flagship,
@@ -33,6 +35,30 @@ export function bandFor(overall: number | null): number | null {
   if (overall === null) return null;
   const bands = [...PHASE1_PERCENTILES].sort((a, b) => a - b).filter((p) => isPublished(percentilePath(p)));
   return bands.find((p) => p >= overall) ?? null;
+}
+
+/** The admission batch CAT 2026 scores are used for. */
+const CAT_2026_BATCH = 2027;
+
+/** The CAT a policy batch used: "2026-28" admits on CAT 2025. Null for another kind of batch label. */
+export const catYearOf = (batch: string | null | undefined): number | null => {
+  const m = /^(20\d{2})-/.exec(batch ?? "");
+  return m ? Number(m[1]) - 1 : null;
+};
+
+/**
+ * One sentence for a minimum that is not for CAT 2026 yet, so a page titled
+ * "for CAT 2026" never passes last cycle's figure off as this one's. Null when
+ * the figure is already this cycle's.
+ */
+export function lastCycleNote(inst: Pick<MbaCollege, "slug" | "shortName" | "group">, batch: string | null | undefined): string | null {
+  const cat = catYearOf(batch);
+  if (cat === null || cat >= CAT_2026_BATCH - 1) return null;
+  if (LATEST_POLICY_REPRINTS_MINIMUMS.some((i) => i.slug === inst.slug))
+    return `These are the cut-offs it applied to CAT ${cat}: its 2027-29 policy is out but sets no CAT 2026 minimums in advance.`;
+  if (inst.group === "IIM" && !INSTITUTES_WITH_LATEST_POLICY.some((i) => i.slug === inst.slug))
+    return `That is last cycle's figure (CAT ${cat}); its 2027-29 policy for CAT 2026 was not out when we last checked.`;
+  return `That is last cycle's figure (CAT ${cat}); the one for CAT 2026 can change.`;
 }
 
 /** "₹2.04 L", "₹23.5 L": a fee short enough for a search-result title. */
@@ -143,12 +169,13 @@ export function buildFaqs(inst: MbaCollege, isPartner = false): Faq[] {
   const main = flagship(inst);
   const general = programsWithCutoffs(inst).length ? thresholdRows(inst, "General", false)[0] : undefined;
   const generalText = general && general.records.length ? describeMinimum(general.records) : null;
+  const cycle = generalText ? lastCycleNote(inst, general!.policyBatch) : null;
   const nirf = nirfFor(inst);
   const faqs: Faq[] = [];
   if (generalText) {
     faqs.push({
       q: `What is the minimum CAT percentile for ${inst.shortName}?`,
-      a: `For a General, non-PwD candidate, ${inst.shortName}'s ${general!.policyBatch} admission policy sets a minimum of ${generalText}. This is the threshold to be considered at the first shortlisting stage, not the percentile at which interview calls close, which is usually higher.`,
+      a: `For a General, non-PwD candidate, ${inst.shortName}'s ${general!.policyBatch} admission policy sets a minimum of ${generalText}.${cycle ? ` ${cycle}` : ""} This is the threshold to be considered at the first shortlisting stage, not the percentile at which interview calls close, which is usually higher.`,
     });
   } else if (inst.cutoffNotes) {
     faqs.push({ q: `What is the minimum CAT percentile for ${inst.shortName}?`, a: inst.cutoffNotes });

@@ -262,7 +262,12 @@ describe("MBA tools", () => {
 
   it("the deadline tracker shows only sourced rows, each with an official/tentative flag", () => {
     renderAt(MBA_PATHS.deadlines);
-    const rows = screen.getAllByRole("row").slice(1);
+    // Upcoming dates first; dates that have passed sit in their own table, without a calendar button.
+    const tables = screen.getAllByRole("table");
+    expect(tables[0]).toHaveAccessibleName(/Upcoming/);
+    expect(tables[0].textContent).not.toMatch(/Passed/);
+    if (tables[1]) expect(tables[1].querySelector("tbody button")).toBeNull();
+    const rows = screen.getAllByRole("row").filter((r) => r.querySelector("td"));
     expect(rows.length).toBeGreaterThan(0);
     for (const row of rows) {
       expect(row.textContent).toMatch(/Official/);

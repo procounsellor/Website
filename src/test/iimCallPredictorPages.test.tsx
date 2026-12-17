@@ -123,7 +123,7 @@ describe("IIM shortlisting criteria pages", () => {
   });
 
   it("a page from last year's policy says so up front", () => {
-    renderAt(shortlistingPath("iim-kozhikode"));
+    renderAt(shortlistingPath("iim-visakhapatnam"));
     expect(screen.getByText(/This is the 2026-28 policy \(CAT 2025\)/)).toBeInTheDocument();
     expect(screen.getAllByText("Not computable by a student").length).toBeGreaterThan(0);
   });

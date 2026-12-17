@@ -133,9 +133,9 @@ export interface OtherExamRow {
 const find = (dates: SourcedFact[], re: RegExp) => dates.filter((d) => re.test(d.label));
 const lastIso = (facts: SourcedFact[]) => facts.map(lastDayIso).filter((x): x is string => !!x).sort().pop() ?? null;
 /** "PBT 20 Dec 2026, CBT 27 Dec 2026": several dates get the slot or mode their label names. */
-const worded = (facts: SourcedFact[]): string | null => {
+const worded = (facts: SourcedFact[], named = facts.length > 1): string | null => {
   if (facts.length === 0) return null;
-  if (facts.length === 1) return facts[0].value;
+  if (!named) return facts[0].value;
   return facts
     .map((f) => `${/\b(PBT|CBT|SNAP 0\d)\b/.exec(f.label)?.[1] ?? ""} ${f.value}${/late fee/i.test(f.label) ? " with a late fee" : ""}`.trim())
     .join(", ");
@@ -175,12 +175,15 @@ export function otherExamRows(today: string): OtherExamRow[] {
     const info = examInfo(p.id);
     if (!info || !isPublished(`/mba-entrance-exams/${p.id}`)) continue;
     const exams = find(info.dates, p.exam);
-    const regs = find(info.dates, p.registration);
+    // Once one form has closed (MAT's paper test), only the dates still ahead are "open".
+    const allRegs = find(info.dates, p.registration);
+    const regsAhead = allRegs.filter((r) => (lastDayIso(r) ?? "") >= today);
+    const regs = regsAhead.length ? regsAhead : allRegs;
     const notYet = p.notYet ? info.dates.find((d) => p.notYet!.test(d.label)) : undefined;
     const examEnd = lastIso(exams);
     const regEnd = lastIso(regs);
     const examText = worded(exams);
-    const regText = worded(regs);
+    const regText = worded(regs, allRegs.length > 1);
     let status: OtherExamRow["status"];
     let note: string;
     if (notYet && (!examEnd || examEnd < today)) {

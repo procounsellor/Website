@@ -91,6 +91,10 @@ export function shortNameFrom(collegeInfo: string | null | undefined, name = "")
   return bare ?? null;
 }
 
+/** An accepted exam's name; some records carry only the id ("CAT", "MAH_MBA_CET"). */
+export const acceptedExamName = (e: { examName?: string | null; examId?: string | null } | null | undefined): string =>
+  (e?.examName ?? "").trim() || (e?.examId ?? "").replace(/_/g, " ").trim();
+
 /** "MHT-CET", "JEE Main": exam names as students type them. */
 export function examLabel(name: string): string {
   const n = name.trim();
@@ -157,7 +161,7 @@ function listJoin(items: string[], conjunction: "and" | "or" = "and"): string {
 }
 
 /** Longest meta description we write; Google shows roughly this much. */
-export const DESCRIPTION_BUDGET = 160;
+export const DESCRIPTION_BUDGET = 155;
 
 /**
  * One sentence of facts and a reason to click, or null when the record has
@@ -185,8 +189,8 @@ export function collegeDetailsDescription(f: CollegeSerpFacts): string | null {
   const city = (f.city ?? "").trim();
   const subject = `${short ?? name}${city && !(short ?? name).toLowerCase().includes(city.toLowerCase()) ? ` ${city}` : ""}`;
   const reason = f.hasImportantDates
-    ? `See ${f.admissionYear} admission dates and courses, and talk to a counsellor.`
-    : `See courses and ${f.admissionYear} admission details, and talk to a counsellor.`;
+    ? `See ${f.admissionYear} admission dates and courses, or ask a counsellor.`
+    : "See courses, fees and admission, or ask a counsellor.";
   const build = (n: number) => `${subject}: ${facts.slice(0, n).join(", ")}. ${reason}`;
   let n = 1;
   while (n < facts.length && build(n + 1).length <= DESCRIPTION_BUDGET) n += 1;

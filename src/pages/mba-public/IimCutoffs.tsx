@@ -325,7 +325,7 @@ export default function IimCutoffs() {
           <Section id="sources" title="Sources">
             <Card>
               <p className="text-[14px] leading-7 text-slate-700">
-                Only the IIMs&rsquo; own admission policies, checked on {LAST_VERIFIED}. No coaching or aggregator site
+                Only the IIMs&rsquo; own admission policies, each linked below. No coaching or aggregator site
                 is used.
               </p>
               <ul className="mt-3 space-y-1.5 text-[13px] leading-6">

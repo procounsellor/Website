@@ -1,6 +1,7 @@
 import type { StripCollegeEntry } from "@/data/predictorPartners";
 import { COLLEGE_COVERS } from "@/data/collegeCovers";
 import type { CollegeApiResponse } from "@/types/academic";
+import { acceptedExamName } from "@/lib/collegeDetailsText";
 
 /** Helpers for the predictor pages' "We help you get admission" strip. */
 
@@ -34,7 +35,7 @@ export function engineeringCollegesFor(exam: "jee" | "mhtcet", colleges: College
     .filter((c) => c.collegeId && c.collegeName)
     .map((c) => {
       const courses = (c.coursesOffered ?? []).map((x) => x.courseName ?? "").join(" ");
-      const examNames = (c.coursesOffered ?? []).flatMap((x) => (x.examsAccepted ?? []).map((e) => (e.examName ?? "").trim()));
+      const examNames = (c.coursesOffered ?? []).flatMap((x) => (x.examsAccepted ?? []).map(acceptedExamName));
       const exams = examNames.join(" | ");
       return {
         c,

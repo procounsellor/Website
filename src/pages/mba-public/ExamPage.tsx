@@ -43,6 +43,7 @@ import { LeadHooks } from "@/components/mba-public/LeadHooks";
 import { officialBrochure } from "@/lib/mbaCollegeText";
 import { XAT_ANSWER_KEY_PATH } from "@/lib/xatRoutes.mjs";
 import { BUILD_DATE } from "@/lib/clientReady";
+import { nextDay } from "@/lib/catSeason";
 
 /** The preparation guide for an exam, where one is written (src/content/mbaPrepGuides.ts). */
 const PREP_GUIDE: Record<string, string> = {
@@ -74,6 +75,25 @@ function examSchedule(e: ExamInfo, today: string = BUILD_DATE): { upcoming: Exam
   const upcoming = sorted.filter((d) => lastDayIso(d)! >= today);
   const past = sorted.filter((d) => lastDayIso(d)! < today);
   return { upcoming, lastHeld: past.length ? past[past.length - 1] : null };
+}
+
+/**
+ * The day the page last changed: the latest check of its documents, or the day
+ * after the latest date that has passed, when the copy moved on ("was held").
+ */
+function examUpdated(e: ExamInfo, today: string = BUILD_DATE): string | undefined {
+  const checked = lastCheckedIso([...e.sources, ...e.dates.map((d) => d.source)]);
+  const passed = e.dates.map(lastDayIso).filter((d): d is string => !!d && d < today).sort().pop();
+  const turned = passed ? nextDay(passed) : undefined;
+  return turned && (!checked || turned > checked) ? turned : checked;
+}
+
+/** Rows that name the previous cycle ("CMAT 2026 ..."), or carry only its years, once the next cycle's are listed. */
+function splitCycles(e: ExamInfo): { current: ExamDate[]; previous: ExamDate[] } {
+  const first = e.year ? e.dates.findIndex((d) => d.label.includes(`${e.shortName} ${e.year}`)) : -1;
+  const before = first > 0 ? e.dates.slice(0, first) : [];
+  const isOld = before.some((d) => d.label.includes(`${e.shortName} ${e.year! - 1}`));
+  return isOld ? { current: e.dates.slice(first), previous: before } : { current: e.dates, previous: [] };
 }
 
 const tent = (d: ExamDate) => `${d.value}${d.tentative ? " (tentative)" : ""}`;
@@ -204,7 +224,8 @@ function Page({ e }: { e: ExamInfo }) {
   const examDay = schedule.upcoming[0] ?? null;
   const when = examWhen(e);
   const apply = applyBy(e);
-  const checked = lastCheckedIso([...e.sources, ...e.dates.map((d) => d.source)]);
+  const checked = examUpdated(e);
+  const cycles = splitCycles(e);
   const fees = e.facts.filter((f) => f.label.startsWith("Fee"));
   const otherFacts = e.facts.filter((f) => !f.label.startsWith("Fee"));
   const siblings = MBA_EXAMS.filter((x) => x.id !== e.id && isPublished(examPath(x.id)));
@@ -324,7 +345,15 @@ function Page({ e }: { e: ExamInfo }) {
 
           {e.dates.length > 0 && (
             <Section id="dates" title={`What are the important ${e.shortName} dates?`}>
-              <FactsTable facts={e.dates} caption={`${e.shortName} key dates`} />
+              <FactsTable facts={cycles.current} caption={`${e.shortName}${yr} key dates`} />
+              {cycles.previous.length > 0 && (
+                <div className="mt-6">
+                  <h3 className="mb-2 text-[15px] font-semibold">
+                    {e.shortName} {e.year! - 1} dates, for reference
+                  </h3>
+                  <FactsTable facts={cycles.previous} caption={`${e.shortName} ${e.year! - 1} key dates`} />
+                </div>
+              )}
               {isPublished(MBA_PATHS.deadlines) && (
                 <p className="mt-3 text-[13.5px]">
                   <Link to={MBA_PATHS.deadlines} className="font-medium text-[#2F43F2] hover:underline">

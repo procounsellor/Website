@@ -180,7 +180,7 @@ const ENOUGH_DATA = 0.5;
 
 const pctWord = (p: number) => `${p} percentile`;
 /** When this page's copy last changed (the figures carry their own verified date). */
-const CONTENT_UPDATED = "2026-12-12";
+const CONTENT_UPDATED = "2026-12-17";
 /** The CAT cycle students search for this season ("90 percentile in CAT 2026"). */
 const CAT_YEAR = 2026;
 

@@ -1,6 +1,7 @@
 import { useMemo, useState } from "react";
 import { IS_PRERENDER } from "@/lib/clientReady";
 import { Link } from "react-router-dom";
+import { acceptedExamName } from "@/lib/collegeDetailsText";
 import { ArrowRight, Handshake, MapPin } from "lucide-react";
 import { PartnerCollegeCard } from "@/components/colleges/PartnerCollegeCard";
 import { initialsOf, sortPartners } from "@/lib/partnerFacts";
@@ -25,7 +26,7 @@ const TYPE_LABEL: Record<string, string> = { Govt: "Government", Pvt: "Private",
 const COLLEGES = COLLEGES_SNAPSHOT.filter((c) => c.logoUrl && !HIDDEN.has(c.collegeId))
   .map((c) => {
     const courses = (c.coursesOffered ?? []).map((x) => x.courseName).join(" ");
-    const exams = [...new Set((c.coursesOffered ?? []).flatMap((x) => (x.examsAccepted ?? []).map((e) => e.examName.trim())).filter(Boolean))];
+    const exams = [...new Set((c.coursesOffered ?? []).flatMap((x) => (x.examsAccepted ?? []).map(acceptedExamName)).filter(Boolean))];
     const stream: Exclude<Stream, "all" | "partners"> = /engineering|b\.?tech|m\.?tech/i.test(courses) ? "engineering" : "mba";
     return {
       id: c.collegeId,

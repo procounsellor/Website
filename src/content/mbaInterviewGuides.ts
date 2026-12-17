@@ -930,7 +930,7 @@ const lowAcademics: MbaGuide = {
   faqs: [
     {
       q: "Can I get an IIM with 60% in 12th?",
-      a: "Yes, many IIMs will consider you. Some IIMs set a hard minimum of 60% for General, EWS and NC-OBC candidates — IIM Kozhikode and the JAP IIMs in their 2026-28 policies — and exactly 60% meets it. Others score your marks: 60% earns 3 of 15 points at IIM Calcutta and 2 of 10 at IIM Ahmedabad, so you need a higher CAT score to make up for it.",
+      a: "Yes, many IIMs will consider you. Some IIMs set a hard minimum of 60% for General, EWS and NC-OBC candidates — IIM Kozhikode in its 2027-29 policy and the JAP IIMs in their 2026-28 policies — and exactly 60% meets it. Others score your marks: 60% earns 3 of 15 points at IIM Calcutta and 2 of 10 at IIM Ahmedabad, so you need a higher CAT score to make up for it.",
     },
     {
       q: "Can I get an IIM without work experience?",
@@ -947,8 +947,8 @@ const lowAcademics: MbaGuide = {
     {
       q: "Is graduation percentage important for IIMs?",
       a: CAT_SAYS_50
-        ? "CAT requires at least 50% in your bachelor's degree (45% for SC, ST and PwBD). Beyond that it varies: IIM Ahmedabad scores degree marks, IIM Kozhikode's 2026-28 policy set 60%, and IIM Calcutta does not score graduation marks in its shortlist."
-        : "It varies: IIM Ahmedabad scores degree marks, IIM Kozhikode's 2026-28 policy set a 60% minimum, and IIM Calcutta does not score graduation marks in its shortlist.",
+        ? "CAT requires at least 50% in your bachelor's degree (45% for SC, ST and PwBD). Beyond that it varies: IIM Ahmedabad scores degree marks, IIM Kozhikode's 2027-29 policy asks for at least 60%, and IIM Calcutta does not score graduation marks in its shortlist."
+        : "It varies: IIM Ahmedabad scores degree marks, IIM Kozhikode's 2027-29 policy sets a 60% minimum, and IIM Calcutta does not score graduation marks in its shortlist.",
     },
   ],
   sources: present<OfficialSource | Source>([
