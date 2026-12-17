@@ -130,5 +130,5 @@ export const UPDATED = { iso: "2026-12-11", label: "11 Dec 2026" };
 
 export const TITLE = "JEE Main Marks vs Percentile 2027 and Rank";
 export const DESCRIPTION =
-  "JEE Main marks vs percentile for 2027, estimated from the 2025 and 2026 results: a marks-to-percentile table, the rank formula and a calculator for your marks.";
+  "JEE Main marks vs percentile for 2027, estimated from the 2025 and 2026 results: a full table, the rank formula and a free calculator.";
 export const H1 = "JEE Main Marks vs Percentile 2027 (based on 2025 & 2026)";

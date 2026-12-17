@@ -231,6 +231,16 @@ function encodeCounsellorId(id) {
  * into public/ and served to anyone, so the shape here is a strict allow-list —
  * never spread the raw payload.
  */
+/** A bio without phone numbers or email addresses; same rule as publicBio() in src/lib/counsellorBio.ts. */
+function publicBio(text) {
+  return text
+    .replace(
+      /[\s|]*(?:(?:📞|📧|✉|☎|📱)\uFE0F?\s*)?(?:(?:mobile|phone|call|whatsapp|contact|e-?mail)(?:\s*(?:no\.?|number|id))?\s*[:–-]?\s*)?(?:[\w.+-]+@[\w-]+(?:\.\w+)+|(?:\+?91[\s-]?)?(?<!\d)[6-9]\d{4}[\s-]?\d{5}(?!\d))/giu,
+      "",
+    )
+    .trim();
+}
+
 function normalizeCounsellor(raw, detail) {
   const counsellorId = str(raw?.counsellorId ?? raw?.id);
   if (!counsellorId) return null;
@@ -253,7 +263,7 @@ function normalizeCounsellor(raw, detail) {
     numberOfRatings: num(raw?.numberOfRatings),
     photoUrl: str(src.photoUrl ?? raw?.photoUrlSmall),
     organisationName: str(src.organisationName),
-    description: str(src.description),
+    description: publicBio(str(src.description)),
     ratePerYear: num(src.ratePerYear ?? raw?.ratePerYear),
     // Shown on the profile card. Snapshotting them keeps the prerendered HTML
     // identical to what a visitor sees after hydration, instead of "N/A".

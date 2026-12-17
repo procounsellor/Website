@@ -17,7 +17,7 @@ import { absoluteUrl } from "@/lib/siteUrl.mjs";
  */
 
 const TITLE = `Entrance Exams ${ADMISSION_YEAR}: NEET, JEE, CLAT, CUET and CAT Guides`;
-const DESCRIPTION = `Guides to NEET UG, JEE Main, JEE Advanced, MHT-CET, CLAT, MH-CET Law, CUET UG, CUET PG and CAT ${ADMISSION_YEAR}: eligibility, exam pattern, dates as announced, colleges that accept each exam, cut-offs and free predictors.`;
+const DESCRIPTION = `Guides to NEET UG, JEE Main, JEE Advanced, MHT-CET, CLAT, MH-CET Law, CUET UG, CUET PG and CAT ${ADMISSION_YEAR}: dates, pattern, eligibility and colleges.`;
 
 const GUIDE_CARDS = [
   ...EXAM_GUIDES.map((g) => ({ to: examGuidePath(g.slug), label: g.name, detail: g.fullName })),

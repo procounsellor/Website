@@ -18,7 +18,7 @@ export default function BlogsPage() {
     <>
       <PageSEO
         title="Career Counselling Blog | Expert Career Advice for Students"
-        description="Explore our career counselling blog for expert career guidance, career clarity, course selection tips, and practical advice to help students make the right career decisions."
+        description="Guides on MBA, JEE, NEET and law admissions, college cut-offs, entrance exams and choosing a course or career, written by the ProCounsel team."
         canonical="/admissions/blogs"
         jsonLd={breadcrumbJsonLd}
         keywords="career counselling blog, career coaching blog, study abroad guide, career guidance article, career counseling article, article on importance of career counselling, blog on career counselling"

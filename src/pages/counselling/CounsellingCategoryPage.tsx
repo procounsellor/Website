@@ -245,6 +245,31 @@ export default function CounsellingCategoryPage({ slug: slugProp }: { slug?: str
           />
         </section>
 
+        {category.keyDates && (
+          <section className="max-w-7xl mx-auto px-5 sm:px-6 lg:px-10 xl:px-12 pb-10">
+            <h2 className="font-[Poppins] text-[20px] font-semibold text-[#0E1629] mb-4">{category.keyDates.title}</h2>
+            <div className="overflow-hidden rounded-xl border border-gray-100 bg-white">
+              <table className="w-full text-left text-[14px]">
+                <thead className="bg-[#F5F7FB] text-[13px] text-gray-600">
+                  <tr>
+                    <th scope="col" className="px-4 py-3 font-semibold">Event</th>
+                    <th scope="col" className="px-4 py-3 font-semibold">Date</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {category.keyDates.rows.map((r) => (
+                    <tr key={r.event} className="border-t border-gray-100 align-top">
+                      <th scope="row" className="px-4 py-3 font-medium text-gray-800">{r.event}</th>
+                      <td className="px-4 py-3 text-gray-600">{r.date}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p className="mt-2 text-[13px] text-gray-500">{category.keyDates.note}</p>
+          </section>
+        )}
+
         {/* Exams covered — the related keywords, on this page rather than split
             across thin per-exam pages. */}
         {category.exams.length > 0 && (

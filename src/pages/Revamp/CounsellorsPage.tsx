@@ -387,7 +387,7 @@ const CounsellorsPage: React.FC = () => {
         <>
           <PageSEO
             title="Best Career Consultant & Certified Career Coach | ProCounsel"
-            description="Connect with a professional career coach and personal career counselor at ProCounsel. Get expert career guidance from certified career consultants you can trust."
+            description="Find a verified admission or career counsellor on ProCounsel by course, city and language. Compare experience and ratings, then book a one-to-one call."
             canonical="/counsellor-listing"
             // A filtered view is faceted navigation: same counsellors, different
             // slice. The category landing pages are the indexable entry points

@@ -34,7 +34,7 @@ export const JEE_RANK_PREDICTOR: JeeToolCopy = {
   path: "/jee-rank-predictor",
   name: "JEE Main Rank Predictor",
   title: `JEE Main Rank Predictor ${Y}: Marks vs Rank`,
-  description: `Free JEE Main rank predictor for ${Y}. Enter your Paper 1 marks out of 300 and how hard your shift was to see your estimated rank, a likely rank range and your percentile band.`,
+  description: `Free JEE Main rank predictor for ${Y}. Enter your Paper 1 marks out of 300 and how hard your shift was for your estimated rank.`,
   h1: `JEE Main Rank Predictor ${Y}`,
   lead: "Enter your expected JEE Main Paper 1 marks and how hard your shift felt. You get an estimated rank, the range it is likely to fall in and the percentile band for those marks.",
   how: [
@@ -92,7 +92,7 @@ export const JEE_COLLEGE_PREDICTOR: JeeToolCopy = {
   path: "/jee-college-predictor",
   name: "JEE Main College Predictor",
   title: `JEE Main College Predictor ${Y} by Rank & Percentile`,
-  description: `Free JEE Main college predictor for ${Y}. Enter your marks or percentile, category, home state and seat pool to see the NITs, IIITs and GFTIs your rank reached in JoSAA 2026, marked Safe, Moderate or Reach.`,
+  description: `Free JEE Main college predictor for ${Y}. Enter your marks or percentile, category, home state and seat pool to see the NITs and IIITs in reach.`,
   h1: `JEE Main College Predictor ${Y}`,
   lead: "Enter your JEE Main marks or percentile with your category, home state and seat pool. You get the NITs, IIITs and GFTIs your rank reached in JoSAA 2026, with each one's closing rank, quota and your chance. Cut-offs change every year, so treat the list as a guide.",
   how: [

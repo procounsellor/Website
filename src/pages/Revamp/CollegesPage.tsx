@@ -209,7 +209,7 @@ export default function CollegesPage() {
     ...(filters.fee ? [{ label: FEE_BANDS.find((b) => b.value === filters.fee)!.label, clear: { fee: "" as const } }] : []),
   ];
 
-  const description = `Search ${stats.total} MBA, engineering and law colleges by name, city, exam and fee. See verified fees and exams accepted, and apply to partner colleges with free counselling.`;
+  const description = `Search ${stats.total} MBA, engineering and law colleges by name, city, exam and fee. See fees and exams accepted, and get free help to apply.`;
   const jsonLd = [
     ...webPageJsonLd({ type: "CollectionPage", name: TITLE, description, path: "/colleges", crumbs: [{ name: "Colleges" }] }),
     {

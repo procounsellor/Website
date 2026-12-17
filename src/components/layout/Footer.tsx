@@ -211,7 +211,7 @@ export default function Footer() {
                   <img loading="lazy" decoding="async" src={linkedinIcon} alt="LinkedIn" className="h-7 w-7 sm:h-8 sm:w-8" />
                 </a>
                 <a
-                  href="https://www.facebook.com/share/17GiZ34K46/"
+                  href="https://www.facebook.com/profile.php?id=61581161262919"
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="ProCounsel on Facebook"

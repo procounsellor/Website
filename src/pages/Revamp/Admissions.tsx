@@ -129,7 +129,7 @@ export default function Admissions() {
     <>
       <PageSEO
         title="College Admission Counselling for MBA, NEET & JEE | ProCounsel"
-        description="Free admission counselling in India for MBA, NEET, JEE, law and study abroad: college predictors, official cut-offs and a free call with a verified counsellor."
+        description="Free admission counselling in India for MBA, NEET, JEE, law and study abroad: predictors, official cut-offs and a call with a verified counsellor."
         canonical="/"
         keywords="college admission counselling, admission counselling india, cat college predictor, mba admission counselling, career counselling services, neet counselling, jee counselling, admission form filling help, choice filling counselling, college admission guidance, education consultant in india, university admission support, career guidance for students, talk to college seniors, colleges in india, study abroad consultant india"
         jsonLd={[siteNavigationSchema, websiteSchema, organizationSchema, faqSchema, toolsSchema]}

@@ -648,7 +648,7 @@ const SESSION1 = JEE_SESSION1.long;
 
 export const JEE_SYLLABUS_CONTENT = {
   title: `JEE Main ${Y} Syllabus: Chapter-wise PCM List`,
-  description: `JEE Main ${Y} syllabus for Paper 1: all 20 Physics, 20 Chemistry and 14 Maths units with their topics, the units removed since 2024, and the 75-question exam pattern.`,
+  description: `JEE Main ${Y} syllabus for Paper 1: all 20 Physics, 20 Chemistry and 14 Maths units with topics, the units removed since 2024 and the pattern.`,
   h1: `JEE Main ${Y} Syllabus: Physics, Chemistry and Maths Chapters`,
   answer: `The JEE Main ${Y} syllabus for Paper 1 (B.E./B.Tech) has 20 Physics units, 20 Chemistry units and 14 Mathematics units, the same as in 2026. Session 1 is on ${SESSION1}, and the paper has 75 compulsory questions for 300 marks in 3 hours.`,
 };

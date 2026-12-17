@@ -26,7 +26,7 @@ function lawTitle(c: LawCollege): string {
 
 function lawDescription(c: LawCollege): string {
   const degrees = lawDegrees(c).replace(/^Law: /, "");
-  return `${nameWithCity(c.name, c.city, ", ")}: ${degrees} fees, seats, eligibility and admission through ${c.exams.join(", ")}, from the college's own documents. Free admission counselling with ProCounsel.`;
+  return `${nameWithCity(c.name, c.city, ", ")}: ${degrees} fees, seats, eligibility and admission through ${c.exams.join(", ")}.`;
 }
 
 export function LawLogo({ college, size = "lg" }: { college: LawCollege; size?: "lg" | "md" | "sm" }) {

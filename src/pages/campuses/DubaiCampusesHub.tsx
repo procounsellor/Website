@@ -13,7 +13,7 @@ import { absoluteUrl } from "@/lib/siteUrl.mjs";
 
 const TITLE = "Study in Dubai 2027: SIU Dubai and SP Jain Dubai Courses, Fees, Admission";
 const DESCRIPTION =
-  "Symbiosis International University Dubai and S P Jain School of Global Management Dubai: BBA, BCA, B.Tech, MBA and Global MBA courses, fees and how to apply, from each college's own pages. Free admission help from ProCounsel.";
+  "Study in Dubai at Symbiosis International University or S P Jain School of Global Management: BBA, BCA, B.Tech and MBA courses, fees and how to apply.";
 
 export default function DubaiCampusesHub() {
   const list = usePartnerList();

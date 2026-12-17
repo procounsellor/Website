@@ -31,7 +31,7 @@ import { COUNSELLORS_SNAPSHOT } from '@/data/counsellorsSnapshot';
 // counsellorsSnapshot.ts is what stops 68 KB of prose riding along with the
 // home page's counsellor carousel. See generate-content-snapshot.mjs.
 import { COUNSELLOR_BIOS } from '@/data/counsellorBios';
-import { sharedBioIds } from '@/lib/counsellorBio';
+import { publicBio, sharedBioIds } from '@/lib/counsellorBio';
 
 const SHARED_BIO_IDS = sharedBioIds(COUNSELLOR_BIOS);
 import type { CounselorDetails } from '@/types/academic';
@@ -368,8 +368,9 @@ export default function RevampCounselorDetailsPage() {
     !COUNSELLOR_PROFILES_INDEXABLE ||
     (counselor.description || '').trim().length < THIN_PROFILE_BIO_CHARS ||
     (!!computedId && SHARED_BIO_IDS.has(computedId));
-  const seoDescription = (counselor.description || '').trim()
-    ? counselor.description!.trim()
+  const bio = publicBio(counselor.description);
+  const seoDescription = bio
+    ? bio
     : `${counsellorName} is a verified admission counsellor on ProCounsel${
         counsellorCity ? ` in ${counsellorCity}` : ''
       }${expertiseList ? `, guiding students on ${expertiseList}` : ''}. Book a call or subscribe for one-to-one guidance.`;
@@ -391,7 +392,7 @@ export default function RevampCounselorDetailsPage() {
             name: counsellorName,
             jobTitle: 'Admission Counsellor',
             image: counselor.photoUrl || undefined,
-            description: counselor.description || undefined,
+            description: bio || undefined,
             // ProCounsel (or no organisation given) points at the one site-wide
             // Organization node; another firm is named only, since we hold no
             // website for it and will not guess one.

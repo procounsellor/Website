@@ -659,7 +659,7 @@ function AdmissionPage({ inst, partner }: { inst: MbaCollege; partner: boolean }
             ? `, applications closed ${dayOrMonth(kd.applicationDeadline)}`
             : `, apply by ${dayOrMonth(kd.applicationDeadline)}`
           : ""
-      }${inst.selectionProcess.length ? `, ${inst.selectionProcess.length}-step selection` : ""}. Dates, eligibility and each step, from the official admission page.`}
+      }${inst.selectionProcess.length ? `, ${inst.selectionProcess.length}-step selection` : ""}. Dates, eligibility and each step explained.`}
       answer={
         <p>
           {inst.shortName} admits students to its {programmeLabel(inst, main)} through {listJoin(exams.map(examShort), "or")}.{" "}

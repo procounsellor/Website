@@ -50,6 +50,26 @@ function usesInput(policy: CompositePolicy, input: string) {
   return policy.parts.flatMap((p) => p.components).filter((c) => c.input === input);
 }
 
+/** What the shortlist is ranked on, in plain words: the answer before the formula. */
+const FACTORS: [string, string[]][] = [
+  ["CAT score", ["catOverall", "catVarc", "catDilr", "catQa", "catScaledOverall", "catScaledVarc", "catScaledDilr", "catScaledQa"]],
+  ["Class 10 marks", ["class10"]],
+  ["Class 12 marks", ["class12"]],
+  ["graduation marks", ["graduation"]],
+  ["work experience", ["workexMonths"]],
+  ["gender diversity", ["gender"]],
+  ["academic discipline", ["discipline"]],
+];
+
+function plainAnswer(policy: CompositePolicy): string | null {
+  const names = FACTORS.filter(([, inputs]) => inputs.some((i) => usesInput(policy, i).length > 0)).map(([label]) => label);
+  if (isCatOnly(policy) || names.length === 1) {
+    return `${policy.shortName} ranks candidates for the interview shortlist on their CAT score alone, once they clear its minimum percentiles.`;
+  }
+  if (names.length === 0) return null;
+  return `${policy.shortName} shortlists for the interview on a composite of ${names.slice(0, -1).join(", ")} and ${names.at(-1)}, once you clear its minimum CAT percentiles.`;
+}
+
 function faqsFor(inst: MbaCollege, policy: CompositePolicy): Faq[] {
   const name = inst.shortName;
   const batch = policy.policyBatch;
@@ -197,7 +217,10 @@ export default function IimShortlistingCollege() {
           updated={updated}
           answer={
             <>
-              <p>{policy.formulaSummary}</p>
+              {plainAnswer(policy) && <p>{plainAnswer(policy)}</p>}
+              <p className="mt-3">
+                <strong className="font-semibold text-[#0E1629]">The formula:</strong> {policy.formulaSummary}
+              </p>
               {policy.status !== "published" && (
                 <p className="mt-2 rounded-xl bg-amber-50 px-3 py-2 text-[13.5px] leading-6 text-amber-900">
                   This is the {batch} policy (CAT {policy.catYear}). {name}&rsquo;s 2027-29 policy was not published when we last

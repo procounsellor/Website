@@ -1,6 +1,7 @@
 import { Helmet } from 'react-helmet-async';
 import { absoluteUrl } from '@/lib/siteUrl.mjs';
 import { fitTitle } from '@/lib/seoTitle';
+import { clampDescription } from '@/lib/seoDescription';
 import { hasOrganizationNode, organizationJsonLd, referencesOrganization } from '@/lib/organizationSchema';
 
 const DEFAULT_IMAGE = absoluteUrl('/og-image.png');
@@ -52,24 +53,6 @@ function brandedTitle(rawTitle: string): string {
   if (title.toLowerCase().includes(SITE_NAME.toLowerCase())) return title;
   const branded = `${title}${suffix}`;
   return branded.length <= MAX_BRANDED_TITLE ? branded : title;
-}
-
-const MAX_DESCRIPTION = 155;
-
-/**
- * Search results show about 155–160 characters of a description and cut the
- * rest mid-word. Longer ones end at the last full sentence that fits, or at a
- * word boundary with an ellipsis, so the snippet always reads cleanly.
- */
-function clampDescription(text: string): string {
-  const t = text.replace(/\s+/g, " ").trim();
-  if (t.length <= MAX_DESCRIPTION) return t;
-  const head = t.slice(0, MAX_DESCRIPTION);
-  const sentence = Math.max(head.lastIndexOf(". "), head.endsWith(".") ? head.length - 1 : -1);
-  if (sentence >= 100) return head.slice(0, sentence + 1);
-  const cut = t.slice(0, MAX_DESCRIPTION - 1);
-  const space = cut.lastIndexOf(" ");
-  return `${cut.slice(0, space > 100 ? space : cut.length).replace(/[\s,;:–—-]+$/, "")}…`;
 }
 
 export default function PageSEO({
