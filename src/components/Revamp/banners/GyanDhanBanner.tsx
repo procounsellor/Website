@@ -17,7 +17,7 @@ const GyanDhanBanner = () => {
       <div className="absolute top-5 left-5 md:top-6 md:left-6 flex flex-col items-start z-10 w-[calc(100%-40px)] md:w-auto">
         
         <h2 className="w-full md:w-[417px] font-poppins font-bold text-[18px] md:text-[24px] leading-[140%] md:leading-[170%] text-[#48387C]">
-          Plan your education journey with clarity and confidence to
+          Plan your education journey with clarity and confidence
         </h2>
 
         <div className="mt-2 md:mt-3.5 flex flex-col gap-1.5 md:gap-3">

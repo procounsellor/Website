@@ -28,7 +28,7 @@ const UNDER_500 = ROWS.filter((e) => (e.generalFinal ?? Infinity) <= 500);
 const NLU_COUNT = new Set(ROWS.map((e) => e.nlu)).size;
 
 const TITLE = `CLAT Cut-Off 2026: NLU-wise Closing Ranks (All Categories)`;
-const DESCRIPTION = `${CLAT_CUTOFF_YEAR} closing ranks at ${NLU_COUNT} NLUs from the Consortium's own allotment lists: General cut-off in the 1st and final list, and every category's closing rank, with links to each official PDF.`;
+const DESCRIPTION = `${CLAT_CUTOFF_YEAR} closing ranks at ${NLU_COUNT} NLUs from the Consortium's own allotment lists: General cut-offs in the first and final list, plus every category.`;
 const ANSWER = `In ${CLAT_CUTOFF_YEAR}, the General (all-India) closing rank in the Consortium's final (5th) allotment list was ${fmt(TOP1.generalFinal)} at ${TOP1.nlu}, ${fmt(TOP2.generalFinal)} at ${TOP2.nlu} and ${fmt(TOP3.generalFinal)} at ${TOP3.nlu}. Across the ${ROWS.length} NLU courses below it went up to ${fmt(LAST.generalFinal)} (${label(LAST)}). These are All India Ranks, not marks.`;
 
 function rowNote(r: ClatCutoffRow): string | null {

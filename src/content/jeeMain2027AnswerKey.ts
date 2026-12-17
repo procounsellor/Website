@@ -25,7 +25,7 @@ export const UPDATED = { iso: "2026-12-11", label: "11 Dec 2026" };
 
 export const TITLE = "JEE Main 2027 Answer Key Session 1: Shift-wise";
 export const DESCRIPTION =
-  "JEE Main 2027 Session 1 answer key: when NTA releases it (expected early Feb 2027), shift-wise status, how to object (₹200 a question) and calculate your score.";
+  "JEE Main 2027 Session 1 answer key: expected early Feb 2027, shift-wise status, how to object (₹200 a question) and how to calculate your score.";
 export const H1 = "JEE Main 2027 Answer Key (Session 1): Shift-wise";
 
 export const OFFICIAL_SITE = { label: "jeemain.nta.nic.in", url: "https://jeemain.nta.nic.in/" };

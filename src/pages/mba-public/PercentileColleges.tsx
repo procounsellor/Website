@@ -289,12 +289,10 @@ export default function PercentileColleges({ p }: { p: number }) {
       {sectionalOnlyIims.length > 0 ? ` ${joinNames(sectionalOnlyIims)} ${sectionalOnlyIims.length > 1 ? "set" : "sets"} sectional minimums only, with no overall figure.` : ""} {notACall}
     </p>
     <p className="mt-3">
-      At {pctWord(p)} in CAT, a General-category, non-PwD candidate is at or above the published overall minimum of{" "}
-      {iimMeets.length === 0 ? "none" : `${iimNames.length}`} of the {iimCount} IIMs
-      {iimNames.length > 0 && iimNames.length <= 6 ? ` (${joinNames(iimNames)})` : ""}
-      {otherMeets.length > 0 ? `, and the published figure of ${otherMeets.length} other programme${otherMeets.length === 1 ? "" : "s"}` : ""}{" "}
-      — {institutesMeeting} institutes in all. Sectional minimums still apply, and a published minimum or shortlisting
-      figure is not admission: final selection uses a composite of academics, work experience and WAT/PI.
+      {iimNames.length > 0 && iimNames.length <= 6 ? `The IIMs within reach: ${joinNames(iimNames)}. ` : ""}
+      {otherMeets.length > 0
+        ? `Beyond the IIMs, ${pctWord(p)} also clears the published figure of ${otherMeets.length} other programme${otherMeets.length === 1 ? "" : "s"}, which makes ${institutesMeeting} institutes in all. The tables below list each one with its source.`
+        : "The tables below list each institute's published figure with its source."}
     </p>
     </>
   );

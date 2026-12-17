@@ -18,7 +18,7 @@ export default function PartnerPrograms() {
             {/* Main Content */}
             <div className="p-6">
               <h2 className="font-[Poppins] font-bold text-[24px] text-[#48387c] leading-normal max-w-[417px] mb-[62px]">
-                Plan your education journey with clarity and confidence to
+                Plan your education journey with clarity and confidence
               </h2>
 
               {/* Features */}

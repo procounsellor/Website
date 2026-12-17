@@ -7,6 +7,7 @@ import { useState } from 'react';
 import { encodeCounselorId } from '@/lib/utils';
 import toast from 'react-hot-toast';
 import { thumbImgProps } from "@/lib/imageThumbs";
+import { publicBio } from "@/lib/counsellorBio";
 
 type Props = {
   counselor: CounselorDetails;
@@ -270,7 +271,7 @@ export function RevampCounselorProfileCard({
             </p>
           </div>
           <p className="text-[14px] text-[#6B7280] leading-[150%]">
-            {counselor.description || 'Experienced education counsellor with a strong track record helping students choose suitable colleges and programs.'}
+            {publicBio(counselor.description) || 'Experienced education counsellor with a strong track record helping students choose suitable colleges and programs.'}
           </p>
         </div>
       </div>

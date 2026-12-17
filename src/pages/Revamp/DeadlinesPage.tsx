@@ -20,6 +20,16 @@ import {
 import DeadlinesCard from "@/components/Revamp/admissions/DeadlinesCard";
 import DeadlineFilters from "@/components/Revamp/deadlinePage/DeadlineFilters";
 import PageSEO from "@/components/SEO/PageSEO";
+import ExamDates from "@/components/Revamp/home/ExamDates";
+import { EXAM_DATES, examStatus } from "@/data/homeExams";
+
+/** "SNAP 2026 (13, 19 and 26 December 2026), XAT 2027 (Sunday, 3 January 2027) …": exams still to come, on the build day. */
+function nextExams(): string {
+  return EXAM_DATES.filter((e) => e.start && ["Upcoming", "Ongoing"].includes(examStatus(e)))
+    .slice(0, 4)
+    .map((e) => `${e.name} (${e.long})`)
+    .join("; ");
+}
 
 export default function DeadlinesPage() {
   const navigate = useNavigate();
@@ -109,7 +119,7 @@ export default function DeadlinesPage() {
     <>
       <PageSEO
         title={`Admission Deadlines ${ADMISSION_YEAR - 1}-${String(ADMISSION_YEAR).slice(2)} – Entrance Exam & Application Dates`}
-        description="Track all important college admission deadlines, exam dates, and application cutoffs in one place. Stay on top of JEE, NEET, study abroad, and university application timelines."
+        description="Entrance exam dates for 2026–27 from the official websites (CAT, XAT, SNAP, CMAT, JEE Main and NEET) and college application deadlines, in one place."
         canonical="/admissions/deadlines"
         jsonLd={webPageJsonLd({
           type: "CollectionPage",
@@ -137,6 +147,17 @@ export default function DeadlinesPage() {
           </p>
         </div>
       </div>
+
+      <div className="max-w-7xl mx-auto px-4 md:px-8 pt-6 sm:pt-8 pb-6">
+        <h1 className="text-[24px] md:text-[34px] font-semibold leading-tight text-[#0E1629]">
+          Entrance exam dates and admission deadlines {ADMISSION_YEAR - 1}–{String(ADMISSION_YEAR).slice(2)}
+        </h1>
+        {nextExams() && (
+          <p className="mt-3 max-w-4xl text-[15px] leading-7 text-[#525055]">Next entrance exams: {nextExams()}.</p>
+        )}
+      </div>
+
+      <ExamDates />
 
       <div className="max-w-[1440px] mx-auto px-3 sm:px-5 md:px-[60px] py-6 sm:py-8">
         
@@ -172,9 +193,9 @@ export default function DeadlinesPage() {
              
              {/* Top Action Bar */}
              <div className="w-full bg-white border border-[#E3E8F4] rounded-[8px] px-5 h-[72px] flex items-center justify-between shadow-sm">
-                <h1 className="text-[20px] font-semibold text-[#0E1629] hidden sm:block">
-                  Admission Deadlines
-                </h1>
+                <h2 className="text-[20px] font-semibold text-[#0E1629] hidden sm:block">
+                  Application deadlines
+                </h2>
                 
                 <div className="flex items-center gap-6 w-full sm:w-auto justify-between sm:justify-end">
                    {/* Search Input */}

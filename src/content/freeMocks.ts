@@ -140,7 +140,7 @@ export const FREE_MOCKS: FreeMockContent[] = [
     fullName: "Joint Entrance Examination (Main), Paper 1 (B.E./B.Tech.)",
     guidePath: "/exams/jee-main",
     title: `Free JEE Main Mock Test ${Y} with Solutions`,
-    description: `Take three free full-length JEE Main ${Y} mock tests online: 75 questions in 3 hours with +4/−1 marking, plus Physics, Chemistry and Maths tests, step-by-step solutions and your score.`,
+    description: `Take three free full-length JEE Main ${Y} mock tests online: 75 questions in 3 hours with +4/−1 marking, subject tests and solutions.`,
     h1: `Free JEE Main Mock Test ${Y}`,
     answer:
       "Take three full-length JEE Main Paper 1 mocks online for free, each with 75 questions in 3 hours: 25 each in Physics, Chemistry and Mathematics (20 multiple choice and 5 numerical answers per subject), marked +4 for a correct answer and −1 for a wrong one. Each mock also comes as a separate timed test for every subject, with your score by subject the moment you submit and a step-by-step solution for every question. The questions are ProCounsel originals written in the JEE Main pattern, not NTA papers.",
@@ -287,7 +287,7 @@ export const FREE_MOCKS: FreeMockContent[] = [
     fullName: "National Eligibility cum Entrance Test (Undergraduate)",
     guidePath: "/exams/neet-ug",
     title: `Free NEET Mock Test ${Y} with Solutions`,
-    description: `Take two free full-length NEET ${Y} mock tests online: 180 questions in 3 hours for 720 marks with +4/−1 marking, plus Physics, Chemistry, Botany and Zoology tests and solutions.`,
+    description: `Take two free full-length NEET ${Y} mock tests online: 180 questions in 3 hours for 720 marks, plus subject-wise tests with solutions.`,
     h1: `Free NEET Mock Test ${Y}`,
     answer:
       "Take two full-length NEET UG mocks online for free, each with 180 compulsory multiple-choice questions in 3 hours for 720 marks, 45 each in Physics, Chemistry, Botany and Zoology, marked +4 for a correct answer and −1 for a wrong one. You also get a separate timed test for each subject, your score by subject the moment you submit, and an explanation for every question. The questions are ProCounsel originals based on the NCERT syllabus, not NTA papers.",

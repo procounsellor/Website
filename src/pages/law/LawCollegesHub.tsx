@@ -20,7 +20,7 @@ import { nameWithCity } from "@/lib/placeName";
 
 const TITLE = "Law Colleges in India 2027: Fees, Entrance Exams, Admission";
 const DESCRIPTION =
-  "Law colleges in India with verified BA LLB, BBA LLB, LLB and LLM fees, seats and the entrance tests they accept (CLAT, MH-CET Law, SLAT, LNAT and more), from each college's own documents.";
+  "Law colleges in India with BA LLB, BBA LLB, LLB and LLM fees, seats and the entrance tests they accept, from each college's own documents.";
 
 /** Tests offered as filters, most colleges first. */
 const EXAM_FILTERS = (() => {

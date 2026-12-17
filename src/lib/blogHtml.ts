@@ -19,6 +19,34 @@ export function demoteBodyHeadings(html: string): string {
     .replace(/<\/h1>/gi, "</h2>");
 }
 
+/**
+ * Removes headings with no text (`<h2><br></h2>`), which authors leave behind
+ * as spacing: a screen reader or crawler sees them as unnamed sections. A
+ * heading that holds an image keeps the image.
+ */
+export function dropEmptyHeadings(html: string): string {
+  return html.replace(/<h([1-6])(?:\s[^>]*)?>([\s\S]*?)<\/h\1>/gi, (match, _level, inner: string) => {
+    if (inner.replace(/<[^>]*>/g, "").replace(/&nbsp;|&#160;|\u00a0|\u200b/g, "").trim()) return match;
+    return /<img\s/i.test(inner) ? inner : "";
+  });
+}
+
+/** Gives every body image without alt text the post's title, the one thing known about it. */
+export function fillImageAlts(html: string, title: string): string {
+  const alt = title.replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;").trim();
+  if (!alt) return html;
+  return html.replace(/<img\b[^>]*>/gi, (tag) => {
+    if (/\salt\s*=\s*(?:"[^"]+"|'[^']+')/i.test(tag)) return tag;
+    const bare = tag.replace(/\salt(?:\s*=\s*(?:""|''))?(?=[\s/>])/i, "");
+    return bare.replace(/^<img/i, () => `<img alt="${alt}"`);
+  });
+}
+
+/** Links to the retired www host go straight to the live one, not through a redirect. */
+export function canonicalHostLinks(html: string): string {
+  return html.replace(/(href=["'])https?:\/\/www\.procounsel\.co\.in/gi, "$1https://procounsel.co.in");
+}
+
 const normalizeHeading = (value: string) =>
   value
     .replace(/<[^>]*>/g, " ")

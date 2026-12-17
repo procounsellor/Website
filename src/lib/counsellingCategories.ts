@@ -64,6 +64,8 @@ export interface CounsellingCategory {
   intro: string;
   sections: SeoSection[];
   faqs: SeoFaqItem[];
+  /** The exam's dates from its official website, shown as a table under the hero. */
+  keyDates?: { title: string; rows: { event: string; date: string }[]; note: string };
   /** ISO date the copy was last checked or changed; shown on the page and as dateModified. */
   updated?: string;
   /** Official sources the copy relies on, shown under the intro and as citation. */
@@ -101,15 +103,16 @@ export const COUNSELLING_CATEGORIES: CounsellingCategory[] = [
     ],
     cities: ["pune", "mumbai", "delhi", "bangalore", "hyderabad"],
     priority: "core",
+    updated: "2026-12-17",
     title: "Engineering Counselling & Admission Guidance | ProCounsel",
     description:
-      "Get expert engineering counselling and admission guidance to choose the right BTech college, course and branch based on your rank, preferences and career goals.",
+      "Engineering counselling helps you choose a BTech college and branch that fit your entrance rank, budget and career goals, and order your choices well.",
     h1: "Engineering Counselling & Admission Guidance",
     intro:
-      "You finally got your entrance exam rank. For a few minutes, it feels like the stressful part is over. Then someone asks, “So, which college are you taking?” And suddenly, the confusion starts again. You have a rank, but now you have to figure out what to do with it.",
+      "Engineering counselling helps you turn an entrance rank into a college and branch. That means finding which counselling processes you can join (JoSAA for IITs, NITs and IIITs, or a state process such as Maharashtra's CAP), listing colleges your rank can realistically reach, and ordering your choices before the deadline. ProCounsel's counsellors help with each step; the seat itself is decided by the official allotment.",
     sections: [
       {
-        heading: "A rank is only the first step",
+        heading: "What should you do after getting your engineering rank?",
         paragraphs: [
           "Which colleges can you realistically get? Which branch should you choose? Should you put CSE above everything else? What if you get a better college but a branch you weren't planning to take? How many choices should you fill? Should you wait for another counselling round?",
           "And somewhere in the middle of all this, you may still be thinking: “What should I actually choose?”",
@@ -173,7 +176,7 @@ export const COUNSELLING_CATEGORIES: CounsellingCategory[] = [
         ],
       },
       {
-        heading: "College & university selection",
+        heading: "How do you choose between engineering colleges?",
         paragraphs: [
           "A famous college is not automatically the right college for every student. College reputation matters, but it isn't the only thing that matters.",
           "Suppose you have two options. College A has a stronger name, but the branch you would get there is not something you are interested in. College B may be less famous, but it offers the branch you genuinely want, fits your budget and is in a location that works for your family. Which one should you choose? There isn't a universal answer.",
@@ -189,7 +192,7 @@ export const COUNSELLING_CATEGORIES: CounsellingCategory[] = [
         ],
       },
       {
-        heading: "Course selection guidance",
+        heading: "Which engineering branch should you choose?",
         paragraphs: [
           "Let's talk about CSE for a minute. A lot of students choose it because everyone around them is choosing it. You ask a friend what branch they're taking. “CSE.” Another friend? “CSE.” A relative? “Beta, CSE le lo.” After hearing it enough times, it can start feeling like there is no other sensible choice.",
           "But pause for a second. Do you actually enjoy the things you'll be studying? Do you like programming? Do you enjoy mathematics and logical problem-solving? Or are you choosing CSE mainly because you are afraid that another branch won't have enough opportunities?",
@@ -303,15 +306,16 @@ export const COUNSELLING_CATEGORIES: CounsellingCategory[] = [
     ],
     cities: ["delhi", "mumbai", "bangalore", "pune", "lucknow"],
     priority: "core",
+    updated: "2026-12-17",
     title: "Medical Counselling & MBBS Admission Guidance | ProCounsel",
     description:
-      "Get expert medical counselling and admission guidance for MBBS and other medical courses. Get help with NEET counselling, college selection, choice filling and admission.",
+      "Medical counselling after NEET: understand All India and state quota rounds, compare MBBS colleges and fees, and fill your choices in a sensible order.",
     h1: "Medical Counselling & MBBS Admission Guidance",
     intro:
-      "You've spent months preparing for NEET. Classes. Mock tests. Revision. More revision. And probably quite a few days when you wondered whether your preparation was actually enough. Then the exam is over, the result comes out, and you finally know your score and rank. You might think, “Okay, now at least I know what happens next.” But that's often when a different kind of confusion starts.",
+      "Medical counselling is the step between your NEET result and an MBBS or BDS seat. The Medical Counselling Committee (MCC) runs the All India Quota rounds and the rounds for deemed and central universities, and each state runs its own counselling for state-quota seats. You register, fill your choices in order, and report to the college you are allotted. ProCounsel helps you plan which rounds to join and how to order your choices.",
     sections: [
       {
-        heading: "Where the real confusion begins",
+        heading: "What should you decide first after your NEET result?",
         paragraphs: [
           "Which MBBS colleges can you get? Should you consider government colleges, private colleges or both? Which counselling should you register for? How should you arrange your choices? What if you don't get your first preference? Should you wait for another round?",
           "And if the score isn't what you hoped for, there's another question: “What are my options now?”",
@@ -376,7 +380,7 @@ export const COUNSELLING_CATEGORIES: CounsellingCategory[] = [
         ],
       },
       {
-        heading: "College & university selection",
+        heading: "How do you choose between MBBS colleges?",
         paragraphs: [
           "Let's say you have a few MBBS college options. The natural reaction is to ask, “Which one is more famous?” But that's not always the most useful question. A better question is: “Which one makes sense for me and my family?”",
           "Clinical exposure deserves particular attention in medical education. A student isn't only choosing classrooms. They are also choosing the environment in which they will gradually learn how medicine works in real situations.",
@@ -392,7 +396,7 @@ export const COUNSELLING_CATEGORIES: CounsellingCategory[] = [
         ],
       },
       {
-        heading: "Course selection guidance",
+        heading: "What if you do not get an MBBS seat?",
         paragraphs: [
           "What happens if MBBS doesn't work out? This is a question many students are afraid to ask. But asking it doesn't mean you've given up. It means you're thinking ahead.",
           "Students interested in healthcare may explore different educational pathways depending on their eligibility, interests and admission options. These courses are not interchangeable — they have different eligibility requirements, course structures, responsibilities and career directions.",
@@ -685,15 +689,16 @@ export const COUNSELLING_CATEGORIES: CounsellingCategory[] = [
     ],
     cities: ["delhi", "mumbai", "bangalore", "pune"],
     priority: "growth",
+    updated: "2026-12-17",
     title: "Law Counselling & Admission Guidance | ProCounsel",
     description:
-      "Get expert law counselling and admission guidance to choose the right LLB college, course and career path. Get personalised guidance for law admissions.",
+      "Law counselling for CLAT, AILET and MH-CET Law students: choose between 5-year and 3-year LLB, shortlist law colleges, and plan applications and fees.",
     h1: "Law Counselling & Admission Guidance",
     intro:
-      "\u201cI want to study law. But I have no idea where to start.\u201d If that sounds familiar, you are in good company. Law is one of those fields almost everyone has an opinion about and very few people can explain properly. You have probably heard that you need to crack CLAT. You may have heard that only the National Law Universities are worth attending. Someone has probably told you that law means standing in a courtroom arguing cases. Some of that is partly true. Most of it is incomplete.",
+      "Law counselling helps you choose a law course, the entrance exams to take and the colleges to apply to. You can take a five-year integrated LLB after Class 12 or a three-year LLB after graduation. CLAT is the main test for the National Law Universities, but not the only one: NLU Delhi uses AILET and Maharashtra's law colleges admit through MH-CET Law. ProCounsel helps you compare these routes, the fees and your realistic options.",
     sections: [
       {
-        heading: "Where the real confusion begins",
+        heading: "What should you decide before applying for law?",
         paragraphs: [
           "Should you take the five-year integrated course after class 12 or finish a bachelor's degree first? Which entrance exam should you prepare for? Is CLAT the only option? What happens if your rank is not high enough for a National Law University? Which private or state law colleges are actually worth considering? And what kind of career does a law degree even lead to?",
           "These questions do not have one correct answer. They have an answer that depends on you \u2014 where you are in your education right now, what you can realistically prepare for, what your family can manage, and what kind of work you would like to do afterwards.",
@@ -732,7 +737,7 @@ export const COUNSELLING_CATEGORIES: CounsellingCategory[] = [
         ],
       },
       {
-        heading: "Preference order deserves real thought",
+        heading: "How should you order your law college preferences?",
         paragraphs: [
           "In the counselling processes that use a preference list, the order you submit interacts with your rank and category to decide where you are allotted. It should not be treated like filling in a random form, and it should not be copied from a friend or a message forwarded in a group.",
           "Understand why you are putting each option where it is. You do not want to look back later and think, \u201cI wish I had understood this before submitting my choices.\u201d",
@@ -770,7 +775,7 @@ export const COUNSELLING_CATEGORIES: CounsellingCategory[] = [
         ],
       },
       {
-        heading: "Course selection guidance",
+        heading: "Should you choose the 5-year or the 3-year LLB?",
         paragraphs: [
           "The first real fork is the five-year integrated LLB against the three-year LLB. The integrated route is taken directly after class 12 and combines a bachelor's degree \u2014 BA, BBA, BCom or BSc, depending on the college \u2014 with law. The three-year LLB is taken after graduation.",
           "Neither is inherently better. They suit different starting points. If you are certain about law at the end of class 12, the integrated route gets you there sooner. If you are not certain, or you want a different bachelor's subject first, the three-year LLB after graduation is a perfectly normal path into the profession.",
@@ -879,15 +884,16 @@ export const COUNSELLING_CATEGORIES: CounsellingCategory[] = [
     ],
     cities: ["delhi", "mumbai", "pune", "bangalore"],
     priority: "core",
+    updated: "2026-12-17",
     title: "Education, Admission & Career Counselling Services | ProCounsel",
     description:
-      "Get expert education, admission and career counselling to choose the right course, college and career path. Get personalised guidance from ProCounsel counsellors.",
+      "Career counselling after Class 10, 12 or graduation: work out which course, college and career suit your interests, strengths and budget with ProCounsel.",
     h1: "Education, Admission & Career Counselling",
     intro:
-      "You finish Class 12, open Google, and search: “Which course should I choose?” Within minutes, you have hundreds of answers. One person says engineering has the best scope. Someone else says medicine is the safest option. Your friend is preparing for management. A relative recommends a particular college. Your parents have their own suggestions. And somehow, after all that research, you are even more confused.",
+      "Career counselling is a structured conversation that helps you choose a course and career from your own interests, strengths, marks and budget rather than from other people's opinions. It is most useful after Class 10, after Class 12, or when you want to change direction. A ProCounsel counsellor talks through your options, explains what each course leads to and helps you plan the entrance exams and applications.",
     sections: [
       {
-        heading: "The problem isn't information — it's relevance",
+        heading: "Why is it so hard to choose a course?",
         paragraphs: [
           "Students today usually don't lack information. There is plenty of it. The difficult part is figuring out which information actually makes sense for you.",
           "That is where personalised guidance can make a difference. ProCounsel brings together education, admission and career guidance to help students and parents make more informed decisions about courses, colleges, admissions and future plans.",
@@ -944,7 +950,7 @@ export const COUNSELLING_CATEGORIES: CounsellingCategory[] = [
         ],
       },
       {
-        heading: "College & university selection",
+        heading: "How do you choose the right college?",
         paragraphs: [
           "Choosing a college is about more than asking, “Which college has the highest ranking?” Rankings can be useful. But they are only one part of the decision.",
           "The “best college” on the internet may not be the best college for your particular situation. That can be especially useful to remember when you have a long list of colleges and need to narrow it down to choices that actually make sense.",
@@ -960,7 +966,7 @@ export const COUNSELLING_CATEGORIES: CounsellingCategory[] = [
         ],
       },
       {
-        heading: "Course selection guidance",
+        heading: "How do you choose the right course?",
         paragraphs: [
           "Choosing a course because everyone else is choosing it can feel safe — until you realise a few months later that you don't enjoy the subject.",
           "These questions can prevent a very common mistake: choosing a course based only on popularity, marks, family pressure or what friends are doing. It doesn't mean there is one “perfect” course waiting to be discovered. Sometimes the better outcome is simply understanding your options well enough to choose one consciously.",
@@ -1013,7 +1019,7 @@ export const COUNSELLING_CATEGORIES: CounsellingCategory[] = [
         ],
       },
       {
-        heading: "How to choose a right career for yourself",
+        heading: "How do you choose the right career for yourself?",
         bullets: [
           "Interest \u2014 what actually holds your attention when nobody is marking you.",
           "Ability \u2014 what you are good at, or could realistically become good at.",

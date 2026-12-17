@@ -7,7 +7,7 @@ import QuickLeadForm from "@/components/leads/QuickLeadForm";
 import { useBlogDetail, useBlogsList } from "@/hooks/useBlogs";
 import { formatPublishedHeading } from "@/api/blogs";
 import { getAuthorImageWithFallback, getAuthorProfileByName } from "@/lib/blogAuthors";
-import { demoteBodyHeadings, dropRedundantLeadingHeading, extractBlogFaqs } from "@/lib/blogHtml";
+import { canonicalHostLinks, demoteBodyHeadings, dropEmptyHeadings, dropRedundantLeadingHeading, extractBlogFaqs, fillImageAlts } from "@/lib/blogHtml";
 import { relatedBlogs, relatedCounsellingPage } from "@/lib/blogRelated";
 import { absoluteUrl } from "@/lib/siteUrl.mjs";
 import AdSenseUnit from "@/components/ads/AdSenseUnit";
@@ -52,7 +52,10 @@ function normalizeDescriptionToHtml(text: string, title = ""): string {
   if (!trimmed) return "";
 
   const hasHtml = /<\/?[a-z][\s\S]*>/i.test(trimmed);
-  if (hasHtml) return dropRedundantLeadingHeading(sanitizeHtml(trimmed), title);
+  if (hasHtml) {
+    const body = dropRedundantLeadingHeading(dropEmptyHeadings(sanitizeHtml(trimmed)), title);
+    return canonicalHostLinks(fillImageAlts(body, title));
+  }
 
   const paragraphs = trimmed
     .split(/\n\s*\n/)

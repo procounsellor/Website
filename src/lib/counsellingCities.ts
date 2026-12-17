@@ -163,7 +163,7 @@ export function buildCityContent(c: CounsellingCity): CityContent {
 
   return {
     metaTitle: `MBA & College Admission Counselling in ${city}`,
-    metaDescription: `Admission and career counselling in ${cityState}: verified counsellors and college seniors for JEE, NEET${stateExam ? `, ${stateExam}` : ""}, CUET and study abroad, online.`,
+    metaDescription: `Admission and career counselling in ${cityState}: verified counsellors and seniors for MBA, JEE, NEET${stateExam ? `, ${stateExam}` : ""} and study abroad.`,
     keywords: [
       `college admission counselling in ${city}`,
       `career counselling in ${city}`,

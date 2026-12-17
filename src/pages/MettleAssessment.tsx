@@ -90,7 +90,7 @@ const START_FAQS: { q: string; a: string }[] = [
 const METTLE_SEO_TITLE =
   "Career Test for Students: AI Report | Mettle by ProCounsel";
 const METTLE_SEO_DESC =
-  "Take ProCounsel's Mettle career assessment: 100 questions across 9 skill areas, scored by AI into your top career matches, strengths and a personalised roadmap. Get a downloadable career report.";
+  "Take ProCounsel's Mettle career assessment: 100 questions across 9 skill areas, scored by AI into career matches and strengths.";
 const METTLE_JSONLD = [
   {
     // Modelled as a Service (a paid online career assessment), NOT a retail

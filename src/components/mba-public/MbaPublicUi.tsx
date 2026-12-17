@@ -287,7 +287,7 @@ export function FaqList({ faqs }: { faqs: Faq[] }) {
       {faqs.map((f) => (
         <div key={f.q} className="p-5">
           <h3 className="font-[Poppins] text-[15.5px] font-semibold">{f.q}</h3>
-          <p className="mt-2 text-[14px] leading-7 text-slate-700">{f.a}</p>
+          <p className="mt-2 break-words text-[14px] leading-7 text-slate-700">{f.a}</p>
         </div>
       ))}
     </div>

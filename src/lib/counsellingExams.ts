@@ -56,12 +56,13 @@ export const COUNSELLING_EXAMS: CounsellingCategory[] = [
     ],
     cities: ["mumbai", "pune", "nagpur", "nashik"],
     priority: "core",
+    updated: "2026-12-17",
     title: "MHT CET Counselling 2027 – CAP Process, Dates & Admission Guide | ProCounsel",
     description:
-      "Get complete MHT CET Counselling 2027 guidance covering CAP rounds, counselling process, college selection, choice filling, important dates and engineering admissions in Maharashtra.",
+      "MHT CET counselling 2027: how CAP registration, the merit list, the option form and seat allotment work, and how to order your college choices.",
     h1: "MHT CET Counselling 2027 – CAP Process, Dates & Admission Guide",
     intro:
-      "You have your MHT CET result. Great. But then comes the question almost every student asks: “Now what?” Getting your percentile is only the first part. You still have to figure out which colleges you can apply to, which engineering branches make sense for you, how the CAP process works, and most importantly, how to fill your choices without making a decision you may regret later. You may hear one thing from a friend, something different from a relative, and find another answer online. That is why understanding MHT CET counselling before filling your choices can make the whole process much easier.",
+      "MHT CET counselling is the Centralised Admission Process (CAP) that Maharashtra's State CET Cell runs for engineering seats. After the result you register for CAP, get your documents verified, check the merit list, fill an option form with colleges and branches in order of preference, and receive a seat through the CAP rounds. Applying for the exam does not register you for CAP; it is a separate step.",
     sections: [
       {
         heading: "What is MHT CET counselling?",
@@ -72,7 +73,7 @@ export const COUNSELLING_EXAMS: CounsellingCategory[] = [
         ],
       },
       {
-        heading: "What happens after the result?",
+        heading: "What happens after the MHT CET result?",
         paragraphs: [
           "Once the entrance exam result is available, students generally move towards the admission process. The broad journey looks like this: result, CAP registration, document verification, merit list, option or choice filling, seat allotment, seat acceptance and reporting, then further CAP rounds if applicable. That is the basic flow of MHT CET engineering admission.",
           "The exact process, dates, eligibility rules and instructions can change from year to year. For 2027 admissions, always check the latest notification issued by the Maharashtra CET Cell before taking any important step. Do not rely on an old video or a screenshot someone forwarded on WhatsApp.",
@@ -87,7 +88,7 @@ export const COUNSELLING_EXAMS: CounsellingCategory[] = [
         ],
       },
       {
-        heading: "How the MHT CET option form works",
+        heading: "How does the MHT CET option form work?",
         paragraphs: [
           "The MHT CET option form is one of the most important parts of counselling. Think of it as telling the system: “if these options are available to me, this is how I would like to be considered”.",
           "Suppose you are interested in Computer Science, IT and AI or Data Science. You may have several combinations of those branches across different engineering colleges. Do not simply copy your friend's list — they may have a different percentile, category, budget or career preference. Maybe your friend wants Computer Science at any cost, while you would happily choose IT at a college closer to home. Neither decision is automatically right or wrong.",
@@ -120,7 +121,7 @@ export const COUNSELLING_EXAMS: CounsellingCategory[] = [
         ],
       },
       {
-        heading: "CAP rounds and seat allotment",
+        heading: "How do CAP rounds and seat allotment work?",
         paragraphs: [
           "CAP rounds are the stages through which eligible students are considered for available seats, based on the applicable rules, merit, preferences and seat availability. This is why two students with similar percentiles may not receive the same college and branch.",
           "After an allotment, do not panic and do not assume everything is over. Read the instructions for that particular round and understand what you need to do — whether that means accepting a seat, reporting, or taking part in a later round.",
@@ -134,14 +135,14 @@ export const COUNSELLING_EXAMS: CounsellingCategory[] = [
         ],
       },
       {
-        heading: "How to build a preference list",
+        heading: "How do you build a preference list?",
         paragraphs: [
           "One simple way is to divide your choices into three groups: dream choices you would really like even if they are competitive, realistic choices based on your percentile and category, and safer choices where you have a better chance and would still be comfortable studying.",
           "But “safe” does not mean choosing a college you do not want just because you think you might get it. Ask yourself: if I actually get this seat, will I be happy studying here for four years? That question is surprisingly useful.",
         ],
       },
       {
-        heading: "Important dates for 2027",
+        heading: "When is MHT CET CAP 2027?",
         paragraphs: [
           "The exact 2027 CAP schedule should be followed from the official Maharashtra CET Cell notification. CAP registration, document verification, the provisional and final merit lists, option form filling, each CAP round and reporting to the institute are all announced there.",
           "Do not use dates from an older admission cycle as though they apply to 2027.",
@@ -211,15 +212,16 @@ export const COUNSELLING_EXAMS: CounsellingCategory[] = [
     tools: [],
     cities: ["bangalore", "mysore", "mangalore"],
     priority: "growth",
+    updated: "2026-12-17",
     title: "COMEDK Counselling 2027 \u2013 College Selection & Admission Guide | ProCounsel",
     description:
-      "Get complete COMEDK counselling 2027 guidance for college selection, choice filling, counselling process, fees, cutoffs and engineering admissions through COMEDK.",
+      "COMEDK counselling 2027: how registration, choice filling and seat allotment work, how to read cut-offs, and how to choose a college and branch.",
     h1: "COMEDK Counselling 2027 \u2013 College Selection & Admission Guide",
     intro:
-      "You have your COMEDK rank. Finally, one big part is over. But then the questions start. Which college can I get? Should I choose Computer Science or take another branch at a better college? How many colleges should I put in my list? You may open five different websites and find five different opinions. Your friend may say “put this college first”. Someone may send you last year\u2019s cut-off list and tell you that you have a sure chance. But your COMEDK rank, preferred branch, budget, location and career plans are your own, which is why counselling should not be treated as simply filling a form and waiting for a seat.",
+      "COMEDK counselling is the online process that gives engineering seats in Karnataka's participating private colleges to students with a COMEDK UGET rank. You register, complete document verification, fill college and branch choices in order, and then accept the seat you are allotted or wait for a later round, as that year's rules allow. Your rank, the order of your choices and the seats available decide the result.",
     sections: [
       {
-        heading: "Start with the right question",
+        heading: "What should you think about before choosing a college?",
         paragraphs: [
           "Getting admission into an engineering college is important, but choosing the right option needs more thought than looking at the college name. Suppose you have to choose between Computer Science at one college and Electronics at another. Which one is better? There is no universal answer.",
           "One student may strongly prefer Computer Science and be willing to compromise on location. Another may prefer Electronics because it matches their interests. Someone else may have a fixed budget. Instead of asking only “which college can I get?”, try asking “which of the colleges I can get actually make sense for me?”",
@@ -233,7 +235,7 @@ export const COUNSELLING_EXAMS: CounsellingCategory[] = [
         ],
       },
       {
-        heading: "The COMEDK counselling process",
+        heading: "How does the COMEDK counselling process work?",
         paragraphs: [
           "The exact procedure can change from one admission year to another, so always check the official COMEDK notification for 2027.",
           "Broadly, the process involves the counselling notification, registration, document or candidate verification requirements, choice filling, submission or locking of choices where applicable, seat allotment, seat acceptance or fee payment as applicable, reporting and admission formalities, and further rounds if applicable.",
@@ -255,7 +257,7 @@ export const COUNSELLING_EXAMS: CounsellingCategory[] = [
         ],
       },
       {
-        heading: "Choosing your branch",
+        heading: "Which branch should you choose?",
         paragraphs: [
           "Choosing an engineering branch because everyone says it has “scope” can be risky. Before putting a branch high on your list, ask whether you understand what you will study, whether you find the subjects interesting, and whether you are choosing it because you want it or because your friends are.",
           "Computer Science, Information Science, Electronics, Electrical, Mechanical and Civil have different subjects and career directions. You do not need your entire career figured out at 17 or 18, but you should understand what you are choosing.",
@@ -275,7 +277,7 @@ export const COUNSELLING_EXAMS: CounsellingCategory[] = [
         ],
       },
       {
-        heading: "Common mistakes",
+        heading: "What mistakes should you avoid in COMEDK counselling?",
         paragraphs: [
           "Students sometimes fill choices without researching the colleges, copy a friend\u2019s list, or select only a handful of options because they are worried about getting a lower preference. Another common mistake is ignoring branch preference altogether.",
           "Some students forget to check eligibility, enter information incorrectly or miss an important deadline. And do not assume the first allotment is necessarily the end of the process \u2014 depending on the rules and rounds, there may be further opportunities. The simple rule is to read the instructions for the specific round you are taking part in.",
@@ -348,11 +350,27 @@ export const COUNSELLING_EXAMS: CounsellingCategory[] = [
     ],
     cities: ["delhi", "mumbai", "pune", "bangalore", "kota"],
     priority: "core",
+    keyDates: {
+      title: "What are the JEE Main 2027 dates before counselling?",
+      rows: [
+        { event: "Session 1 city intimation slip", date: "30 December 2026" },
+        { event: "Session 1 admit card", date: "From 13 January 2027" },
+        { event: "Session 1 exam", date: "20, 21, 22, 23, 24 and 28 January 2027" },
+        { event: "Session 2 exam", date: "April 2027" },
+        { event: "JoSAA counselling", date: "Not announced yet" },
+      ],
+      note: "Session dates from the National Testing Agency's JEE (Main) 2027 notice.",
+    },
+    sources: [
+      { title: "JEE Main official website (jeemain.nta.nic.in)", url: "https://jeemain.nta.nic.in/" },
+      { title: "JoSAA (josaa.nic.in)", url: "https://josaa.nic.in/" },
+    ],
+    updated: "2026-12-17",
     title: `JEE Counselling ${ADMISSION_YEAR}: JoSAA, Choice Filling & College Selection | ProCounsel`,
     description: `JEE counselling ${ADMISSION_YEAR}: how JoSAA and state counselling work after JEE Main, how to order your choices, and picking a branch and college for your rank. Free expert help.`,
     h1: `JEE Counselling ${ADMISSION_YEAR}: JoSAA, Choice Filling and College Selection`,
     intro:
-      "Your JEE Main result is finally out. You check your percentile, then your rank, and for a little while you feel relieved. Then someone asks: “So, which college are you getting?” And suddenly you are confused again. You know your rank, but not what it actually means for your options. Should you go through JoSAA? Is there state counselling too? Which branch should you choose? If those questions are running around in your head, you are not alone — the period after JEE Main can be almost as confusing as the preparation itself.",
+      "JEE counselling is how a JEE rank becomes a college seat. JoSAA allots seats at the NITs, IIITs and other centrally funded institutes on JEE Main ranks, and at the IITs on JEE Advanced ranks. Several states and private universities also admit on JEE Main scores through their own processes. In each one you register, fill your choices in order of preference, and accept, upgrade or leave the seat you are given.",
     sections: [
       {
         heading: "Ask one more question than everyone else",
@@ -363,14 +381,14 @@ export const COUNSELLING_EXAMS: CounsellingCategory[] = [
         ],
       },
       {
-        heading: "Turning a rank into a college list",
+        heading: "How do you turn a JEE rank into a college list?",
         paragraphs: [
           "After JEE Main, many students know their rank but do not know how to turn it into a practical list. This is where JEE admission counselling becomes useful: a counsellor can help you understand which routes may apply, which colleges and branches to explore, and how to compare them.",
           "Previous cut-off trends can give useful context — if a college closed at a particular rank last year, that tells you something. But it should not be treated as a guarantee that you will get the same college at the same rank this year. The goal is a realistic picture of your options rather than hopes pinned on one college.",
         ],
       },
       {
-        heading: "The JEE counselling process",
+        heading: "How does the JEE counselling process work?",
         paragraphs: [
           "The process can look complicated when you first see the instructions, but the idea is straightforward: JEE Main result, identify eligible counselling routes, registration, choice filling, choice locking or submission, seat allotment, seat acceptance or further action, then reporting and admission.",
           "For eligible candidates, JoSAA counselling is one important route for the participating institutes. But do not assume every JEE Main student follows exactly the same process — depending on your situation you may also need to look at state counselling or other applicable admission routes.",
@@ -385,7 +403,7 @@ export const COUNSELLING_EXAMS: CounsellingCategory[] = [
         ],
       },
       {
-        heading: "State counselling for JEE Main",
+        heading: "How does state counselling for JEE Main work?",
         paragraphs: [
           "State counselling for JEE Mains can be relevant if you are looking at engineering colleges through a particular state’s admission system. But do not assume every state follows the same rules.",
           "Eligibility can depend on things such as domicile, academic qualifications, JEE Main performance, category and the participating colleges. Being eligible for a state process does not automatically mean you are eligible for every seat or college within it. Read the current official rules before registering.",
@@ -399,7 +417,7 @@ export const COUNSELLING_EXAMS: CounsellingCategory[] = [
         ],
       },
       {
-        heading: "Choosing a branch, not just a college",
+        heading: "Should you choose the branch or the college?",
         paragraphs: [
           "You spend months preparing for JEE, and then the discussion suddenly becomes “which college has the highest cut-off?” That is not enough. Computer Science, Information Technology, Electronics and Communication, Electrical, Mechanical, Civil and other specialised branches lead in different directions.",
           "Do not select a branch only because everyone says it has scope. Ask whether you actually like the subjects you will be studying. If you enjoy coding and problem solving, a computing branch may suit you. If you enjoy electronics and circuits, ECE may be worth exploring. You do not need to know what job you will do at 25, but you should have some idea of what you do not mind studying for four years.",
@@ -482,12 +500,13 @@ export const COUNSELLING_EXAMS: CounsellingCategory[] = [
     tools: [],
     cities: ["kolkata"],
     priority: "growth",
+    updated: "2026-12-17",
     title: "WBJEE Counselling 2027 – College Selection & Admission Guide | ProCounsel",
     description:
-      "Get expert WBJEE counselling 2027 guidance for college selection, choice filling, counselling process, cutoffs, seat allotment and engineering admissions in West Bengal.",
+      "WBJEE counselling 2027: how online registration, choice filling and seat allotment work for West Bengal engineering colleges, and how to order choices.",
     h1: "WBJEE Counselling 2027 – College Selection & Admission Guide",
     intro:
-      "Your WBJEE result is out. You have your rank in front of you, maybe you have already checked a few cut-off lists, and now the questions have started. Which college can I get? Should I choose CSE at a different college or my preferred branch at a better-known one? What if I do not get my first choice? Honestly, this is where things can get more confusing than the exam itself. A WBJEE rank is an important milestone, but it is only the starting point — now you have to turn it into actual college and branch choices.",
+      "WBJEE counselling is the online process through which the West Bengal Joint Entrance Examinations Board allots engineering, technology, pharmacy and architecture seats in the state. After your rank is declared you register, fill and lock your college and branch choices, and then accept the seat you are allotted or stay in for a later round, as that year's rules allow. Dates change each year, so follow the official notice.",
     sections: [
       {
         heading: "College selection is not a competition",
@@ -504,21 +523,21 @@ export const COUNSELLING_EXAMS: CounsellingCategory[] = [
         ],
       },
       {
-        heading: "The WBJEE admission process",
+        heading: "What is the WBJEE admission process?",
         paragraphs: [
           "The WBJEE admission process generally involves taking part in the applicable counselling procedure, registering within the prescribed window, making college and branch preferences, and responding appropriately to seat allotment.",
           "The exact rules, deadlines, fees, documents and number of rounds can change from year to year. Do not depend completely on what a senior did two years ago — always check the latest official notification for your admission year.",
         ],
       },
       {
-        heading: "What the counselling process looks like",
+        heading: "What are the steps in WBJEE counselling?",
         paragraphs: [
           "The broad journey is easier to understand than the instructions make it look: result and rank, check eligibility, counselling registration, choice filling, choice submission or locking where applicable, seat allotment, seat acceptance, then reporting and admission.",
           "In simple terms, you first become part of the applicable process. Then you tell the system which college and branch combinations you prefer. Based on the applicable rules, merit, your preferences and seat availability, a seat may be allotted. If you do not get your first choice, that does not automatically mean something has gone wrong — depending on the rules of that round, there may be further options.",
         ],
       },
       {
-        heading: "Registration, online",
+        heading: "How do you register for WBJEE counselling?",
         paragraphs: [
           "WBJEE counselling registration matters because you generally need to complete it before taking part in the later stages. Keep your relevant academic and WBJEE information available, along with the documents and details requested in the official instructions.",
           "Before submitting anything, check your personal information carefully. A small mistake in an important form can create unnecessary trouble later. For registration for counselling of WBJEE online, follow the official counselling portal and the instructions applicable to your admission year, keep your login details safe and keep a record of important submissions.",
@@ -526,7 +545,7 @@ export const COUNSELLING_EXAMS: CounsellingCategory[] = [
         ],
       },
       {
-        heading: "Choice filling and seat allotment",
+        heading: "How do choice filling and seat allotment work?",
         paragraphs: [
           "During counseling for WBJEE, choice filling deserves serious attention. Do not simply arrange colleges by popularity — think about the combination of college, branch, fees, location, rank and career interests.",
           "You may have a dream option at the top, followed by realistic choices and then options you would genuinely be comfortable accepting. Previous-year cut-offs can help you understand trends, but they are not promises for 2027: demand, preferences, seat availability and other factors all affect the outcome.",
@@ -610,12 +629,13 @@ export const COUNSELLING_EXAMS: CounsellingCategory[] = [
     tools: [],
     cities: ["chennai", "delhi"],
     priority: "growth",
+    updated: "2026-12-17",
     title: "SRMJEEE Counselling 2027 – SRM Admission & College Guide | ProCounsel",
     description:
-      "Get expert SRMJEEE counselling 2027 guidance for SRM BTech admission, rank-based course selection, counselling process, choice filling and admission guidance.",
+      "SRMJEEE counselling 2027: what happens after the SRM result, how choice filling works, and how to compare SRM campuses and BTech branches.",
     h1: "SRMJEEE Counselling 2027 – SRM Admission & College Guide",
     intro:
-      "You finally have your SRMJEEE result. Maybe you are happy with it, maybe you are still working out what the rank means, or maybe you are already comparing SRM campuses and B.Tech courses on your phone. Then the questions start. Which campus should I choose? Which branch makes sense for me? What should I put first? This is where many students realise that writing the exam was the easier part — the difficult part is deciding what to do with the result.",
+      "SRMJEEE counselling is the admission stage that follows SRM Institute of Science and Technology's own BTech entrance exam. You use your SRMJEEE rank to choose a campus and branch, fill your preferences in order, and complete the fee and admission steps for the seat you are offered. It covers SRM's own campuses only, so compare it with your JEE Main or state options before you pay.",
     sections: [
       {
         heading: "Rank matters, but it is not the whole decision",
@@ -633,7 +653,7 @@ export const COUNSELLING_EXAMS: CounsellingCategory[] = [
         ],
       },
       {
-        heading: "The admission journey",
+        heading: "What happens after the SRMJEEE result?",
         paragraphs: [
           "Once your result is available, the focus shifts from preparing for an exam to making an admission decision. This is where SRMJEE counselling matters: registration, course or campus preferences, choice filling, allotment or offer-related steps, fee considerations and admission formalities all need attention.",
           "The broad journey looks like this: SRMJEEE, result or rank, check eligibility, admission or counselling steps, course and campus preferences, choice filling or selection, allotment or offer, fee or confirmation, then admission formalities.",
@@ -641,14 +661,14 @@ export const COUNSELLING_EXAMS: CounsellingCategory[] = [
         ],
       },
       {
-        heading: "Choosing a B.Tech branch",
+        heading: "Which B.Tech branch should you choose?",
         paragraphs: [
           "Choosing a branch is a bigger decision than picking the course with the highest demand. You might be considering Computer Science or a related specialisation, Electronics and Communication, Electrical and Electronics, Mechanical, Civil or another field.",
           "Before deciding, ask a few honest questions. Do I actually enjoy the subjects involved? Am I choosing this because I like it, or because everyone keeps telling me it has scope? What kind of work could it lead towards? Would I be comfortable studying these subjects for four years? There is no single best B.Tech course for everyone.",
         ],
       },
       {
-        heading: "Comparing campuses",
+        heading: "How do you compare SRM campuses?",
         paragraphs: [
           "Choosing an SRM option is not just about recognising the name of a campus. Look at the things that will actually affect your experience: the course, curriculum, faculty, infrastructure, student environment, internship opportunities, placement trends, facilities, location and overall cost.",
           "One question students struggle with is whether to choose their preferred branch or a different branch at a campus they like more. If you are very clear about the kind of engineering work you want to explore, the branch may carry more weight. If you are still exploring and strongly prefer a particular campus, your priorities may differ. Talk it through with your parents, but do not let the loudest opinion in the room decide.",
@@ -663,7 +683,7 @@ export const COUNSELLING_EXAMS: CounsellingCategory[] = [
         ],
       },
       {
-        heading: "Choice filling done properly",
+        heading: "How should you fill your SRMJEEE choices?",
         paragraphs: [
           "This is one stage where spending a little extra time saves a lot of confusion later. SRMJEEE choice filling should reflect what you want, not what your friend wants.",
           "Imagine Computer Science is your first preference, but you also like Electronics and Communication and would be comfortable considering it. Instead of keeping only one option and having no backup, think about how your preferences should be arranged based on your interests, campus preference and practical considerations.",
@@ -737,12 +757,13 @@ export const COUNSELLING_EXAMS: CounsellingCategory[] = [
     tools: [],
     cities: ["bangalore", "mangalore"],
     priority: "growth",
+    updated: "2026-12-17",
     title: "MET Counselling 2027 – Manipal Admission & Choice Filling Guide | ProCounsel",
     description:
-      "Get expert MET Counselling 2027 guidance for Manipal admission, rank-based course selection, counselling process, choice filling and BTech admission guidance.",
+      "MET counselling 2027: what happens after the Manipal result, how course and campus choice filling works, and how to compare BTech branches and fees.",
     h1: "MET Counselling 2027 – Manipal Admission & Choice Filling Guide",
     intro:
-      "You have finished MET, your result or rank is in front of you, and now comes the part many students find surprisingly confusing. “Okay, I got my rank. What do I do now?” That question usually turns into ten more: which B.Tech course should I choose, which campus should I prefer, how does counselling work, what happens during choice filling, and if my first preference is not available, what then? The goal here is not simply to find a seat. It is to understand your options and make a sensible decision about your course, campus and admission.",
+      "MET counselling is the admission stage that follows the Manipal Entrance Test, run by Manipal Academy of Higher Education. Once your rank is out you choose BTech courses and campuses in order of preference, get an allotment based on your rank, and pay the fee to confirm it. MET covers Manipal's own programmes only, so compare the offer with your JEE Main or state counselling options before paying.",
     sections: [
       {
         heading: "A Manipal decision is not based on rank alone",
@@ -753,21 +774,21 @@ export const COUNSELLING_EXAMS: CounsellingCategory[] = [
         ],
       },
       {
-        heading: "What counselling actually helps with",
+        heading: "What does MET counselling help with?",
         paragraphs: [
           "This is where Manipal MET counselling guidance can be useful. A counsellor can help you understand the admission journey, compare BTech courses and campuses, look at the options realistically, understand applicable eligibility requirements and review previous information without treating it as a guarantee.",
           "It can also help answer practical questions: should I keep my preferred branch even if another course seems more popular, which alternatives should I keep, and am I choosing this course because I actually like it or because everyone around me recommends it? Good Manipal edu counselling is not about making the decision for you \u2014 it is about helping you see it clearly.",
         ],
       },
       {
-        heading: "The MET counselling process",
+        heading: "How does the MET counselling process work?",
         paragraphs: [
           "The broad journey is easier to follow than the instructions suggest: MET, result or rank, eligibility, counselling or admission participation, course and campus preferences, choice filling or selection, allotment or offer, fee confirmation, then admission formalities.",
           "The exact stages, dates, choice rules and allotment procedures can vary, so do not assume that something followed in an earlier admission year will be identical in 2027. Always refer to the latest official Manipal instructions for your programme.",
         ],
       },
       {
-        heading: "Manipal B.Tech admission and eligibility",
+        heading: "How does Manipal B.Tech admission work?",
         paragraphs: [
           "The Manipal BTech admission journey involves several connected decisions — from meeting the applicable entrance and academic requirements to completing the application, understanding your result, selecting a course and taking part in the relevant admission process. Your eligibility affects your options, your options affect your preference list, and your preference list should reflect the course and college experience you actually want.",
           "Students frequently search for the Manipal University eligibility criteria for B Tech because they want to know whether they qualify for a particular programme. The answer can depend on the qualifying examination, required subjects, academic performance, entrance examination requirements and programme-specific conditions.",
@@ -782,7 +803,7 @@ export const COUNSELLING_EXAMS: CounsellingCategory[] = [
         ],
       },
       {
-        heading: "Comparing courses and campuses",
+        heading: "How do you compare Manipal courses and campuses?",
         paragraphs: [
           "Do not stop at the name of the campus or programme. Look at the campus environment, curriculum, faculty, infrastructure, internship opportunities, placement trends, fees, location, facilities and the kind of academic experience you want.",
           "The most common dilemma is whether to choose your preferred branch at one campus or a different branch at another. There is no universal answer. If you are very clear about the field you want to study, the branch may carry more weight. If the overall campus experience matters more, your priorities may differ. Your budget and long-term career plans matter too.",
@@ -1067,12 +1088,24 @@ export const COUNSELLING_EXAMS: CounsellingCategory[] = [
     ],
     cities: ["mumbai", "delhi", "bangalore", "pune"],
     priority: "growth",
+    keyDates: {
+      title: "When is XAT 2027, and when is the result?",
+      rows: [
+        { event: "Registration closed", date: "11 December 2026" },
+        { event: "Admit card", date: "From 20 December 2026 (tentative)" },
+        { event: "XAT 2027 exam", date: "Sunday, 3 January 2027, 2:00 to 5:00 PM" },
+        { event: "Result", date: "Last week of January 2027 (expected)" },
+      ],
+      note: "Dates from xatonline.in. Each XAT college sets its own application deadline, so check its admission page too.",
+    },
+    sources: [{ title: "XAT 2027 official website (xatonline.in)", url: "https://xatonline.in/" }],
+    updated: "2026-12-17",
     title: "XAT Counselling 2027 – MBA College & Admission Guidance | ProCounsel",
     description:
-      "Get expert XAT counselling 2027 guidance for MBA college selection, percentile-based shortlisting, XLRI admissions and the XAT admission process.",
+      "XAT counselling 2027: what to do after the 3 January exam, how XLRI and other XAT colleges shortlist, and how to build an MBA college list.",
     h1: "XAT Counselling 2027 – MBA College & Admission Guidance",
     intro:
-      "XAT 2027 is on 3 January 2027 (2:00 to 5:00 PM), and XLRI expects to declare the result in the last week of January 2027. When your score arrives, the real question starts: “so… which colleges should I apply to now?” Within an hour you have a dozen tabs open — cut-off lists, rankings, a YouTube video, a forum thread. One says one thing, another says the opposite. A friend tells you to apply somewhere. A parent asks about XLRI. This page is for that moment. Not to explain what XAT is, but to help you work out what to do with the score you have.",
+      "XAT counselling is help with the decisions between the XAT exam and an MBA offer. XAT 2027 is on 3 January 2027 (2:00 to 5:00 PM), and XLRI expects to declare the result in the last week of January 2027. There is no common counselling for XAT colleges: each institute has its own application, cut-off, interview and deadline, so you build your own shortlist and apply to each one.",
     sections: [
       {
         heading: "Choosing a college is three decisions at once",
@@ -1083,14 +1116,14 @@ export const COUNSELLING_EXAMS: CounsellingCategory[] = [
         ],
       },
       {
-        heading: "When you do not know where to begin",
+        heading: "Where should you begin after the XAT result?",
         paragraphs: [
           "The first useful thing counselling does is narrow the field. Instead of comparing forty B-schools, you start with your own profile — your score, academics, eligibility and what you want out of the two years.",
           "From there it becomes possible to shortlist realistically, compare programmes rather than names, understand which specialisations suit you and check eligibility before you spend an application fee. That is far more useful than another list of top colleges.",
         ],
       },
       {
-        heading: "What XAT admission counselling covers",
+        heading: "What does XAT admission counselling cover?",
         paragraphs: [
           "After the result the practical work begins: applications, eligibility, admission criteria, deadlines, selection stages and comparing whatever opportunities you receive.",
           "Here is the important part. There is not one counselling process that works identically for every institute accepting XAT. Each college can have its own application, its own criteria and its own selection rounds. So XAT admission counselling is less about a single process and more about understanding the specific colleges you are interested in, one at a time, before their deadlines pass.",
@@ -1121,7 +1154,7 @@ export const COUNSELLING_EXAMS: CounsellingCategory[] = [
         ],
       },
       {
-        heading: "What a personalised process actually looks like",
+        heading: "What does a personalised process look like?",
         bullets: [
           "Start with your XAT score and your overall profile, not with a college list.",
           "Look at your academic background, eligibility and any other relevant factors.",
@@ -1136,7 +1169,7 @@ export const COUNSELLING_EXAMS: CounsellingCategory[] = [
         ],
       },
       {
-        heading: "About the XAT score college predictor",
+        heading: "Can a college predictor tell you your XAT chances?",
         paragraphs: [
           "Almost everyone looks for an XAT score college predictor within a day of the result, and the reason is obvious — you want a quick answer to “where can I get in?”",
           "A predictor can be a reasonable starting point. It helps you see which colleges are worth exploring and gives you a first shortlist to work from.",
@@ -1144,14 +1177,14 @@ export const COUNSELLING_EXAMS: CounsellingCategory[] = [
         ],
       },
       {
-        heading: "How MBA admission through XAT works",
+        heading: "How does MBA admission through XAT work?",
         paragraphs: [
           "The journey is simpler than it looks: XAT, result, score and percentile, college shortlisting, applications, institute-specific selection, admission.",
           "MBA admission through XAT can open doors at a number of management institutes, but each one can set its own rules. Before you apply anywhere, check that institute’s current official information rather than assuming last year’s process still holds.",
         ],
       },
       {
-        heading: "What XAT score counselling really answers",
+        heading: "What can you do with your XAT score?",
         paragraphs: [
           "When students search for XAT score counselling, they are usually asking one thing: what can I realistically do with this score?",
           "The honest answer involves building an ambitious set of options and a realistic one, comparing colleges properly, factoring in fees and thinking about where you want to work afterwards. Your score is one input into that. It is not the entire picture, and it certainly is not a single cut-off number that decides everything.",

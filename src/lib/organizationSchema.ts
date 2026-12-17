@@ -25,7 +25,7 @@ export const ORGANIZATION_LOGO = absoluteUrl("/logo.png");
 export const ORGANIZATION_SAME_AS = [
   "https://www.linkedin.com/company/procounsel-by-catalystai/",
   "https://www.instagram.com/procounsel.co.in/",
-  "https://www.facebook.com/share/17GiZ34K46/",
+  "https://www.facebook.com/profile.php?id=61581161262919",
   "https://x.com/procounsel2025",
 ];
 

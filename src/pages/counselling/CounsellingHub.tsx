@@ -46,7 +46,7 @@ export default function CounsellingHub() {
     <>
       <PageSEO
         title="College Admission Counselling in India – City-wise Career Guidance"
-        description="Find expert college admission and career counselling in your city across India. Connect with verified counsellors and college seniors for JEE, NEET, CUET, state exams, study abroad and course selection — online, one-on-one."
+        description="Find college admission and career counselling in your city: verified counsellors and college seniors for MBA, JEE, NEET, law and study abroad, online."
         canonical="/counselling"
         keywords="college admission counselling in India, career counselling near me, education consultant India, career counsellor, study abroad counselling, college admission guidance"
         jsonLd={jsonLd}

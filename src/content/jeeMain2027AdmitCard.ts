@@ -49,7 +49,7 @@ export const UPDATED = { iso: "2026-12-11", label: "11 Dec 2026" };
 
 export const TITLE = "JEE Main 2027 Admit Card & City Intimation Slip";
 export const DESCRIPTION =
-  "JEE Main 2027 Session 1 city intimation slip (30 Dec 2026) and admit card (from 13 Jan 2027): how to download, what to carry, reporting time and fixing errors.";
+  "JEE Main 2027 Session 1 city intimation slip (30 Dec 2026) and admit card (from 13 Jan 2027): how to download it and what to carry.";
 export const H1 = "JEE Main 2027 Admit Card and City Intimation Slip (Session 1)";
 
 export const OFFICIAL_SITE = { label: "jeemain.nta.nic.in", url: "https://jeemain.nta.nic.in/" };

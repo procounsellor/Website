@@ -139,7 +139,7 @@ export const EXAM_GUIDES: ExamGuide[] = [
     conductedBy: "National Testing Agency (NTA)",
     officialSite: { label: "neet.nta.nic.in", url: "https://neet.nta.nic.in/" },
     title: `NEET UG ${Y}: Exam Pattern, Eligibility, Dates & Colleges`,
-    description: `NEET UG ${Y} explained: who can apply, the exam pattern and marking, the usual timeline, MBBS and BDS colleges that admit through NEET, cut-offs and free NEET rank and college predictors.`,
+    description: `NEET UG ${Y} explained: who can apply, the exam pattern and marking, the usual timeline, MBBS and BDS colleges, cut-offs and free predictors.`,
     h1: `NEET UG ${Y}: Exam Pattern, Eligibility, Dates and Colleges`,
     answer: `NEET UG is the single national entrance test for MBBS, BDS and AYUSH courses in India, conducted by the National Testing Agency (NTA). In recent years it has been a 3-hour pen-and-paper test of 180 compulsory questions in Physics, Chemistry and Biology, for 720 marks, with 4 marks for a correct answer and 1 deducted for a wrong one. NEET UG ${Y} dates are not announced yet: check neet.nta.nic.in.`,
     overview: [
@@ -249,7 +249,7 @@ export const EXAM_GUIDES: ExamGuide[] = [
     conductedBy: "National Testing Agency (NTA)",
     officialSite: { label: "jeemain.nta.nic.in", url: "https://jeemain.nta.nic.in/" },
     title: `JEE Main ${Y}: Exam Dates, Pattern, Eligibility & Colleges`,
-    description: `JEE Main ${Y}: session dates as announced by NTA, eligibility, the Paper 1 pattern and marking, NITs, IIITs and other colleges that admit through JEE Main, cut-offs and free JEE predictors.`,
+    description: `JEE Main ${Y}: session dates from NTA, eligibility, Paper 1 pattern and marking, NITs and IIITs that admit through it, cut-offs and free predictors.`,
     h1: `JEE Main ${Y}: Exam Dates, Pattern, Eligibility and Colleges`,
     answer: `JEE Main is the national engineering entrance test conducted by NTA in two sessions a year. Its Paper 1 (B.E./B.Tech) is the route into NITs, IIITs and other centrally funded institutes through JoSAA, and the qualifying test for JEE Advanced.${JEE_MAIN_DATES.length ? ` NTA has announced Session 1 of JEE Main ${Y} for ${JEE_MAIN_DATES[0].when.replace(/^Session 1: /, "")}.` : ` JEE Main ${Y} dates are not announced yet: check jeemain.nta.nic.in.`}`,
     overview: [
@@ -365,7 +365,7 @@ export const EXAM_GUIDES: ExamGuide[] = [
     conductedBy: "One of the IITs, in rotation, for the Joint Admission Board",
     officialSite: { label: "jeeadv.ac.in", url: "https://jeeadv.ac.in/" },
     title: `JEE Advanced ${Y}: Eligibility, Exam Pattern, Dates & IITs`,
-    description: `JEE Advanced ${Y}: who can register after JEE Main, the two-paper format, attempt and age rules, the usual timeline, and how IIT seats are allotted through JoSAA.`,
+    description: `JEE Advanced ${Y}: who can register after JEE Main, the two-paper format, attempt and age rules, the timeline and how JoSAA allots IIT seats.`,
     h1: `JEE Advanced ${Y}: Eligibility, Exam Pattern, Dates and IITs`,
     answer: `JEE Advanced is the entrance test for the IITs. Only the top candidates in JEE Main Paper 1 can register. It has two compulsory 3-hour papers, each covering Physics, Chemistry and Mathematics, and IIT seats are then allotted on JEE Advanced ranks through JoSAA. JEE Advanced ${Y} dates are not announced yet: check jeeadv.ac.in.`,
     overview: [
@@ -466,7 +466,7 @@ export const EXAM_GUIDES: ExamGuide[] = [
     conductedBy: "State Common Entrance Test Cell, Maharashtra",
     officialSite: { label: "cetcell.mahacet.org", url: "https://cetcell.mahacet.org/" },
     title: `MHT-CET ${Y}: Exam Pattern, Eligibility, Dates & Colleges`,
-    description: `MHT-CET ${Y} (PCM) explained: eligibility, the paper pattern and marking, the usual timeline, engineering colleges in Maharashtra that admit through CAP, cut-offs and a free MHT-CET college predictor.`,
+    description: `MHT-CET ${Y} (PCM) explained: eligibility, paper pattern, marking, timeline, engineering colleges that admit through CAP, cut-offs and a free predictor.`,
     h1: `MHT-CET ${Y}: Exam Pattern, Eligibility, Dates and Colleges`,
     answer: `MHT-CET is Maharashtra's entrance test for engineering, pharmacy and agriculture degrees, conducted by the State CET Cell. The PCM group has two papers: Mathematics (50 questions, 100 marks) and Physics with Chemistry (100 questions, 100 marks), 90 minutes each, with no negative marking. Seats are then allotted through CAP counselling. The CET Cell's tentative MHT-CET 2027 dates are ${MHTCET_PCM} for PCM, and ${MHTCET_PCB} for PCB.`,
     overview: [
@@ -576,7 +576,7 @@ export const EXAM_GUIDES: ExamGuide[] = [
     conductedBy: "Consortium of National Law Universities",
     officialSite: { label: "consortiumofnlus.ac.in", url: "https://consortiumofnlus.ac.in/clat-2027/" },
     title: `${CLAT}: Answer Key, Exam Pattern, Eligibility, NLUs`,
-    description: `${CLAT} explained: the provisional answer key and objections, exam pattern and marking, eligibility, the 26 National Law Universities that admit through CLAT, counselling, and other law colleges that accept CLAT.`,
+    description: `${CLAT} explained: the provisional answer key and objections, exam pattern, eligibility, the 26 National Law Universities, counselling and other colleges.`,
     h1: `${CLAT}: Answer Key, Exam Pattern, Eligibility and NLUs`,
     answer: `CLAT is the entrance test for the 5-year integrated LLB and the LLM at 26 National Law Universities, run by the Consortium of NLUs. ${CLAT} was held on ${CLAT_EXAM_DAY} as a 2-hour pen-and-paper test of 120 questions, with 0.25 marks deducted for each wrong answer. ${
       CLAT_OBJECTIONS_OPEN
@@ -712,7 +712,7 @@ export const EXAM_GUIDES: ExamGuide[] = [
     officialSite: { label: "cetcell.mahacet.org", url: "https://cetcell.mahacet.org/" },
     title: "MH-CET Law 2027: Exam Dates, Pattern, Eligibility & Fees",
     description:
-      "MH-CET Law 2027 for the 5-year and 3-year LLB: the CET Cell's tentative exam dates (two attempts for the 5-year LLB), exam pattern, eligibility, fees, CAP admission and the Maharashtra law colleges that use it.",
+      "MH-CET Law 2027 for the 5-year and 3-year LLB: tentative exam dates, pattern, eligibility, fees, CAP admission and Maharashtra law colleges.",
     h1: "MH-CET Law 2027: Exam Dates, Pattern, Eligibility and Fees",
     answer: `MH-CET Law is the Maharashtra State CET Cell's online entrance test for the 5-year integrated LLB and the 3-year LLB, and seats at Maharashtra law colleges are then filled through the CET Cell's centralised admission process (CAP). The CET Cell's tentative schedule puts the 5-year LLB CET on ${MHCET_LAW_5_FIRST}, with an optional second attempt on ${MHCET_LAW_5_SECOND}, and the 3-year LLB CET on ${MHCET_LAW_3}. Each paper has 120 questions in 2 hours, with no negative marking.`,
     overview: [
@@ -838,7 +838,7 @@ export const EXAM_GUIDES: ExamGuide[] = [
     conductedBy: "National Testing Agency (NTA)",
     officialSite: { label: "cuet.nta.nic.in", url: "https://cuet.nta.nic.in/" },
     title: `CUET UG ${Y}: Exam Pattern, Eligibility, Dates & Fees`,
-    description: `CUET UG ${Y} explained: who can take it, subjects and the exam pattern, marking, application fees, the usual timeline and how central and other universities admit on CUET scores.`,
+    description: `CUET UG ${Y} explained: who can take it, subjects, exam pattern, marking, fees, the usual timeline and how universities admit on CUET scores.`,
     h1: `CUET UG ${Y}: Exam Pattern, Eligibility, Dates and Fees`,
     answer: `CUET UG is the entrance test for undergraduate admission to India's central universities and many state, deemed and private universities, conducted by the National Testing Agency (NTA). In the 2026 cycle it was a computer-based test in which you chose up to 5 subjects, each a 60-minute paper of 50 questions marked +5 and −1. CUET UG ${Y} dates are not announced yet: check cuet.nta.nic.in.`,
     overview: [
@@ -944,7 +944,7 @@ export const EXAM_GUIDES: ExamGuide[] = [
     conductedBy: "National Testing Agency (NTA)",
     officialSite: { label: "exams.nta.nic.in/cuet-pg", url: "https://exams.nta.nic.in/cuet-pg/" },
     title: `CUET PG 2027: Exam Dates, Pattern, Eligibility & Fees`,
-    description: "CUET PG 2027 explained: the tentative exam dates in NTA's calendar, who can take it, the exam pattern and marking, application fees, and how universities admit on CUET PG scores.",
+    description: "CUET PG 2027 explained: tentative exam dates, who can take it, pattern and marking, fees, and how universities admit on CUET PG scores.",
     h1: "CUET PG 2027: Exam Dates, Pattern, Eligibility and Fees",
     answer: `CUET PG is the National Testing Agency's entrance test for postgraduate admission at central universities and other participating universities. NTA's exam calendar lists CUET PG 2027 tentatively on ${CUET_PG_DAYS}; application dates are not announced yet. In the 2026 cycle each paper had 75 questions in 90 minutes, marked +4 and −1.`,
     overview: [
