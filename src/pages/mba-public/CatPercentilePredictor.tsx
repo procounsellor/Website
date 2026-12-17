@@ -53,7 +53,7 @@ import {
 } from "@/lib/catPercentile";
 import PredictorApplyCard from "@/components/predictors/PredictorApplyCard";
 import { BUILD_DATE } from "@/lib/clientReady";
-import { catPageUpdated } from "@/lib/catSeason";
+import { catPageUpdated, catResultSentence } from "@/lib/catSeason";
 import { LAST_VERIFIED_ISO, formatDay } from "@/lib/mbaPublic";
 
 /** The page's CAT-season wording follows the date; so does its updated date. */
@@ -101,7 +101,7 @@ const FAQS: Faq[] = [
   },
   {
     q: "When will the CAT 2026 result come out?",
-    a: "The CAT 2026 bulletin says the result is likely by the first week of January 2027. The official percentile on your scorecard replaces any estimate.",
+    a: `${catResultSentence()} The official percentile on your scorecard replaces any estimate.`,
   },
   {
     q: "Do I need to log in, and do you store my scores?",
@@ -125,7 +125,7 @@ const fieldClass =
 /** The highest published "colleges at N percentile" page the low end of the range clears. */
 function collegesPageFor(r: PercentileRange): { to: string; band: number } | null {
   if (r.low === null) return null;
-  for (const band of [99, 95, 90, 85, 80, 70, 60]) {
+  for (const band of [99, 95, 90, 85, 80, 75, 70, 60]) {
     if (r.low >= band && isPublished(percentilePath(band))) return { to: percentilePath(band), band };
   }
   return null;
@@ -162,6 +162,8 @@ export default function CatPercentilePredictor() {
   };
 
   const colleges = result ? collegesPageFor(result.overall) : null;
+  const low = result?.overall.low ?? null;
+  const midBand = low !== null && low >= 50 && low < 85 && isPublished(MBA_PATHS.catPercentileOptions);
   const rangeText = result ? describeRange(result.overall) : "";
 
   const jsonLd = [
@@ -334,6 +336,22 @@ export default function CatPercentilePredictor() {
                       MBA colleges at {colleges.band} percentile
                     </Link>
                   )}
+                  {midBand && (
+                    <Link
+                      to={MBA_PATHS.catPercentileOptions}
+                      className="inline-flex items-center gap-2 rounded-xl border border-slate-300 bg-white px-5 py-3 text-[14px] font-semibold text-slate-800 hover:border-[#2F43F2] hover:text-[#2F43F2]"
+                    >
+                      Your options at 50 to 85 percentile
+                    </Link>
+                  )}
+                  {result.overall.low === null || result.overall.low < 50 ? (
+                    <Link
+                      to="/cat-counselling"
+                      className="inline-flex items-center gap-2 rounded-xl border border-slate-300 bg-white px-5 py-3 text-[14px] font-semibold text-slate-800 hover:border-[#2F43F2] hover:text-[#2F43F2]"
+                    >
+                      Ask an MBA counsellor what to do next
+                    </Link>
+                  ) : null}
                   <Link
                     to={ELIGIBILITY_TOOL_PATH}
                     className="inline-flex items-center gap-2 rounded-xl border border-slate-300 bg-white px-5 py-3 text-[14px] font-semibold text-slate-800 hover:border-[#2F43F2] hover:text-[#2F43F2]"

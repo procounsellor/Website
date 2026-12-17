@@ -38,7 +38,8 @@ import {
 
 const PATH = MBA_PATHS.examCalendar;
 /** When this page's copy last changed (each date carries its own source). */
-const UPDATED = "2026-12-11";
+const UPDATED = "2026-12-17";
+const PUBLISHED = "2026-12-11";
 const TITLE = "MBA Exam Calendar 2027: XAT, NMAT, CMAT Dates";
 const H1 = "MBA Entrance Exam Calendar 2027: Every Date After CAT";
 const DESCRIPTION =
@@ -152,11 +153,13 @@ function buildFaqs(today: string): Faq[] {
   const xatResult = whenOf("xat-result");
   const xatScorecard = byId("xat-scorecard");
   const snapResult = whenOf("snap-result");
-  const cmat = byId("cmat-next-cycle");
-  const cet = byId("mah-mba-cet-next-cycle");
+  const cmat = byId("cmat-exam");
+  const cet = byId("mah-mba-cet-first");
+  const cet2 = byId("mah-mba-cet-second");
   const regs = EVENTS.filter((e) => e.id.includes("registration") && e.start);
   const stillOpen = regs.filter((e) => eventStatus(e, today).kind !== "done");
-  const closed = regs.filter((e) => eventStatus(e, today).kind === "done");
+  // MAT's paper-based registration can close while the computer-based one is open: that is not a closed exam.
+  const closed = regs.filter((e) => eventStatus(e, today).kind === "done" && !stillOpen.some((o) => o.exam === e.exam));
   const catResult = byId("cat-result");
   const iima = byId("cat-iim-ahmedabad");
   return [
@@ -174,9 +177,9 @@ function buildFaqs(today: string): Faq[] {
     },
     {
       q: "When will CMAT 2027 and MAH-MBA/MMS CET 2027 be held?",
-      a: `Neither date has been announced yet.${cmat?.lastCycle ? ` In the last CMAT cycle, ${cmat.lastCycle}.` : ""}${
-        cet?.lastCycle ? ` In the last MAH-MBA/MMS CET cycle, ${cet.lastCycle}.` : ""
-      } Watch the NTA and State CET Cell websites for the notices.`,
+      a: `${cmat ? `CMAT 2027 is on ${cmat.when}, according to NTA's public notice; its bulletin calls the dates tentative. ` : ""}${
+        cet ? `MAH-MBA/MMS CET 2027 is planned for ${cet.when}${cet2 ? `, with an optional second attempt from ${cet2.when}` : ""}; the State CET Cell calls these dates tentative.` : ""
+      }`,
     },
     {
       q: "When is the CAT 2026 result?",
@@ -191,12 +194,12 @@ function buildFaqs(today: string): Faq[] {
       a: `${
         stillOpen.length
           ? `As of ${formatDay(today)}, you can still register for ${[...new Set(stillOpen.map((e) => e.exam))]
-              .map((id) => `${EXAM_LABEL[id]} (last date${stillOpen.filter((e) => e.exam === id).length > 1 ? "s" : ""} ${stillOpen.filter((e) => e.exam === id).map((e) => e.when).join(" and ")})`)
-              .join(" and ")}.`
+              .map((id) => `${EXAM_LABEL[id]} (last date${stillOpen.filter((e) => e.exam === id).length > 1 ? "s" : ""} ${stillOpen.filter((e) => e.exam === id).map((e) => `${e.when}${e.id === "cmat-late-registration" ? " with a late fee" : ""}`).join(" and ")})`)
+              .join("; ")}.`
           : `As of ${formatDay(today)}, no MBA exam on this page is taking registrations.`
       }${
         closed.length ? ` Registration has closed for ${joinNames([...new Set(closed.map((e) => EXAM_LABEL[e.exam]))])}.` : ""
-      } CMAT 2027 and MAH-MBA/MMS CET 2027 registration opens once their notices are out.`,
+      }${cet ? " MAH-MBA/MMS CET 2027 registration dates are not out yet." : ""}`,
     },
   ];
 }
@@ -242,6 +245,8 @@ export default function MbaExamCalendar() {
 
   const xat = byId("xat-exam");
   const nmat = byId("nmat-window");
+  const cmat = byId("cmat-exam");
+  const cet = byId("mah-mba-cet-first");
   const catResult = byId("cat-result");
   const mdi = byId("cat-mdi-gurgaon");
   const gdpiGuide = "/mba-resources/how-to-prepare-for-gdpi-after-cat";
@@ -254,7 +259,8 @@ export default function MbaExamCalendar() {
         {catResult?.start
           ? <>The CAT 2026 result came out on {shortDay(catResult.start)}, and IIM shortlists follow. </>
           : <>The CAT 2026 result is expected by the first week of January 2027, and IIM shortlists follow. </>}
-        CMAT 2027 and MAH-MBA/MMS CET 2027 dates are not announced yet.
+        {cmat && <>CMAT 2027 is on {cmat.when} (tentative). </>}
+        {cet && <>MAH-MBA/MMS CET 2027 is planned for {cet.when} (tentative).</>}
       </p>
       <p className="mt-3">Pick your exams below to see only your dates, and what to do at each step.</p>
     </>
@@ -277,7 +283,7 @@ export default function MbaExamCalendar() {
         canonical={PATH}
         type="article"
         jsonLd={[
-          articleJsonLd({ headline: H1, description: DESCRIPTION, path: PATH, dateModified: UPDATED, datePublished: UPDATED }),
+          articleJsonLd({ headline: H1, description: DESCRIPTION, path: PATH, dateModified: UPDATED, datePublished: PUBLISHED }),
           breadcrumbJsonLd(CRUMBS, PATH),
           faqJsonLd(faqs),
         ]}

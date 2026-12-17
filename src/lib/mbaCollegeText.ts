@@ -1,5 +1,7 @@
 import type { CatCutoffRecord, MbaCollege } from "@/data/mbaSnapshotTypes";
 import { MBA_SNAPSHOT } from "@/data/mbaSnapshot";
+import { BUILD_DATE } from "@/lib/clientReady";
+import { isPast } from "@/lib/mbaDeadlines";
 import {
   NIRF,
   describeMinimum,
@@ -123,6 +125,10 @@ export function dayOrMonth(value: string): string {
   return `${["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"][m - 1]} ${y}`;
 }
 
+/** Has an application deadline (a day, or a month when that is all the institute gives) passed? */
+export const deadlinePassed = (value: string, today: string = BUILD_DATE): boolean =>
+  isPast({ date: value, precision: value.length === 10 ? "day" : "month" }, today);
+
 export function sentence(text: string): string {
   const t = text.trim();
   return /[.!?]$/.test(t) ? t : `${t}.`;
@@ -194,13 +200,18 @@ export function buildFaqs(inst: MbaCollege, isPartner = false): Faq[] {
   }
   const kd = inst.keyDates;
   if (kd && (kd.applicationDeadline || kd.applicationOpens)) {
+    const inOrOn = (v: string) => (v.length === 10 ? "on" : "in");
+    const closed = !!kd.applicationDeadline && deadlinePassed(kd.applicationDeadline);
+    const opened = !!kd.applicationOpens && (closed || kd.applicationOpens <= BUILD_DATE.slice(0, kd.applicationOpens.length));
     const parts = [
-      kd.applicationOpens ? `applications open on ${dayOrMonth(kd.applicationOpens)}` : null,
-      kd.applicationDeadline ? `the last date to apply is ${dayOrMonth(kd.applicationDeadline)}` : null,
+      kd.applicationOpens ? `applications ${opened ? "opened" : "open"} ${inOrOn(kd.applicationOpens)} ${dayOrMonth(kd.applicationOpens)}` : null,
+      kd.applicationDeadline ? `the last date to apply ${closed ? "was" : "is"} ${dayOrMonth(kd.applicationDeadline)}` : null,
     ].filter(Boolean);
     faqs.push({
       q: `What is the last date to apply to ${inst.shortName}?`,
-      a: `According to ${inst.shortName}'s admission page, ${parts.join(" and ")}${kd.tentative ? " (tentative)" : ""}. Institutes can extend or add rounds, so confirm on the official site.`,
+      a: `According to ${inst.shortName}'s admission page, ${parts.join(" and ")}${kd.tentative ? " (tentative)" : ""}. ${
+        closed ? "That date has passed. " : ""
+      }Institutes can extend or add rounds, so confirm on the official site.`,
     });
   }
   const approvals = inst.facts.filter((f) => APPROVAL_LABEL.test(f.label));

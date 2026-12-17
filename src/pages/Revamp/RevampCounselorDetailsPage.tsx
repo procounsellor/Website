@@ -369,7 +369,7 @@ export default function RevampCounselorDetailsPage() {
     (counselor.description || '').trim().length < THIN_PROFILE_BIO_CHARS ||
     (!!computedId && SHARED_BIO_IDS.has(computedId));
   const seoDescription = (counselor.description || '').trim()
-    ? `${counselor.description!.trim().slice(0, 155)}`
+    ? counselor.description!.trim()
     : `${counsellorName} is a verified admission counsellor on ProCounsel${
         counsellorCity ? ` in ${counsellorCity}` : ''
       }${expertiseList ? `, guiding students on ${expertiseList}` : ''}. Book a call or subscribe for one-to-one guidance.`;

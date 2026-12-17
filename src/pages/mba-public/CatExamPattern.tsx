@@ -45,7 +45,7 @@ import { ExamTabNav, type ExamTab } from "@/components/mba-public/ExamSections";
 import { LeadHooks } from "@/components/mba-public/LeadHooks";
 import { officialBrochure } from "@/lib/mbaCollegeText";
 import { BUILD_DATE } from "@/lib/clientReady";
-import { CAT_2026_AFTER_EXAM, CAT_2026_OBJECTION_WINDOW, catHeld, catPageUpdated, catPhase, CAT_2026_DATES } from "@/lib/catSeason";
+import { CAT_2026_AFTER_EXAM, CAT_2026_OBJECTION_WINDOW, catHeld, catPageUpdated, catPhase, catResultSentence, CAT_2026_DATES, RESULT_DECLARED_ON } from "@/lib/catSeason";
 
 /** The CAT pages, as one row: this page's sections, then the CAT tools and data pages that are live. */
 const CAT_TABS: ExamTab[] = [
@@ -183,7 +183,7 @@ export default function CatExamPattern() {
                 CAT {YEAR} was held{examDay ? ` on ${examDay}` : ""}. The CAT Centre released the provisional answer key and
                 response sheets on {formatDay(CAT_2026_DATES.keyReleased)}; objections {PHASE === "objections" ? `are open, ${CAT_2026_OBJECTION_WINDOW}` : `closed on ${formatDay(CAT_2026_DATES.objectionsClose)}`}.{" "}
                 {PHASE === "selection"
-                  ? "The bulletin said the result would come by the first week of January 2027; scorecards are on iimcat.ac.in."
+                  ? (RESULT_DECLARED_ON ? catResultSentence() : "The bulletin said the result would come by the first week of January 2027; scorecards are on iimcat.ac.in.")
                   : "The result is not declared yet; the bulletin says it is likely by the first week of January 2027."}{" "}
                 It was a {CAT_LATEST.totalDurationMinutes}-minute computer-based test with {CAT_LATEST.sections.length} sections
                 ({sectionOrder}){sameDuration ? `, ${perSection} minutes each` : ""}. CAT {YEAR + 1} dates are not announced yet.

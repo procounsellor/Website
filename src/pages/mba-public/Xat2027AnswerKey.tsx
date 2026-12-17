@@ -82,6 +82,8 @@ const NEXT: LinkItem[] = [
   { to: freeMockPath("xat"), label: "Free XAT mock test", detail: "Full-length, with the XAT marking" },
   { to: "/mba-resources/xat-preparation", label: "XAT preparation", detail: "Decision Making, GK and a plan" },
   { to: XLRI_PATH, label: "XLRI Jamshedpur", detail: "Programmes, fees and admission" },
+  { to: MBA_PATHS.mockInterview, label: "Free AI mock interview", detail: "Practise for the interview round" },
+  { to: "/mba-resources/how-to-prepare-for-gdpi-after-cat", label: "GD-PI preparation plan", detail: "What to do between the exam and the interview" },
   { to: MBA_PATHS.catResult, label: "CAT 2026 result", detail: "Status, scorecard and next steps" },
   { to: MBA_PATHS.freeMocks, label: "Free CAT mock test", detail: "Full-length and sectional, with solutions" },
   { to: MBA_PATHS.colleges, label: "Best MBA colleges in India", detail: "NIRF ranking and verified profiles" },

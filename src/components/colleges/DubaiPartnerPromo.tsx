@@ -168,6 +168,8 @@ export function PartnerPromoStrip({
   return (
     <section
       aria-label="Partner colleges, admissions open"
+      // Above the page content: keep it out of search snippets, which should quote the page itself.
+      data-nosnippet=""
       className={`border-b border-[#E3E7F0] bg-[#F6F8FE] ${hideOnPhones ? "hidden md:block" : ""}`}
     >
       <div className="mx-auto max-w-6xl px-4 py-3 md:px-8">

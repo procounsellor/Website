@@ -34,8 +34,8 @@ import { MBA_SNAPSHOT } from "@/data/mbaSnapshot";
 import {
   ALL_COLLEGES,
   ELIGIBILITY_TOOL_PATH,
-  LAST_VERIFIED,
-  LAST_VERIFIED_ISO,
+  formatDay,
+  lastCheckedIso,
   MBA_COUNSELLING_PATH,
   NIRF,
   breadcrumbJsonLd,
@@ -63,6 +63,7 @@ import {
   buildFaqs,
   cap,
   dayOrMonth,
+  deadlinePassed,
   degreeKinds,
   examShort,
   listJoin,
@@ -115,7 +116,7 @@ function keyStats(inst: MbaCollege, main: ProgramDetail | undefined): KeyStat[] 
   }
   const deadline = inst.keyDates?.applicationDeadline;
   if (deadline) {
-    stats.push({ icon: "deadline", label: "Apply by", value: dayOrMonth(deadline), hint: inst.keyDates?.tentative ? "Tentative" : "Per the admission page" });
+    stats.push({ icon: "deadline", label: deadlinePassed(deadline) ? "Closed on" : "Apply by", value: dayOrMonth(deadline), hint: inst.keyDates?.tentative ? "Tentative" : "Per the admission page" });
   }
   return stats;
 }
@@ -154,6 +155,8 @@ function Page({ inst }: { inst: MbaCollege }) {
   const citySlug = citySlugFor(inst.city);
   const cityLive = citySlug && isPublished(cityPath(citySlug)) ? citySlug : null;
   const acceptsCat = inst.acceptedExams.includes("cat");
+  const checkedIso = lastCheckedIso(inst.sources);
+  const checked = formatDay(checkedIso);
   const specs = MBA_SPECIALISATIONS.filter(
     (s) => isPublished(specialisationPath(s.slug)) && collegesOffering(MBA_SNAPSHOT, s.slug).some((c) => c.slug === inst.slug),
   );
@@ -180,16 +183,19 @@ function Page({ inst }: { inst: MbaCollege }) {
 
   const place = inst.city && !inst.shortName.includes(inst.city) ? `, ${inst.city}` : "";
   const examList = inst.acceptedExams.slice(0, 4).map(examShort).join(", ");
-  const description = [
+  const core = [
     generalText
       ? `${inst.shortName} CAT cut-off (${batch}, General minimum): ${generalText}.`
       : `${inst.shortName}${place}: ${degreeKinds(inst)} admission${examList ? ` via ${examList}` : ", fees and placements"}.`,
     main?.feeTotal ? `Fee ${formatInr(main.feeTotal)}.` : "",
     main?.medianSalary ? `Median salary ${formatInr(main.medianSalary)}.` : "",
-    `Official sources.`,
   ]
     .filter(Boolean)
     .join(" ");
+  const description =
+    [" Selection steps, exams and dates, each linked to its official source.", " Every figure from official sources.", ""]
+      .map((tail) => core + tail)
+      .find((d) => d.length <= 155) ?? core;
 
   const examLinks = inst.acceptedExams
     .filter((id) => isPublished(examPath(id)))
@@ -247,10 +253,10 @@ function Page({ inst }: { inst: MbaCollege }) {
     <>
       <PageSEO
         title={profileTitle(inst.shortName, acceptsCat, { fee: main?.feeTotal, catMin: generalOverall, isIim: inst.group === "IIM" })}
-        description={description.length > 155 ? `${description.slice(0, 152)}…` : description}
+        description={description}
         canonical={path}
         jsonLd={[
-          webPageJsonLd({ name: `${inst.name}: MBA fees, cut-offs and placements`, path, dateModified: LAST_VERIFIED_ISO }),
+          webPageJsonLd({ name: `${inst.name}: MBA fees, cut-offs and placements`, path, dateModified: checkedIso }),
           educationalOrganizationJsonLd(inst),
           ...programmesJsonLd(inst),
           breadcrumbJsonLd(crumbs, path),
@@ -268,7 +274,7 @@ function Page({ inst }: { inst: MbaCollege }) {
             location={[inst.city, inst.state].filter(Boolean).join(", ")}
             title={title}
             answer={answer}
-            updated={LAST_VERIFIED}
+            updated={checked}
             coverUrl={partner.coverUrl ?? null}
             logoUrl={partner.logoUrl ?? null}
             applyLinks={partner.applyLinks}
@@ -480,11 +486,11 @@ function Page({ inst }: { inst: MbaCollege }) {
             intro={
               partner ? (
                 <>
-                  Official documents used on this page, all checked on {LAST_VERIFIED}. {inst.shortName} is a ProCounsel partner
+                  Official documents used on this page, last checked on {checked}. {inst.shortName} is a ProCounsel partner
                   institute; the facts above still come only from these documents.
                 </>
               ) : (
-                <>Official documents used on this page, all checked on {LAST_VERIFIED}. ProCounsel is not affiliated with {inst.shortName}.</>
+                <>Official documents used on this page, last checked on {checked}. ProCounsel is not affiliated with {inst.shortName}.</>
               )
             }
           />

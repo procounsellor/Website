@@ -23,22 +23,23 @@ export function moveQueryStateToBodyEnd(html) {
   return { html: `${without.slice(0, body)}${match[0]}${without.slice(body)}`, moved: true };
 }
 
-const MAILTO_LINK = /(?<!<!--email_off-->)(<a\b[^>]*\shref="mailto:[^"]*"[^>]*>[\s\S]*?<\/a>)/gi;
+const BODY_OPEN = /<body\b[^>]*>/i;
 
 /**
- * Cloudflare's Email Obfuscation rewrites every address it finds into a
- * /cdn-cgi/l/email-protection link (a 404 to crawlers) plus an extra decoder
- * script on the page — for the one footer address, on every page. It leaves
- * anything between <!--email_off--> and <!--email_on--> alone. React skips
- * plain comments when it hydrates, so the markers do not affect hydration.
+ * Cloudflare's Email Obfuscation rewrites every address it finds, linked or
+ * plain text, into a /cdn-cgi/l/email-protection link (a 404 to crawlers) plus
+ * a decoder script, and the changed text breaks React's hydration. It leaves
+ * anything between <!--email_off--> and <!--/email_off--> alone, so the whole
+ * body is marked once. Both markers sit outside #root: React never sees them.
  */
-export function shieldEmailLinks(html) {
-  let count = 0;
-  const out = html.replace(MAILTO_LINK, (link) => {
-    count += 1;
-    return `<!--email_off-->${link}<!--email_on-->`;
-  });
-  return { html: out, count };
+export function shieldEmails(html) {
+  const open = html.match(BODY_OPEN);
+  const close = html.lastIndexOf("</body>");
+  if (!open || close === -1 || html.includes("<!--email_off-->") || !/[\w.+-]+@[\w-]+\.\w/.test(html.slice(open.index))) {
+    return { html, shielded: false };
+  }
+  const start = open.index + open[0].length;
+  return { html: `${html.slice(0, start)}<!--email_off-->${html.slice(start, close)}<!--/email_off-->${html.slice(close)}`, shielded: true };
 }
 
 const STYLESHEET = /<link\b[^>]*\brel="stylesheet"[^>]*>/i;

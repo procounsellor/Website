@@ -23,7 +23,9 @@ import FactsTable from "@/components/mba-public/FactsTable";
 import {
   ALL_COLLEGES,
   examInfo,
-  LAST_VERIFIED_ISO,
+  formatDay,
+  lastCheckedIso,
+  lastDayIso,
   articleJsonLd,
   breadcrumbJsonLd,
   faqJsonLd,
@@ -69,12 +71,17 @@ function examSchedule(e: ExamInfo, today: string = BUILD_DATE): { upcoming: Exam
   const dated = rows.filter((d) => d.iso);
   if (!dated.length) return { upcoming: rows.slice(0, 1), lastHeld: null };
   const sorted = [...dated].sort((a, b) => a.iso!.localeCompare(b.iso!));
-  const upcoming = sorted.filter((d) => d.iso! >= today);
-  const past = sorted.filter((d) => d.iso! < today);
+  const upcoming = sorted.filter((d) => lastDayIso(d)! >= today);
+  const past = sorted.filter((d) => lastDayIso(d)! < today);
   return { upcoming, lastHeld: past.length ? past[past.length - 1] : null };
 }
 
 const tent = (d: ExamDate) => `${d.value}${d.tentative ? " (tentative)" : ""}`;
+
+/** "CMAT 2027 examination", without the dash-and-mode tail of a schedule row. */
+const dayName = (d: ExamDate) => d.label.replace(/\s*-\s*test date$/i, "").replace(/\bexamination\b/i, "exam");
+/** "on 11 Feb 2027", or "from 28 Jan 2027 to 30 Jan 2027". */
+const onDay = (d: ExamDate) => `${/ to /.test(d.value) ? "from" : "on"} ${tent(d)}`;
 
 /** A testing-window exam (NMAT) whose next "exam" row is the day the window closes. */
 const isWindowClose = (d: ExamDate | null | undefined): boolean => !!d && /window closes/i.test(d.label);
@@ -97,12 +104,34 @@ function examWhen(e: ExamInfo, today: string = BUILD_DATE): string | null {
         booking ? ` Registration and slot booking closed on ${booking.value}, so only candidates who have already booked can take it this cycle.` : ""
       }`;
     }
-    return `${next.label}: ${tent(next)}${rest.length ? `; then ${rest.map((d) => `${d.label}: ${tent(d)}`).join("; ")}` : ""}.`;
+    if (!next.iso) return `${next.label}: ${tent(next)}.`; // year-round exams (GMAT)
+    const held = lastHeld && /^SNAP 0\d/.test(lastHeld.label) ? ` ${dayName(lastHeld)} was held on ${lastHeld.value}.` : "";
+    const closed = applyBy(e, today)
+      ? undefined
+      : e.dates
+          .filter((d) => d.iso && d.iso < today && /registration.*closes/i.test(d.label))
+          .sort((a, b) => b.iso!.localeCompare(a.iso!))[0];
+    return `${dayName(next)} ${/ to /.test(next.value) ? "runs" : "is"} ${onDay(next)}${rest.map((d) => `, then ${dayName(d)} ${onDay(d)}`).join("")}.${held}${
+      closed ? ` Registration closed on ${closed.value}.` : ""
+    }`;
   }
   if (lastHeld) {
-    return `${lastHeld.label}: ${lastHeld.value} (already held; check ${e.officialUrl.replace(/^https?:\/\//, "").replace(/\/$/, "")} for the next exam's dates).`;
+    return `The last ${e.shortName} was held on ${lastHeld.value} (check ${e.officialUrl.replace(/^https?:\/\//, "").replace(/\/$/, "")} for the next exam's dates).`;
   }
   return null;
+}
+
+/** The next registration or application deadline still ahead, in one sentence; null once all have passed. */
+function applyBy(e: ExamInfo, today: string = BUILD_DATE): string | null {
+  const next = e.dates
+    .filter((d) => d.iso && d.iso >= today && /registration closes|last date to (apply|register)/i.test(d.label))
+    .sort((a, b) => a.iso!.localeCompare(b.iso!))
+    .slice(0, 2);
+  if (!next.length) return null;
+  // "20 Dec 2026 (up to 11:50 PM)", "25 Dec 2026 with a late fee of Rs 500", "21 Dec 2026 (CBT)"
+  const tail = (d: ExamDate) =>
+    /with a late fee of Rs [\d,]+/i.exec(d.label)?.[0] ?? (/\((up to [^)]+)\)/i.exec(d.label)?.[0] || (/\b(PBT|CBT)\b/.test(d.label) ? `(${/\b(PBT|CBT)\b/.exec(d.label)![1]})` : ""));
+  return `The last date to apply is ${next.map((d) => `${tent(d)} ${tail(d)}`.trim()).join(", or ")}.`;
 }
 
 const factValue = (e: ExamInfo, label: string) => e.facts.find((f) => f.label === label)?.value ?? null;
@@ -113,7 +142,7 @@ function buildFaqs(e: ExamInfo): Faq[] {
   if (when) {
     faqs.push({
       q: `When is ${e.shortName}?`,
-      a: `${when} Dates are from the official notice; check ${e.officialUrl} for changes.`,
+      a: `${when}${applyBy(e) ? ` ${applyBy(e)}` : ""} Dates are from the official notice; check ${e.officialUrl} for changes.`,
     });
   }
   if (e.sections.length) {
@@ -174,6 +203,8 @@ function Page({ e }: { e: ExamInfo }) {
   const schedule = examSchedule(e);
   const examDay = schedule.upcoming[0] ?? null;
   const when = examWhen(e);
+  const apply = applyBy(e);
+  const checked = lastCheckedIso([...e.sources, ...e.dates.map((d) => d.source)]);
   const fees = e.facts.filter((f) => f.label.startsWith("Fee"));
   const otherFacts = e.facts.filter((f) => !f.label.startsWith("Fee"));
   const siblings = MBA_EXAMS.filter((x) => x.id !== e.id && isPublished(examPath(x.id)));
@@ -237,15 +268,16 @@ function Page({ e }: { e: ExamInfo }) {
     ...otherFacts.filter((f) => f.label === "Score validity").map((f) => ({ label: f.label, value: f.value })),
     { label: "Official website", value: e.officialUrl.replace(/^https?:\/\//, "").replace(/\/$/, ""), href: e.officialUrl },
   ];
-  const description = `${e.name}: ${
-    examDay ? (isWindowClose(examDay) ? `testing window open until ${examDay.value}, ` : `exam on ${examDay.value}, `) : ""
-  }pattern, marking, eligibility, fees and the colleges that use it, from official notices.`;
+  const description = `${e.shortName}${yr}: ${
+    examDay?.iso ? (isWindowClose(examDay) ? `testing window open until ${examDay.value}, ` : `exam ${onDay(examDay)}, `) : ""
+  }pattern, eligibility, fees and the colleges that accept it, from official notices.`;
 
   const answer = (
     <p>
-      {e.shortName} ({e.name.replace(/ \(.*\)$/, "")}) is conducted by {e.conductingBody ?? overview?.conductedBy ?? "its exam body"}
-      {overview ? ` and is used for ${lowerFirstWord(overview.usedFor)}` : ""}.{" "}
       {when ? `${when} ` : ""}
+      {apply ? `${apply} ` : ""}
+      {e.shortName} ({e.name.replace(/ \(.*\)$/, "")})
+      {overview ? ` is used for ${lowerFirstWord(overview.usedFor)}` : ` is conducted by ${e.conductingBody ?? "its exam body"}`}.{" "}
       {e.sections.length ? `It has ${e.sections.length} sections${e.totalDurationMinutes ? ` in ${e.totalDurationMinutes} minutes` : ""}. ` : ""}
       Every detail below links to the official notice it comes from.
     </p>
@@ -255,10 +287,10 @@ function Page({ e }: { e: ExamInfo }) {
     <>
       <PageSEO
         title={title}
-        description={description.length > 155 ? `${description.slice(0, 152)}…` : description}
+        description={description}
         canonical={path}
         jsonLd={[
-          articleJsonLd({ headline: title, description, path, dateModified: LAST_VERIFIED_ISO }),
+          articleJsonLd({ headline: title, description, path, dateModified: checked }),
           breadcrumbJsonLd(crumbs, path),
           ...(faqs.length ? [faqJsonLd(faqs)] : []),
         ]}
@@ -271,6 +303,7 @@ function Page({ e }: { e: ExamInfo }) {
           eyebrow="MBA entrance exam"
           title={`${e.shortName}${yr}: Exam Dates, Eligibility, Pattern, Syllabus and Fees`}
           answer={answer}
+          updated={formatDay(checked)}
         >
           <div className="mt-5">
             <LeadHooks name={e.shortName} kind="exam" slug={e.id} exam={e.shortName} brochure={officialBrochure(e.sources)} />

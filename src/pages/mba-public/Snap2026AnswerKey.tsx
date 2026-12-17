@@ -31,7 +31,8 @@ import {
 } from "@/content/snap2026AnswerKey";
 import { SNAP_ANSWER_KEY_PATH } from "@/lib/snapAnswerKeyRoutes.mjs";
 import { MBA_PATHS, collegePath, examPath, freeMockPath } from "@/lib/mbaRoutes.mjs";
-import { faqJsonLd, isPublished, type Crumb, type Faq } from "@/lib/mbaPublic";
+import { BUILD_DATE } from "@/lib/clientReady";
+import { faqJsonLd, isPublished, joinNames, type Crumb, type Faq } from "@/lib/mbaPublic";
 import { SNAP_2026_SCHEME, formatSnapScore, scoreSnapFromInput } from "@/lib/snapScore";
 import { webPageJsonLd } from "@/lib/webPageSchema";
 
@@ -94,7 +95,7 @@ function StatusCell({ t }: { t: SnapTest }) {
   return (
     <span className="inline-flex items-center gap-1.5 text-slate-600">
       <Clock3 className="h-4 w-4 shrink-0 text-slate-400" aria-hidden />
-      Key not out yet
+      {t.date < BUILD_DATE ? "Test held; no official key expected" : "Key not out yet"}
     </span>
   );
 }
@@ -173,6 +174,8 @@ export default function Snap2026AnswerKey() {
     faqJsonLd(FAQS),
   ];
 
+  // Build day, so the prerendered page and the first render agree (the site is rebuilt daily).
+  const held = SNAP_TESTS.filter((t) => t.date < BUILD_DATE);
   const anyOut = SNAP_TESTS.some((t) => t.status === "released");
   const symbiosis: LinkItem[] = [
     { to: collegePath("sibm-pune"), label: "SIBM Pune", detail: "Fees, placements and admission" },
@@ -182,6 +185,8 @@ export default function Snap2026AnswerKey() {
     { to: freeMockPath("snap"), label: "Free SNAP mock test", detail: "Full-length, 60 minutes, +1/−0.25, with solutions" },
     { to: SNAP_EXAM_PATH, label: "SNAP exam guide", detail: "Dates, eligibility, fees and colleges" },
     { to: "/mba-resources/snap-preparation", label: "SNAP preparation", detail: "A plan for the tests still to come" },
+    { to: MBA_PATHS.mockInterview, label: "Free AI mock interview", detail: "Practise for GE-PI, which is 50 of the final 100 marks" },
+    { to: "/mba-resources/how-to-prepare-for-gdpi-after-cat", label: "GD-PI preparation plan", detail: "What to do between the test and the interview" },
     { to: MBA_PATHS.catResult, label: "CAT 2026 result", detail: "Result date, scorecard and next steps" },
     { to: MBA_PATHS.colleges, label: "MBA colleges", detail: "Compare fees, placements and cut-offs" },
     { to: MBA_PATHS.freeMocks, label: "Free CAT mock tests", detail: "Full-length and sectional, with solutions" },
@@ -205,7 +210,9 @@ export default function Snap2026AnswerKey() {
             <p className="text-[16px]">
               {anyOut
                 ? "Keys for the SNAP 2026 tests held so far are linked test by test below. "
-                : "No SNAP 2026 answer key is out yet. "}
+                : held.length
+                  ? `${joinNames(held.map((t) => t.name.replace(/ \(.*/, "")))} of SNAP 2026 ${held.length === 1 ? "is" : "are"} over, and no official answer key is out. `
+                  : "No SNAP 2026 answer key is out yet. "}
               Symbiosis International University (SIU) has not published an official SNAP answer key or response sheet in
               recent years, so after each test you work out your score from a memory-based key: +1 for a correct answer,
               −0.25 for a wrong one, out of 60. The result is due on {RESULT.label}.

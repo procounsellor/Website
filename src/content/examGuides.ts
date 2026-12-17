@@ -121,6 +121,9 @@ const CUET_PG_DAYS = "2–5, 8–9, 12, 15–19, 24–25 and 29–31 March 2027"
  * 3-year LLB CET (pattern, eligibility, fees).
  */
 const MHCET_LAW_NOTICE = "https://cetcell.mahacet.org/wp-content/uploads/2026/11/DATES-OF-COMMENCEMENT-OF-MAHA-CET-2027-16-NOV-2026.pdf";
+/** MHT-CET dates in the same press note (tentative). */
+const MHTCET_PCM = "16 to 26 April 2027, with an optional second attempt on 10 to 15 May 2027";
+const MHTCET_PCB = "8 to 13 April 2027, with an optional second attempt on 6 to 8 May 2027";
 const MHCET_LAW_5_FIRST = "28–29 March 2027";
 const MHCET_LAW_5_SECOND = "24 May 2027";
 const MHCET_LAW_3 = "4–5 May 2027";
@@ -465,7 +468,7 @@ export const EXAM_GUIDES: ExamGuide[] = [
     title: `MHT-CET ${Y}: Exam Pattern, Eligibility, Dates & Colleges`,
     description: `MHT-CET ${Y} (PCM) explained: eligibility, the paper pattern and marking, the usual timeline, engineering colleges in Maharashtra that admit through CAP, cut-offs and a free MHT-CET college predictor.`,
     h1: `MHT-CET ${Y}: Exam Pattern, Eligibility, Dates and Colleges`,
-    answer: `MHT-CET is Maharashtra's entrance test for engineering, pharmacy and agriculture degrees, conducted by the State CET Cell. The PCM group has two papers: Mathematics (50 questions, 100 marks) and Physics with Chemistry (100 questions, 100 marks), 90 minutes each, with no negative marking. Seats are then allotted through CAP counselling. MHT-CET ${Y} dates are not announced yet: check cetcell.mahacet.org.`,
+    answer: `MHT-CET is Maharashtra's entrance test for engineering, pharmacy and agriculture degrees, conducted by the State CET Cell. The PCM group has two papers: Mathematics (50 questions, 100 marks) and Physics with Chemistry (100 questions, 100 marks), 90 minutes each, with no negative marking. Seats are then allotted through CAP counselling. The CET Cell's tentative MHT-CET 2027 dates are ${MHTCET_PCM} for PCM, and ${MHTCET_PCB} for PCB.`,
     overview: [
       "MHT-CET is held in two groups: PCM (Physics, Chemistry, Mathematics) for engineering and technology, and PCB (Physics, Chemistry, Biology) for pharmacy, agriculture and allied courses. Students who want both take both groups.",
       "The test runs over several days and shifts, so scores are normalised and reported as percentiles. Your percentile, category and home-university status then decide your CAP options.",
@@ -505,7 +508,10 @@ export const EXAM_GUIDES: ExamGuide[] = [
       ],
     },
     dates: {
-      announced: announced(`MHT-CET ${Y}`),
+      announced: [
+        { event: "MHT-CET 2027, PCM group (tentative)", when: MHTCET_PCM, source: MHCET_LAW_NOTICE },
+        { event: "MHT-CET 2027, PCB group (tentative)", when: MHTCET_PCB, source: MHCET_LAW_NOTICE },
+      ],
       usual: [
         "Registration on the CET Cell portal usually opens around the start of the year and runs for several weeks.",
         "The PCM and PCB groups are usually held in April and May, over several days and shifts.",
@@ -530,7 +536,7 @@ export const EXAM_GUIDES: ExamGuide[] = [
     faqs: [
       {
         q: `When is MHT-CET ${Y}?`,
-        a: `The MHT-CET ${Y} dates are not announced yet. In recent years the PCM and PCB groups have been held in April and May over several days, with registration from around the start of the year. Check cetcell.mahacet.org for the official schedule.`,
+        a: `The CET Cell's tentative dates are ${MHTCET_PCM} for the PCM group, and ${MHTCET_PCB} for the PCB group. The first attempt is compulsory; if you take both, the better percentile is used. Registration dates are not out yet: check cetcell.mahacet.org.`,
       },
       {
         q: "Is there negative marking in MHT-CET?",

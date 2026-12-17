@@ -1,5 +1,6 @@
 import type { CounsellingCategory } from "@/lib/counsellingCategories";
 import { ADMISSION_YEAR } from "@/lib/admissionYear";
+import { catResultSentence } from "@/lib/catSeason";
 
 /**
  * Exam-specific counselling landing pages — `/mht-cet-counselling`,
@@ -895,7 +896,7 @@ export const COUNSELLING_EXAMS: CounsellingCategory[] = [
         ],
         bullets: [
           "Early December: the CAT Centre releases each candidate's response sheet with the provisional answer key. For CAT 2026 this came out on 3 Dec 2026 on iimcat.ac.in, and objections to the key were accepted from 8 Dec 2026 (12 noon) to 10 Dec 2026 (11:55 PM), as announced there; the window is now closed.",
-          "After the objections: the final answer key, then the result. No CAT 2026 result date has been announced; the CAT 2026 bulletin only says it is likely to be declared by the first week of January 2027.",
+          `After the objections: the final answer key, then the result. ${catResultSentence()}`,
           "January onwards: shortlists. Each IIM and B-school announces its own interview calls. IIM Ahmedabad's 2027-29 admission policy, for example, says shortlist emails go out tentatively by the second week of January 2027.",
           "January to April: written ability tests, group discussions or group exercises, and personal interviews, institute by institute. MDI Gurgaon, for example, lists its WAT-GD-PI rounds between February and April 2027.",
           "From April: final merit lists, offers, waitlist movement and fee deadlines, each on the institute's own schedule.",
@@ -1015,7 +1016,7 @@ export const COUNSELLING_EXAMS: CounsellingCategory[] = [
       {
         question: "When is the CAT 2026 result?",
         answer:
-          "No date has been announced. The CAT 2026 information bulletin says the result is likely to be declared by the first week of January 2027. Watch iimcat.ac.in and your candidate login.",
+          `${catResultSentence()} Watch iimcat.ac.in and your candidate login for any notice.`,
       },
       {
         question: "What CAT percentile do I need for an IIM?",

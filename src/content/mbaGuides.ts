@@ -1,3 +1,4 @@
+import { catResultClause } from "@/lib/catSeason";
 import type { MbaCategory, OfficialSource, Source } from "@/api/mba";
 import { CAT_PREP_GUIDES } from "@/content/mbaPrepGuides";
 import { CAT_RESULT_GUIDES } from "@/content/mbaCatResultGuides";
@@ -70,6 +71,8 @@ export interface GuideSection {
   /** Question-style H2. */
   h2: string;
   paragraphs?: string[];
+  /** Steps to do in order, shown as a numbered list before the bullets. */
+  steps?: string[];
   bullets?: string[];
   table?: GuideTable;
   /** Internal links shown under the section (only published ones render). */
@@ -1347,7 +1350,7 @@ export const MBA_GUIDES: MbaGuide[] = [
           caption: "How IIM admission works (from the IIMs' published admission policies)",
           head: ["Step", "What happens"],
           rows: [
-            ["1. Take CAT", `${CAT_DATE ? (CAT_HELD ? `CAT ${CAT_LATEST.year} was held on ${CAT_DATE.value.replace(/, in three sessions$/, "")}, in three sessions; the result is awaited.` : `CAT ${CAT_LATEST.year}: ${CAT_DATE.value}.`) : `Take CAT ${CAT_LATEST.year}.`}${catFact("How often it is held")?.value.includes("paid once") ? " One registration fee covers every IIM programme you apply to." : ""}`],
+            ["1. Take CAT", `${CAT_DATE ? (CAT_HELD ? `CAT ${CAT_LATEST.year} was held on ${CAT_DATE.value.replace(/, in three sessions$/, "")}, in three sessions; the result ${catResultClause()}.` : `CAT ${CAT_LATEST.year}: ${CAT_DATE.value}.`) : `Take CAT ${CAT_LATEST.year}.`}${catFact("How often it is held")?.value.includes("paid once") ? " One registration fee covers every IIM programme you apply to." : ""}`],
             ["2. Meet the eligibility", CAT_ELIGIBILITY_SAYS_50 ? "Bachelor's degree with at least 50% (45% for SC, ST and PwBD); some IIMs add Class X, XII or graduation minimums" : "A bachelor's degree with the minimum marks in CAT's eligibility rules"],
             ["3. Clear the minimum percentiles", "Overall and sectional minimums for your category; many IIMs also need a positive score in every section"],
             ["4. Composite-score shortlist", "CAT combined with Class X, XII and graduation marks, work experience and diversity factors, as weighted by each IIM"],

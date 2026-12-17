@@ -53,12 +53,15 @@ const TOOL_LINKS: { name: string; to: string }[] = [
   { name: "Free XAT Mock Test", to: "/free-xat-mock-test" },
   { name: "Free SNAP Mock Test", to: "/free-snap-mock-test" },
   { name: "SNAP 2026 Answer Key", to: "/snap-2026-answer-key" },
+  { name: "XAT 2027 Answer Key", to: "/xat-2027-answer-key" },
   { name: "Free NMAT Mock Test", to: "/free-nmat-mock-test" },
   { name: "Free CMAT Mock Test", to: "/free-cmat-mock-test" },
   { name: "Free AI MBA Mock Interview", to: "/mba-mock-interview" },
   { name: "Compare MBA Colleges", to: "/mba-colleges/compare" },
   { name: "MBA Fees & ROI Calculator", to: "/mba-fees-roi-calculator" },
   { name: "MBA Admission Deadlines", to: "/mba-admission-deadlines" },
+  { name: "MBA Exam Calendar 2027", to: "/mba-resources/mba-exam-calendar-2027" },
+  { name: "IIM Shortlists 2027", to: "/iim-shortlists-2027" },
 ];
 
 // Entrance exam guides (src/content/examGuides.ts) and the study-abroad

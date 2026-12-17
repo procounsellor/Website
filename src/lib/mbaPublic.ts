@@ -1,3 +1,4 @@
+import { RESULT_DECLARED_ON } from "@/lib/catSeason";
 import type {
   Cutoff,
   InstituteDetail,
@@ -69,9 +70,25 @@ export function formatDay(iso: string | null | undefined): string {
   return `${d} ${month} ${y}`;
 }
 
+/** The last day a date row covers: "28 Jan 2027 to 30 Jan 2027" ends on 2027-01-30. */
+export function lastDayIso(d: { value: string; iso?: string | null }): string | null {
+  const m = / to (\d{1,2}) ([A-Z][a-z]{2}) (\d{4})/.exec(d.value);
+  if (!m) return d.iso ?? null;
+  const month = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"].indexOf(m[2]) + 1;
+  return month ? `${m[3]}-${String(month).padStart(2, "0")}-${m[1].padStart(2, "0")}` : (d.iso ?? null);
+}
+
 /** The date every figure on the public pages was last checked against its source. */
 export const LAST_VERIFIED = formatDay(MBA_SNAPSHOT.retrievedAt);
 export const LAST_VERIFIED_ISO = MBA_SNAPSHOT.retrievedAt ?? undefined;
+
+/**
+ * The latest day any of a page's own documents was checked. Pages about one
+ * college or exam show this: re-checking one exam must not date every page.
+ */
+export function lastCheckedIso(sources: readonly { retrievedAt?: string | null }[]): string | undefined {
+  return sources.map((s) => s.retrievedAt ?? "").filter((d) => /^\d{4}-\d{2}-\d{2}/.test(d)).sort().pop() ?? LAST_VERIFIED_ISO;
+}
 
 /** "2 years", "1 year", "16 months" (programmes shorter or not a whole number of years). */
 export function formatDuration(years: number | null | undefined): string | null {
@@ -157,8 +174,10 @@ export const CAT_2026_KEY_DATES: CatKeyDate[] = [
   { label: "Exam date", value: "Sunday, 29 Nov 2026, in three sessions", source: CAT_2026_PRESS },
   {
     label: "Result",
-    value: "“likely to be declared by the First week of January, 2027” (no exact date published)",
-    tentative: true,
+    value: RESULT_DECLARED_ON
+      ? `Declared on ${formatDay(RESULT_DECLARED_ON)}`
+      : "“likely to be declared by the First week of January, 2027” (no exact date published)",
+    tentative: !RESULT_DECLARED_ON,
     source: CAT_2026_BULLETIN,
   },
   { label: "Score valid until", value: "31 Dec 2027", source: CAT_2026_BULLETIN },

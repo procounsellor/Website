@@ -1,5 +1,5 @@
 import { BUILD_DATE } from "@/lib/clientReady";
-import { CAT_2026_OBJECTION_WINDOW, catPhase } from "@/lib/catSeason";
+import { CAT_2026_OBJECTION_WINDOW, RESULT_DECLARED_ON, catPhase, catResultSentence } from "@/lib/catSeason";
 
 /**
  * Everything the home page says about MBA, NEET and JEE lives here, so the
@@ -58,9 +58,9 @@ export const EXAM_DATES: ExamDate[] = [
   { name: "NMAT", stream: "mba", short: "Window till 20 Dec", long: "Testing window open till 20 December 2026", start: null, end: "2026-12-20", body: "GMAC", site: "https://www.mba.com/exams/nmat", to: "/mba-entrance-exams/nmat" },
   { name: "SNAP 2026", stream: "mba", short: "13, 19 & 26 Dec", long: "13, 19 and 26 December 2026", start: "2026-12-13", end: "2026-12-26", body: "Symbiosis International University", site: "https://www.snaptest.org/", to: "/mba-entrance-exams/snap" },
   { name: "XAT 2027", stream: "mba", short: "Sun, 3 Jan", long: "Sunday, 3 January 2027", start: "2027-01-03", end: "2027-01-03", body: "XLRI Jamshedpur", site: "https://xatonline.in/", to: "/mba-entrance-exams/xat" },
-  // NTA examination calendar (December 2026 cycle onwards): CMAT on 7 Feb 2027, tentative;
-  // the CMAT-2027 application form opened on 23 Nov 2026 (cmat.nta.nic.in).
-  { name: "CMAT 2027", stream: "mba", short: "Sun, 7 Feb", long: "Sunday, 7 February 2027 (tentative, NTA calendar)", start: "2027-02-07", end: "2027-02-07", body: "National Testing Agency (NTA)", site: "https://cmat.nta.nic.in/", to: "/mba-entrance-exams/cmat" },
+  // NTA public notice of 23 Nov 2026 (cmat.nta.nic.in): CMAT 2027 on 11 Feb 2027, applications until
+  // 20 Dec 2026. It replaces the tentative 7 Feb in NTA's October examination calendar.
+  { name: "CMAT 2027", stream: "mba", short: "Thu, 11 Feb", long: "Thursday, 11 February 2027", start: "2027-02-11", end: "2027-02-11", body: "National Testing Agency (NTA)", site: "https://cmat.nta.nic.in/", to: "/mba-entrance-exams/cmat" },
   // NTA public notice of 24.10.2026: Session 1 on 20, 21, 22, 23, 24 and 28
   // January 2027 (city slip 30 Dec 2026, admit card 13 Jan 2027); Session 2 in April 2027.
   { name: "JEE Main 2027", stream: "jee", short: "20–24 & 28 Jan", long: "Session 1: 20, 21, 22, 23, 24 and 28 January 2027", start: "2027-01-20", end: "2027-01-28", body: "National Testing Agency (NTA)", site: "https://jeemain.nta.nic.in/", to: "/exams/jee-main" },
@@ -223,8 +223,7 @@ export function catWhenAnswer(today: string = BUILD_DATE): string {
   const cat = EXAM_DATES[0];
   const host = cat.site.replace(/^https?:\/\//, "").replace(/\/$/, "");
   const held = `${cat.name} was held on ${cat.long}, in three sessions, by IIM Indore for the IIMs.`;
-  const result =
-    "The result date is not announced: the CAT 2026 bulletin says it is likely by the first week of January 2027.";
+  const result = catResultSentence();
   switch (catPhase(today)) {
     case "before":
       return `${cat.name} is on ${cat.long}. It is run by the ${cat.body}; admit cards and slot timings are on ${host}.`;
@@ -238,7 +237,7 @@ export function catWhenAnswer(today: string = BUILD_DATE): string {
     case "resultAwaited":
       return `${held} The answer key objection window closed on 10 Dec 2026; the final key and the result are awaited. ${result} CAT 2027 dates are not announced yet.`;
     default:
-      return `${held} The result and scorecards are published in the candidate login on ${host}. CAT 2027 dates are not announced yet.`;
+      return `${held} ${RESULT_DECLARED_ON ? result : `The result and scorecards are published in the candidate login on ${host}.`} CAT 2027 dates are not announced yet.`;
   }
 }
 

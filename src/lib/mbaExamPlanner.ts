@@ -244,9 +244,6 @@ const pointFromFact = (
   base: Omit<PlannerEvent, "start" | "end" | "month" | "when" | "certainty" | "source">,
 ): PlannerEvent[] => {
   if (!f) return [];
-  if (f.iso) {
-    return [{ ...base, start: f.iso, end: null, month: null, when: shortDay(f.iso), certainty: f.tentative ? "expected" : "official", source: f.source }];
-  }
   const range = rangeOf(f.value);
   if (range) {
     return [
@@ -259,6 +256,9 @@ const pointFromFact = (
         source: f.source,
       },
     ];
+  }
+  if (f.iso) {
+    return [{ ...base, start: f.iso, end: null, month: null, when: shortDay(f.iso), certainty: f.tentative ? "expected" : "official", source: f.source }];
   }
   const month = firstMonthIn(f.value);
   return [{ ...base, start: null, end: null, month, when: f.value, certainty: "expected", source: f.source }];
@@ -531,40 +531,65 @@ function matEvents(): PlannerEvent[] {
   return out;
 }
 
-/** An exam whose next cycle is not announced: one entry with last cycle's dates. */
-function notAnnounced(
-  id: PlannerExamId,
-  title: string,
-  notYet: RegExp,
-  registration: { opens?: RegExp; closes: RegExp } | { window: RegExp },
-  exam: RegExp,
-  next: string,
-): PlannerEvent[] {
-  const flag = fact(id, notYet);
-  if (!flag) return [];
-  const month = (f: SourcedFact | undefined) => {
-    if (!f) return null;
-    const iso = f.iso ?? rangeOf(f.value)?.start ?? null;
-    return iso ? `${MONTHS[Number(iso.slice(5, 7)) - 1]} ${iso.slice(0, 4)}` : null;
-  };
-  const reg = "window" in registration ? month(fact(id, registration.window)) : month(fact(id, registration.opens ?? registration.closes));
-  const ex = month(fact(id, exam));
-  const last = [reg && `registration opened in ${reg}`, ex && `the exam was in ${ex}`].filter(Boolean).join(" and ");
+/** CMAT 2027, from NTA's public notice. */
+function cmatEvents(): PlannerEvent[] {
+  const links = examLinks("cmat");
+  const step = (re: RegExp, id: string, title: string, next: string) =>
+    pointFromFact(fact("cmat", re), { id: `cmat-${id}`, exam: "cmat", title, next, links });
   return [
-    {
-      id: `${id}-next-cycle`,
-      exam: id,
-      title,
-      start: null,
-      end: null,
-      month: null,
-      when: "Dates not announced yet",
-      certainty: "not-announced",
-      next: `${last ? `Last cycle, ${last}. ` : ""}${next}`,
-      ...(last ? { lastCycle: last } : {}),
-      links: examLinks(id),
-      source: flag.source,
-    },
+    ...step(
+      /^CMAT 2027 last date to apply \(up to/i,
+      "registration",
+      "CMAT 2027: last date to apply",
+      "Apply on cmat.nta.nic.in before 11:50 pm. The fee can be paid until the next day; after that NTA charges a late fee of ₹500.",
+    ),
+    ...step(
+      /^CMAT 2027 last date to apply with a late fee/i,
+      "late-registration",
+      "CMAT 2027: last date to apply with a ₹500 late fee",
+      "The late window opens on 22 December. Submit the form and pay by 11:50 pm on the last day.",
+    ),
+    ...step(
+      /^CMAT 2027 correction window/i,
+      "correction",
+      "CMAT 2027: correct your application",
+      "Log in to your application and check your name, category, photo and test-city choices.",
+    ),
+    ...step(
+      /^CMAT 2027 admit card/i,
+      "admit-card",
+      "CMAT 2027 admit card",
+      "Download it from the NTA website; your centre and shift are printed on it.",
+    ),
+    ...step(/^CMAT 2027 examination/i, "exam", "CMAT 2027 exam", "A 180-minute computer-based test. Take two or three full mocks in the last fortnight."),
+    ...step(
+      /^CMAT 2027 recorded responses/i,
+      "answer-key",
+      "CMAT 2027 responses and provisional answer key",
+      "Compare the key with your recorded responses and challenge a question within the window if an answer looks wrong.",
+    ),
+    ...step(/^CMAT 2027 result/i, "result", "CMAT 2027 result", "Download your scorecard and apply to the colleges that accept CMAT."),
+  ];
+}
+
+/** MAH-MBA/MMS CET 2027: the CET Cell's tentative dates. Registration dates are not published yet. */
+function cetEvents(): PlannerEvent[] {
+  const links = examLinks("mah-mba-cet");
+  return [
+    ...pointFromFact(fact("mah-mba-cet", /CET 2027 exam, first attempt/i), {
+      id: "mah-mba-cet-first",
+      exam: "mah-mba-cet",
+      title: "MAH-MBA/MMS CET 2027: first attempt",
+      next: "The CET Cell says this attempt is compulsory. Registration dates are not out yet, so watch the State CET Cell website.",
+      links,
+    }),
+    ...pointFromFact(fact("mah-mba-cet", /CET 2027 exam, second attempt/i), {
+      id: "mah-mba-cet-second",
+      exam: "mah-mba-cet",
+      title: "MAH-MBA/MMS CET 2027: second attempt",
+      next: "Optional. If you take both attempts, the better percentile counts. Your CAT percentile can also count in Maharashtra's CAP counselling.",
+      links,
+    }),
   ];
 }
 
@@ -576,22 +601,8 @@ export function plannerEvents(): PlannerEvent[] {
     ...snapEvents(),
     ...nmatEvents(),
     ...matEvents(),
-    ...notAnnounced(
-      "cmat",
-      "CMAT 2027",
-      /CMAT 2027/i,
-      { opens: /online application opens/i, closes: /^Last date for online application/i },
-      /examination/i,
-      "Watch the NTA website for the notice, and practise with CMAT mocks meanwhile.",
-    ),
-    ...notAnnounced(
-      "mah-mba-cet",
-      "MAH-MBA/MMS CET 2027",
-      /CET 2027/i,
-      { window: /online registration \(original window\)/i },
-      /^Exam, first attempt/i,
-      "Watch the State CET Cell website for the notice. Your CAT percentile can also count in Maharashtra's CAP counselling.",
-    ),
+    ...cmatEvents(),
+    ...cetEvents(),
   ];
 }
 

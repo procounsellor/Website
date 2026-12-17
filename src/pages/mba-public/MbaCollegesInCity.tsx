@@ -121,7 +121,7 @@ function CityPage({ slug }: { slug: string }) {
     },
   ];
 
-  const description = `MBA colleges in ${city.name}: NIRF ${year}-ranked institutes, verified fees and placements${hasCap ? ", and official MAH-CET CAP closing percentiles" : ""}, with sources.`;
+  const description = `MBA colleges in ${city.name}: NIRF ${year}-ranked institutes, verified fees and placements${hasCap ? ", and official MAH-CET CAP closing percentiles" : ", and the entrance exams each one accepts"}, with sources.`;
 
   return (
     <>

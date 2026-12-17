@@ -1,5 +1,4 @@
 import { Link } from "react-router-dom";
-import { BellRing, MessageCircle } from "lucide-react";
 import PageSEO from "@/components/SEO/PageSEO";
 import PercentileQuickCheck from "@/components/mba-public/PercentileQuickCheck";
 import {
@@ -21,7 +20,7 @@ import {
 import { CAT_EXAM, articleJsonLd, breadcrumbJsonLd, faqJsonLd, formatDay, mbaCrumbs, type Faq } from "@/lib/mbaPublic";
 import { MBA_PATHS, percentilePath } from "@/lib/mbaRoutes.mjs";
 import { useToday } from "@/lib/clientReady";
-import { whatsappMessageHref } from "@/data/homeExams";
+import { ResultAlertCard } from "@/components/mba-public/ResultAlertCard";
 import {
   CAT_2023_RESULT_RELEASE,
   CAT_2026_RESULT_PUBLISHED,
@@ -43,8 +42,6 @@ const H1 = "CAT 2026 Result: Date, Scorecard Download and What to Do Next";
 const DESCRIPTION =
   "CAT 2026 result status, the official date window, how to download the scorecard, scaled score vs percentile, score validity and next steps after it.";
 
-const ALERT_TEXT =
-  "Hi ProCounsel, I took CAT 2026. Please message me when the result and IIM shortlists are out, and help me plan my IIM calls.";
 
 const FAQS: Faq[] = [
   {
@@ -122,20 +119,6 @@ const FIRST_72_HOURS: { when: string; text: string; to: string; label: string }[
   { when: "Hours 24–72", text: "Start WAT, GD and PI preparation: your profile story, why MBA, current affairs.", to: "/mba-resources/how-to-prepare-for-gdpi-after-cat", label: "GD-PI preparation plan after CAT" },
   { when: "Hours 48–72", text: "Take a first mock interview and see where your answers are weak.", to: MBA_PATHS.mockInterview, label: "Free AI mock interview" },
 ];
-
-function WhatsAppAlert() {
-  return (
-    <a
-      href={whatsappMessageHref(ALERT_TEXT)}
-      target="_blank"
-      rel="noopener noreferrer"
-      className="inline-flex items-center gap-2 rounded-xl bg-[#25D366] px-5 py-3 text-[14px] font-semibold text-white hover:bg-[#1fb457]"
-    >
-      <MessageCircle className="h-4 w-4" aria-hidden />
-      Get result and shortlist alerts on WhatsApp
-    </a>
-  );
-}
 
 export default function Cat2026Result() {
   // Build day in the prerender and on first paint, the visitor's day after load: hydration-safe.
@@ -388,21 +371,7 @@ export default function Cat2026Result() {
             </ol>
           </Section>
 
-          <Card className="border-[#2F43F2]/20 bg-[#F5F7FF]">
-            <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
-              <div className="flex items-start gap-3">
-                <BellRing className="mt-1 h-5 w-5 shrink-0 text-[#2F43F2]" aria-hidden />
-                <div>
-                  <h2 className="font-[Poppins] text-[17px] font-semibold">Don&rsquo;t miss the result or a shortlist</h2>
-                  <p className="mt-1 text-[14px] leading-6 text-slate-700">
-                    Get a WhatsApp message when the CAT Centre posts the result and when IIMs release their interview
-                    shortlists.
-                  </p>
-                </div>
-              </div>
-              <WhatsAppAlert />
-            </div>
-          </Card>
+          <ResultAlertCard />
 
           <Section id="faq" title="Frequently asked questions">
             <FaqList faqs={FAQS} />

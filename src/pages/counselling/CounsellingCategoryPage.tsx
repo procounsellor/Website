@@ -374,7 +374,6 @@ export default function CounsellingCategoryPage({ slug: slugProp }: { slug?: str
 
         <SeoArticle
           title={`About ${category.name}`}
-          intro={category.intro}
           sections={category.sections}
           faqs={category.faqs}
           accent={ACCENT}

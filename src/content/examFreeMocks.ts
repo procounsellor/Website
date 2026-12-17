@@ -185,7 +185,7 @@ export const EXAM_MOCKS: Record<FreeMockExamId, ExamMockFacts> = {
     sectionalsPerMock: 0,
     sectionalsText: null,
     scoring: "+4 for a correct answer, −1 for a wrong one and 0 for an unanswered question, out of 400.",
-    examDayLabel: /CMAT 2027/i,
+    examDayLabel: /^CMAT 2027 examination/i,
     tips: [
       {
         name: "Bank the quick sections",
