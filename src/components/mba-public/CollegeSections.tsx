@@ -13,7 +13,7 @@ import {
   programsWithCutoffs,
   thresholdRows,
 } from "@/lib/mbaPublic";
-import { TAB_ROW, bandFor, examShort } from "@/lib/mbaCollegeText";
+import { TAB_ROW, bandFor, capRound, examShort } from "@/lib/mbaCollegeText";
 import { DEFAULT_COMPARE, comparePath } from "@/lib/mbaCompare";
 import {
   COLLEGE_TABS,
@@ -344,7 +344,9 @@ export function ExamCutoffTable({ inst, records }: { inst: MbaCollege; records: 
               <Td>{examShort(r.examId)}</Td>
               <Td>{r.category}</Td>
               <Td>{r.batch ?? "—"}</Td>
-              <Td>{(r.stage && EXAM_STAGE[r.stage]) ?? "Published cut-off"}</Td>
+              <Td>
+                {r.stage === "final" && capRound(r) ? `Closing, ${capRound(r)}` : ((r.stage && EXAM_STAGE[r.stage]) ?? "Published cut-off")}
+              </Td>
               <Td className="text-right font-semibold tabular-nums">{pct(r.overall)}</Td>
             </tr>
           ))}

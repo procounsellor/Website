@@ -304,7 +304,11 @@ export default function FreeCatMockTest() {
           <MbaConversion
             intent="Free CAT mock test enquiry"
             formId="free_cat_mock_test_page"
-            subheading="Get help planning your last weeks before CAT and choosing where to apply after it. Free call, no login needed. We guide; admission decisions are always the institute's."
+            subheading={`${
+              HELD
+                ? `Get help choosing where to apply with your CAT ${YEAR} score, or planning for CAT ${YEAR + 1}.`
+                : "Get help planning your last weeks before CAT and choosing where to apply after it."
+            } Free call, no login needed. We guide; admission decisions are always the institute's.`}
           />
 
           <SourcesList sources={[CAT_LATEST.source, CAT_MARKING_SOURCE]} />
