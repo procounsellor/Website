@@ -103,6 +103,8 @@ export const MBA_LEAD_ADS_CONVERSION_SEND_TO: string | null = null;
 type GtagWindow = Window & {
   dataLayer?: unknown[];
   gtag?: (...args: unknown[]) => void;
+  /** OpenAI ads pixel queue (index.html). */
+  oaiq?: (...args: unknown[]) => void;
   __pcGa4Configured?: boolean;
 };
 
@@ -139,6 +141,17 @@ function clean(params: EventParams): Record<string, string | number | boolean> {
   return out;
 }
 
+/**
+ * Events that are an "Apply" click, reported to the OpenAI ads pixel as its
+ * "applynow" custom event. Every Apply button opens one of these two forms, so
+ * each click counts once: a partner college's Apply (any page) and a
+ * study-abroad university's "Apply with us".
+ */
+export const OPENAI_APPLY_EVENTS: ReadonlySet<keyof AnalyticsEvents> = new Set<keyof AnalyticsEvents>([
+  "partner_apply_open",
+  "abroad_university_apply_open",
+]);
+
 export function trackEvent<K extends keyof AnalyticsEvents>(name: K, params: AnalyticsEvents[K]): void {
   try {
     const w = analyticsWindow();
@@ -149,6 +162,9 @@ export function trackEvent<K extends keyof AnalyticsEvents>(name: K, params: Ana
     if (GA4_ID && typeof w.gtag === "function") {
       initAnalytics();
       w.gtag("event", name, { ...payload, send_to: GA4_ID });
+    }
+    if (OPENAI_APPLY_EVENTS.has(name) && typeof w.oaiq === "function") {
+      w.oaiq("measure", "custom", { type: "custom" }, { custom_event_name: "applynow" });
     }
   } catch {
     // analytics must never break the page

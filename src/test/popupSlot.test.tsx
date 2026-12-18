@@ -66,7 +66,7 @@ describe("auto-opening pop-ups", () => {
     expect(screen.getByText("Get Free Counselling")).toBeTruthy();
   });
 
-  it("on a phone the desktop-only enquiry pop-up stays shut, so the login prompt is not held back", () => {
+  it("on a phone, for a visitor not from an ad, the enquiry pop-up stays shut, so the login prompt is not held back", () => {
     stubWidth(false);
     renderBoth();
     act(() => {

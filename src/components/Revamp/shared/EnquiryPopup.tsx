@@ -1,12 +1,12 @@
 import { useEffect, useState } from "react";
-import { X } from "lucide-react";
+import { PhoneCall, X } from "lucide-react";
 import toast from "react-hot-toast";
 import { useLocation } from "react-router-dom";
 import { captureLead } from "@/api/leads";
 import { sendAbroadQuickEnquiry } from "@/api/foreignStudent";
 import { ABROAD_ENQUIRY_COUNTRIES, isStudyAbroadPath } from "@/lib/abroadCountries";
 import { trackEvent } from "@/lib/analytics";
-import { getTrackedSource, markLeadCaptured } from "@/lib/leadSource";
+import { getTrackedSource, isPaidVisit, markLeadCaptured } from "@/lib/leadSource";
 import { getPredictorSearch } from "@/lib/predictorIntent";
 import { buildQuickLeadPayload, COURSE_CHOICES, normalizeIndianMobile } from "@/lib/quickLead";
 import { canonicalPath } from "@/lib/siteUrl.mjs";
@@ -15,6 +15,28 @@ import { claimPopupSlot, releasePopupSlot } from "@/lib/popupSlot";
 
 const ENQUIRY_AUTO_SHOWN_KEY = "revamp-enquiry-auto-shown";
 const SHOW_DELAY_MS = 14000;
+/** Phones, visitors from an ad: sooner, they came for this. */
+const AD_PHONE_DELAY_MS = 10000;
+/** The phone bar appears once the visitor has scrolled this far. */
+const BAR_AFTER_PX = 400;
+
+const isPhone = () => {
+  const wide = window.matchMedia?.("(min-width: 768px)");
+  return !!wide && !wide.matches;
+};
+
+/**
+ * The page's own call to action pinned at the bottom of the screen (an Apply
+ * bar, "Get a call back", the course menu, "Book a free session"): don't
+ * cover it. The chat bubble doesn't count; the bar leaves room for it.
+ */
+function otherBottomBar(): boolean {
+  return [...document.querySelectorAll<HTMLElement>('[class*="fixed"][class*="bottom-"]')].some((el) => {
+    if (el.closest("[data-enquiry-bar]") || el.getAttribute("aria-label") === "Toggle Chatbot") return false;
+    const r = el.getBoundingClientRect();
+    return r.height > 0 && r.width > 0 && r.top < window.innerHeight && r.bottom >= window.innerHeight - 32 && getComputedStyle(el).visibility !== "hidden";
+  });
+}
 
 export default function EnquiryPopup() {
   const [isVisible, setIsVisible] = useState(false);
@@ -23,6 +45,8 @@ export default function EnquiryPopup() {
   const [email, setEmail] = useState("");
   const [course, setCourse] = useState("");
   const [isSubmitting, setIsSubmitting] = useState(false);
+  const [barShown, setBarShown] = useState(false);
+  const [phone_, setPhoneLayout] = useState(false);
   const { pathname } = useLocation();
   const abroad = isStudyAbroadPath(pathname);
   // The select holds a course on most pages and a country on study-abroad
@@ -37,9 +61,10 @@ export default function EnquiryPopup() {
 
     let timerId = 0;
     const show = () => {
-      // The pop-up is desktop-only (hidden below md). Opening it on a phone
-      // showed nothing, yet its hidden copy kept the login prompt waiting.
-      if (!window.matchMedia?.("(min-width: 768px)").matches) return;
+      // On a phone it opens by itself only for visitors who came from an ad,
+      // as a sheet from the bottom. Organic phone visitors get the bar instead:
+      // Google demotes pages that cover content with a pop-up on phones.
+      if (isPhone() && !isPaidVisit()) return;
       // Never on top of the login dialog, and not for someone signed in: they
       // are already a known lead. Checked when the timer fires, so logging in
       // during the wait also counts. (The side "Enquiry" tab still works.)
@@ -47,18 +72,60 @@ export default function EnquiryPopup() {
       if (isAuthenticated || isLoginToggle) return;
       // Not while they are typing into a calculator or form: it stole the
       // click on "Calculate my score". Try again a little later instead.
+      // Nor on top of another form the visitor already opened (a call-back sheet).
       const active = document.activeElement;
-      if ((active && /^(INPUT|TEXTAREA|SELECT)$/.test(active.tagName)) || !claimPopupSlot("enquiry")) {
+      const formOpen = !!document.querySelector('[role="dialog"]');
+      if ((active && /^(INPUT|TEXTAREA|SELECT)$/.test(active.tagName)) || formOpen || !claimPopupSlot("enquiry")) {
         timerId = window.setTimeout(show, 10000);
         return;
       }
       setIsVisible(true);
       sessionStorage.setItem(ENQUIRY_AUTO_SHOWN_KEY, "true");
     };
-    timerId = window.setTimeout(show, SHOW_DELAY_MS);
+    timerId = window.setTimeout(show, isPhone() && isPaidVisit() ? AD_PHONE_DELAY_MS : SHOW_DELAY_MS);
 
     return () => window.clearTimeout(timerId);
   }, []);
+
+  // Phones: a "Talk to a counsellor" bar once the visitor scrolls (at once
+  // for visitors from an ad), on every
+  // page except the home page (which has its own) and pages with their own
+  // bottom bar. Re-checked on scroll, so it steps aside when theirs appears.
+  // At most once a frame: scroll fires far more often on a phone. Once more
+  // after scrolling stops: some pages show their own bottom button only after
+  // a scroll (study-abroad's "Book a free session"), a moment later.
+  useEffect(() => {
+    let frame = 0;
+    let settle = 0;
+    const check = () => {
+      frame = 0;
+      const phone = isPhone();
+      setPhoneLayout(phone);
+      // Hidden while they type into the page's own form: above the phone's
+      // keyboard it would cover the field.
+      const active = document.activeElement;
+      const typing = !!active && /^(INPUT|TEXTAREA|SELECT)$/.test(active.tagName);
+      setBarShown(phone && !typing && pathname !== "/" && (isPaidVisit() || window.scrollY > BAR_AFTER_PX) && !otherBottomBar());
+    };
+    const schedule = () => {
+      if (!frame) frame = window.requestAnimationFrame(check);
+      window.clearTimeout(settle);
+      settle = window.setTimeout(check, 400);
+    };
+    check();
+    window.addEventListener("scroll", schedule, { passive: true });
+    window.addEventListener("resize", schedule);
+    document.addEventListener("focusin", schedule);
+    document.addEventListener("focusout", schedule);
+    return () => {
+      document.removeEventListener("focusin", schedule);
+      document.removeEventListener("focusout", schedule);
+      window.cancelAnimationFrame(frame);
+      window.clearTimeout(settle);
+      window.removeEventListener("scroll", schedule);
+      window.removeEventListener("resize", schedule);
+    };
+  }, [pathname]);
 
   // Hold the pop-up slot while open (also when opened from the side tab), so
   // the login prompt waits its turn; free it on close or unmount.
@@ -128,7 +195,7 @@ export default function EnquiryPopup() {
     const exam = getPredictorSearch()?.exam;
     const lead = buildQuickLeadPayload(
       { name: trimmedName, phone: mobile },
-      { pagePath, intent: "Desktop enquiry popup", source, landingPage, exam, course },
+      { pagePath, intent: !phone_ ? "Desktop enquiry popup" : isPaidVisit() ? "Mobile enquiry popup (ad visitor)" : "Mobile enquiry form", source, landingPage, exam, course },
     );
     if (trimmedEmail) lead.email = trimmedEmail;
 
@@ -143,7 +210,7 @@ export default function EnquiryPopup() {
 
     if (sent) {
       markLeadCaptured(mobile);
-      trackEvent("generate_lead", { form_id: "enquiry_popup", page_path: pagePath, course, exam, lead_source: source || "direct" });
+      trackEvent("generate_lead", { form_id: phone_ ? "enquiry_popup_phone" : "enquiry_popup", page_path: pagePath, course, exam, lead_source: source || "direct" });
       toast.success("Thanks for your enquiry. We will contact you soon.");
       setIsVisible(false);
       setName("");
@@ -166,9 +233,35 @@ export default function EnquiryPopup() {
         <span className="rotate-270 whitespace-nowrap">Enquiry</span>
       </button>
 
+      <div
+        data-enquiry-bar=""
+        className={`fixed inset-x-0 bottom-0 z-30 border-t border-[#E3E7F0] bg-white/95 px-3 py-2.5 shadow-[0_-6px_18px_rgba(15,23,42,0.08)] backdrop-blur transition-transform duration-300 md:hidden ${
+          barShown && !isVisible ? "translate-y-0" : "translate-y-full"
+        }`}
+        aria-hidden={!barShown || isVisible}
+      >
+        <div className="flex items-center gap-2 pr-[72px]">
+          <button
+            type="button"
+            tabIndex={barShown && !isVisible ? 0 : -1}
+            onClick={() => setIsVisible(true)}
+            className="inline-flex min-h-[44px] flex-1 items-center justify-center gap-2 rounded-xl bg-[#FA660F] px-3 font-[Poppins] text-[14px] font-semibold text-white cursor-pointer"
+          >
+            <PhoneCall className="h-4 w-4" aria-hidden="true" />
+            Talk to a counsellor, free
+          </button>
+        </div>
+      </div>
+
       {isVisible && (
-        <div data-enquiry-popup="" className="hidden md:flex fixed inset-0 z-50 items-center justify-center bg-[#0E1629]/35 backdrop-blur-[2px]">
-          <div className="w-107.5 rounded-2xl border border-[#DDE3F0] bg-white shadow-[0_24px_54px_rgba(14,22,41,0.25)] overflow-hidden">
+        <div
+          data-enquiry-popup=""
+          role="dialog"
+          aria-modal="true"
+          aria-label="Quick Enquiry"
+          className="fixed inset-0 z-[60] flex items-end justify-center bg-[#0E1629]/35 backdrop-blur-[2px] md:items-center"
+        >
+          <div className="max-h-[92vh] w-full overflow-y-auto rounded-t-2xl border border-[#DDE3F0] bg-white shadow-[0_24px_54px_rgba(14,22,41,0.25)] md:w-107.5 md:rounded-2xl">
             <div className="flex items-center justify-between bg-[#0E1629] px-5 py-4">
               <h3 className="font-poppins text-[17px] font-semibold text-white">
                 Quick Enquiry

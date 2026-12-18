@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { X, GraduationCap, Users, CalendarCheck } from "lucide-react";
 import { useAuthStore } from "@/store/AuthStore";
 import { claimPopupSlot, releasePopupSlot } from "@/lib/popupSlot";
+import { isPaidVisit } from "@/lib/leadSource";
 
 const LOGIN_PROMPT_SHOWN_KEY = "revamp-login-prompt-shown";
 const SHOW_DELAY_MS = 25000; // after the enquiry popup (14s) so they never overlap
@@ -12,6 +13,9 @@ export default function LoginPromptPopup() {
 
   useEffect(() => {
     if (isAuthenticated) return;
+    // Visitors from an ad get the enquiry form instead: asking them to sign up
+    // first cost leads, and the prompt covered the call-back form on phones.
+    if (isPaidVisit()) return;
 
     const hasShown = sessionStorage.getItem(LOGIN_PROMPT_SHOWN_KEY) === "true";
     if (hasShown) return;
@@ -23,7 +27,10 @@ export default function LoginPromptPopup() {
       // Try again a little later instead.
       const active = document.activeElement;
       const typing = !!active && /^(INPUT|TEXTAREA|SELECT)$/.test(active.tagName);
-      if (typing || useAuthStore.getState().isLoginToggle || !claimPopupSlot("login-prompt")) {
+      // Any form already open in a dialog (a call-back form, an Apply form).
+      const formOpen = !!document.querySelector('[role="dialog"], [data-enquiry-popup]');
+      if (isPaidVisit()) return; // noted after this mounted
+      if (typing || formOpen || useAuthStore.getState().isLoginToggle || !claimPopupSlot("login-prompt")) {
         timerId = window.setTimeout(show, 10000);
         return;
       }

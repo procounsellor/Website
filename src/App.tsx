@@ -7,7 +7,7 @@ import NoInternet from "./components/common/NoInternet";
 import { QueryClientProvider } from "@tanstack/react-query";
 import { LazyMotion, domAnimation } from "framer-motion";
 import { queryClient } from "./lib/queryClient";
-import { persistVisitSource } from "./lib/leadSource";
+import { persistPaidVisit, persistVisitSource } from "./lib/leadSource";
 import { flushPendingLeads } from "./api/leads";
 import { IS_PRERENDER } from "./lib/clientReady";
 
@@ -84,6 +84,7 @@ function useVisitorTracking() {
     // Persist first-touch source so captureLead can use it after login.
     // Local-only, so it runs on every environment.
     persistVisitSource(source, utms["utm_source"] || "", window.location.pathname);
+    persistPaidVisit(window.location.search, referrer);
 
     // A lead that failed on an earlier visit (backend down) gets another try.
     // Delayed so it never competes with the page's own first requests.

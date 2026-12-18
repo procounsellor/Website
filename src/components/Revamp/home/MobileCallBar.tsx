@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { PhoneCall } from "lucide-react";
 import { trackEvent } from "@/lib/analytics";
+import { isPaidVisit } from "@/lib/leadSource";
 import LeadDialog from "./LeadDialog";
 
 /** Below this scroll depth the hero's own call button is on screen. */
@@ -8,13 +9,14 @@ const SHOW_AFTER_PX = 700;
 
 /**
  * Phones only, home page: a "Talk to a counsellor" bar that appears once the
- * hero has scrolled away. Leaves room on the right for the site's chat bubble.
+ * hero has scrolled away (at once for visitors from an ad). Leaves room on the right for the site's chat bubble.
  */
 export default function MobileCallBar() {
   const [shown, setShown] = useState(false);
   const [open, setOpen] = useState(false);
   useEffect(() => {
-    const onScroll = () => setShown(window.scrollY > SHOW_AFTER_PX);
+    const paid = isPaidVisit();
+    const onScroll = () => setShown(paid || window.scrollY > SHOW_AFTER_PX);
     window.addEventListener("scroll", onScroll, { passive: true });
     onScroll();
     return () => window.removeEventListener("scroll", onScroll);
