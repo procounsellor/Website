@@ -4,6 +4,7 @@ import './index.css'
 import App from './App.tsx'
 import { dropPrerenderedSeoWhenReplaced } from './lib/prerenderedSeo'
 import { initAnalytics } from './lib/analytics'
+import { persistPaidVisit } from './lib/leadSource'
 import { installContactClickTracking } from './lib/contactTracking'
 import { installPrerenderSnapshotHook, restorePrerenderedQueries } from './lib/prerenderSnapshot'
 
@@ -15,6 +16,10 @@ const { pathname, search, hash } = window.location
 if (pathname.length > 1 && pathname.endsWith('/')) {
   window.history.replaceState(window.history.state, '', pathname.replace(/\/+$/, '') + search + hash)
 }
+
+// Note an ad visit before anything renders: the pop-ups decide what to show
+// as they mount, which is before the app's own effects run.
+persistPaidVisit(search, document.referrer)
 
 // After a deploy, a tab opened on the previous version asks for code chunks
 // that no longer exist (each build renames them) and the page went blank

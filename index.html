@@ -18,7 +18,7 @@
     </script>
     <!--
       Third-party tags: queue now, download later.
-      gtag, Meta Pixel and AdSense used to download on every page before anything
+      gtag, Meta Pixel, the OpenAI pixel and AdSense used to download on every page before anything
       else ran; on a mid-range phone they cost seconds of main-thread time. The
       stubs below record every call immediately (the same queues the vendors'
       own snippets create), and the scripts are added on the visitor's first
@@ -35,6 +35,13 @@
       if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[]}(window);
       fbq('init', '1742856090043814');
       fbq('track', 'PageView');
+      // OpenAI ads pixel: the vendor's queue stub; oaiq.min.js loads with the others below.
+      (function (w) {
+        if (w.oaiq) return;
+        var q = function () { q.q.push(arguments); };
+        q.q = []; w.oaiq = q;
+      })(window);
+      oaiq('init', { pixelId: '7Ld5yB7BD2PK2Tj6LKi7Xh', debug: true });
       (function () {
         function add(src, cross) {
           var s = document.createElement('script');
@@ -79,6 +86,7 @@
           events.forEach(function (e) { removeEventListener(e, start, true); });
           add('https://www.googletagmanager.com/gtag/js?id=AW-18258760142');
           add('https://connect.facebook.net/en_US/fbevents.js');
+          add('https://bzrcdn.openai.com/sdk/oaiq.min.js');
           add('https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9093773137987991', true);
         }
         events.forEach(function (e) { addEventListener(e, start, { capture: true, passive: true }); });

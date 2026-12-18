@@ -51,6 +51,40 @@ function normalizeSource(raw: string): string {
   return raw.toUpperCase().replace(/[^A-Z0-9]+/g, "_").replace(/^_+|_+$/g, "") || "DIRECT";
 }
 
+const PAID_KEY = "pc_paid_visit";
+
+/**
+ * Did this visit start from an ad, or from ChatGPT (where the ads run)? Ad
+ * click ids (Google, Microsoft, Meta, TikTok), a paid utm_medium, the ad
+ * link's utm_source=chatgpt or openai, or a chatgpt.com / openai.com referrer.
+ * ChatGPT's ordinary answer links carry utm_source=chatgpt.com: those come
+ * through the referrer check, as wanted, not through utm_source.
+ */
+export function isPaidLanding(search: string, referrer = ""): boolean {
+  const q = new URLSearchParams(search);
+  if (["gclid", "gbraid", "wbraid", "msclkid", "fbclid", "ttclid"].some((k) => q.has(k))) return true;
+  if (/^(chatgpt|openai)$/i.test(q.get("utm_source") ?? "")) return true;
+  if (/^https?:\/\/([a-z0-9-]+\.)*(chatgpt\.com|openai\.com)(\/|$)/i.test(referrer)) return true;
+  return /^(cpc|ppc|paid|paid[_-]?social|paidsearch|ads?|display|sponsored|cpm)$/i.test(q.get("utm_medium") ?? "");
+}
+
+/** Remember for this browser session that the visit came from an ad. Called on first load, before the address changes. */
+export function persistPaidVisit(search: string, referrer = ""): void {
+  try {
+    if (isPaidLanding(search, referrer)) sessionStorage.setItem(PAID_KEY, "1");
+  } catch {
+    // storage unavailable: treat as organic
+  }
+}
+
+export function isPaidVisit(): boolean {
+  try {
+    return sessionStorage.getItem(PAID_KEY) === "1";
+  } catch {
+    return false;
+  }
+}
+
 export function getTrackedSource(): TrackedSource {
   try {
     return {
