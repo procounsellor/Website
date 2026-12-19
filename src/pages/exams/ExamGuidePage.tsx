@@ -22,6 +22,7 @@ import { DIRECTORY_EXAM_IDS, engineeringCollegesAccepting } from "@/lib/examGuid
 import { EXAMS_HUB_PATH, examGuidePath } from "@/lib/examGuideRoutes.mjs";
 import { absoluteUrl } from "@/lib/siteUrl.mjs";
 import { ORGANIZATION_ID, ORGANIZATION_REF } from "@/lib/organizationSchema";
+import { schemaDates } from "@/lib/mbaPublic";
 import { ADMISSION_YEAR } from "@/lib/admissionYear";
 import { LAW_COLLEGES } from "@/data/lawColleges";
 import { lawCollegePath } from "@/lib/lawCollegeRoutes.mjs";
@@ -76,7 +77,7 @@ function examGuideJsonLd(guide: ExamGuide) {
       about: { "@type": "Thing", name: `${guide.name} (${guide.fullName})`, sameAs: guide.officialSite.url },
       author: { "@type": "Organization", "@id": ORGANIZATION_ID, name: "ProCounsel", url: absoluteUrl("/") },
       publisher: ORGANIZATION_REF,
-      dateModified: (guide.updated ?? EXAM_GUIDES_UPDATED).iso,
+      ...schemaDates(path, (guide.updated ?? EXAM_GUIDES_UPDATED).iso),
     },
     {
       "@context": "https://schema.org",

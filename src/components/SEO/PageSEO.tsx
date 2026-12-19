@@ -41,7 +41,7 @@ function withPageDefaults(schemas: object[], image: string): object[] {
   return out;
 }
 
-const MAX_BRANDED_TITLE = 65;
+const MAX_BRANDED_TITLE = 60;
 
 function brandedTitle(rawTitle: string): string {
   const suffix = ` | ${SITE_NAME}`;
@@ -68,7 +68,7 @@ export default function PageSEO({
   // Case-insensitive so a title already mentioning the brand (e.g. "Procounsel")
   // doesn't get "| ProCounsel" appended, producing a duplicate brand mention.
   // The brand suffix is only added while the whole title still fits in a
-  // search result (~65 characters); past that Google cuts the title off and
+  // search result (60 characters); past that Google cuts the title off and
   // the page's own keywords lose to " | ProCounsel".
   const fullTitle = brandedTitle(title);
   const metaDescription = clampDescription(description);

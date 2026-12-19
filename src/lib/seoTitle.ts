@@ -4,12 +4,12 @@ const TRAILING_FILLER = /\s+(?:a|an|the|and|or|for|to|of|in|on|with|at|by|is|are
 /**
  * Templates fed by long names (a counsellor with six cities, a blog headline,
  * a campus with "Courses, Fees, Admission") produced titles of 70–90
- * characters that search results cut mid-word. Shorten to <= 65 at the most
+ * characters that search results cut mid-word. Shorten to <= 60 at the most
  * natural point: drop trailing list items after a comma, else keep the part
  * before (or, for a question headline, after) a separator, else stop at a
  * word boundary without a dangling filler word.
  */
-export function fitTitle(title: string, max = 65): string {
+export function fitTitle(title: string, max = 60): string {
   const t = title.trim();
   if (t.length <= max) return t;
   const min = 30;

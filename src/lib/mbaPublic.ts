@@ -8,6 +8,7 @@ import type {
   Source,
 } from "@/api/mba";
 import { MBA_SNAPSHOT } from "@/data/mbaSnapshot";
+import { FIRST_PUBLISHED } from "@/data/firstPublished";
 import type { ExamInfo, MbaCollege, NirfRow } from "@/data/mbaSnapshotTypes";
 import { absoluteUrl } from "@/lib/siteUrl.mjs";
 import { ORGANIZATION_ID, ORGANIZATION_REF } from "@/lib/organizationSchema";
@@ -329,9 +330,12 @@ export const LATEST_POLICY_WITHOUT_MINIMUMS = INSTITUTES_WITH_LATEST_POLICY.filt
 export const LATEST_POLICY_REPRINTS_MINIMUMS = (() => {
   const latest = [...POLICY_BATCHES].sort().pop();
   const urls = new Map((MBA_SNAPSHOT.composite ?? []).filter((c) => c.policyBatch === latest).map((c) => [c.slug, c.source.url]));
+  // Same URL is not enough: IIM Udaipur's page now shows 2027-29 (minimums
+  // "TBA") while the minimums we hold were read from its 2026-28 version, so
+  // the cut-off source must also name the latest batch.
   return LATEST_POLICY_WITHOUT_MINIMUMS.filter((i) => {
     const url = urls.get(i.slug);
-    return !!url && i.cutoffs.some((c) => c.source.url === url);
+    return !!url && !!latest && i.cutoffs.some((c) => c.source.url === url && c.source.title.includes(latest));
   });
 })();
 
@@ -410,6 +414,23 @@ export const REVIEWER = "ProCounsel counselling team";
  */
 const ORG_AUTHOR = { "@type": "Organization", "@id": ORGANIZATION_ID, name: "ProCounsel", url: absoluteUrl("/") };
 
+/** The day a page first went live (git history; see scripts/generate-first-published.mjs), or null. */
+export function firstPublishedOn(path: string): string | null {
+  const p = path.split(/[?#]/)[0];
+  return FIRST_PUBLISHED[p.endsWith("/") ? p : `${p}/`] ?? null;
+}
+
+/**
+ * Publication and modification dates for schema: the page's own published date,
+ * else the day it went live; dateModified is never earlier than datePublished
+ * (the figures can be verified the day before the page is published).
+ */
+export function schemaDates(path: string, dateModified?: string | null, datePublished?: string | null) {
+  const published = datePublished ?? firstPublishedOn(path);
+  const modified = dateModified && published && dateModified < published ? published : dateModified ?? null;
+  return { ...(published ? { datePublished: published } : {}), ...(modified ? { dateModified: modified } : {}) };
+}
+
 /** Article schema for an editorial page; author is the organisation unless a real person is named. */
 export function articleJsonLd({
   headline,
@@ -433,8 +454,7 @@ export function articleJsonLd({
     url: absoluteUrl(path),
     author: ORG_AUTHOR,
     publisher: ORGANIZATION_REF,
-    ...(datePublished ? { datePublished } : {}),
-    ...(dateModified ? { dateModified } : {}),
+    ...schemaDates(path, dateModified, datePublished),
   };
 }
 

@@ -28,16 +28,16 @@ function renderSeo(title: string, description: string) {
 }
 
 describe("titles and descriptions fit a search result", () => {
-  it("adds the brand only while the title stays within 65 characters", async () => {
+  it("adds the brand only while the title stays within 60 characters", async () => {
     renderSeo("CAT 2026 Answer Key", "Short description.");
     await vi.waitFor(() => expect(document.title).toBe("CAT 2026 Answer Key | ProCounsel"));
     cleanup();
-    const long = "MHT-CET Option Form Filling 2027: Expert CAP Round Choice Filling";
+    const long = "MHT-CET Option Form Filling 2027: CAP Round Choice Filling";
     renderSeo(long, "Short description.");
     await vi.waitFor(() => expect(document.title).toBe(long));
     cleanup();
-    renderSeo("CAT Counselling 2026–27: After CAT, IIM Calls, CAP, JAP & GD-PI | ProCounsel", "x");
-    await vi.waitFor(() => expect(document.title).toBe("CAT Counselling 2026–27: After CAT, IIM Calls, CAP, JAP & GD-PI"));
+    renderSeo("CAT Counselling 2026: IIM Calls, CAP, JAP & GD-PI | ProCounsel", "x");
+    await vi.waitFor(() => expect(document.title).toBe("CAT Counselling 2026: IIM Calls, CAP, JAP & GD-PI"));
   });
 
   it("ends long descriptions at a sentence or a word, never past 160 characters", async () => {

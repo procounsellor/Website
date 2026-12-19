@@ -291,7 +291,9 @@ export default function PercentileColleges({ p }: { p: number }) {
     <p className="mt-3">
       {iimNames.length > 0 && iimNames.length <= 6 ? `The IIMs within reach: ${joinNames(iimNames)}. ` : ""}
       {otherMeets.length > 0
-        ? `Beyond the IIMs, ${pctWord(p)} also clears the published figure of ${otherMeets.length} other programme${otherMeets.length === 1 ? "" : "s"}, which makes ${institutesMeeting} institutes in all. The tables below list each one with its source.`
+        ? institutesMeeting > otherMeets.length
+          ? `Beyond the IIMs, ${pctWord(p)} also clears the published figure of ${otherMeets.length} other programme${otherMeets.length === 1 ? "" : "s"}, which makes ${institutesMeeting} institutes in all for a General candidate. The tables below list each one with its source.`
+          : `For a General candidate, ${pctWord(p)} clears the published figure of ${otherMeets.length} programme${otherMeets.length === 1 ? "" : "s"} outside the IIMs. The tables below list each one with its source.`
         : "The tables below list each institute's published figure with its source."}
     </p>
     </>
