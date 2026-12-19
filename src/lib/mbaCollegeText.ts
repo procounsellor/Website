@@ -4,6 +4,7 @@ import { ADMISSION_YEAR } from "@/lib/admissionYear";
 import { BUILD_DATE } from "@/lib/clientReady";
 import { isPast } from "@/lib/mbaDeadlines";
 import {
+  INSTITUTES_ON_LATEST_BATCH,
   INSTITUTES_WITH_LATEST_POLICY,
   LATEST_POLICY_REPRINTS_MINIMUMS,
   NIRF,
@@ -61,8 +62,13 @@ export function lastCycleNote(inst: Pick<MbaCollege, "slug" | "shortName" | "gro
   if (cat === null || cat >= CAT_2026_BATCH - 1) return null;
   if (LATEST_POLICY_REPRINTS_MINIMUMS.some((i) => i.slug === inst.slug))
     return `These are the cut-offs it applied to CAT ${cat}: its 2027-29 policy is out but sets no CAT 2026 minimums in advance.`;
-  if (inst.group === "IIM" && !INSTITUTES_WITH_LATEST_POLICY.some((i) => i.slug === inst.slug))
-    return `That is last cycle's figure (CAT ${cat}); its 2027-29 policy for CAT 2026 was not out when we last checked.`;
+  if (inst.group === "IIM" && INSTITUTES_WITH_LATEST_POLICY.some((i) => i.slug === inst.slug) && !INSTITUTES_ON_LATEST_BATCH.some((i) => i.slug === inst.slug))
+    return `That is last cycle's figure (CAT ${cat}); its 2027-29 policy is out, but its CAT 2026 minimums are not published yet.`;
+  if (inst.group === "IIM" && !INSTITUTES_WITH_LATEST_POLICY.some((i) => i.slug === inst.slug)) {
+    // The day the IIM's admissions page was last checked for a newer policy (its shortlisting record).
+    const checked = formatDay((MBA_SNAPSHOT.composite ?? []).find((c) => c.slug === inst.slug)?.source.retrievedAt);
+    return `That is last cycle's figure (CAT ${cat}); its 2027-29 policy for CAT 2026 was not out when we last checked${checked ? ` on ${checked}` : ""}.`;
+  }
   return `That is last cycle's figure (CAT ${cat}); the one for CAT 2026 can change.`;
 }
 

@@ -6,7 +6,9 @@ import { useDeadlinesList } from "@/hooks/useDeadlines";
 import CrawlableIndex from "@/components/SEO/CrawlableIndex";
 import { Link, useNavigate } from "react-router-dom";
 import { BUILD_DATE } from "@/lib/clientReady";
-import { MBA_PATHS } from "@/lib/mbaRoutes.mjs";
+import { MBA_PATHS, deadlineRows } from "@/lib/mbaRoutes.mjs";
+import { MBA_SNAPSHOT } from "@/data/mbaSnapshot";
+import { deadlineLabel, isPast as mbaIsPast, sortByDate } from "@/lib/mbaDeadlines";
 import { Search, SlidersHorizontal, X } from "lucide-react";
 import {
   Select,
@@ -27,9 +29,20 @@ import { EXAM_DATES, examStatus } from "@/data/homeExams";
 function nextExams(): string {
   return EXAM_DATES.filter((e) => e.start && ["Upcoming", "Ongoing"].includes(examStatus(e)))
     .slice(0, 4)
-    .map((e) => `${e.name} (${e.long})`)
+    .map((e) => `${e.name} (${e.long}${examStatus(e) === "Ongoing" ? ", under way" : ""})`)
     .join("; ");
 }
+
+/**
+ * The next few B-school application deadlines (exact days, official source),
+ * as of the build day: the list below holds the national exam calendar, which
+ * is empty of upcoming dates for weeks after CAT, while MBA forms are open.
+ */
+const MBA_NEXT = sortByDate(
+  deadlineRows(MBA_SNAPSHOT).filter(
+    (r) => r.kind === "college" && r.event === "Application deadline" && r.precision === "day" && !mbaIsPast(r, BUILD_DATE),
+  ),
+).slice(0, 4);
 
 export default function DeadlinesPage() {
   const navigate = useNavigate();
@@ -154,6 +167,14 @@ export default function DeadlinesPage() {
         </h1>
         {nextExams() && (
           <p className="mt-3 max-w-4xl text-[15px] leading-7 text-[#525055]">Next entrance exams: {nextExams()}.</p>
+        )}
+        {MBA_NEXT.length > 0 && (
+          <p className="mt-2 max-w-4xl text-[15px] leading-7 text-[#525055]">
+            Next MBA application deadlines: {MBA_NEXT.map((r) => `${r.name} (${deadlineLabel(r)})`).join("; ")}.{" "}
+            <Link to={MBA_PATHS.deadlines} className="font-semibold text-[#2F43F2] underline">
+              All MBA deadlines with official sources
+            </Link>
+          </p>
         )}
       </div>
 

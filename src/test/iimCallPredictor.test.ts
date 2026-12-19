@@ -55,10 +55,18 @@ describe("data coverage", () => {
   });
 
   it("a policy with no published weights gives no composite, never a guess", () => {
-    for (const slug of ["iim-nagpur", "iim-rohtak", "iim-udaipur"]) {
+    for (const slug of ["iim-nagpur", "iim-rohtak"]) {
       expect(compositeFor(slug)!.status).toBe("not_published");
       expect(evaluateComposite(compositeFor(slug), BASE).kind).toBe("none");
     }
+  });
+
+  it("IIM Udaipur 2027-29: weights published but not how marks are given, so nothing is computed", () => {
+    const policy = compositeFor("iim-udaipur")!;
+    expect(policy.policyBatch).toBe("2027-29");
+    expect(policy.parts.map((p) => p.weight)).toEqual([55, 20]);
+    expect(policy.parts.flatMap((p) => p.components).every((c) => !c.computable)).toBe(true);
+    expect(evaluateComposite(policy, BASE).kind).toBe("partial");
   });
 });
 

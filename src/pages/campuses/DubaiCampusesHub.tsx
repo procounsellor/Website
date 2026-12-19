@@ -55,6 +55,9 @@ export default function DubaiCampusesHub() {
 
       <div className="mx-auto mt-8 grid max-w-6xl gap-6 px-4 md:px-8 lg:grid-cols-[1fr_340px]">
         <div className="grid content-start gap-4">
+          <h2 className="font-[Poppins] text-[19px] font-semibold text-[#0E1629]">
+            Campuses in Dubai ({DUBAI_CAMPUSES.length})
+          </h2>
           {DUBAI_CAMPUSES.map((c) => (
             <DubaiCampusCard key={c.slug} campus={c} partner={bySlug.get(c.slug)} page="dubai_hub" />
           ))}

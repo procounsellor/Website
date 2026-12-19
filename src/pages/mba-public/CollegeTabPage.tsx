@@ -555,7 +555,7 @@ function CutoffPage({ inst, partner }: { inst: MbaCollege; partner: boolean }) {
           ) : (
             <>{inst.shortName}&rsquo;s published CAT cut-offs are below, as the institute states them. </>
           )}
-          Every category and sectional figure below links to the official document.
+          Every figure below is taken from the official documents listed under Sources, each with the day we checked it.
         </p>
       }
       faqs={faqs}

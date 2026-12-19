@@ -66,6 +66,7 @@ import {
   deadlinePassed,
   isLastCycleDeadline,
   degreeKinds,
+  lastCycleNote,
   examShort,
   listJoin,
   officialBrochure,
@@ -153,10 +154,17 @@ function Page({ inst }: { inst: MbaCollege }) {
   const nirf = nirfFor(inst);
   const faqs = buildFaqs(inst, partner !== null);
   const batch = general?.policyBatch ?? inst.cutoffs[0]?.policyBatch;
+  // Says up front whether the figure is last cycle's, so the first sentence never passes it off as CAT 2026's.
+  const cycleNote = general ? lastCycleNote(inst, general.policyBatch) : null;
   const citySlug = citySlugFor(inst.city);
   const cityLive = citySlug && isPublished(cityPath(citySlug)) ? citySlug : null;
   const acceptsCat = inst.acceptedExams.includes("cat");
-  const checkedIso = lastCheckedIso(inst.sources);
+  // The lead's cycle note rests on the IIM's admissions-policy page, so that page is a source here too.
+  const policySource = cycleNote ? (MBA_SNAPSHOT.composite ?? []).find((c) => c.slug === inst.slug)?.source : undefined;
+  const pageSources = policySource && !inst.sources.some((s) => s.url === policySource.url && s.title === policySource.title)
+    ? [...inst.sources, policySource]
+    : inst.sources;
+  const checkedIso = lastCheckedIso(pageSources);
   const checked = formatDay(checkedIso);
   const specs = MBA_SPECIALISATIONS.filter(
     (s) => isPublished(specialisationPath(s.slug)) && collegesOffering(MBA_SNAPSHOT, s.slug).some((c) => c.slug === inst.slug),
@@ -168,7 +176,7 @@ function Page({ inst }: { inst: MbaCollege }) {
       {generalText ? (
         <>
           {inst.shortName}&rsquo;s {batch} admission policy sets a minimum CAT percentile of {generalText} for General,
-          non-PwD candidates.{" "}
+          non-PwD candidates. {cycleNote ? `${cycleNote} ` : ""}
         </>
       ) : inst.acceptedExams.length ? (
         <>{inst.shortName} admits students to its {programmeLabel(inst, main)} through {listJoin(inst.acceptedExams.map(examShort), "or")}. </>
@@ -484,7 +492,7 @@ function Page({ inst }: { inst: MbaCollege }) {
           )}
 
           <SourcesList
-            sources={[...inst.sources, ...(nirf && NIRF ? [NIRF.source] : [])]}
+            sources={[...pageSources, ...(nirf && NIRF ? [NIRF.source] : [])]}
             intro={
               partner ? (
                 <>

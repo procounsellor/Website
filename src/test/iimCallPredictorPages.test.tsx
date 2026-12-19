@@ -92,7 +92,8 @@ describe("IIM call predictor", () => {
     // IIM Ahmedabad: 65 × 0.99 + 35 × 25.6 / 38
     expect(screen.getByText("87.93 / 100")).toBeInTheDocument();
     expect(screen.getAllByText(/Not computable from your figures/).length).toBeGreaterThan(0);
-    expect(screen.getAllByText(/publishes no weights/).length).toBe(3);
+    // Nagpur and Rohtak; IIM Udaipur published weights for 2027-29.
+    expect(screen.getAllByText(/publishes no weights/).length).toBe(2);
     // NIRF order, each with its rank; never sorted by the margin over a minimum.
     const names = Array.from(document.querySelectorAll("#result ol > li > div:first-child a")).map((a) => a.textContent);
     expect(names.slice(0, 3)).toEqual(["IIM Ahmedabad", "IIM Bangalore", "IIM Kozhikode"]);

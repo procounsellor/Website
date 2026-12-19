@@ -57,7 +57,7 @@ const REPRINTS = LATEST_POLICY_REPRINTS_MINIMUMS.map((i) => i.shortName);
 const PENDING = LATEST_POLICY_WITHOUT_MINIMUMS.filter((i) => !LATEST_POLICY_REPRINTS_MINIMUMS.includes(i)).map((i) => i.shortName);
 const PENDING_NOTE =
   (PENDING.length
-    ? ` ${joinNames(PENDING)} ${PENDING.length === 1 ? "has" : "have"} also published a 2027-29 policy; until its minimums are added here, ${PENDING.length === 1 ? "its row shows" : "their rows show"} the 2026-28 figures.`
+    ? ` ${joinNames(PENDING)} ${PENDING.length === 1 ? "has" : "have"} also published a 2027-29 policy, but not ${PENDING.length === 1 ? "its" : "their"} CAT 2026 minimums yet; until ${PENDING.length === 1 ? "they are" : "those are"} added here, ${PENDING.length === 1 ? "its row shows" : "their rows show"} the 2026-28 figures.`
     : "") +
   (REPRINTS.length
     ? ` ${joinNames(REPRINTS)}'s 2027-29 policy sets no CAT 2026 minimums in advance: it reprints the cut-offs applied to CAT 2025 (batch 2026-28), which ${REPRINTS.length === 1 ? "its row shows" : "their rows show"}.`

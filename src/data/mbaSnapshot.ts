@@ -6,9 +6,9 @@ import type { MbaSnapshot } from "@/data/mbaSnapshotTypes";
 export type { MbaSnapshot } from "@/data/mbaSnapshotTypes";
 
 export const MBA_SNAPSHOT: MbaSnapshot = {
-  "retrievedAt": "2026-12-17",
+  "retrievedAt": "2026-12-19",
   "dataFreshness": {
-    "retrievedAt": "2026-12-17",
+    "retrievedAt": "2026-12-19",
     "cutoffPolicyBatches": [
       "2026-28",
       "2027-29"
@@ -514,7 +514,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "NIRF India Rankings 2025 - Data submitted by institution (Indian Institute of Management Ahmedabad) [IR-M-S-8890]",
             "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8890.pdf",
             "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           },
           "salaryNote": "Median 'Maximum Earning Potential' for the MBA-PGP Class of 2026 (392 students), from the IPRS-audited final placement report.",
           "salarySource": {
@@ -528,7 +528,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       ],
       "hasCutoffs": true,
       "dataFreshness": {
-        "retrievedAt": "2026-11-11",
+        "retrievedAt": "2026-12-19",
         "cutoffPolicyBatches": [
           "2027-29"
         ],
@@ -552,7 +552,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Ahmedabad — Admission Policy for PGP 2027-29 Batch (Domestic), Table 4: Minimum Cut-offs of CAT-2026 Percentile",
             "url": "https://www.iima.ac.in/sites/default/files/2026-09/AdmissionProcedure_PGP_1109_2026.pdf",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -572,7 +572,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Ahmedabad — Admission Policy for PGP 2027-29 Batch (Domestic), Table 4: Minimum Cut-offs of CAT-2026 Percentile",
             "url": "https://www.iima.ac.in/sites/default/files/2026-09/AdmissionProcedure_PGP_1109_2026.pdf",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -592,7 +592,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Ahmedabad — Admission Policy for PGP 2027-29 Batch (Domestic), Table 4: Minimum Cut-offs of CAT-2026 Percentile",
             "url": "https://www.iima.ac.in/sites/default/files/2026-09/AdmissionProcedure_PGP_1109_2026.pdf",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -612,7 +612,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Ahmedabad — Admission Policy for PGP 2027-29 Batch (Domestic), Table 4: Minimum Cut-offs of CAT-2026 Percentile",
             "url": "https://www.iima.ac.in/sites/default/files/2026-09/AdmissionProcedure_PGP_1109_2026.pdf",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -632,7 +632,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Ahmedabad — Admission Policy for PGP 2027-29 Batch (Domestic), Table 4: Minimum Cut-offs of CAT-2026 Percentile",
             "url": "https://www.iima.ac.in/sites/default/files/2026-09/AdmissionProcedure_PGP_1109_2026.pdf",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -652,7 +652,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Ahmedabad — Admission Policy for PGP 2027-29 Batch (Domestic), Table 4: Minimum Cut-offs of CAT-2026 Percentile",
             "url": "https://www.iima.ac.in/sites/default/files/2026-09/AdmissionProcedure_PGP_1109_2026.pdf",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -672,7 +672,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Ahmedabad — Admission Policy for PGP 2027-29 Batch (Domestic), Table 4: Minimum Cut-offs of CAT-2026 Percentile",
             "url": "https://www.iima.ac.in/sites/default/files/2026-09/AdmissionProcedure_PGP_1109_2026.pdf",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -692,7 +692,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Ahmedabad — Admission Policy for PGP 2027-29 Batch (Domestic), Table 4: Minimum Cut-offs of CAT-2026 Percentile",
             "url": "https://www.iima.ac.in/sites/default/files/2026-09/AdmissionProcedure_PGP_1109_2026.pdf",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -712,7 +712,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Ahmedabad — Admission Policy for PGP 2027-29 Batch (Domestic), Table 4: Minimum Cut-offs of CAT-2026 Percentile",
             "url": "https://www.iima.ac.in/sites/default/files/2026-09/AdmissionProcedure_PGP_1109_2026.pdf",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -732,7 +732,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Ahmedabad — Admission Policy for PGP 2027-29 Batch (Domestic), Table 4: Minimum Cut-offs of CAT-2026 Percentile",
             "url": "https://www.iima.ac.in/sites/default/files/2026-09/AdmissionProcedure_PGP_1109_2026.pdf",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         }
       ],
@@ -750,7 +750,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "title": "NIRF India Rankings 2025 - Data submitted by institution (Indian Institute of Management Ahmedabad) [IR-M-S-8890]",
           "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8890.pdf",
           "year": 2025,
-          "retrievedAt": "2026-11-11"
+          "retrievedAt": "2026-12-19"
         },
         {
           "kind": "official",
@@ -764,7 +764,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "title": "IIM Ahmedabad — Admission Policy for PGP 2027-29 Batch (Domestic), Table 4: Minimum Cut-offs of CAT-2026 Percentile",
           "url": "https://www.iima.ac.in/sites/default/files/2026-09/AdmissionProcedure_PGP_1109_2026.pdf",
           "year": 2026,
-          "retrievedAt": "2026-11-11"
+          "retrievedAt": "2026-12-19"
         }
       ],
       "group": "IIM",
@@ -777,7 +777,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
         "title": "IIM Ahmedabad — Admission Policy for PGP 2027-29 Batch (Domestic), Table 4: Minimum Cut-offs of CAT-2026 Percentile",
         "url": "https://www.iima.ac.in/sites/default/files/2026-09/AdmissionProcedure_PGP_1109_2026.pdf",
         "year": 2026,
-        "retrievedAt": "2026-11-11"
+        "retrievedAt": "2026-12-19"
       },
       "specialisations": [],
       "facts": [],
@@ -817,7 +817,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Amritsar - Submitted Institute Data for NIRF'2026' (hosted on iimamritsar.ac.in/quick-links/nirf)",
             "url": "https://iimamritsar.ac.in/img/IIM-Amritsar20260216.pdf",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           },
           "salaryNote": "NIRF 2026 median salary of placed graduates (graduating AY 2024-25), all 2-year PG programmes combined. The 2026 final placement page (iimamritsar.ac.in/placements/final-placement) gives only top-50/top-50% medians (e.g. 'average CTC for the top 50% of the batch was INR 16.30 LPA, with a median of INR 15.25 LPA'), not an overall batch median.",
           "salarySource": {
@@ -825,13 +825,13 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Amritsar - Submitted Institute Data for NIRF'2026' (hosted on iimamritsar.ac.in/quick-links/nirf)",
             "url": "https://iimamritsar.ac.in/img/IIM-Amritsar20260216.pdf",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         }
       ],
       "hasCutoffs": true,
       "dataFreshness": {
-        "retrievedAt": "2026-12-01",
+        "retrievedAt": "2026-12-19",
         "cutoffPolicyBatches": [
           "2027-29"
         ],
@@ -855,7 +855,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Amritsar - Admission Process for IIM Amritsar MBA Batch of 2027-2029 (CAT 2026), Table 1",
             "url": "https://iimamritsar.ac.in/academics/mba/admission",
             "year": 2026,
-            "retrievedAt": "2026-12-01"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -875,7 +875,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Amritsar - Admission Process for IIM Amritsar MBA Batch of 2027-2029 (CAT 2026), Table 1",
             "url": "https://iimamritsar.ac.in/academics/mba/admission",
             "year": 2026,
-            "retrievedAt": "2026-12-01"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -895,7 +895,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Amritsar - Admission Process for IIM Amritsar MBA Batch of 2027-2029 (CAT 2026), Table 1",
             "url": "https://iimamritsar.ac.in/academics/mba/admission",
             "year": 2026,
-            "retrievedAt": "2026-12-01"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -915,7 +915,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Amritsar - Admission Process for IIM Amritsar MBA Batch of 2027-2029 (CAT 2026), Table 1",
             "url": "https://iimamritsar.ac.in/academics/mba/admission",
             "year": 2026,
-            "retrievedAt": "2026-12-01"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -935,7 +935,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Amritsar - Admission Process for IIM Amritsar MBA Batch of 2027-2029 (CAT 2026), Table 1",
             "url": "https://iimamritsar.ac.in/academics/mba/admission",
             "year": 2026,
-            "retrievedAt": "2026-12-01"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -955,7 +955,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Amritsar - Admission Process for IIM Amritsar MBA Batch of 2027-2029 (CAT 2026), Table 1",
             "url": "https://iimamritsar.ac.in/academics/mba/admission",
             "year": 2026,
-            "retrievedAt": "2026-12-01"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -975,7 +975,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Amritsar - Admission Process for IIM Amritsar MBA Batch of 2027-2029 (CAT 2026), Table 1",
             "url": "https://iimamritsar.ac.in/academics/mba/admission",
             "year": 2026,
-            "retrievedAt": "2026-12-01"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -995,7 +995,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Amritsar - Admission Process for IIM Amritsar MBA Batch of 2027-2029 (CAT 2026), Table 1",
             "url": "https://iimamritsar.ac.in/academics/mba/admission",
             "year": 2026,
-            "retrievedAt": "2026-12-01"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -1015,7 +1015,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Amritsar - Admission Process for IIM Amritsar MBA Batch of 2027-2029 (CAT 2026), Table 1",
             "url": "https://iimamritsar.ac.in/academics/mba/admission",
             "year": 2026,
-            "retrievedAt": "2026-12-01"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -1035,7 +1035,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Amritsar - Admission Process for IIM Amritsar MBA Batch of 2027-2029 (CAT 2026), Table 1",
             "url": "https://iimamritsar.ac.in/academics/mba/admission",
             "year": 2026,
-            "retrievedAt": "2026-12-01"
+            "retrievedAt": "2026-12-19"
           }
         }
       ],
@@ -1053,14 +1053,14 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "title": "IIM Amritsar - Submitted Institute Data for NIRF'2026' (hosted on iimamritsar.ac.in/quick-links/nirf)",
           "url": "https://iimamritsar.ac.in/img/IIM-Amritsar20260216.pdf",
           "year": 2026,
-          "retrievedAt": "2026-11-11"
+          "retrievedAt": "2026-12-19"
         },
         {
           "kind": "official",
           "title": "IIM Amritsar - Admission Process for IIM Amritsar MBA Batch of 2027-2029 (CAT 2026), Table 1",
           "url": "https://iimamritsar.ac.in/academics/mba/admission",
           "year": 2026,
-          "retrievedAt": "2026-12-01"
+          "retrievedAt": "2026-12-19"
         }
       ],
       "group": "IIM",
@@ -1073,7 +1073,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
         "title": "IIM Amritsar - Admission Process for IIM Amritsar MBA Batch of 2027-2029 (CAT 2026), Table 1",
         "url": "https://iimamritsar.ac.in/academics/mba/admission",
         "year": 2026,
-        "retrievedAt": "2026-12-01"
+        "retrievedAt": "2026-12-19"
       },
       "specialisations": [],
       "facts": [],
@@ -1113,7 +1113,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "NIRF India Rankings 2025 - Data submitted by institution (Indian Institute of Management Bangalore) [IR-M-S-8903]",
             "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8903.pdf",
             "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           },
           "salaryNote": "PGP and PGPBA combined, Class of 2026.",
           "salarySource": {
@@ -1121,13 +1121,13 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIMB Career Development Services - Placement Report 2026",
             "url": "https://www.iimb.ac.in/sites/default/files/inline-files/Placement-Report-2026.pdf",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         }
       ],
       "hasCutoffs": true,
       "dataFreshness": {
-        "retrievedAt": "2026-11-11",
+        "retrievedAt": "2026-12-19",
         "cutoffPolicyBatches": [
           "2026-28"
         ],
@@ -1151,7 +1151,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Bangalore — PGP (MBA) 2027-29 Admission Procedure, Annexure I: Cut-offs for the batch of 2026-28, based on CAT 2025",
             "url": "https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admissions-process_2027.pdf",
             "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -1171,7 +1171,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Bangalore — PGP (MBA) 2027-29 Admission Procedure, Annexure I: Cut-offs for the batch of 2026-28, based on CAT 2025",
             "url": "https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admissions-process_2027.pdf",
             "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -1191,7 +1191,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Bangalore — PGP (MBA) 2027-29 Admission Procedure, Annexure I: Cut-offs for the batch of 2026-28, based on CAT 2025",
             "url": "https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admissions-process_2027.pdf",
             "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -1211,7 +1211,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Bangalore — PGP (MBA) 2027-29 Admission Procedure, Annexure I: Cut-offs for the batch of 2026-28, based on CAT 2025",
             "url": "https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admissions-process_2027.pdf",
             "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -1231,7 +1231,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Bangalore — PGP (MBA) 2027-29 Admission Procedure, Annexure I: Cut-offs for the batch of 2026-28, based on CAT 2025",
             "url": "https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admissions-process_2027.pdf",
             "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -1251,7 +1251,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Bangalore — PGP (MBA) 2027-29 Admission Procedure, Annexure I: Cut-offs for the batch of 2026-28, based on CAT 2025",
             "url": "https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admissions-process_2027.pdf",
             "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -1271,7 +1271,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Bangalore — PGP (MBA) 2027-29 Admission Procedure, Annexure I: Cut-offs for the batch of 2026-28, based on CAT 2025",
             "url": "https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admissions-process_2027.pdf",
             "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -1291,7 +1291,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Bangalore — PGP (MBA) 2027-29 Admission Procedure, Annexure I: Cut-offs for the batch of 2026-28, based on CAT 2025",
             "url": "https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admissions-process_2027.pdf",
             "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -1311,7 +1311,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Bangalore — PGP (MBA) 2027-29 Admission Procedure, Annexure I: Cut-offs for the batch of 2026-28, based on CAT 2025",
             "url": "https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admissions-process_2027.pdf",
             "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -1331,7 +1331,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Bangalore — PGP (MBA) 2027-29 Admission Procedure, Annexure I: Cut-offs for the batch of 2026-28, based on CAT 2025",
             "url": "https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admissions-process_2027.pdf",
             "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         }
       ],
@@ -1349,21 +1349,21 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "title": "NIRF India Rankings 2025 - Data submitted by institution (Indian Institute of Management Bangalore) [IR-M-S-8903]",
           "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8903.pdf",
           "year": 2025,
-          "retrievedAt": "2026-11-11"
+          "retrievedAt": "2026-12-19"
         },
         {
           "kind": "official",
           "title": "IIMB Career Development Services - Placement Report 2026",
           "url": "https://www.iimb.ac.in/sites/default/files/inline-files/Placement-Report-2026.pdf",
           "year": 2026,
-          "retrievedAt": "2026-11-11"
+          "retrievedAt": "2026-12-19"
         },
         {
           "kind": "official",
           "title": "IIM Bangalore — PGP (MBA) 2027-29 Admission Procedure, Annexure I: Cut-offs for the batch of 2026-28, based on CAT 2025",
           "url": "https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admissions-process_2027.pdf",
           "year": 2025,
-          "retrievedAt": "2026-11-11"
+          "retrievedAt": "2026-12-19"
         }
       ],
       "group": "IIM",
@@ -1376,7 +1376,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
         "title": "IIM Bangalore — PGP (MBA) 2027-29 Admission Procedure, Annexure I: Cut-offs for the batch of 2026-28, based on CAT 2025",
         "url": "https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admissions-process_2027.pdf",
         "year": 2025,
-        "retrievedAt": "2026-11-11"
+        "retrievedAt": "2026-12-19"
       },
       "specialisations": [],
       "facts": [],
@@ -1408,7 +1408,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Bodh Gaya Fee for the MBA 2026-28 (12th Batch), dated 08 May 2026",
             "url": "https://iimbg.ac.in/wp-content/uploads/2026/05/Fee_MBA.pdf",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           },
           "intakeNote": "Seats for MBA 2026-28 (reservation per GoI rules; 70% gender-neutral plus supernumerary girls provision).",
           "intakeSource": {
@@ -1416,7 +1416,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Bodh Gaya MBA Admission Policy 2026-28 Batch",
             "url": "https://iimbg.ac.in/wp-content/uploads/2026/04/IIMBG_MBA_Admission-Policy_2026-28.pdf",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           },
           "salaryNote": "Median Maximum Earning Potential, MBA 2023-25 (graduating 2025), audited final report (scanned; figure read from the page image).",
           "salarySource": {
@@ -1430,7 +1430,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       ],
       "hasCutoffs": true,
       "dataFreshness": {
-        "retrievedAt": "2026-11-11",
+        "retrievedAt": "2026-12-19",
         "cutoffPolicyBatches": [
           "2026-28"
         ],
@@ -1454,7 +1454,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "EOI Percentile Cut-offs for CAP 2026 - IIM Bodh Gaya MBA, MBA (DBM), MBA (HHM) 2026-28 (dated 21/01/2026)",
             "url": "https://iimbg.ac.in/wp-content/uploads/2026/04/EOI-Percentile-Cut-offs-for-CAP-2026_IIM-Bodh-Gaya.pdf",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -1474,7 +1474,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "EOI Percentile Cut-offs for CAP 2026 - IIM Bodh Gaya MBA, MBA (DBM), MBA (HHM) 2026-28 (dated 21/01/2026)",
             "url": "https://iimbg.ac.in/wp-content/uploads/2026/04/EOI-Percentile-Cut-offs-for-CAP-2026_IIM-Bodh-Gaya.pdf",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -1494,7 +1494,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "EOI Percentile Cut-offs for CAP 2026 - IIM Bodh Gaya MBA, MBA (DBM), MBA (HHM) 2026-28 (dated 21/01/2026)",
             "url": "https://iimbg.ac.in/wp-content/uploads/2026/04/EOI-Percentile-Cut-offs-for-CAP-2026_IIM-Bodh-Gaya.pdf",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -1514,7 +1514,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "EOI Percentile Cut-offs for CAP 2026 - IIM Bodh Gaya MBA, MBA (DBM), MBA (HHM) 2026-28 (dated 21/01/2026)",
             "url": "https://iimbg.ac.in/wp-content/uploads/2026/04/EOI-Percentile-Cut-offs-for-CAP-2026_IIM-Bodh-Gaya.pdf",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -1534,7 +1534,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "EOI Percentile Cut-offs for CAP 2026 - IIM Bodh Gaya MBA, MBA (DBM), MBA (HHM) 2026-28 (dated 21/01/2026)",
             "url": "https://iimbg.ac.in/wp-content/uploads/2026/04/EOI-Percentile-Cut-offs-for-CAP-2026_IIM-Bodh-Gaya.pdf",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -1554,7 +1554,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "EOI Percentile Cut-offs for CAP 2026 - IIM Bodh Gaya MBA, MBA (DBM), MBA (HHM) 2026-28 (dated 21/01/2026)",
             "url": "https://iimbg.ac.in/wp-content/uploads/2026/04/EOI-Percentile-Cut-offs-for-CAP-2026_IIM-Bodh-Gaya.pdf",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -1574,7 +1574,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "EOI Percentile Cut-offs for CAP 2026 - IIM Bodh Gaya MBA, MBA (DBM), MBA (HHM) 2026-28 (dated 21/01/2026)",
             "url": "https://iimbg.ac.in/wp-content/uploads/2026/04/EOI-Percentile-Cut-offs-for-CAP-2026_IIM-Bodh-Gaya.pdf",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -1594,7 +1594,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "EOI Percentile Cut-offs for CAP 2026 - IIM Bodh Gaya MBA, MBA (DBM), MBA (HHM) 2026-28 (dated 21/01/2026)",
             "url": "https://iimbg.ac.in/wp-content/uploads/2026/04/EOI-Percentile-Cut-offs-for-CAP-2026_IIM-Bodh-Gaya.pdf",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -1614,7 +1614,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "EOI Percentile Cut-offs for CAP 2026 - IIM Bodh Gaya MBA, MBA (DBM), MBA (HHM) 2026-28 (dated 21/01/2026)",
             "url": "https://iimbg.ac.in/wp-content/uploads/2026/04/EOI-Percentile-Cut-offs-for-CAP-2026_IIM-Bodh-Gaya.pdf",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -1634,7 +1634,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "EOI Percentile Cut-offs for CAP 2026 - IIM Bodh Gaya MBA, MBA (DBM), MBA (HHM) 2026-28 (dated 21/01/2026)",
             "url": "https://iimbg.ac.in/wp-content/uploads/2026/04/EOI-Percentile-Cut-offs-for-CAP-2026_IIM-Bodh-Gaya.pdf",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         }
       ],
@@ -1645,14 +1645,14 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "title": "IIM Bodh Gaya Fee for the MBA 2026-28 (12th Batch), dated 08 May 2026",
           "url": "https://iimbg.ac.in/wp-content/uploads/2026/05/Fee_MBA.pdf",
           "year": 2026,
-          "retrievedAt": "2026-11-11"
+          "retrievedAt": "2026-12-19"
         },
         {
           "kind": "official",
           "title": "IIM Bodh Gaya MBA Admission Policy 2026-28 Batch",
           "url": "https://iimbg.ac.in/wp-content/uploads/2026/04/IIMBG_MBA_Admission-Policy_2026-28.pdf",
           "year": 2026,
-          "retrievedAt": "2026-11-11"
+          "retrievedAt": "2026-12-19"
         },
         {
           "kind": "official",
@@ -1666,7 +1666,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "title": "EOI Percentile Cut-offs for CAP 2026 - IIM Bodh Gaya MBA, MBA (DBM), MBA (HHM) 2026-28 (dated 21/01/2026)",
           "url": "https://iimbg.ac.in/wp-content/uploads/2026/04/EOI-Percentile-Cut-offs-for-CAP-2026_IIM-Bodh-Gaya.pdf",
           "year": 2026,
-          "retrievedAt": "2026-11-11"
+          "retrievedAt": "2026-12-19"
         }
       ],
       "group": "IIM",
@@ -1679,7 +1679,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
         "title": "EOI Percentile Cut-offs for CAP 2026 - IIM Bodh Gaya MBA, MBA (DBM), MBA (HHM) 2026-28 (dated 21/01/2026)",
         "url": "https://iimbg.ac.in/wp-content/uploads/2026/04/EOI-Percentile-Cut-offs-for-CAP-2026_IIM-Bodh-Gaya.pdf",
         "year": 2026,
-        "retrievedAt": "2026-11-11"
+        "retrievedAt": "2026-12-19"
       },
       "specialisations": [],
       "facts": [],
@@ -1711,7 +1711,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Calcutta - MBA Programme Fee Structure (61st Batch, 2024-2026), Domestic Candidates",
             "url": "https://www.iimcal.ac.in/sites/default/files/2024-09/Fee-Structure-for-the-Batch-2024-2026.pdf",
             "year": 2024,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           },
           "intakeNote": "NIRF 2025 sanctioned intake (academic year 2023-24) for all 2-year PG programmes of the institute combined, not only this programme.",
           "intakeSource": {
@@ -1719,7 +1719,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "NIRF India Rankings 2025 - Data submitted by institution (Indian Institute of Management Calcutta) [IR-M-S-8972]",
             "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8972.pdf",
             "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           },
           "salaryNote": "61st batch (Class of 2026), 458 students.",
           "salarySource": {
@@ -1733,7 +1733,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       ],
       "hasCutoffs": true,
       "dataFreshness": {
-        "retrievedAt": "2026-11-11",
+        "retrievedAt": "2026-12-19",
         "cutoffPolicyBatches": [
           "2027-29"
         ],
@@ -1757,7 +1757,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Calcutta — Admission Policy for the MBA Programme (Batch 2027-29), Table 1: Minimum requirements of CAT percentiles for Stage I",
             "url": "https://www.iimcal.ac.in/programs/pgp/admission/admission-policy/admission-procedure-for-domestic-candidates",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -1777,7 +1777,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Calcutta — Admission Policy for the MBA Programme (Batch 2027-29), Table 1: Minimum requirements of CAT percentiles for Stage I",
             "url": "https://www.iimcal.ac.in/programs/pgp/admission/admission-policy/admission-procedure-for-domestic-candidates",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -1797,7 +1797,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Calcutta — Admission Policy for the MBA Programme (Batch 2027-29), Table 1: Minimum requirements of CAT percentiles for Stage I",
             "url": "https://www.iimcal.ac.in/programs/pgp/admission/admission-policy/admission-procedure-for-domestic-candidates",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -1817,7 +1817,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Calcutta — Admission Policy for the MBA Programme (Batch 2027-29), Table 1: Minimum requirements of CAT percentiles for Stage I",
             "url": "https://www.iimcal.ac.in/programs/pgp/admission/admission-policy/admission-procedure-for-domestic-candidates",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -1837,7 +1837,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Calcutta — Admission Policy for the MBA Programme (Batch 2027-29), Table 1: Minimum requirements of CAT percentiles for Stage I",
             "url": "https://www.iimcal.ac.in/programs/pgp/admission/admission-policy/admission-procedure-for-domestic-candidates",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -1857,7 +1857,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Calcutta — Admission Policy for the MBA Programme (Batch 2027-29), Table 1: Minimum requirements of CAT percentiles for Stage I",
             "url": "https://www.iimcal.ac.in/programs/pgp/admission/admission-policy/admission-procedure-for-domestic-candidates",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -1877,7 +1877,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Calcutta — Admission Policy for the MBA Programme (Batch 2027-29), Table 1: Minimum requirements of CAT percentiles for Stage I",
             "url": "https://www.iimcal.ac.in/programs/pgp/admission/admission-policy/admission-procedure-for-domestic-candidates",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -1897,7 +1897,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Calcutta — Admission Policy for the MBA Programme (Batch 2027-29), Table 1: Minimum requirements of CAT percentiles for Stage I",
             "url": "https://www.iimcal.ac.in/programs/pgp/admission/admission-policy/admission-procedure-for-domestic-candidates",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -1917,7 +1917,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Calcutta — Admission Policy for the MBA Programme (Batch 2027-29), Table 1: Minimum requirements of CAT percentiles for Stage I",
             "url": "https://www.iimcal.ac.in/programs/pgp/admission/admission-policy/admission-procedure-for-domestic-candidates",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -1937,7 +1937,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Calcutta — Admission Policy for the MBA Programme (Batch 2027-29), Table 1: Minimum requirements of CAT percentiles for Stage I",
             "url": "https://www.iimcal.ac.in/programs/pgp/admission/admission-policy/admission-procedure-for-domestic-candidates",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         }
       ],
@@ -1948,14 +1948,14 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "title": "IIM Calcutta - MBA Programme Fee Structure (61st Batch, 2024-2026), Domestic Candidates",
           "url": "https://www.iimcal.ac.in/sites/default/files/2024-09/Fee-Structure-for-the-Batch-2024-2026.pdf",
           "year": 2024,
-          "retrievedAt": "2026-11-11"
+          "retrievedAt": "2026-12-19"
         },
         {
           "kind": "official",
           "title": "NIRF India Rankings 2025 - Data submitted by institution (Indian Institute of Management Calcutta) [IR-M-S-8972]",
           "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8972.pdf",
           "year": 2025,
-          "retrievedAt": "2026-11-11"
+          "retrievedAt": "2026-12-19"
         },
         {
           "kind": "official",
@@ -1969,7 +1969,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "title": "IIM Calcutta — Admission Policy for the MBA Programme (Batch 2027-29), Table 1: Minimum requirements of CAT percentiles for Stage I",
           "url": "https://www.iimcal.ac.in/programs/pgp/admission/admission-policy/admission-procedure-for-domestic-candidates",
           "year": 2026,
-          "retrievedAt": "2026-11-11"
+          "retrievedAt": "2026-12-19"
         }
       ],
       "group": "IIM",
@@ -1982,7 +1982,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
         "title": "IIM Calcutta — Admission Policy for the MBA Programme (Batch 2027-29), Table 1: Minimum requirements of CAT percentiles for Stage I",
         "url": "https://www.iimcal.ac.in/programs/pgp/admission/admission-policy/admission-procedure-for-domestic-candidates",
         "year": 2026,
-        "retrievedAt": "2026-11-11"
+        "retrievedAt": "2026-12-19"
       },
       "specialisations": [],
       "facts": [],
@@ -2014,7 +2014,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Indore - PGP Fee Structure, Fees Structure for PGP Batch 2026-28 (updated 09 January 2026)",
             "url": "https://iimidr.ac.in/programmes/academic-programmes/post-graduate-programme-in-management-pgp/feestructure/",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           },
           "intakeNote": "NIRF 2025 sanctioned intake (academic year 2023-24) for all 2-year PG programmes of the institute combined, not only this programme. May include IPM students in their PG years.",
           "intakeSource": {
@@ -2022,7 +2022,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "NIRF India Rankings 2025 - Data submitted by institution (Indian Institute of Management Indore) [IR-M-S-8918]",
             "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8918.pdf",
             "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           },
           "salaryNote": "Class of 2026: 586 graduates (492 MBA and 94 IPM dual-degree) combined; no PGP-only median published.",
           "salarySource": {
@@ -2036,7 +2036,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       ],
       "hasCutoffs": true,
       "dataFreshness": {
-        "retrievedAt": "2026-12-01",
+        "retrievedAt": "2026-12-19",
         "cutoffPolicyBatches": [
           "2027-29"
         ],
@@ -2060,7 +2060,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Indore — Two-Year PGP 2027-29 Batch Admission Procedure for CAT 2026 Applicants, Table 1: CAT 2026 Sectional and Overall Percentile Cut-offs",
             "url": "https://iimidr.ac.in/wp-content/uploads/2026/11/Admissions-Procedure-PGP-2027-29-Batch.pdf",
             "year": 2026,
-            "retrievedAt": "2026-12-01"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -2080,7 +2080,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Indore — Two-Year PGP 2027-29 Batch Admission Procedure for CAT 2026 Applicants, Table 1: CAT 2026 Sectional and Overall Percentile Cut-offs",
             "url": "https://iimidr.ac.in/wp-content/uploads/2026/11/Admissions-Procedure-PGP-2027-29-Batch.pdf",
             "year": 2026,
-            "retrievedAt": "2026-12-01"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -2100,7 +2100,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Indore — Two-Year PGP 2027-29 Batch Admission Procedure for CAT 2026 Applicants, Table 1: CAT 2026 Sectional and Overall Percentile Cut-offs",
             "url": "https://iimidr.ac.in/wp-content/uploads/2026/11/Admissions-Procedure-PGP-2027-29-Batch.pdf",
             "year": 2026,
-            "retrievedAt": "2026-12-01"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -2120,7 +2120,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Indore — Two-Year PGP 2027-29 Batch Admission Procedure for CAT 2026 Applicants, Table 1: CAT 2026 Sectional and Overall Percentile Cut-offs",
             "url": "https://iimidr.ac.in/wp-content/uploads/2026/11/Admissions-Procedure-PGP-2027-29-Batch.pdf",
             "year": 2026,
-            "retrievedAt": "2026-12-01"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -2140,7 +2140,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Indore — Two-Year PGP 2027-29 Batch Admission Procedure for CAT 2026 Applicants, Table 1: CAT 2026 Sectional and Overall Percentile Cut-offs",
             "url": "https://iimidr.ac.in/wp-content/uploads/2026/11/Admissions-Procedure-PGP-2027-29-Batch.pdf",
             "year": 2026,
-            "retrievedAt": "2026-12-01"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -2160,7 +2160,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Indore — Two-Year PGP 2027-29 Batch Admission Procedure for CAT 2026 Applicants, Table 1: CAT 2026 Sectional and Overall Percentile Cut-offs",
             "url": "https://iimidr.ac.in/wp-content/uploads/2026/11/Admissions-Procedure-PGP-2027-29-Batch.pdf",
             "year": 2026,
-            "retrievedAt": "2026-12-01"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -2180,7 +2180,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Indore — Two-Year PGP 2027-29 Batch Admission Procedure for CAT 2026 Applicants, Table 1: CAT 2026 Sectional and Overall Percentile Cut-offs",
             "url": "https://iimidr.ac.in/wp-content/uploads/2026/11/Admissions-Procedure-PGP-2027-29-Batch.pdf",
             "year": 2026,
-            "retrievedAt": "2026-12-01"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -2200,7 +2200,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Indore — Two-Year PGP 2027-29 Batch Admission Procedure for CAT 2026 Applicants, Table 1: CAT 2026 Sectional and Overall Percentile Cut-offs",
             "url": "https://iimidr.ac.in/wp-content/uploads/2026/11/Admissions-Procedure-PGP-2027-29-Batch.pdf",
             "year": 2026,
-            "retrievedAt": "2026-12-01"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -2220,7 +2220,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Indore — Two-Year PGP 2027-29 Batch Admission Procedure for CAT 2026 Applicants, Table 1: CAT 2026 Sectional and Overall Percentile Cut-offs",
             "url": "https://iimidr.ac.in/wp-content/uploads/2026/11/Admissions-Procedure-PGP-2027-29-Batch.pdf",
             "year": 2026,
-            "retrievedAt": "2026-12-01"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -2240,7 +2240,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Indore — Two-Year PGP 2027-29 Batch Admission Procedure for CAT 2026 Applicants, Table 1: CAT 2026 Sectional and Overall Percentile Cut-offs",
             "url": "https://iimidr.ac.in/wp-content/uploads/2026/11/Admissions-Procedure-PGP-2027-29-Batch.pdf",
             "year": 2026,
-            "retrievedAt": "2026-12-01"
+            "retrievedAt": "2026-12-19"
           }
         }
       ],
@@ -2251,14 +2251,14 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "title": "IIM Indore - PGP Fee Structure, Fees Structure for PGP Batch 2026-28 (updated 09 January 2026)",
           "url": "https://iimidr.ac.in/programmes/academic-programmes/post-graduate-programme-in-management-pgp/feestructure/",
           "year": 2026,
-          "retrievedAt": "2026-11-11"
+          "retrievedAt": "2026-12-19"
         },
         {
           "kind": "official",
           "title": "NIRF India Rankings 2025 - Data submitted by institution (Indian Institute of Management Indore) [IR-M-S-8918]",
           "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8918.pdf",
           "year": 2025,
-          "retrievedAt": "2026-11-11"
+          "retrievedAt": "2026-12-19"
         },
         {
           "kind": "official",
@@ -2272,7 +2272,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "title": "IIM Indore — Two-Year PGP 2027-29 Batch Admission Procedure for CAT 2026 Applicants, Table 1: CAT 2026 Sectional and Overall Percentile Cut-offs",
           "url": "https://iimidr.ac.in/wp-content/uploads/2026/11/Admissions-Procedure-PGP-2027-29-Batch.pdf",
           "year": 2026,
-          "retrievedAt": "2026-12-01"
+          "retrievedAt": "2026-12-19"
         }
       ],
       "group": "IIM",
@@ -2285,7 +2285,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
         "title": "IIM Indore — Two-Year PGP 2027-29 Batch Admission Procedure for CAT 2026 Applicants, Table 1: CAT 2026 Sectional and Overall Percentile Cut-offs",
         "url": "https://iimidr.ac.in/wp-content/uploads/2026/11/Admissions-Procedure-PGP-2027-29-Batch.pdf",
         "year": 2026,
-        "retrievedAt": "2026-12-01"
+        "retrievedAt": "2026-12-19"
       },
       "specialisations": [],
       "facts": [],
@@ -2317,7 +2317,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Jammu - MBA (2026-2028) Fee Structure",
             "url": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/fee-structure-and-financing.php",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           },
           "intakeNote": "Approximate ('likely to be around 300'). NIRF 2026 sanctioned intake for all 2-yr PG programmes AY 2024-25 = 282.",
           "intakeSource": {
@@ -2325,7 +2325,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Jammu - MBA Admission Policy, MBA Batch 2026-28",
             "url": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           },
           "salaryNote": "NIRF 2026 data submitted by IIM Jammu: median for graduates of academic year 2024-25 (all 2-year PG programmes). The MBA 2024-26 placement report linked from iimj.ac.in (hosted on Google Drive) states a median CTC of INR 15.00 LPA.",
           "salarySource": {
@@ -2333,13 +2333,13 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Jammu - NIRF 2026 Final Submitted Data",
             "url": "https://www.iimj.ac.in/sites/default/files/2025-02/NIRF%202026_Final%20Submitted%20Data.pdf",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         }
       ],
       "hasCutoffs": true,
       "dataFreshness": {
-        "retrievedAt": "2026-11-11",
+        "retrievedAt": "2026-12-19",
         "cutoffPolicyBatches": [
           "2026-28"
         ],
@@ -2363,7 +2363,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Jammu - MBA Admission Policy, MBA Batch 2026-28",
             "url": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -2383,7 +2383,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Jammu - MBA Admission Policy, MBA Batch 2026-28",
             "url": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -2403,7 +2403,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Jammu - MBA Admission Policy, MBA Batch 2026-28",
             "url": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -2423,7 +2423,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Jammu - MBA Admission Policy, MBA Batch 2026-28",
             "url": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -2443,7 +2443,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Jammu - MBA Admission Policy, MBA Batch 2026-28",
             "url": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -2463,7 +2463,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Jammu - MBA Admission Policy, MBA Batch 2026-28",
             "url": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -2483,7 +2483,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Jammu - MBA Admission Policy, MBA Batch 2026-28",
             "url": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -2503,7 +2503,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Jammu - MBA Admission Policy, MBA Batch 2026-28",
             "url": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -2523,7 +2523,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Jammu - MBA Admission Policy, MBA Batch 2026-28",
             "url": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -2543,7 +2543,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Jammu - MBA Admission Policy, MBA Batch 2026-28",
             "url": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -2563,7 +2563,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Jammu - MBA Admission Policy, MBA Batch 2026-28",
             "url": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -2583,7 +2583,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Jammu - MBA Admission Policy, MBA Batch 2026-28",
             "url": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -2603,7 +2603,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Jammu - MBA Admission Policy, MBA Batch 2026-28",
             "url": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -2623,7 +2623,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Jammu - MBA Admission Policy, MBA Batch 2026-28",
             "url": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -2643,7 +2643,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Jammu - MBA Admission Policy, MBA Batch 2026-28",
             "url": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -2663,7 +2663,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Jammu - MBA Admission Policy, MBA Batch 2026-28",
             "url": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -2683,7 +2683,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Jammu - MBA Admission Policy, MBA Batch 2026-28",
             "url": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -2703,7 +2703,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Jammu - MBA Admission Policy, MBA Batch 2026-28",
             "url": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -2723,7 +2723,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Jammu - MBA Admission Policy, MBA Batch 2026-28",
             "url": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -2743,7 +2743,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Jammu - MBA Admission Policy, MBA Batch 2026-28",
             "url": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -2763,7 +2763,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Jammu - MBA Admission Policy, MBA Batch 2026-28",
             "url": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -2783,7 +2783,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Jammu - MBA Admission Policy, MBA Batch 2026-28",
             "url": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -2803,7 +2803,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Jammu - MBA Admission Policy, MBA Batch 2026-28",
             "url": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -2823,7 +2823,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Jammu - MBA Admission Policy, MBA Batch 2026-28",
             "url": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -2843,7 +2843,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Jammu - MBA Admission Policy, MBA Batch 2026-28",
             "url": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -2863,7 +2863,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Jammu - MBA Admission Policy, MBA Batch 2026-28",
             "url": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -2883,7 +2883,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Jammu - MBA Admission Policy, MBA Batch 2026-28",
             "url": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -2903,7 +2903,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Jammu - MBA Admission Policy, MBA Batch 2026-28",
             "url": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -2923,7 +2923,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Jammu - MBA Admission Policy, MBA Batch 2026-28",
             "url": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -2943,7 +2943,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Jammu - MBA Admission Policy, MBA Batch 2026-28",
             "url": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         }
       ],
@@ -2954,21 +2954,21 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "title": "IIM Jammu - MBA (2026-2028) Fee Structure",
           "url": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/fee-structure-and-financing.php",
           "year": 2026,
-          "retrievedAt": "2026-11-11"
+          "retrievedAt": "2026-12-19"
         },
         {
           "kind": "official",
           "title": "IIM Jammu - MBA Admission Policy, MBA Batch 2026-28",
           "url": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
           "year": 2026,
-          "retrievedAt": "2026-11-11"
+          "retrievedAt": "2026-12-19"
         },
         {
           "kind": "official",
           "title": "IIM Jammu - NIRF 2026 Final Submitted Data",
           "url": "https://www.iimj.ac.in/sites/default/files/2025-02/NIRF%202026_Final%20Submitted%20Data.pdf",
           "year": 2026,
-          "retrievedAt": "2026-11-11"
+          "retrievedAt": "2026-12-19"
         }
       ],
       "group": "IIM",
@@ -2981,7 +2981,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
         "title": "IIM Jammu - MBA Admission Policy, MBA Batch 2026-28",
         "url": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
         "year": 2026,
-        "retrievedAt": "2026-11-11"
+        "retrievedAt": "2026-12-19"
       },
       "specialisations": [],
       "facts": [],
@@ -3013,7 +3013,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Kashipur MBA Admission 2026-28 page - Fee structure of MBA Programme 2026-28",
             "url": "https://www.iimkashipur.ac.in/academics/mba/mba-admission",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           },
           "intakeNote": null,
           "intakeSource": null,
@@ -3029,7 +3029,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       ],
       "hasCutoffs": true,
       "dataFreshness": {
-        "retrievedAt": "2026-11-11",
+        "retrievedAt": "2026-12-19",
         "cutoffPolicyBatches": [
           "2026-28"
         ],
@@ -3053,7 +3053,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "JAP 2026 Policy (Joint Admission Process 2026: IIM Kashipur, Raipur, Ranchi, Tiruchirappalli) - hosted on IIM Kashipur website",
             "url": "https://www.iimkashipur.ac.in/admin/pdf/176694001586.pdf",
             "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -3073,7 +3073,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "JAP 2026 Policy (Joint Admission Process 2026: IIM Kashipur, Raipur, Ranchi, Tiruchirappalli) - hosted on IIM Kashipur website",
             "url": "https://www.iimkashipur.ac.in/admin/pdf/176694001586.pdf",
             "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -3093,7 +3093,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "JAP 2026 Policy (Joint Admission Process 2026: IIM Kashipur, Raipur, Ranchi, Tiruchirappalli) - hosted on IIM Kashipur website",
             "url": "https://www.iimkashipur.ac.in/admin/pdf/176694001586.pdf",
             "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -3113,7 +3113,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "JAP 2026 Policy (Joint Admission Process 2026: IIM Kashipur, Raipur, Ranchi, Tiruchirappalli) - hosted on IIM Kashipur website",
             "url": "https://www.iimkashipur.ac.in/admin/pdf/176694001586.pdf",
             "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -3133,7 +3133,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "JAP 2026 Policy (Joint Admission Process 2026: IIM Kashipur, Raipur, Ranchi, Tiruchirappalli) - hosted on IIM Kashipur website",
             "url": "https://www.iimkashipur.ac.in/admin/pdf/176694001586.pdf",
             "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -3153,7 +3153,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "JAP 2026 Policy (Joint Admission Process 2026: IIM Kashipur, Raipur, Ranchi, Tiruchirappalli) - hosted on IIM Kashipur website",
             "url": "https://www.iimkashipur.ac.in/admin/pdf/176694001586.pdf",
             "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -3173,7 +3173,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "JAP 2026 Policy (Joint Admission Process 2026: IIM Kashipur, Raipur, Ranchi, Tiruchirappalli) - hosted on IIM Kashipur website",
             "url": "https://www.iimkashipur.ac.in/admin/pdf/176694001586.pdf",
             "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -3193,7 +3193,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "JAP 2026 Policy (Joint Admission Process 2026: IIM Kashipur, Raipur, Ranchi, Tiruchirappalli) - hosted on IIM Kashipur website",
             "url": "https://www.iimkashipur.ac.in/admin/pdf/176694001586.pdf",
             "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -3213,7 +3213,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "JAP 2026 Policy (Joint Admission Process 2026: IIM Kashipur, Raipur, Ranchi, Tiruchirappalli) - hosted on IIM Kashipur website",
             "url": "https://www.iimkashipur.ac.in/admin/pdf/176694001586.pdf",
             "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -3233,7 +3233,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "JAP 2026 Policy (Joint Admission Process 2026: IIM Kashipur, Raipur, Ranchi, Tiruchirappalli) - hosted on IIM Kashipur website",
             "url": "https://www.iimkashipur.ac.in/admin/pdf/176694001586.pdf",
             "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         }
       ],
@@ -3244,7 +3244,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "title": "IIM Kashipur MBA Admission 2026-28 page - Fee structure of MBA Programme 2026-28",
           "url": "https://www.iimkashipur.ac.in/academics/mba/mba-admission",
           "year": 2026,
-          "retrievedAt": "2026-11-11"
+          "retrievedAt": "2026-12-19"
         },
         {
           "kind": "official",
@@ -3258,7 +3258,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "title": "JAP 2026 Policy (Joint Admission Process 2026: IIM Kashipur, Raipur, Ranchi, Tiruchirappalli) - hosted on IIM Kashipur website",
           "url": "https://www.iimkashipur.ac.in/admin/pdf/176694001586.pdf",
           "year": 2025,
-          "retrievedAt": "2026-11-11"
+          "retrievedAt": "2026-12-19"
         }
       ],
       "group": "IIM",
@@ -3271,7 +3271,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
         "title": "JAP 2026 Policy (Joint Admission Process 2026: IIM Kashipur, Raipur, Ranchi, Tiruchirappalli) - hosted on IIM Kashipur website",
         "url": "https://www.iimkashipur.ac.in/admin/pdf/176694001586.pdf",
         "year": 2025,
-        "retrievedAt": "2026-11-11"
+        "retrievedAt": "2026-12-19"
       },
       "specialisations": [],
       "facts": [],
@@ -3311,7 +3311,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "NIRF India Rankings 2025 - Data submitted by institution (Indian Institute of Management Kozhikode) [IR-M-S-8909]",
             "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8909.pdf",
             "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           },
           "salaryNote": "Class of 2025 (latest final placement report on iimk.ac.in); PGP, PGP-Finance and PGP-LSM combined.",
           "salarySource": {
@@ -3325,7 +3325,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       ],
       "hasCutoffs": true,
       "dataFreshness": {
-        "retrievedAt": "2026-12-17",
+        "retrievedAt": "2026-12-19",
         "cutoffPolicyBatches": [
           "2027-29"
         ],
@@ -3349,7 +3349,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Kozhikode — PGP Admissions Policy and Procedure for 2027-2029 Batch, Table 1: Minimum Eligibility Criteria",
             "url": "https://www.iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%2027-29%20(1)_20261208042925.pdf",
             "year": 2026,
-            "retrievedAt": "2026-12-17"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -3369,7 +3369,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Kozhikode — PGP Admissions Policy and Procedure for 2027-2029 Batch, Table 1: Minimum Eligibility Criteria",
             "url": "https://www.iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%2027-29%20(1)_20261208042925.pdf",
             "year": 2026,
-            "retrievedAt": "2026-12-17"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -3389,7 +3389,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Kozhikode — PGP Admissions Policy and Procedure for 2027-2029 Batch, Table 1: Minimum Eligibility Criteria",
             "url": "https://www.iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%2027-29%20(1)_20261208042925.pdf",
             "year": 2026,
-            "retrievedAt": "2026-12-17"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -3409,7 +3409,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Kozhikode — PGP Admissions Policy and Procedure for 2027-2029 Batch, Table 1: Minimum Eligibility Criteria",
             "url": "https://www.iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%2027-29%20(1)_20261208042925.pdf",
             "year": 2026,
-            "retrievedAt": "2026-12-17"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -3429,7 +3429,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Kozhikode — PGP Admissions Policy and Procedure for 2027-2029 Batch, Table 1: Minimum Eligibility Criteria",
             "url": "https://www.iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%2027-29%20(1)_20261208042925.pdf",
             "year": 2026,
-            "retrievedAt": "2026-12-17"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -3449,7 +3449,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Kozhikode — PGP Admissions Policy and Procedure for 2027-2029 Batch, Table 1: Minimum Eligibility Criteria",
             "url": "https://www.iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%2027-29%20(1)_20261208042925.pdf",
             "year": 2026,
-            "retrievedAt": "2026-12-17"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -3469,7 +3469,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Kozhikode — PGP Admissions Policy and Procedure for 2027-2029 Batch, Table 1: Minimum Eligibility Criteria",
             "url": "https://www.iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%2027-29%20(1)_20261208042925.pdf",
             "year": 2026,
-            "retrievedAt": "2026-12-17"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -3489,7 +3489,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Kozhikode — PGP Admissions Policy and Procedure for 2027-2029 Batch, Table 1: Minimum Eligibility Criteria",
             "url": "https://www.iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%2027-29%20(1)_20261208042925.pdf",
             "year": 2026,
-            "retrievedAt": "2026-12-17"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -3509,7 +3509,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Kozhikode — PGP Admissions Policy and Procedure for 2027-2029 Batch, Table 1: Minimum Eligibility Criteria",
             "url": "https://www.iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%2027-29%20(1)_20261208042925.pdf",
             "year": 2026,
-            "retrievedAt": "2026-12-17"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -3529,7 +3529,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Kozhikode — PGP Admissions Policy and Procedure for 2027-2029 Batch, Table 1: Minimum Eligibility Criteria",
             "url": "https://www.iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%2027-29%20(1)_20261208042925.pdf",
             "year": 2026,
-            "retrievedAt": "2026-12-17"
+            "retrievedAt": "2026-12-19"
           }
         }
       ],
@@ -3547,7 +3547,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "title": "NIRF India Rankings 2025 - Data submitted by institution (Indian Institute of Management Kozhikode) [IR-M-S-8909]",
           "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8909.pdf",
           "year": 2025,
-          "retrievedAt": "2026-11-11"
+          "retrievedAt": "2026-12-19"
         },
         {
           "kind": "official",
@@ -3561,7 +3561,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "title": "IIM Kozhikode — PGP Admissions Policy and Procedure for 2027-2029 Batch, Table 1: Minimum Eligibility Criteria",
           "url": "https://www.iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%2027-29%20(1)_20261208042925.pdf",
           "year": 2026,
-          "retrievedAt": "2026-12-17"
+          "retrievedAt": "2026-12-19"
         }
       ],
       "group": "IIM",
@@ -3574,7 +3574,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
         "title": "IIM Kozhikode — PGP Admissions Policy and Procedure for 2027-2029 Batch, Table 1: Minimum Eligibility Criteria",
         "url": "https://www.iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%2027-29%20(1)_20261208042925.pdf",
         "year": 2026,
-        "retrievedAt": "2026-12-17"
+        "retrievedAt": "2026-12-19"
       },
       "specialisations": [],
       "facts": [],
@@ -3614,7 +3614,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "NIRF India Rankings 2025 - Data submitted by institution (Indian Institute of Management Lucknow) [IR-M-S-8959]",
             "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8959.pdf",
             "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           },
           "salaryNote": "PGP (MBA) and PGP-ABM combined, batch of 2026.",
           "salarySource": {
@@ -3622,7 +3622,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Lucknow - Final Placement Report 2024-26 (Batch of 2026)",
             "url": "https://www.iiml.ac.in/sites/default/files/2026-07/Final%20Placement%20Report%202024-26.pdf",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -3664,7 +3664,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       ],
       "hasCutoffs": true,
       "dataFreshness": {
-        "retrievedAt": "2026-12-13",
+        "retrievedAt": "2026-12-19",
         "cutoffPolicyBatches": [
           "2027-29"
         ],
@@ -3688,7 +3688,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
             "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
             "year": 2026,
-            "retrievedAt": "2026-12-13"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -3708,7 +3708,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
             "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
             "year": 2026,
-            "retrievedAt": "2026-12-13"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -3728,7 +3728,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
             "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
             "year": 2026,
-            "retrievedAt": "2026-12-13"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -3748,7 +3748,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
             "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
             "year": 2026,
-            "retrievedAt": "2026-12-13"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -3768,7 +3768,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
             "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
             "year": 2026,
-            "retrievedAt": "2026-12-13"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -3788,7 +3788,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
             "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
             "year": 2026,
-            "retrievedAt": "2026-12-13"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -3808,7 +3808,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
             "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
             "year": 2026,
-            "retrievedAt": "2026-12-13"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -3828,7 +3828,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
             "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
             "year": 2026,
-            "retrievedAt": "2026-12-13"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -3848,7 +3848,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
             "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
             "year": 2026,
-            "retrievedAt": "2026-12-13"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -3868,7 +3868,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
             "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
             "year": 2026,
-            "retrievedAt": "2026-12-13"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -3888,7 +3888,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
             "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
             "year": 2026,
-            "retrievedAt": "2026-12-13"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -3908,7 +3908,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
             "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
             "year": 2026,
-            "retrievedAt": "2026-12-13"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -3928,7 +3928,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
             "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
             "year": 2026,
-            "retrievedAt": "2026-12-13"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -3948,7 +3948,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
             "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
             "year": 2026,
-            "retrievedAt": "2026-12-13"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -3968,7 +3968,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
             "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
             "year": 2026,
-            "retrievedAt": "2026-12-13"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -3988,7 +3988,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
             "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
             "year": 2026,
-            "retrievedAt": "2026-12-13"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -4008,7 +4008,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
             "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
             "year": 2026,
-            "retrievedAt": "2026-12-13"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -4028,7 +4028,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
             "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
             "year": 2026,
-            "retrievedAt": "2026-12-13"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -4048,7 +4048,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
             "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
             "year": 2026,
-            "retrievedAt": "2026-12-13"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -4068,7 +4068,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
             "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
             "year": 2026,
-            "retrievedAt": "2026-12-13"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -4088,7 +4088,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
             "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
             "year": 2026,
-            "retrievedAt": "2026-12-13"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -4108,7 +4108,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
             "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
             "year": 2026,
-            "retrievedAt": "2026-12-13"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -4128,7 +4128,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
             "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
             "year": 2026,
-            "retrievedAt": "2026-12-13"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -4148,7 +4148,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
             "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
             "year": 2026,
-            "retrievedAt": "2026-12-13"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -4168,7 +4168,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
             "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
             "year": 2026,
-            "retrievedAt": "2026-12-13"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -4188,7 +4188,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
             "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
             "year": 2026,
-            "retrievedAt": "2026-12-13"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -4208,7 +4208,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
             "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
             "year": 2026,
-            "retrievedAt": "2026-12-13"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -4228,7 +4228,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
             "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
             "year": 2026,
-            "retrievedAt": "2026-12-13"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -4248,7 +4248,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
             "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
             "year": 2026,
-            "retrievedAt": "2026-12-13"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -4268,7 +4268,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
             "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
             "year": 2026,
-            "retrievedAt": "2026-12-13"
+            "retrievedAt": "2026-12-19"
           }
         }
       ],
@@ -4286,21 +4286,21 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "title": "NIRF India Rankings 2025 - Data submitted by institution (Indian Institute of Management Lucknow) [IR-M-S-8959]",
           "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8959.pdf",
           "year": 2025,
-          "retrievedAt": "2026-11-11"
+          "retrievedAt": "2026-12-19"
         },
         {
           "kind": "official",
           "title": "IIM Lucknow - Final Placement Report 2024-26 (Batch of 2026)",
           "url": "https://www.iiml.ac.in/sites/default/files/2026-07/Final%20Placement%20Report%202024-26.pdf",
           "year": 2026,
-          "retrievedAt": "2026-11-11"
+          "retrievedAt": "2026-12-19"
         },
         {
           "kind": "official",
           "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
           "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
           "year": 2026,
-          "retrievedAt": "2026-12-13"
+          "retrievedAt": "2026-12-19"
         }
       ],
       "group": "IIM",
@@ -4313,7 +4313,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
         "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
         "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
         "year": 2026,
-        "retrievedAt": "2026-12-13"
+        "retrievedAt": "2026-12-19"
       },
       "specialisations": [],
       "facts": [],
@@ -4353,7 +4353,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Mumbai - Submitted Institute Data for NIRF'2026'",
             "url": "https://iimmumbai.ac.in/storage/uploads/pages/pages_docs/nirf_2026.pdf",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           },
           "salaryNote": "NIRF 2026 median, graduating AY 2024-25, all 2-yr PG programmes. Final Placements Report Batch 2024-26 (https://iimmumbai.ac.in/placement/storage/files/Placement_Report_Batch_of_2026.pdf) gives only 'INR 33.0 LPA Average Median of Past 3 Years' and 'Average CTC 31.4' LPA, not a single-year median.",
           "salarySource": {
@@ -4361,13 +4361,13 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Mumbai - Submitted Institute Data for NIRF'2026'",
             "url": "https://iimmumbai.ac.in/storage/uploads/pages/pages_docs/nirf_2026.pdf",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         }
       ],
       "hasCutoffs": true,
       "dataFreshness": {
-        "retrievedAt": "2026-11-11",
+        "retrievedAt": "2026-12-19",
         "cutoffPolicyBatches": [
           "2026-28"
         ],
@@ -4391,7 +4391,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Mumbai - Admission Policy for the MBA Programme (Batch 2026-2028)",
             "url": "https://iimmumbai.ac.in/admissions/assets/admission-policy-2026-MBA.pdf",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -4411,7 +4411,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Mumbai - Admission Policy for the MBA Programme (Batch 2026-2028)",
             "url": "https://iimmumbai.ac.in/admissions/assets/admission-policy-2026-MBA.pdf",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -4431,7 +4431,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Mumbai - Admission Policy for the MBA Programme (Batch 2026-2028)",
             "url": "https://iimmumbai.ac.in/admissions/assets/admission-policy-2026-MBA.pdf",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -4451,7 +4451,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Mumbai - Admission Policy for the MBA Programme (Batch 2026-2028)",
             "url": "https://iimmumbai.ac.in/admissions/assets/admission-policy-2026-MBA.pdf",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -4471,7 +4471,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Mumbai - Admission Policy for the MBA Programme (Batch 2026-2028)",
             "url": "https://iimmumbai.ac.in/admissions/assets/admission-policy-2026-MBA.pdf",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -4491,7 +4491,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Mumbai - Admission Policy for the MBA Programme (Batch 2026-2028)",
             "url": "https://iimmumbai.ac.in/admissions/assets/admission-policy-2026-MBA.pdf",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -4511,7 +4511,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Mumbai - Admission Policy for the MBA Programme (Batch 2026-2028)",
             "url": "https://iimmumbai.ac.in/admissions/assets/admission-policy-2026-MBA.pdf",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -4531,7 +4531,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Mumbai - Admission Policy for the MBA Programme (Batch 2026-2028)",
             "url": "https://iimmumbai.ac.in/admissions/assets/admission-policy-2026-MBA.pdf",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -4551,7 +4551,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Mumbai - Admission Policy for the MBA Programme (Batch 2026-2028)",
             "url": "https://iimmumbai.ac.in/admissions/assets/admission-policy-2026-MBA.pdf",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -4571,7 +4571,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Mumbai - Admission Policy for the MBA Programme (Batch 2026-2028)",
             "url": "https://iimmumbai.ac.in/admissions/assets/admission-policy-2026-MBA.pdf",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         }
       ],
@@ -4589,14 +4589,14 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "title": "IIM Mumbai - Submitted Institute Data for NIRF'2026'",
           "url": "https://iimmumbai.ac.in/storage/uploads/pages/pages_docs/nirf_2026.pdf",
           "year": 2026,
-          "retrievedAt": "2026-11-11"
+          "retrievedAt": "2026-12-19"
         },
         {
           "kind": "official",
           "title": "IIM Mumbai - Admission Policy for the MBA Programme (Batch 2026-2028)",
           "url": "https://iimmumbai.ac.in/admissions/assets/admission-policy-2026-MBA.pdf",
           "year": 2026,
-          "retrievedAt": "2026-11-11"
+          "retrievedAt": "2026-12-19"
         }
       ],
       "group": "IIM",
@@ -4609,7 +4609,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
         "title": "IIM Mumbai - Admission Policy for the MBA Programme (Batch 2026-2028)",
         "url": "https://iimmumbai.ac.in/admissions/assets/admission-policy-2026-MBA.pdf",
         "year": 2026,
-        "retrievedAt": "2026-11-11"
+        "retrievedAt": "2026-12-19"
       },
       "specialisations": [],
       "facts": [],
@@ -4641,7 +4641,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Nagpur MBA - Fees, Financial Aid & Scholarship",
             "url": "https://www.iimnagpur.ac.in/admissions/mba/fees-financial-aid-scholarship/",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           },
           "intakeNote": "Batch size for MBA 2026-28.",
           "intakeSource": {
@@ -4649,7 +4649,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Nagpur MBA Admissions Policy 2026-28",
             "url": "https://www.iimnagpur.ac.in/admissions/mba/admissions-policy/",
             "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           },
           "salaryNote": "Median CTC, final placement report 2024-26 (not marked audited). The audited 2023-25 report gives a median MEP of INR 17,03,700.",
           "salarySource": {
@@ -4663,7 +4663,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       ],
       "hasCutoffs": true,
       "dataFreshness": {
-        "retrievedAt": "2026-11-11",
+        "retrievedAt": "2026-12-19",
         "cutoffPolicyBatches": [
           "2026-28"
         ],
@@ -4687,7 +4687,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Nagpur MBA Admissions Policy 2026-28",
             "url": "https://www.iimnagpur.ac.in/admissions/mba/admissions-policy/",
             "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -4707,7 +4707,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Nagpur MBA Admissions Policy 2026-28",
             "url": "https://www.iimnagpur.ac.in/admissions/mba/admissions-policy/",
             "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -4727,7 +4727,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Nagpur MBA Admissions Policy 2026-28",
             "url": "https://www.iimnagpur.ac.in/admissions/mba/admissions-policy/",
             "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -4747,7 +4747,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Nagpur MBA Admissions Policy 2026-28",
             "url": "https://www.iimnagpur.ac.in/admissions/mba/admissions-policy/",
             "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -4767,7 +4767,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Nagpur MBA Admissions Policy 2026-28",
             "url": "https://www.iimnagpur.ac.in/admissions/mba/admissions-policy/",
             "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -4787,7 +4787,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Nagpur MBA Admissions Policy 2026-28",
             "url": "https://www.iimnagpur.ac.in/admissions/mba/admissions-policy/",
             "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -4807,7 +4807,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Nagpur MBA Admissions Policy 2026-28",
             "url": "https://www.iimnagpur.ac.in/admissions/mba/admissions-policy/",
             "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -4827,7 +4827,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Nagpur MBA Admissions Policy 2026-28",
             "url": "https://www.iimnagpur.ac.in/admissions/mba/admissions-policy/",
             "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -4847,7 +4847,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Nagpur MBA Admissions Policy 2026-28",
             "url": "https://www.iimnagpur.ac.in/admissions/mba/admissions-policy/",
             "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -4867,7 +4867,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Nagpur MBA Admissions Policy 2026-28",
             "url": "https://www.iimnagpur.ac.in/admissions/mba/admissions-policy/",
             "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         }
       ],
@@ -4878,14 +4878,14 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "title": "IIM Nagpur MBA - Fees, Financial Aid & Scholarship",
           "url": "https://www.iimnagpur.ac.in/admissions/mba/fees-financial-aid-scholarship/",
           "year": 2026,
-          "retrievedAt": "2026-11-11"
+          "retrievedAt": "2026-12-19"
         },
         {
           "kind": "official",
           "title": "IIM Nagpur MBA Admissions Policy 2026-28",
           "url": "https://www.iimnagpur.ac.in/admissions/mba/admissions-policy/",
           "year": 2025,
-          "retrievedAt": "2026-11-11"
+          "retrievedAt": "2026-12-19"
         },
         {
           "kind": "official",
@@ -4905,7 +4905,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
         "title": "IIM Nagpur MBA Admissions Policy 2026-28",
         "url": "https://www.iimnagpur.ac.in/admissions/mba/admissions-policy/",
         "year": 2025,
-        "retrievedAt": "2026-11-11"
+        "retrievedAt": "2026-12-19"
       },
       "specialisations": [],
       "facts": [],
@@ -4937,7 +4937,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Raipur - Fee Structure for the MBA 2026-28 Batch (Updated 04.05.2026)",
             "url": "https://iimraipur.ac.in/wp-content/uploads/2026/05/Updated_Fee-Structure-2026-28_04.05.2026.pdf",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           },
           "intakeNote": "NIRF sanctioned intake for all 2-year PG programmes of the institute combined (not only this programme).",
           "intakeSource": {
@@ -4945,7 +4945,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "NIRF India Rankings 2025 - Data submitted by Indian Institute of Management Raipur [IR-M-S-8868]",
             "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8868.pdf",
             "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           },
           "salaryNote": "Median CTC of offers accepted, final placement report 2023-25 (graduating 2025; image-only PDF, figure read from the page). No 2024-26 report found on the official site.",
           "salarySource": {
@@ -4959,7 +4959,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       ],
       "hasCutoffs": true,
       "dataFreshness": {
-        "retrievedAt": "2026-11-11",
+        "retrievedAt": "2026-12-19",
         "cutoffPolicyBatches": [
           "2026-28"
         ],
@@ -4983,7 +4983,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "JAP 2026 Policy (Joint Admission Process 2026 - IIM Kashipur, Raipur, Ranchi, Tiruchirappalli; coordinator IIM Raipur), v25.12.2025",
             "url": "https://iimraipur.ac.in/wp-content/uploads/2025/12/JAP-2026-MBA-Admission-Policy-Common-v25.12.2025.pdf",
             "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -5003,7 +5003,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "JAP 2026 Policy (Joint Admission Process 2026 - IIM Kashipur, Raipur, Ranchi, Tiruchirappalli; coordinator IIM Raipur), v25.12.2025",
             "url": "https://iimraipur.ac.in/wp-content/uploads/2025/12/JAP-2026-MBA-Admission-Policy-Common-v25.12.2025.pdf",
             "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -5023,7 +5023,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "JAP 2026 Policy (Joint Admission Process 2026 - IIM Kashipur, Raipur, Ranchi, Tiruchirappalli; coordinator IIM Raipur), v25.12.2025",
             "url": "https://iimraipur.ac.in/wp-content/uploads/2025/12/JAP-2026-MBA-Admission-Policy-Common-v25.12.2025.pdf",
             "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -5043,7 +5043,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "JAP 2026 Policy (Joint Admission Process 2026 - IIM Kashipur, Raipur, Ranchi, Tiruchirappalli; coordinator IIM Raipur), v25.12.2025",
             "url": "https://iimraipur.ac.in/wp-content/uploads/2025/12/JAP-2026-MBA-Admission-Policy-Common-v25.12.2025.pdf",
             "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -5063,7 +5063,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "JAP 2026 Policy (Joint Admission Process 2026 - IIM Kashipur, Raipur, Ranchi, Tiruchirappalli; coordinator IIM Raipur), v25.12.2025",
             "url": "https://iimraipur.ac.in/wp-content/uploads/2025/12/JAP-2026-MBA-Admission-Policy-Common-v25.12.2025.pdf",
             "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -5083,7 +5083,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "JAP 2026 Policy (Joint Admission Process 2026 - IIM Kashipur, Raipur, Ranchi, Tiruchirappalli; coordinator IIM Raipur), v25.12.2025",
             "url": "https://iimraipur.ac.in/wp-content/uploads/2025/12/JAP-2026-MBA-Admission-Policy-Common-v25.12.2025.pdf",
             "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -5103,7 +5103,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "JAP 2026 Policy (Joint Admission Process 2026 - IIM Kashipur, Raipur, Ranchi, Tiruchirappalli; coordinator IIM Raipur), v25.12.2025",
             "url": "https://iimraipur.ac.in/wp-content/uploads/2025/12/JAP-2026-MBA-Admission-Policy-Common-v25.12.2025.pdf",
             "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -5123,7 +5123,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "JAP 2026 Policy (Joint Admission Process 2026 - IIM Kashipur, Raipur, Ranchi, Tiruchirappalli; coordinator IIM Raipur), v25.12.2025",
             "url": "https://iimraipur.ac.in/wp-content/uploads/2025/12/JAP-2026-MBA-Admission-Policy-Common-v25.12.2025.pdf",
             "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -5143,7 +5143,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "JAP 2026 Policy (Joint Admission Process 2026 - IIM Kashipur, Raipur, Ranchi, Tiruchirappalli; coordinator IIM Raipur), v25.12.2025",
             "url": "https://iimraipur.ac.in/wp-content/uploads/2025/12/JAP-2026-MBA-Admission-Policy-Common-v25.12.2025.pdf",
             "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -5163,7 +5163,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "JAP 2026 Policy (Joint Admission Process 2026 - IIM Kashipur, Raipur, Ranchi, Tiruchirappalli; coordinator IIM Raipur), v25.12.2025",
             "url": "https://iimraipur.ac.in/wp-content/uploads/2025/12/JAP-2026-MBA-Admission-Policy-Common-v25.12.2025.pdf",
             "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         }
       ],
@@ -5174,14 +5174,14 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "title": "IIM Raipur - Fee Structure for the MBA 2026-28 Batch (Updated 04.05.2026)",
           "url": "https://iimraipur.ac.in/wp-content/uploads/2026/05/Updated_Fee-Structure-2026-28_04.05.2026.pdf",
           "year": 2026,
-          "retrievedAt": "2026-11-11"
+          "retrievedAt": "2026-12-19"
         },
         {
           "kind": "official",
           "title": "NIRF India Rankings 2025 - Data submitted by Indian Institute of Management Raipur [IR-M-S-8868]",
           "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8868.pdf",
           "year": 2025,
-          "retrievedAt": "2026-11-11"
+          "retrievedAt": "2026-12-19"
         },
         {
           "kind": "official",
@@ -5195,7 +5195,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "title": "JAP 2026 Policy (Joint Admission Process 2026 - IIM Kashipur, Raipur, Ranchi, Tiruchirappalli; coordinator IIM Raipur), v25.12.2025",
           "url": "https://iimraipur.ac.in/wp-content/uploads/2025/12/JAP-2026-MBA-Admission-Policy-Common-v25.12.2025.pdf",
           "year": 2025,
-          "retrievedAt": "2026-11-11"
+          "retrievedAt": "2026-12-19"
         }
       ],
       "group": "IIM",
@@ -5208,7 +5208,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
         "title": "JAP 2026 Policy (Joint Admission Process 2026 - IIM Kashipur, Raipur, Ranchi, Tiruchirappalli; coordinator IIM Raipur), v25.12.2025",
         "url": "https://iimraipur.ac.in/wp-content/uploads/2025/12/JAP-2026-MBA-Admission-Policy-Common-v25.12.2025.pdf",
         "year": 2025,
-        "retrievedAt": "2026-11-11"
+        "retrievedAt": "2026-12-19"
       },
       "specialisations": [],
       "facts": [],
@@ -5248,7 +5248,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "NIRF India Rankings 2025 - Data submitted by Indian Institute of Management Ranchi [IR-M-S-8904]",
             "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8904.pdf",
             "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           },
           "salaryNote": "Median, audited final placement report for the batch graduating 2026.",
           "salarySource": {
@@ -5256,13 +5256,13 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Ranchi - Audited Final Placement Report, Academic Year 2025-26, Batch 2024-26",
             "url": "https://iimranchi.ac.in/media/2024/01/Audited-Final-Placement-Report-2025-26-compressed.pdf",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         }
       ],
       "hasCutoffs": true,
       "dataFreshness": {
-        "retrievedAt": "2026-11-11",
+        "retrievedAt": "2026-12-19",
         "cutoffPolicyBatches": [
           "2026-28"
         ],
@@ -5286,7 +5286,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Ranchi - Common Admission Criteria for Two-Year PGP in Management (MBA, MBA-BA, MBA-HRM) 2026-28 for admission through JAP",
             "url": "https://iimranchi.ac.in/media/2026/04/Admission-Criteria-2026.pdf",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -5306,7 +5306,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Ranchi - Common Admission Criteria for Two-Year PGP in Management (MBA, MBA-BA, MBA-HRM) 2026-28 for admission through JAP",
             "url": "https://iimranchi.ac.in/media/2026/04/Admission-Criteria-2026.pdf",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -5326,7 +5326,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Ranchi - Common Admission Criteria for Two-Year PGP in Management (MBA, MBA-BA, MBA-HRM) 2026-28 for admission through JAP",
             "url": "https://iimranchi.ac.in/media/2026/04/Admission-Criteria-2026.pdf",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -5346,7 +5346,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Ranchi - Common Admission Criteria for Two-Year PGP in Management (MBA, MBA-BA, MBA-HRM) 2026-28 for admission through JAP",
             "url": "https://iimranchi.ac.in/media/2026/04/Admission-Criteria-2026.pdf",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -5366,7 +5366,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Ranchi - Common Admission Criteria for Two-Year PGP in Management (MBA, MBA-BA, MBA-HRM) 2026-28 for admission through JAP",
             "url": "https://iimranchi.ac.in/media/2026/04/Admission-Criteria-2026.pdf",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -5386,7 +5386,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Ranchi - Common Admission Criteria for Two-Year PGP in Management (MBA, MBA-BA, MBA-HRM) 2026-28 for admission through JAP",
             "url": "https://iimranchi.ac.in/media/2026/04/Admission-Criteria-2026.pdf",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -5406,7 +5406,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Ranchi - Common Admission Criteria for Two-Year PGP in Management (MBA, MBA-BA, MBA-HRM) 2026-28 for admission through JAP",
             "url": "https://iimranchi.ac.in/media/2026/04/Admission-Criteria-2026.pdf",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -5426,7 +5426,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Ranchi - Common Admission Criteria for Two-Year PGP in Management (MBA, MBA-BA, MBA-HRM) 2026-28 for admission through JAP",
             "url": "https://iimranchi.ac.in/media/2026/04/Admission-Criteria-2026.pdf",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -5446,7 +5446,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Ranchi - Common Admission Criteria for Two-Year PGP in Management (MBA, MBA-BA, MBA-HRM) 2026-28 for admission through JAP",
             "url": "https://iimranchi.ac.in/media/2026/04/Admission-Criteria-2026.pdf",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -5466,7 +5466,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Ranchi - Common Admission Criteria for Two-Year PGP in Management (MBA, MBA-BA, MBA-HRM) 2026-28 for admission through JAP",
             "url": "https://iimranchi.ac.in/media/2026/04/Admission-Criteria-2026.pdf",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         }
       ],
@@ -5484,21 +5484,21 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "title": "NIRF India Rankings 2025 - Data submitted by Indian Institute of Management Ranchi [IR-M-S-8904]",
           "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8904.pdf",
           "year": 2025,
-          "retrievedAt": "2026-11-11"
+          "retrievedAt": "2026-12-19"
         },
         {
           "kind": "official",
           "title": "IIM Ranchi - Audited Final Placement Report, Academic Year 2025-26, Batch 2024-26",
           "url": "https://iimranchi.ac.in/media/2024/01/Audited-Final-Placement-Report-2025-26-compressed.pdf",
           "year": 2026,
-          "retrievedAt": "2026-11-11"
+          "retrievedAt": "2026-12-19"
         },
         {
           "kind": "official",
           "title": "IIM Ranchi - Common Admission Criteria for Two-Year PGP in Management (MBA, MBA-BA, MBA-HRM) 2026-28 for admission through JAP",
           "url": "https://iimranchi.ac.in/media/2026/04/Admission-Criteria-2026.pdf",
           "year": 2026,
-          "retrievedAt": "2026-11-11"
+          "retrievedAt": "2026-12-19"
         }
       ],
       "group": "IIM",
@@ -5511,7 +5511,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
         "title": "IIM Ranchi - Common Admission Criteria for Two-Year PGP in Management (MBA, MBA-BA, MBA-HRM) 2026-28 for admission through JAP",
         "url": "https://iimranchi.ac.in/media/2026/04/Admission-Criteria-2026.pdf",
         "year": 2026,
-        "retrievedAt": "2026-11-11"
+        "retrievedAt": "2026-12-19"
       },
       "specialisations": [],
       "facts": [],
@@ -5543,7 +5543,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Rohtak - PGP 17th Batch (2026-2028) Fee Structure",
             "url": "https://www.iimrohtak.ac.in/panel/assets/images/programme-fee/17670761259967.pdf",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           },
           "intakeNote": "Total seats for PGP Batch 17 (2026-28).",
           "intakeSource": {
@@ -5551,7 +5551,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Rohtak - Master of Business Administration, Post Graduate Programme in Management (PGP) Prospectus 2026-28 (PGP-17), incl. Admission Process for PGP Batch 17",
             "url": "https://www.iimrohtak.ac.in/panel/assets/images/prospectus/17038426332257.pdf",
             "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           },
           "salaryNote": "Median CTC, final placement report 2024-26.",
           "salarySource": {
@@ -5565,7 +5565,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       ],
       "hasCutoffs": true,
       "dataFreshness": {
-        "retrievedAt": "2026-11-11",
+        "retrievedAt": "2026-12-19",
         "cutoffPolicyBatches": [
           "2026-28"
         ],
@@ -5589,7 +5589,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Rohtak - Master of Business Administration, Post Graduate Programme in Management (PGP) Prospectus 2026-28 (PGP-17), incl. Admission Process for PGP Batch 17",
             "url": "https://www.iimrohtak.ac.in/panel/assets/images/prospectus/17038426332257.pdf",
             "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -5609,7 +5609,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Rohtak - Master of Business Administration, Post Graduate Programme in Management (PGP) Prospectus 2026-28 (PGP-17), incl. Admission Process for PGP Batch 17",
             "url": "https://www.iimrohtak.ac.in/panel/assets/images/prospectus/17038426332257.pdf",
             "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -5629,7 +5629,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Rohtak - Master of Business Administration, Post Graduate Programme in Management (PGP) Prospectus 2026-28 (PGP-17), incl. Admission Process for PGP Batch 17",
             "url": "https://www.iimrohtak.ac.in/panel/assets/images/prospectus/17038426332257.pdf",
             "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -5649,7 +5649,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Rohtak - Master of Business Administration, Post Graduate Programme in Management (PGP) Prospectus 2026-28 (PGP-17), incl. Admission Process for PGP Batch 17",
             "url": "https://www.iimrohtak.ac.in/panel/assets/images/prospectus/17038426332257.pdf",
             "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -5669,7 +5669,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Rohtak - Master of Business Administration, Post Graduate Programme in Management (PGP) Prospectus 2026-28 (PGP-17), incl. Admission Process for PGP Batch 17",
             "url": "https://www.iimrohtak.ac.in/panel/assets/images/prospectus/17038426332257.pdf",
             "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -5689,7 +5689,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Rohtak - Master of Business Administration, Post Graduate Programme in Management (PGP) Prospectus 2026-28 (PGP-17), incl. Admission Process for PGP Batch 17",
             "url": "https://www.iimrohtak.ac.in/panel/assets/images/prospectus/17038426332257.pdf",
             "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -5709,7 +5709,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Rohtak - Master of Business Administration, Post Graduate Programme in Management (PGP) Prospectus 2026-28 (PGP-17), incl. Admission Process for PGP Batch 17",
             "url": "https://www.iimrohtak.ac.in/panel/assets/images/prospectus/17038426332257.pdf",
             "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -5729,7 +5729,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Rohtak - Master of Business Administration, Post Graduate Programme in Management (PGP) Prospectus 2026-28 (PGP-17), incl. Admission Process for PGP Batch 17",
             "url": "https://www.iimrohtak.ac.in/panel/assets/images/prospectus/17038426332257.pdf",
             "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -5749,7 +5749,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Rohtak - Master of Business Administration, Post Graduate Programme in Management (PGP) Prospectus 2026-28 (PGP-17), incl. Admission Process for PGP Batch 17",
             "url": "https://www.iimrohtak.ac.in/panel/assets/images/prospectus/17038426332257.pdf",
             "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -5769,7 +5769,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Rohtak - Master of Business Administration, Post Graduate Programme in Management (PGP) Prospectus 2026-28 (PGP-17), incl. Admission Process for PGP Batch 17",
             "url": "https://www.iimrohtak.ac.in/panel/assets/images/prospectus/17038426332257.pdf",
             "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         }
       ],
@@ -5780,14 +5780,14 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "title": "IIM Rohtak - PGP 17th Batch (2026-2028) Fee Structure",
           "url": "https://www.iimrohtak.ac.in/panel/assets/images/programme-fee/17670761259967.pdf",
           "year": 2026,
-          "retrievedAt": "2026-11-11"
+          "retrievedAt": "2026-12-19"
         },
         {
           "kind": "official",
           "title": "IIM Rohtak - Master of Business Administration, Post Graduate Programme in Management (PGP) Prospectus 2026-28 (PGP-17), incl. Admission Process for PGP Batch 17",
           "url": "https://www.iimrohtak.ac.in/panel/assets/images/prospectus/17038426332257.pdf",
           "year": 2025,
-          "retrievedAt": "2026-11-11"
+          "retrievedAt": "2026-12-19"
         },
         {
           "kind": "official",
@@ -5807,7 +5807,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
         "title": "IIM Rohtak - Master of Business Administration, Post Graduate Programme in Management (PGP) Prospectus 2026-28 (PGP-17), incl. Admission Process for PGP Batch 17",
         "url": "https://www.iimrohtak.ac.in/panel/assets/images/prospectus/17038426332257.pdf",
         "year": 2025,
-        "retrievedAt": "2026-11-11"
+        "retrievedAt": "2026-12-19"
       },
       "specialisations": [],
       "facts": [],
@@ -5847,7 +5847,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Sambalpur - Admission Policy for 12th Batch of MBA (2026-28) (revised Jan 2026 upload)",
             "url": "https://iimsambalpur.ac.in/wp-content/uploads/2026/01/MBA-2026-28-Admission-Policy-1.pdf",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           },
           "salaryNote": "Latest official final placement report found (batch 2023-25). Report notes '*The data presented is reported up to 31st March'.",
           "salarySource": {
@@ -5855,13 +5855,13 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Sambalpur - MBA Batch (2023-2025) Final Placement Report",
             "url": "https://iimsambalpur.ac.in/uploads/documents/20261022145500_b916f33394b8821e.pdf",
             "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         }
       ],
       "hasCutoffs": true,
       "dataFreshness": {
-        "retrievedAt": "2026-11-11",
+        "retrievedAt": "2026-12-19",
         "cutoffPolicyBatches": [
           "2026-28"
         ],
@@ -5885,7 +5885,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Sambalpur - Admission Policy for 12th Batch of MBA (2026-28) (revised Jan 2026 upload)",
             "url": "https://iimsambalpur.ac.in/wp-content/uploads/2026/01/MBA-2026-28-Admission-Policy-1.pdf",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -5905,7 +5905,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Sambalpur - Admission Policy for 12th Batch of MBA (2026-28) (revised Jan 2026 upload)",
             "url": "https://iimsambalpur.ac.in/wp-content/uploads/2026/01/MBA-2026-28-Admission-Policy-1.pdf",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -5925,7 +5925,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Sambalpur - Admission Policy for 12th Batch of MBA (2026-28) (revised Jan 2026 upload)",
             "url": "https://iimsambalpur.ac.in/wp-content/uploads/2026/01/MBA-2026-28-Admission-Policy-1.pdf",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -5945,7 +5945,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Sambalpur - Admission Policy for 12th Batch of MBA (2026-28) (revised Jan 2026 upload)",
             "url": "https://iimsambalpur.ac.in/wp-content/uploads/2026/01/MBA-2026-28-Admission-Policy-1.pdf",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -5965,7 +5965,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Sambalpur - Admission Policy for 12th Batch of MBA (2026-28) (revised Jan 2026 upload)",
             "url": "https://iimsambalpur.ac.in/wp-content/uploads/2026/01/MBA-2026-28-Admission-Policy-1.pdf",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -5985,7 +5985,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Sambalpur - Admission Policy for 12th Batch of MBA (2026-28) (revised Jan 2026 upload)",
             "url": "https://iimsambalpur.ac.in/wp-content/uploads/2026/01/MBA-2026-28-Admission-Policy-1.pdf",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -6005,7 +6005,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Sambalpur - Admission Policy for 12th Batch of MBA (2026-28) (revised Jan 2026 upload)",
             "url": "https://iimsambalpur.ac.in/wp-content/uploads/2026/01/MBA-2026-28-Admission-Policy-1.pdf",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -6025,7 +6025,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Sambalpur - Admission Policy for 12th Batch of MBA (2026-28) (revised Jan 2026 upload)",
             "url": "https://iimsambalpur.ac.in/wp-content/uploads/2026/01/MBA-2026-28-Admission-Policy-1.pdf",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -6045,7 +6045,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Sambalpur - Admission Policy for 12th Batch of MBA (2026-28) (revised Jan 2026 upload)",
             "url": "https://iimsambalpur.ac.in/wp-content/uploads/2026/01/MBA-2026-28-Admission-Policy-1.pdf",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -6065,7 +6065,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Sambalpur - Admission Policy for 12th Batch of MBA (2026-28) (revised Jan 2026 upload)",
             "url": "https://iimsambalpur.ac.in/wp-content/uploads/2026/01/MBA-2026-28-Admission-Policy-1.pdf",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -6086,7 +6086,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Sambalpur - Admission Policy for 12th Batch of MBA (2026-28) (revised Jan 2026 upload)",
             "url": "https://iimsambalpur.ac.in/wp-content/uploads/2026/01/MBA-2026-28-Admission-Policy-1.pdf",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -6106,7 +6106,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Sambalpur - Admission Policy for 12th Batch of MBA (2026-28) (revised Jan 2026 upload)",
             "url": "https://iimsambalpur.ac.in/wp-content/uploads/2026/01/MBA-2026-28-Admission-Policy-1.pdf",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         }
       ],
@@ -6124,14 +6124,14 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "title": "IIM Sambalpur - Admission Policy for 12th Batch of MBA (2026-28) (revised Jan 2026 upload)",
           "url": "https://iimsambalpur.ac.in/wp-content/uploads/2026/01/MBA-2026-28-Admission-Policy-1.pdf",
           "year": 2026,
-          "retrievedAt": "2026-11-11"
+          "retrievedAt": "2026-12-19"
         },
         {
           "kind": "official",
           "title": "IIM Sambalpur - MBA Batch (2023-2025) Final Placement Report",
           "url": "https://iimsambalpur.ac.in/uploads/documents/20261022145500_b916f33394b8821e.pdf",
           "year": 2025,
-          "retrievedAt": "2026-11-11"
+          "retrievedAt": "2026-12-19"
         }
       ],
       "group": "IIM",
@@ -6144,7 +6144,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
         "title": "IIM Sambalpur - Admission Policy for 12th Batch of MBA (2026-28) (revised Jan 2026 upload)",
         "url": "https://iimsambalpur.ac.in/wp-content/uploads/2026/01/MBA-2026-28-Admission-Policy-1.pdf",
         "year": 2026,
-        "retrievedAt": "2026-11-11"
+        "retrievedAt": "2026-12-19"
       },
       "specialisations": [],
       "facts": [],
@@ -6176,7 +6176,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Shillong - PGP Finances (Financial aid and fees)",
             "url": "https://www.iimshillong.ac.in/finances/",
             "year": 2024,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           },
           "intakeNote": "NIRF sanctioned intake for all 2-year PG programmes of the institute combined (not only this programme).",
           "intakeSource": {
@@ -6184,7 +6184,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "NIRF India Rankings 2025 - Data submitted by Indian Institute of Management Shillong [IR-M-S-8937]",
             "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8937.pdf",
             "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           },
           "salaryNote": "Median CTC, placement completion report for the PGP 2024-26 batch.",
           "salarySource": {
@@ -6192,13 +6192,13 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Shillong - Placement Completion Report, PGP 2024-26 Batch",
             "url": "https://www.iimshillong.ac.in/wp-content/uploads/2026/05/IIM-Shillong-Placement-Report-2024-26-Batch.pdf",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         }
       ],
       "hasCutoffs": true,
       "dataFreshness": {
-        "retrievedAt": "2026-11-11",
+        "retrievedAt": "2026-12-19",
         "cutoffPolicyBatches": [
           "2026-28"
         ],
@@ -6222,7 +6222,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Shillong - PGP (2026-28) Admissions Process",
             "url": "https://www.iimshillong.ac.in/wp-content/uploads/2026/01/PGP-2026-28-Admission-Process.pdf",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -6242,7 +6242,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Shillong - PGP (2026-28) Admissions Process",
             "url": "https://www.iimshillong.ac.in/wp-content/uploads/2026/01/PGP-2026-28-Admission-Process.pdf",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -6262,7 +6262,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Shillong - PGP (2026-28) Admissions Process",
             "url": "https://www.iimshillong.ac.in/wp-content/uploads/2026/01/PGP-2026-28-Admission-Process.pdf",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -6282,7 +6282,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Shillong - PGP (2026-28) Admissions Process",
             "url": "https://www.iimshillong.ac.in/wp-content/uploads/2026/01/PGP-2026-28-Admission-Process.pdf",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -6302,7 +6302,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Shillong - PGP (2026-28) Admissions Process",
             "url": "https://www.iimshillong.ac.in/wp-content/uploads/2026/01/PGP-2026-28-Admission-Process.pdf",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -6322,7 +6322,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Shillong - PGP (2026-28) Admissions Process",
             "url": "https://www.iimshillong.ac.in/wp-content/uploads/2026/01/PGP-2026-28-Admission-Process.pdf",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -6342,7 +6342,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Shillong - PGP (2026-28) Admissions Process",
             "url": "https://www.iimshillong.ac.in/wp-content/uploads/2026/01/PGP-2026-28-Admission-Process.pdf",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -6362,7 +6362,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Shillong - PGP (2026-28) Admissions Process",
             "url": "https://www.iimshillong.ac.in/wp-content/uploads/2026/01/PGP-2026-28-Admission-Process.pdf",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -6382,7 +6382,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Shillong - PGP (2026-28) Admissions Process",
             "url": "https://www.iimshillong.ac.in/wp-content/uploads/2026/01/PGP-2026-28-Admission-Process.pdf",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         }
       ],
@@ -6393,28 +6393,28 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "title": "IIM Shillong - PGP Finances (Financial aid and fees)",
           "url": "https://www.iimshillong.ac.in/finances/",
           "year": 2024,
-          "retrievedAt": "2026-11-11"
+          "retrievedAt": "2026-12-19"
         },
         {
           "kind": "official",
           "title": "NIRF India Rankings 2025 - Data submitted by Indian Institute of Management Shillong [IR-M-S-8937]",
           "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8937.pdf",
           "year": 2025,
-          "retrievedAt": "2026-11-11"
+          "retrievedAt": "2026-12-19"
         },
         {
           "kind": "official",
           "title": "IIM Shillong - Placement Completion Report, PGP 2024-26 Batch",
           "url": "https://www.iimshillong.ac.in/wp-content/uploads/2026/05/IIM-Shillong-Placement-Report-2024-26-Batch.pdf",
           "year": 2026,
-          "retrievedAt": "2026-11-11"
+          "retrievedAt": "2026-12-19"
         },
         {
           "kind": "official",
           "title": "IIM Shillong - PGP (2026-28) Admissions Process",
           "url": "https://www.iimshillong.ac.in/wp-content/uploads/2026/01/PGP-2026-28-Admission-Process.pdf",
           "year": 2026,
-          "retrievedAt": "2026-11-11"
+          "retrievedAt": "2026-12-19"
         }
       ],
       "group": "IIM",
@@ -6427,7 +6427,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
         "title": "IIM Shillong - PGP (2026-28) Admissions Process",
         "url": "https://www.iimshillong.ac.in/wp-content/uploads/2026/01/PGP-2026-28-Admission-Process.pdf",
         "year": 2026,
-        "retrievedAt": "2026-11-11"
+        "retrievedAt": "2026-12-19"
       },
       "specialisations": [],
       "facts": [],
@@ -6459,7 +6459,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Sirmaur - MBA Brief 2026 (Fee Structure MBA 2026-28)",
             "url": "https://admissions.iimsirmaur.ac.in/mba-brief-2026",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           },
           "intakeNote": "NIRF sanctioned intake AY 2024-25 for all 2-year PG programmes combined (MBA + MBA Tourism variants); flagship-only intake not officially stated.",
           "intakeSource": {
@@ -6467,7 +6467,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Sirmaur - Submitted Institute Data for NIRF'2026'",
             "url": "https://iimsirmaur.ac.in/sites/default/files/2026-04/INDIAN%20INSTITUTE%20OF%20MANAGEMENT%20SIRMAUR20260402-.pdf",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           },
           "salaryNote": "NIRF 2026 median of placed graduates, graduating AY 2024-25, all 2-year PG programmes. The official Final Placement Report AY 2024-25 (https://iimsirmaur.ac.in/sites/default/files/inline-files/Final%20Placement%20Report%20AY%202024-25.pdf) states only averages ('The overall average CTC for the batch was ₹ 13.3 lakhs').",
           "salarySource": {
@@ -6475,13 +6475,13 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Sirmaur - Submitted Institute Data for NIRF'2026'",
             "url": "https://iimsirmaur.ac.in/sites/default/files/2026-04/INDIAN%20INSTITUTE%20OF%20MANAGEMENT%20SIRMAUR20260402-.pdf",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         }
       ],
       "hasCutoffs": true,
       "dataFreshness": {
-        "retrievedAt": "2026-11-11",
+        "retrievedAt": "2026-12-19",
         "cutoffPolicyBatches": [
           "2026-28"
         ],
@@ -6505,7 +6505,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Sirmaur - MBA Admission Policy 2026 (AY 2026-28), incl. 'MBA (CAP 2026) Cut Off' table",
             "url": "https://admissions.iimsirmaur.ac.in/mba-admissions-policy-2026",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -6525,7 +6525,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Sirmaur - MBA Admission Policy 2026 (AY 2026-28), incl. 'MBA (CAP 2026) Cut Off' table",
             "url": "https://admissions.iimsirmaur.ac.in/mba-admissions-policy-2026",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -6545,7 +6545,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Sirmaur - MBA Admission Policy 2026 (AY 2026-28), incl. 'MBA (CAP 2026) Cut Off' table",
             "url": "https://admissions.iimsirmaur.ac.in/mba-admissions-policy-2026",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -6565,7 +6565,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Sirmaur - MBA Admission Policy 2026 (AY 2026-28), incl. 'MBA (CAP 2026) Cut Off' table",
             "url": "https://admissions.iimsirmaur.ac.in/mba-admissions-policy-2026",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -6585,7 +6585,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Sirmaur - MBA Admission Policy 2026 (AY 2026-28), incl. 'MBA (CAP 2026) Cut Off' table",
             "url": "https://admissions.iimsirmaur.ac.in/mba-admissions-policy-2026",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -6605,7 +6605,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Sirmaur - MBA Admission Policy 2026 (AY 2026-28), incl. 'MBA (CAP 2026) Cut Off' table",
             "url": "https://admissions.iimsirmaur.ac.in/mba-admissions-policy-2026",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -6625,7 +6625,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Sirmaur - MBA Admission Policy 2026 (AY 2026-28), incl. 'MBA (CAP 2026) Cut Off' table",
             "url": "https://admissions.iimsirmaur.ac.in/mba-admissions-policy-2026",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -6645,7 +6645,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Sirmaur - MBA Admission Policy 2026 (AY 2026-28), incl. 'MBA (CAP 2026) Cut Off' table",
             "url": "https://admissions.iimsirmaur.ac.in/mba-admissions-policy-2026",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -6665,7 +6665,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Sirmaur - MBA Admission Policy 2026 (AY 2026-28), incl. 'MBA (CAP 2026) Cut Off' table",
             "url": "https://admissions.iimsirmaur.ac.in/mba-admissions-policy-2026",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -6685,7 +6685,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Sirmaur - MBA Admission Policy 2026 (AY 2026-28), incl. 'MBA (CAP 2026) Cut Off' table",
             "url": "https://admissions.iimsirmaur.ac.in/mba-admissions-policy-2026",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -6705,7 +6705,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Sirmaur - MBA Admission Policy 2026 (AY 2026-28), incl. 'MBA (CAP 2026) Cut Off' table",
             "url": "https://admissions.iimsirmaur.ac.in/mba-admissions-policy-2026",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -6725,7 +6725,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Sirmaur - MBA Admission Policy 2026 (AY 2026-28), incl. 'MBA (CAP 2026) Cut Off' table",
             "url": "https://admissions.iimsirmaur.ac.in/mba-admissions-policy-2026",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -6745,7 +6745,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Sirmaur - MBA Admission Policy 2026 (AY 2026-28), incl. 'MBA (CAP 2026) Cut Off' table",
             "url": "https://admissions.iimsirmaur.ac.in/mba-admissions-policy-2026",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -6765,7 +6765,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Sirmaur - MBA Admission Policy 2026 (AY 2026-28), incl. 'MBA (CAP 2026) Cut Off' table",
             "url": "https://admissions.iimsirmaur.ac.in/mba-admissions-policy-2026",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -6785,7 +6785,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Sirmaur - MBA Admission Policy 2026 (AY 2026-28), incl. 'MBA (CAP 2026) Cut Off' table",
             "url": "https://admissions.iimsirmaur.ac.in/mba-admissions-policy-2026",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -6805,7 +6805,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Sirmaur - MBA Admission Policy 2026 (AY 2026-28), incl. 'MBA (CAP 2026) Cut Off' table",
             "url": "https://admissions.iimsirmaur.ac.in/mba-admissions-policy-2026",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -6825,7 +6825,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Sirmaur - MBA Admission Policy 2026 (AY 2026-28), incl. 'MBA (CAP 2026) Cut Off' table",
             "url": "https://admissions.iimsirmaur.ac.in/mba-admissions-policy-2026",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -6845,7 +6845,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Sirmaur - MBA Admission Policy 2026 (AY 2026-28), incl. 'MBA (CAP 2026) Cut Off' table",
             "url": "https://admissions.iimsirmaur.ac.in/mba-admissions-policy-2026",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -6865,7 +6865,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Sirmaur - MBA Admission Policy 2026 (AY 2026-28), incl. 'MBA (CAP 2026) Cut Off' table",
             "url": "https://admissions.iimsirmaur.ac.in/mba-admissions-policy-2026",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -6885,7 +6885,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Sirmaur - MBA Admission Policy 2026 (AY 2026-28), incl. 'MBA (CAP 2026) Cut Off' table",
             "url": "https://admissions.iimsirmaur.ac.in/mba-admissions-policy-2026",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         }
       ],
@@ -6896,21 +6896,21 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "title": "IIM Sirmaur - MBA Brief 2026 (Fee Structure MBA 2026-28)",
           "url": "https://admissions.iimsirmaur.ac.in/mba-brief-2026",
           "year": 2026,
-          "retrievedAt": "2026-11-11"
+          "retrievedAt": "2026-12-19"
         },
         {
           "kind": "official",
           "title": "IIM Sirmaur - Submitted Institute Data for NIRF'2026'",
           "url": "https://iimsirmaur.ac.in/sites/default/files/2026-04/INDIAN%20INSTITUTE%20OF%20MANAGEMENT%20SIRMAUR20260402-.pdf",
           "year": 2026,
-          "retrievedAt": "2026-11-11"
+          "retrievedAt": "2026-12-19"
         },
         {
           "kind": "official",
           "title": "IIM Sirmaur - MBA Admission Policy 2026 (AY 2026-28), incl. 'MBA (CAP 2026) Cut Off' table",
           "url": "https://admissions.iimsirmaur.ac.in/mba-admissions-policy-2026",
           "year": 2026,
-          "retrievedAt": "2026-11-11"
+          "retrievedAt": "2026-12-19"
         }
       ],
       "group": "IIM",
@@ -6923,7 +6923,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
         "title": "IIM Sirmaur - MBA Admission Policy 2026 (AY 2026-28), incl. 'MBA (CAP 2026) Cut Off' table",
         "url": "https://admissions.iimsirmaur.ac.in/mba-admissions-policy-2026",
         "year": 2026,
-        "retrievedAt": "2026-11-11"
+        "retrievedAt": "2026-12-19"
       },
       "specialisations": [],
       "facts": [],
@@ -6955,7 +6955,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Tiruchirappalli - Fee Structure, PGPM & PGPM-HR 2026-28 Batch",
             "url": "https://www.iimtrichy.ac.in/en/fees_pgpm-hr",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           },
           "intakeNote": "NIRF sanctioned intake for all 2-year PG programmes of the institute combined (not only this programme).",
           "intakeSource": {
@@ -6963,7 +6963,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "NIRF India Rankings 2025 - Data submitted by Indian Institute of Management Tiruchirappalli [IR-M-S-8948]",
             "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8948.pdf",
             "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           },
           "salaryNote": "NIRF 2025 median for graduates of 2023-24 (all 2-year PG programmes). The 2024-26 figure on iimtrichy.ac.in (INR 16,75,000) is from an interim, unaudited update, so it is not used.",
           "salarySource": {
@@ -6971,13 +6971,13 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "NIRF India Rankings 2025 - Data submitted by Indian Institute of Management Tiruchirappalli [IR-M-S-8948]",
             "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8948.pdf",
             "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         }
       ],
       "hasCutoffs": true,
       "dataFreshness": {
-        "retrievedAt": "2026-11-11",
+        "retrievedAt": "2026-12-19",
         "cutoffPolicyBatches": [
           "2026-28"
         ],
@@ -7001,7 +7001,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Tiruchirappalli - PGPM (MBA) Admissions: MBA Admission Policy PGPM 2026-28 Batch",
             "url": "https://www.iimtrichy.ac.in/en/pgpm-admin-criteria",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -7021,7 +7021,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Tiruchirappalli - PGPM (MBA) Admissions: MBA Admission Policy PGPM 2026-28 Batch",
             "url": "https://www.iimtrichy.ac.in/en/pgpm-admin-criteria",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -7041,7 +7041,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Tiruchirappalli - PGPM (MBA) Admissions: MBA Admission Policy PGPM 2026-28 Batch",
             "url": "https://www.iimtrichy.ac.in/en/pgpm-admin-criteria",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -7061,7 +7061,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Tiruchirappalli - PGPM (MBA) Admissions: MBA Admission Policy PGPM 2026-28 Batch",
             "url": "https://www.iimtrichy.ac.in/en/pgpm-admin-criteria",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -7081,7 +7081,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Tiruchirappalli - PGPM (MBA) Admissions: MBA Admission Policy PGPM 2026-28 Batch",
             "url": "https://www.iimtrichy.ac.in/en/pgpm-admin-criteria",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -7101,7 +7101,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Tiruchirappalli - PGPM (MBA) Admissions: MBA Admission Policy PGPM 2026-28 Batch",
             "url": "https://www.iimtrichy.ac.in/en/pgpm-admin-criteria",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -7121,7 +7121,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Tiruchirappalli - PGPM (MBA) Admissions: MBA Admission Policy PGPM 2026-28 Batch",
             "url": "https://www.iimtrichy.ac.in/en/pgpm-admin-criteria",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -7141,7 +7141,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Tiruchirappalli - PGPM (MBA) Admissions: MBA Admission Policy PGPM 2026-28 Batch",
             "url": "https://www.iimtrichy.ac.in/en/pgpm-admin-criteria",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -7161,7 +7161,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Tiruchirappalli - PGPM (MBA) Admissions: MBA Admission Policy PGPM 2026-28 Batch",
             "url": "https://www.iimtrichy.ac.in/en/pgpm-admin-criteria",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -7181,7 +7181,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Tiruchirappalli - PGPM (MBA) Admissions: MBA Admission Policy PGPM 2026-28 Batch",
             "url": "https://www.iimtrichy.ac.in/en/pgpm-admin-criteria",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         }
       ],
@@ -7192,21 +7192,21 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "title": "IIM Tiruchirappalli - Fee Structure, PGPM & PGPM-HR 2026-28 Batch",
           "url": "https://www.iimtrichy.ac.in/en/fees_pgpm-hr",
           "year": 2026,
-          "retrievedAt": "2026-11-11"
+          "retrievedAt": "2026-12-19"
         },
         {
           "kind": "official",
           "title": "NIRF India Rankings 2025 - Data submitted by Indian Institute of Management Tiruchirappalli [IR-M-S-8948]",
           "url": "https://www.nirfindia.org/nirfpdfcdn/2025/pdf/Management/IR-M-S-8948.pdf",
           "year": 2025,
-          "retrievedAt": "2026-11-11"
+          "retrievedAt": "2026-12-19"
         },
         {
           "kind": "official",
           "title": "IIM Tiruchirappalli - PGPM (MBA) Admissions: MBA Admission Policy PGPM 2026-28 Batch",
           "url": "https://www.iimtrichy.ac.in/en/pgpm-admin-criteria",
           "year": 2026,
-          "retrievedAt": "2026-11-11"
+          "retrievedAt": "2026-12-19"
         }
       ],
       "group": "IIM",
@@ -7219,7 +7219,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
         "title": "IIM Tiruchirappalli - PGPM (MBA) Admissions: MBA Admission Policy PGPM 2026-28 Batch",
         "url": "https://www.iimtrichy.ac.in/en/pgpm-admin-criteria",
         "year": 2026,
-        "retrievedAt": "2026-11-11"
+        "retrievedAt": "2026-12-19"
       },
       "specialisations": [],
       "facts": [],
@@ -7563,7 +7563,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       ],
       "hasCutoffs": true,
       "dataFreshness": {
-        "retrievedAt": "2026-11-11",
+        "retrievedAt": "2026-12-19",
         "cutoffPolicyBatches": [
           "2026-28"
         ],
@@ -7587,7 +7587,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Visakhapatnam - Admission Process for PGP Batch 2026-28",
             "url": "https://www.iimv.ac.in/programs/pgp/admissions/pgp-adms-adm-prcs-crtra",
             "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -7607,7 +7607,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Visakhapatnam - Admission Process for PGP Batch 2026-28",
             "url": "https://www.iimv.ac.in/programs/pgp/admissions/pgp-adms-adm-prcs-crtra",
             "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -7627,7 +7627,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Visakhapatnam - Admission Process for PGP Batch 2026-28",
             "url": "https://www.iimv.ac.in/programs/pgp/admissions/pgp-adms-adm-prcs-crtra",
             "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -7647,7 +7647,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Visakhapatnam - Admission Process for PGP Batch 2026-28",
             "url": "https://www.iimv.ac.in/programs/pgp/admissions/pgp-adms-adm-prcs-crtra",
             "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -7667,7 +7667,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Visakhapatnam - Admission Process for PGP Batch 2026-28",
             "url": "https://www.iimv.ac.in/programs/pgp/admissions/pgp-adms-adm-prcs-crtra",
             "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -7687,7 +7687,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Visakhapatnam - Admission Process for PGP Batch 2026-28",
             "url": "https://www.iimv.ac.in/programs/pgp/admissions/pgp-adms-adm-prcs-crtra",
             "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -7707,7 +7707,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Visakhapatnam - Admission Process for PGP Batch 2026-28",
             "url": "https://www.iimv.ac.in/programs/pgp/admissions/pgp-adms-adm-prcs-crtra",
             "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -7727,7 +7727,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Visakhapatnam - Admission Process for PGP Batch 2026-28",
             "url": "https://www.iimv.ac.in/programs/pgp/admissions/pgp-adms-adm-prcs-crtra",
             "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -7747,7 +7747,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Visakhapatnam - Admission Process for PGP Batch 2026-28",
             "url": "https://www.iimv.ac.in/programs/pgp/admissions/pgp-adms-adm-prcs-crtra",
             "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         },
         {
@@ -7767,7 +7767,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "IIM Visakhapatnam - Admission Process for PGP Batch 2026-28",
             "url": "https://www.iimv.ac.in/programs/pgp/admissions/pgp-adms-adm-prcs-crtra",
             "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-19"
           }
         }
       ],
@@ -7792,7 +7792,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "title": "IIM Visakhapatnam - Admission Process for PGP Batch 2026-28",
           "url": "https://www.iimv.ac.in/programs/pgp/admissions/pgp-adms-adm-prcs-crtra",
           "year": 2025,
-          "retrievedAt": "2026-11-11"
+          "retrievedAt": "2026-12-19"
         }
       ],
       "group": "IIM",
@@ -7805,7 +7805,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
         "title": "IIM Visakhapatnam - Admission Process for PGP Batch 2026-28",
         "url": "https://www.iimv.ac.in/programs/pgp/admissions/pgp-adms-adm-prcs-crtra",
         "year": 2025,
-        "retrievedAt": "2026-11-11"
+        "retrievedAt": "2026-12-19"
       },
       "specialisations": [],
       "facts": [],
@@ -22968,7 +22968,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
         "title": "IIM Ahmedabad - Admission Policy for PGP 2027-29 Batch (Domestic)",
         "url": "https://www.iima.ac.in/sites/default/files/2026-09/AdmissionProcedure_PGP_1109_2026.pdf",
         "year": 2026,
-        "retrievedAt": "2026-12-01"
+        "retrievedAt": "2026-12-19"
       },
       "extraSources": []
     },
@@ -23153,7 +23153,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
         "title": "IIM Amritsar - Admission Policy for MBA Batch of 2027-29",
         "url": "https://iimamritsar.ac.in/academics/mba/admission",
         "year": 2026,
-        "retrievedAt": "2026-12-01"
+        "retrievedAt": "2026-12-19"
       },
       "extraSources": []
     },
@@ -23326,7 +23326,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
         "title": "IIM Bangalore - Post Graduate Programme in Management (PGP) (MBA) 2027-29 Admission Procedure",
         "url": "https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admissions-process_2027.pdf",
         "year": 2026,
-        "retrievedAt": "2026-12-01"
+        "retrievedAt": "2026-12-19"
       },
       "extraSources": []
     },
@@ -23338,7 +23338,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       "stage": "shortlisting",
       "stageLabel": "Shortlist for the common CAP Personal Interview (PI)",
       "status": "previous_policy",
-      "statusReason": "No IIM Bodh Gaya MBA Admission Policy 2027-29 found on 2026-12-01: the newest MBA policy among iimbg.ac.in uploads (WordPress media search for '2027', 'Admission-Policy' and 'CAP'; latest PDF uploads to 28 Oct 2026) is IIMBG_MBA_Admission-Policy_2026-28.pdf, and no CAP 2027 notice exists (cap2027.iimj.ac.in does not resolve). Under CAP 2026 the PI shortlist uses no multi-factor composite: sectional + total CAT percentile cut-offs, then CAT percentile against intake slots (see cap-2026). Academics (15%) and work experience (10%) enter only the final merit list (CAT 50%, PI 25%, profile 25%).",
+      "statusReason": "Re-checked 2026-12-19: still no 2027-29 (CAT 2026) policy on iimbg.ac.in/admissions/; the 2026-28 document cited below still loads and its quoted figures are unchanged. No IIM Bodh Gaya MBA Admission Policy 2027-29 found on 2026-12-01: the newest MBA policy among iimbg.ac.in uploads (WordPress media search for '2027', 'Admission-Policy' and 'CAP'; latest PDF uploads to 28 Oct 2026) is IIMBG_MBA_Admission-Policy_2026-28.pdf, and no CAP 2027 notice exists (cap2027.iimj.ac.in does not resolve). Under CAP 2026 the PI shortlist uses no multi-factor composite: sectional + total CAT percentile cut-offs, then CAT percentile against intake slots (see cap-2026). Academics (15%) and work experience (10%) enter only the final merit list (CAT 50%, PI 25%, profile 25%).",
       "commonProcess": "CAP 2026",
       "formulaSummary": "Shortlisting score = CAT 2025 percentile (100%) through CAP 2026: candidates must meet the category-wise VARC, DILR, QA and total percentile cut-offs (General 65/65/65/90 gender-neutral, 85 total for the supernumerary-girls list) and are then ranked on CAT percentile against intake slots; the final merit list (not this stage) is CAT scaled score 50%, PI 25%, profile 25% (academics 15%, work experience 10%).",
       "parts": [
@@ -23376,7 +23376,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
         "title": "IIM Bodh Gaya - MBA Admission Policy 2026-28 Batch",
         "url": "https://iimbg.ac.in/wp-content/uploads/2026/04/IIMBG_MBA_Admission-Policy_2026-28.pdf",
         "year": 2026,
-        "retrievedAt": "2026-12-01"
+        "retrievedAt": "2026-12-19"
       },
       "extraSources": [
         {
@@ -23384,7 +23384,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "title": "IIM Bodh Gaya - EOI Percentile Cut-offs for CAP 2026 (MBA, MBA (DBM), MBA (HHM) 2026-28), 21/01/2026",
           "url": "https://iimbg.ac.in/wp-content/uploads/2026/04/EOI-Percentile-Cut-offs-for-CAP-2026_IIM-Bodh-Gaya.pdf",
           "year": 2026,
-          "retrievedAt": "2026-12-01"
+          "retrievedAt": "2026-12-19"
         },
         {
           "kind": "official",
@@ -23555,7 +23555,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
         "title": "IIM Calcutta - Admission Policy for the MBA Programme (Batch 2027-29), Admission Procedure for Domestic Candidates",
         "url": "https://www.iimcal.ac.in/programs/pgp/admission/admission-policy/admission-procedure-for-domestic-candidates",
         "year": 2026,
-        "retrievedAt": "2026-12-01"
+        "retrievedAt": "2026-12-19"
       },
       "extraSources": []
     },
@@ -23703,7 +23703,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
         "title": "IIM Indore - Two-Year PGP 2027-29 Batch Admission Procedure for CAT 2026 Applicants",
         "url": "https://iimidr.ac.in/wp-content/uploads/2026/11/Admissions-Procedure-PGP-2027-29-Batch.pdf",
         "year": 2026,
-        "retrievedAt": "2026-12-01"
+        "retrievedAt": "2026-12-19"
       },
       "extraSources": []
     },
@@ -23715,7 +23715,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       "stage": "shortlisting",
       "stageLabel": "Shortlist for the common CAP Personal Interview (PI)",
       "status": "previous_policy",
-      "statusReason": "No IIM Jammu MBA admission policy for 2027-29 found on 2026-12-01: https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php still describes the MBA Batch 2026-28 (CAT 2025), its sidebar links only 'CAP 2026 - PI shortlisting criteria', and cap2027.iimj.ac.in does not resolve. PI shortlisting uses no multi-factor composite: sectional + total CAT percentile cut-offs, then candidates are called 'strictly based on order of merit' (the CAP 2026 notice says on CAT 2025 percentile against intake slots). Academics, work experience and gender enter only the final merit list (CAT 42, PI 30, profile 28).",
+      "statusReason": "Re-checked 2026-12-19: still no 2027-29 (CAT 2026) policy on iimj.ac.in (PGP admission policy page); the 2026-28 document cited below still loads and its quoted figures are unchanged. No IIM Jammu MBA admission policy for 2027-29 found on 2026-12-01: https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php still describes the MBA Batch 2026-28 (CAT 2025), its sidebar links only 'CAP 2026 - PI shortlisting criteria', and cap2027.iimj.ac.in does not resolve. PI shortlisting uses no multi-factor composite: sectional + total CAT percentile cut-offs, then candidates are called 'strictly based on order of merit' (the CAP 2026 notice says on CAT 2025 percentile against intake slots). Academics, work experience and gender enter only the final merit list (CAT 42, PI 30, profile 28).",
       "commonProcess": "CAP 2026",
       "formulaSummary": "Shortlisting score = CAT 2025 percentile (100%) through CAP 2026: candidates must meet the category-wise VARC, DILR, QA and total percentile cut-offs (final CAP 2026 values: General 65/65/65/90, 85 total for female and transgender) and are then called in order of CAT percentile against intake slots; the final merit list (not this stage) is 0.42 x CAT percentile (42) + PI (30) + profile (28: academics 10, work experience 10, gender 8).",
       "parts": [
@@ -23752,7 +23752,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
         "title": "IIM Jammu - MBA Admission Policy (MBA Batch 2026-28)",
         "url": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
         "year": 2026,
-        "retrievedAt": "2026-12-01"
+        "retrievedAt": "2026-12-19"
       },
       "extraSources": [
         {
@@ -23772,7 +23772,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       "stage": "shortlisting",
       "stageLabel": "Stage 1: Shortlisting of candidates for Personal Interview (PI), via the common JAP 2026 process",
       "status": "previous_policy",
-      "statusReason": "IIM Kashipur's MBA admission page (https://www.iimkashipur.ac.in/academics/mba/mba-admission, 'Page Last Updated on: 1 December 2026') still links only the MBA 2026-28 policy; the JAP 2027 portal (https://jap2027.iimtrichy.ac.in/) has no policy yet; no 2027-29 policy found on 2026-12-01. IIM Kashipur's own 2026-28 policy gives only CAT cut-offs for Stage 1; PI shortlisting follows the common JAP 2026 policy (CAT score only).",
+      "statusReason": "Re-checked 2026-12-19: still no 2027-29 (CAT 2026) policy on iimkashipur.ac.in/academics/mba/mba-admission; the 2026-28 document cited below still loads and its quoted figures are unchanged. IIM Kashipur's MBA admission page (https://www.iimkashipur.ac.in/academics/mba/mba-admission, 'Page Last Updated on: 1 December 2026') still links only the MBA 2026-28 policy; the JAP 2027 portal (https://jap2027.iimtrichy.ac.in/) has no policy yet; no 2027-29 policy found on 2026-12-01. IIM Kashipur's own 2026-28 policy gives only CAT cut-offs for Stage 1; PI shortlisting follows the common JAP 2026 policy (CAT score only).",
       "commonProcess": "JAP 2026",
       "formulaSummary": "PI shortlisting is on CAT 2025 score alone (100% CAT), category-wise, among candidates who meet the JAP 2026 registration minimums and IIM Kashipur's sectional/total CAT cut-offs; IIM Kashipur's own weighted table (CAT, Class 10/12, graduation, CA/CS/ICWA, work experience, diversity = 75, plus PI 25) is used only for the post-PI merit list.",
       "parts": [
@@ -23810,7 +23810,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
         "title": "IIM Kashipur - Admission Policy for Master of Business Administration (MBA) Batch 2026-28",
         "url": "https://www.iimkashipur.ac.in/admin/pdf/173372323875.pdf",
         "year": 2025,
-        "retrievedAt": "2026-12-01"
+        "retrievedAt": "2026-12-19"
       },
       "extraSources": [
         {
@@ -23818,21 +23818,21 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "title": "Joint Admission Process 2026 (JAP 2026) - JAP 2026 Policy (copy hosted by IIM Kashipur; identical to IIM Raipur's v25.12.2025)",
           "url": "https://www.iimkashipur.ac.in/admin/pdf/176694001586.pdf",
           "year": 2025,
-          "retrievedAt": "2026-12-01"
+          "retrievedAt": "2026-12-19"
         },
         {
           "kind": "official",
           "title": "Joint Admission Process (JAP) 2027 portal (IIM Tiruchirappalli) - welcome page, no policy yet",
           "url": "https://jap2027.iimtrichy.ac.in/",
           "year": 2026,
-          "retrievedAt": "2026-12-01"
+          "retrievedAt": "2026-12-19"
         },
         {
           "kind": "official",
           "title": "IIM Kashipur - MBA Admission page",
           "url": "https://www.iimkashipur.ac.in/academics/mba/mba-admission",
           "year": 2026,
-          "retrievedAt": "2026-12-01"
+          "retrievedAt": "2026-12-19"
         }
       ]
     },
@@ -24019,7 +24019,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
         "title": "IIM Kozhikode — PGP Admissions Policy and Procedure for 2027-2029 Batch",
         "url": "https://www.iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%2027-29%20(1)_20261208042925.pdf",
         "year": 2026,
-        "retrievedAt": "2026-12-17"
+        "retrievedAt": "2026-12-19"
       },
       "extraSources": []
     },
@@ -24183,7 +24183,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
         "title": "IIM Lucknow - Admission Policy for the MBA, MBA-ABM, and MBA-SM, Academic Year 2027-29 (CAT-2026)",
         "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
         "year": 2026,
-        "retrievedAt": "2026-12-13"
+        "retrievedAt": "2026-12-19"
       },
       "extraSources": []
     },
@@ -24195,7 +24195,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       "stage": "shortlisting",
       "stageLabel": "Stage II: Shortlisting for Personal Interview (PI)",
       "status": "previous_policy",
-      "statusReason": "No 2027-29 (CAT 2026) MBA admission policy found on 2026-12-01: the iimmumbai.ac.in/admissions page still links only admission-policy-2026-MBA.pdf (and older 2024/2025 files); guessed URLs admission-policy-2027-MBA.pdf under /admissions/assets/ and /admission-2027/assets/ return 404. Using the 2026-28 (CAT 2025) policy.",
+      "statusReason": "Re-checked 2026-12-19: still no 2027-29 (CAT 2026) policy on iimmumbai.ac.in/admissions/ ('Admission for MBA (Batch 2026-2028) has been closed'); the 2026-28 document cited below still loads and its quoted figures are unchanged. No 2027-29 (CAT 2026) MBA admission policy found on 2026-12-01: the iimmumbai.ac.in/admissions page still links only admission-policy-2026-MBA.pdf (and older 2024/2025 files); guessed URLs admission-policy-2027-MBA.pdf under /admissions/assets/ and /admission-2027/assets/ return 404. Using the 2026-28 (CAT 2025) policy.",
       "commonProcess": null,
       "formulaSummary": "After the Stage I minimum sectional and overall CAT percentiles, PI calls are made on CAT score alone (100%), category-wise; academics and work experience (APWE) count only in final selection (CAT 60, PI 20, APWE 20).",
       "parts": [
@@ -24230,7 +24230,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
         "title": "IIM Mumbai - Admission Policy for the MBA Programme (Batch 2026-2028)",
         "url": "https://iimmumbai.ac.in/admissions/assets/admission-policy-2026-MBA.pdf",
         "year": 2025,
-        "retrievedAt": "2026-12-01"
+        "retrievedAt": "2026-12-19"
       },
       "extraSources": []
     },
@@ -24242,7 +24242,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       "stage": "shortlisting",
       "stageLabel": "Stage 2: Shortlisting Score (SS) for the Personal Interview (PI) process",
       "status": "not_published",
-      "statusReason": "No 2027-29 (CAT 2026) MBA policy found on 2026-12-01 (iimnagpur.ac.in/admissions/mba/admissions-policy/ still describes MBA 2026-28, last updated 8 Jun 2026; admission-updates and FAQ pages have nothing newer). The 2026-28 policy says Stage 2 computes a 'Shortlisting Score (SS)' based on 'CAT 2025 score and profile (profile includes 10th, 12th, graduation, work experience and gender diversity details)' but publishes no weights or scoring for SS. Weights are published only for the post-PI Final Score: 45% CAT score (total CAT score / max total CAT score among eligible candidates x 10) + 25% PI + 6% PAP + 9% work experience + 5% academic diversity + 10% gender diversity.",
+      "statusReason": "Re-checked 2026-12-19: still no 2027-29 (CAT 2026) policy on iimnagpur.ac.in/admissions/mba/admissions-policy/; the 2026-28 document cited below still loads and its quoted figures are unchanged. No 2027-29 (CAT 2026) MBA policy found on 2026-12-01 (iimnagpur.ac.in/admissions/mba/admissions-policy/ still describes MBA 2026-28, last updated 8 Jun 2026; admission-updates and FAQ pages have nothing newer). The 2026-28 policy says Stage 2 computes a 'Shortlisting Score (SS)' based on 'CAT 2025 score and profile (profile includes 10th, 12th, graduation, work experience and gender diversity details)' but publishes no weights or scoring for SS. Weights are published only for the post-PI Final Score: 45% CAT score (total CAT score / max total CAT score among eligible candidates x 10) + 25% PI + 6% PAP + 9% work experience + 5% academic diversity + 10% gender diversity.",
       "commonProcess": null,
       "formulaSummary": "Shortlisting weights not published: IIM Nagpur shortlists for PI on CAT score plus profile (Class 10, Class 12, graduation, work experience, gender diversity) without stating how they are combined.",
       "parts": [],
@@ -24253,7 +24253,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
         "title": "IIM Nagpur - MBA Admissions Policy (MBA 2026-28)",
         "url": "https://www.iimnagpur.ac.in/admissions/mba/admissions-policy/",
         "year": 2026,
-        "retrievedAt": "2026-12-01"
+        "retrievedAt": "2026-12-19"
       },
       "extraSources": []
     },
@@ -24265,7 +24265,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       "stage": "shortlisting",
       "stageLabel": "Shortlisting of candidates for the Personal Interview (PI), common JAP 2026 process",
       "status": "previous_policy",
-      "statusReason": "IIM Raipur's admission policy page (https://iimraipur.ac.in/admission-policy-4/) still shows the MBA 2026-28 policy; the JAP 2027 portal (https://jap2027.iimtrichy.ac.in/) has no policy yet; no 2027-29 policy found on 2026-12-01. IIM Raipur states PI shortlisting is the common JAP process, which uses CAT score only.",
+      "statusReason": "Re-checked 2026-12-19: still no 2027-29 (CAT 2026) policy on iimraipur.ac.in/admission-policy-4/ (still 'Batch 2026-28', JAP 2026); the 2026-28 document cited below still loads and its quoted figures are unchanged. IIM Raipur's admission policy page (https://iimraipur.ac.in/admission-policy-4/) still shows the MBA 2026-28 policy; the JAP 2027 portal (https://jap2027.iimtrichy.ac.in/) has no policy yet; no 2027-29 policy found on 2026-12-01. IIM Raipur states PI shortlisting is the common JAP process, which uses CAT score only.",
       "commonProcess": "JAP 2026",
       "formulaSummary": "PI shortlisting is common to all four JAP IIMs and is on CAT 2025 score alone (100% CAT), category-wise, among candidates who meet the JAP 2026 registration minimums; IIM Raipur's 150-mark Final Score (CAT index 50, PI 40, Class 10 15, Class 12 15, work experience 15, gender diversity 8, profile 5, academic diversity 2) is used only for the post-PI merit list.",
       "parts": [
@@ -24300,7 +24300,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
         "title": "IIM Raipur - MBA Admission Policy and Procedure (Batch 2026-28)",
         "url": "https://iimraipur.ac.in/admission-policy-4/",
         "year": 2025,
-        "retrievedAt": "2026-12-01"
+        "retrievedAt": "2026-12-19"
       },
       "extraSources": [
         {
@@ -24308,14 +24308,14 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "title": "Joint Admission Process 2026 (JAP 2026) - JAP 2026 Policy (common MBA admission policy, v25.12.2025)",
           "url": "https://iimraipur.ac.in/wp-content/uploads/2025/12/JAP-2026-MBA-Admission-Policy-Common-v25.12.2025.pdf",
           "year": 2025,
-          "retrievedAt": "2026-12-01"
+          "retrievedAt": "2026-12-19"
         },
         {
           "kind": "official",
           "title": "Joint Admission Process (JAP) 2027 portal (IIM Tiruchirappalli) - welcome page, no policy yet",
           "url": "https://jap2027.iimtrichy.ac.in/",
           "year": 2026,
-          "retrievedAt": "2026-12-01"
+          "retrievedAt": "2026-12-19"
         }
       ]
     },
@@ -24327,7 +24327,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       "stage": "shortlisting",
       "stageLabel": "Initial Shortlisting for PI Process (JAP 2026)",
       "status": "previous_policy",
-      "statusReason": "IIM Ranchi's admissions page (https://iimranchi.ac.in/admissions/) still links 'Admission-Criteria-2026.pdf' (MBA/MBA-BA/MBA-HRM 2026-28 through JAP); the JAP 2027 portal (https://jap2027.iimtrichy.ac.in/) has no policy yet; no 2027-29 policy found on 2026-12-01. IIM Ranchi's initial shortlist ranks candidates within category on the CAT criteria of its Table 1, and the shortlists of all JAP IIMs are merged.",
+      "statusReason": "Re-checked 2026-12-19: still no 2027-29 (CAT 2026) policy on iimranchi.ac.in/admissions/; the 2026-28 document cited below still loads and its quoted figures are unchanged. IIM Ranchi's admissions page (https://iimranchi.ac.in/admissions/) still links 'Admission-Criteria-2026.pdf' (MBA/MBA-BA/MBA-HRM 2026-28 through JAP); the JAP 2027 portal (https://jap2027.iimtrichy.ac.in/) has no policy yet; no 2027-29 policy found on 2026-12-01. IIM Ranchi's initial shortlist ranks candidates within category on the CAT criteria of its Table 1, and the shortlists of all JAP IIMs are merged.",
       "commonProcess": "JAP 2026",
       "formulaSummary": "PI shortlisting ranks candidates within their category (General, EWS, NC-OBC, SC, ST, DAP) on CAT 2025 alone (100% CAT), subject to a positive scaled score and minimum sectional/total percentiles (Table 1); the 65% CAT / 20% profile / 15% PI Consolidated Merit List applies only after the PI.",
       "parts": [
@@ -24364,7 +24364,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
         "title": "IIM Ranchi - Common Admission Criteria for Two-Year PGP in Management (MBA, MBA-BA, MBA-HRM) 2026-28 for admission through JAP",
         "url": "https://iimranchi.ac.in/media/2026/04/Admission-Criteria-2026.pdf",
         "year": 2026,
-        "retrievedAt": "2026-12-01"
+        "retrievedAt": "2026-12-19"
       },
       "extraSources": [
         {
@@ -24372,14 +24372,14 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "title": "Joint Admission Process 2026 (JAP 2026) - JAP 2026 Policy (common MBA admission policy, v25.12.2025)",
           "url": "https://iimraipur.ac.in/wp-content/uploads/2025/12/JAP-2026-MBA-Admission-Policy-Common-v25.12.2025.pdf",
           "year": 2025,
-          "retrievedAt": "2026-12-01"
+          "retrievedAt": "2026-12-19"
         },
         {
           "kind": "official",
           "title": "Joint Admission Process (JAP) 2027 portal (IIM Tiruchirappalli) - welcome page, no policy yet",
           "url": "https://jap2027.iimtrichy.ac.in/",
           "year": 2026,
-          "retrievedAt": "2026-12-01"
+          "retrievedAt": "2026-12-19"
         }
       ]
     },
@@ -24391,7 +24391,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       "stage": "shortlisting",
       "stageLabel": "Shortlist for the Personal Interview (PI)",
       "status": "not_published",
-      "statusReason": "No 2027-29 (CAT 2026) PGP admission policy was found on 2026-12-01: iimrohtak.ac.in/pgp.php and the admission portal (admission.iimrohtak.ac.in/SignIn/pgp-2027-29, which still links only the 2025-27 and 2026-28 documents) list only pgpadmissionpolicy2026-28.pdf, and .../admission-policy/pgpadmissionpolicy2027-29.pdf returns 404. The latest (2026-28, CAT 2025) policy publishes no shortlisting composite: registration requires a minimum CAT 2025 aggregate percentile (General 97, EWS 93, NC-OBC 83, SC 60, ST 50, DAP-General 87, DAP-EWS 83, DAP-NC-OBC 73, DAP-SC 50, DAP-ST 40), meeting it 'does not ensure' a PI shortlist, and the 2026-28 timeline says only that shortlisted candidates are intimated 'on the basis of the CAT score'. The only weights published are for the final merit list after PI: CAT percentile 60%, PI 20%, academic and gender diversity 20% combined (no split or scoring given).",
+      "statusReason": "Re-checked 2026-12-19: still no 2027-29 (CAT 2026) policy on iimrohtak.ac.in (admission portal still labelled pgp-2026-28); the 2026-28 document cited below still loads and its quoted figures are unchanged. No 2027-29 (CAT 2026) PGP admission policy was found on 2026-12-01: iimrohtak.ac.in/pgp.php and the admission portal (admission.iimrohtak.ac.in/SignIn/pgp-2027-29, which still links only the 2025-27 and 2026-28 documents) list only pgpadmissionpolicy2026-28.pdf, and .../admission-policy/pgpadmissionpolicy2027-29.pdf returns 404. The latest (2026-28, CAT 2025) policy publishes no shortlisting composite: registration requires a minimum CAT 2025 aggregate percentile (General 97, EWS 93, NC-OBC 83, SC 60, ST 50, DAP-General 87, DAP-EWS 83, DAP-NC-OBC 73, DAP-SC 50, DAP-ST 40), meeting it 'does not ensure' a PI shortlist, and the 2026-28 timeline says only that shortlisted candidates are intimated 'on the basis of the CAT score'. The only weights published are for the final merit list after PI: CAT percentile 60%, PI 20%, academic and gender diversity 20% combined (no split or scoring given).",
       "commonProcess": null,
       "formulaSummary": "No PI-shortlisting formula is published: candidates above the CAT overall-percentile minimum (General 97) register and are shortlisted 'on the basis of the CAT score'; the final merit list (after PI) is 60% CAT percentile + 20% PI + 20% academic and gender diversity.",
       "parts": [],
@@ -24404,7 +24404,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
         "title": "IIM Rohtak - Admission Process for PGP Batch 17 (Session 2026-28)",
         "url": "https://www.iimrohtak.ac.in/panel/assets/images/admission-policy/pgpadmissionpolicy2026-28.pdf",
         "year": 2025,
-        "retrievedAt": "2026-12-01"
+        "retrievedAt": "2026-12-19"
       },
       "extraSources": [
         {
@@ -24412,14 +24412,14 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "title": "IIM Rohtak - PGP Batch 17 (Session 2026-28) Important Timelines (Tentative)",
           "url": "https://admission.iimrohtak.ac.in/public/Admission_Activities_Timeline_2026-28.pdf",
           "year": 2025,
-          "retrievedAt": "2026-12-01"
+          "retrievedAt": "2026-12-19"
         },
         {
           "kind": "official",
           "title": "IIM Rohtak - PGP Batch 17 (Session 2026-28) Frequently Asked Questions (FAQs)",
           "url": "https://admission.iimrohtak.ac.in/public/FAQ_Admission_2026-28.pdf",
           "year": 2025,
-          "retrievedAt": "2026-12-01"
+          "retrievedAt": "2026-12-19"
         }
       ]
     },
@@ -24431,7 +24431,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       "stage": "shortlisting",
       "stageLabel": "Pre-PI score (Stage 2) for the Personal Interview shortlist",
       "status": "previous_policy",
-      "statusReason": "No 2027-29 (CAT 2026) MBA admission policy was found on 2026-12-01: iimsambalpur.ac.in/programmes/mba/admission, /admissions/mba-mba-ba and the home-page notices link only the MBA 2026-28 policy (revised upload 2026/01/MBA-2026-28-Admission-Policy-1.pdf). This file encodes the 2026-28 (CAT 2025) policy.",
+      "statusReason": "Re-checked 2026-12-19: still no 2027-29 (CAT 2026) policy on iimsambalpur.ac.in/admissions/mba-mba-ba; the 2026-28 document cited below still loads and its quoted figures are unchanged. No 2027-29 (CAT 2026) MBA admission policy was found on 2026-12-01: iimsambalpur.ac.in/programmes/mba/admission, /admissions/mba-mba-ba and the home-page notices link only the MBA 2026-28 policy (revised upload 2026/01/MBA-2026-28-Admission-Policy-1.pdf). This file encodes the 2026-28 (CAT 2025) policy.",
       "commonProcess": null,
       "formulaSummary": "Pre-PI score out of 75 = CAT score (0.31 x overall percentile + 0.03 x each of VARC, DILR and QA percentiles; max 40) + Class X (up to 3) + Class XII (up to 3) + graduation (up to 4) + work experience (up to 20, peaking at 30 months) + gender diversity (5 for female and transgender candidates); only candidates above the Stage-1 CAT overall-percentile minimum (General 90, or 85 for women and men with 1+ year relevant work experience) with a positive scaled score in every section are scored.",
       "parts": [
@@ -24670,7 +24670,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
         "title": "IIM Sambalpur - Admission Policy for 12th Batch of MBA (2026-28)",
         "url": "https://iimsambalpur.ac.in/wp-content/uploads/2026/01/MBA-2026-28-Admission-Policy-1.pdf",
         "year": 2026,
-        "retrievedAt": "2026-12-01"
+        "retrievedAt": "2026-12-19"
       },
       "extraSources": []
     },
@@ -24682,7 +24682,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       "stage": "shortlisting",
       "stageLabel": "Phase 1: Shortlisting for Personal Interview (PI)",
       "status": "previous_policy",
-      "statusReason": "No PGP 2027-29 (CAT 2026) admission process found on 2026-12-01: the official PGP admission-process page (iimshillong.ac.in/pgp/admission-process) links only PGP-2026-28-Admission-Process.pdf (2025/12 and 2026/01 uploads) and the 2026-28 overseas document; guessed 2027-29 upload URLs return 404. Using the 2026-28 (CAT 2025) document (2026/01 upload).",
+      "statusReason": "Re-checked 2026-12-19: still no 2027-29 (CAT 2026) policy on iimshillong.ac.in/admission-process/; the 2026-28 document cited below still loads and its quoted figures are unchanged. No PGP 2027-29 (CAT 2026) admission process found on 2026-12-01: the official PGP admission-process page (iimshillong.ac.in/pgp/admission-process) links only PGP-2026-28-Admission-Process.pdf (2025/12 and 2026/01 uploads) and the 2026-28 overseas document; guessed 2027-29 upload URLs return 404. Using the 2026-28 (CAT 2025) document (2026/01 upload).",
       "commonProcess": null,
       "formulaSummary": "Composite Score = 65% x total CAT 2025 percentile + 35% x NARS, where NARS = ARS / average of the top 50 ARS among applicants and ARS = Class 10 (up to 10) + Class 12 (up to 10) + graduation (up to 10) + work experience (up to 14); candidates are then ranked within academic-discipline x category x gender quotas.",
       "parts": [
@@ -24879,7 +24879,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
         "title": "IIM Shillong - PGP (2026-28) Admissions Process",
         "url": "https://www.iimshillong.ac.in/wp-content/uploads/2026/01/PGP-2026-28-Admission-Process.pdf",
         "year": 2026,
-        "retrievedAt": "2026-12-01"
+        "retrievedAt": "2026-12-19"
       },
       "extraSources": []
     },
@@ -24891,7 +24891,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       "stage": "shortlisting",
       "stageLabel": "Phase 1: Shortlist for the common CAP Personal Interview (PI)",
       "status": "previous_policy",
-      "statusReason": "No IIM Sirmaur MBA admissions policy for 2027-29 found on 2026-12-01: the admissions portal (https://admissions.iimsirmaur.ac.in/) links only *-2026 policies, https://admissions.iimsirmaur.ac.in/mba-admissions-policy-2027 returns 404, and cap2027.iimj.ac.in does not resolve. Phase 1 (PI shortlist) uses no multi-factor composite: candidates meeting category-wise cut-offs are shortlisted, with the cut-off and number of PI calls decided at the CAP Directors' meeting (the CAP 2026 notice says on CAT 2025 percentile against intake slots). The Table 1 composite (scaled CAT 35, PI 20, academics 15, work experience 20, gender 5, Trailblazer 5) is for the Phase 2 final merit list only.",
+      "statusReason": "Re-checked 2026-12-19: still no 2027-29 (CAT 2026) policy on admissions.iimsirmaur.ac.in (only the 2026 policies are listed); the 2026-28 document cited below still loads and its quoted figures are unchanged. No IIM Sirmaur MBA admissions policy for 2027-29 found on 2026-12-01: the admissions portal (https://admissions.iimsirmaur.ac.in/) links only *-2026 policies, https://admissions.iimsirmaur.ac.in/mba-admissions-policy-2027 returns 404, and cap2027.iimj.ac.in does not resolve. Phase 1 (PI shortlist) uses no multi-factor composite: candidates meeting category-wise cut-offs are shortlisted, with the cut-off and number of PI calls decided at the CAP Directors' meeting (the CAP 2026 notice says on CAT 2025 percentile against intake slots). The Table 1 composite (scaled CAT 35, PI 20, academics 15, work experience 20, gender 5, Trailblazer 5) is for the Phase 2 final merit list only.",
       "commonProcess": "CAP 2026",
       "formulaSummary": "Shortlisting score = CAT 2025 percentile (100%) through CAP 2026: candidates must meet the category-wise VARC, DILR, QA and total percentile cut-offs (General 65/65/65/90 male, 85 total female) and are then shortlisted on CAT percentile against intake slots; the final merit list (not this stage) is scaled CAT 35 + PI 20 + academics 15 + work experience 20 + gender diversity 5 + Trailblazer (discipline) 5.",
       "parts": [
@@ -24928,7 +24928,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
         "title": "IIM Sirmaur - MBA Admission Policy (AY 2026-28)",
         "url": "https://admissions.iimsirmaur.ac.in/mba-admissions-policy-2026",
         "year": 2026,
-        "retrievedAt": "2026-12-01"
+        "retrievedAt": "2026-12-19"
       },
       "extraSources": [
         {
@@ -24948,7 +24948,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       "stage": "shortlisting",
       "stageLabel": "Criteria for Shortlisting for PI & WAT (JAP 2026)",
       "status": "previous_policy",
-      "statusReason": "IIM Tiruchirappalli coordinates JAP 2027, but its portal (https://jap2027.iimtrichy.ac.in/) carries only a welcome note and the PGPM admission-criteria page (https://www.iimtrichy.ac.in/en/pgpm-admin-criteria) still shows 'MBA Admission Policy: PGPM 2026-28 Batch'; no 2027-29 policy found on 2026-12-01.",
+      "statusReason": "Re-checked 2026-12-19: still no 2027-29 (CAT 2026) policy on iimtrichy.ac.in/en/pgpm-admin-criteria (JAP 2027 portal has General Instructions only, policy 'to be published'); the 2026-28 document cited below still loads and its quoted figures are unchanged. IIM Tiruchirappalli coordinates JAP 2027, but its portal (https://jap2027.iimtrichy.ac.in/) carries only a welcome note and the PGPM admission-criteria page (https://www.iimtrichy.ac.in/en/pgpm-admin-criteria) still shows 'MBA Admission Policy: PGPM 2026-28 Batch'; no 2027-29 policy found on 2026-12-01.",
       "commonProcess": "JAP 2026",
       "formulaSummary": "IIM Tiruchirappalli shortlists for the PI on CAT percentile alone (100% CAT), subject to minimum sectional and overall percentiles by category; the 52% CAT / 20% PI / 10% work experience / 2% Class 10 / 3% Class 12 / 5% UG / 6% gender / 2% academic diversity composite is for final admission only.",
       "parts": [
@@ -24985,7 +24985,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
         "title": "IIM Tiruchirappalli - MBA Admission Policy: PGPM 2026-28 Batch",
         "url": "https://www.iimtrichy.ac.in/en/pgpm-admin-criteria",
         "year": 2026,
-        "retrievedAt": "2026-12-01"
+        "retrievedAt": "2026-12-19"
       },
       "extraSources": [
         {
@@ -24993,37 +24993,130 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "title": "Joint Admission Process 2026 (JAP 2026) - JAP 2026 Policy (common MBA admission policy, v25.12.2025)",
           "url": "https://iimraipur.ac.in/wp-content/uploads/2025/12/JAP-2026-MBA-Admission-Policy-Common-v25.12.2025.pdf",
           "year": 2025,
-          "retrievedAt": "2026-12-01"
+          "retrievedAt": "2026-12-19"
         },
         {
           "kind": "official",
           "title": "Joint Admission Process (JAP) 2027 portal (IIM Tiruchirappalli) - welcome page, no policy yet",
           "url": "https://jap2027.iimtrichy.ac.in/",
           "year": 2026,
-          "retrievedAt": "2026-12-01"
+          "retrievedAt": "2026-12-19"
         }
       ]
     },
     {
       "slug": "iim-udaipur",
       "shortName": "IIM Udaipur",
-      "policyBatch": "2026-28",
-      "catYear": 2025,
+      "policyBatch": "2027-29",
+      "catYear": 2026,
       "stage": "shortlisting",
       "stageLabel": "Step-2: Short listing candidates for Personal Interview (PI) process",
-      "status": "not_published",
-      "statusReason": "No 2027-29 (CAT 2026) MBA admission policy found on 2026-12-01: mba.iimu.ac.in/admissions/ (last modified 2026-01-08) still describes the 16th MBA Batch (2026-28); a WordPress search of mba.iimu.ac.in shows only a 2027-29 fee-structure page. The 2026-28 policy says PI shortlisting is 'based on the candidate's CAT 2025 score and profile (profile includes 10th, 12th, graduation, work experience and gender diversity details)' with no weights. Weights are published only for the post-PI final merit list: 55% normalised CAT score (CAT score / max CAT score among applicants who attended PI; score, not percentile) + 25% PI + 20% profile (academic 6, work experience 6, diversity 8).",
+      "status": "published",
+      "statusReason": "The 2027-29 (CAT 2026) MBA admission policy is on mba.iimu.ac.in/admissions/ (page last modified 2026-12-19). It publishes the pre-PI shortlisting weights (75 marks: 55% of normalised CAT score + 20 profile) but lists every category's overall and sectional CAT percentile minimums as TBA.",
       "commonProcess": null,
-      "formulaSummary": "Shortlisting weights not published: IIM Udaipur shortlists for PI on CAT score plus profile (Class 10, Class 12, graduation, work experience, gender diversity) without stating how they are combined.",
-      "parts": [],
+      "formulaSummary": "Pre-PI score (75 marks) = 55% of normalised CAT 2026 score + profile 20 (Class 10: 1, Class 12: 1, graduation: 4, work experience: 8, gender diversity: 6, from the CAT application form). Only candidates who clear the category-wise overall and sectional CAT percentile minimums (TBA for CAT 2026) are invited to register. After the PI, the final merit list is 55% normalised CAT score + 25% PI + 20% profile (academic 6, recent and relevant work experience 8, gender diversity 6).",
+      "parts": [
+        {
+          "id": "cat",
+          "label": "Normalised CAT 2026 score",
+          "weight": 55,
+          "maxRaw": 55,
+          "poolNormalisation": "Normalised CAT score = candidate's CAT score divided by the maximum CAT score among candidates who applied to IIM Udaipur and attended PI (defined for the final merit list; the policy uses the same term for the pre-PI stage). CAT score, not percentile.",
+          "combine": "sum",
+          "components": [
+            {
+              "id": "cat_norm",
+              "label": "55% of normalised CAT score",
+              "input": "catScaledOverall",
+              "maxPoints": 55,
+              "rule": {
+                "type": "unknown",
+                "reason": "The normalising maximum (highest CAT score in the applicant pool) is not published."
+              },
+              "computable": false,
+              "note": "Uses the CAT score, not the percentile."
+            }
+          ]
+        },
+        {
+          "id": "profile",
+          "label": "Profile (from the CAT application form)",
+          "weight": 20,
+          "maxRaw": 20,
+          "poolNormalisation": null,
+          "combine": "sum",
+          "components": [
+            {
+              "id": "class10",
+              "label": "10th",
+              "input": "class10",
+              "maxPoints": 1,
+              "rule": {
+                "type": "unknown",
+                "reason": "The policy gives the maximum marks for this component (based on data filled in the CAT application form) but not how marks are awarded within it."
+              },
+              "computable": false,
+              "note": null
+            },
+            {
+              "id": "class12",
+              "label": "12th",
+              "input": "class12",
+              "maxPoints": 1,
+              "rule": {
+                "type": "unknown",
+                "reason": "The policy gives the maximum marks for this component (based on data filled in the CAT application form) but not how marks are awarded within it."
+              },
+              "computable": false,
+              "note": null
+            },
+            {
+              "id": "graduation",
+              "label": "Graduation",
+              "input": "graduation",
+              "maxPoints": 4,
+              "rule": {
+                "type": "unknown",
+                "reason": "The policy gives the maximum marks for this component (based on data filled in the CAT application form) but not how marks are awarded within it."
+              },
+              "computable": false,
+              "note": null
+            },
+            {
+              "id": "workex",
+              "label": "Work experience",
+              "input": "workexMonths",
+              "maxPoints": 8,
+              "rule": {
+                "type": "unknown",
+                "reason": "The policy gives the maximum marks for this component (based on data filled in the CAT application form) but not how marks are awarded within it."
+              },
+              "computable": false,
+              "note": "Work experience will be considered up to 31 January 2027."
+            },
+            {
+              "id": "gender",
+              "label": "Gender diversity",
+              "input": "gender",
+              "maxPoints": 6,
+              "rule": {
+                "type": "unknown",
+                "reason": "The policy gives the maximum marks for this component (based on data filled in the CAT application form) but not how marks are awarded within it."
+              },
+              "computable": false,
+              "note": null
+            }
+          ]
+        }
+      ],
       "poolNormalisation": null,
       "conflicts": [],
       "source": {
         "kind": "official",
-        "title": "IIM Udaipur - MBA Admission Policy (16th MBA Batch 2026-28)",
+        "title": "IIM Udaipur - MBA Admission Policy (17th MBA Batch 2027-29)",
         "url": "https://mba.iimu.ac.in/admissions/",
         "year": 2026,
-        "retrievedAt": "2026-12-01"
+        "retrievedAt": "2026-12-19"
       },
       "extraSources": []
     },
@@ -25035,7 +25128,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       "stage": "shortlisting",
       "stageLabel": "Phase-2 pre-PI rank list (second shortlist for Personal Interview)",
       "status": "previous_policy",
-      "statusReason": "No PGP 2027-29 (CAT 2026) admission process was found on 2026-12-01: the official Admission Process / Criteria page (iimv.ac.in/programs/pgp/admissions/pgp-adms-adm-prcs-crtra), Important Dates, Admission Phases and Admissions FAQ pages all still describe PGP 2026-28 / CAT 2025; the only 2027-29 material on iimv.ac.in is for the separate PGPMCI programme. This file encodes the 2026-28 policy.",
+      "statusReason": "Re-checked 2026-12-19: still no 2027-29 (CAT 2026) policy on iimv.ac.in PGP admissions page; the 2026-28 document cited below still loads and its quoted figures are unchanged. No PGP 2027-29 (CAT 2026) admission process was found on 2026-12-01: the official Admission Process / Criteria page (iimv.ac.in/programs/pgp/admissions/pgp-adms-adm-prcs-crtra), Important Dates, Admission Phases and Admissions FAQ pages all still describe PGP 2026-28 / CAT 2025; the only 2027-29 material on iimv.ac.in is for the separate PGPMCI programme. This file encodes the 2026-28 policy.",
       "commonProcess": null,
       "formulaSummary": "Phase-2 pre-PI score out of 100 = CAT 50 (VARC 18 + DILR 14 + QA 18) + Class 10 (10) + Class 12 (10) + bachelor's (10) + gender diversity (10, female and transgender) + work experience or professional course (10); each component is standardised against the Phase-1 shortlist as max[0, min{wt, wt/2 + ((val-mean)/sd) x wt/6}], so only the work-experience and gender points can be computed by a student; Phase 1 is a CAT 2025 sectional and overall percentile cut-off (General 70/70/70, overall 82).",
       "parts": [
@@ -25235,7 +25328,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
         "title": "IIM Visakhapatnam - Admission Process for PGP Batch 2026-28",
         "url": "https://www.iimv.ac.in/programs/pgp/admissions/pgp-adms-adm-prcs-crtra",
         "year": 2025,
-        "retrievedAt": "2026-12-01"
+        "retrievedAt": "2026-12-19"
       },
       "extraSources": []
     }
