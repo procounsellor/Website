@@ -2,6 +2,8 @@
 
 > ProCounsel (procounsel.co.in) is an admission counselling platform for students in India, run by CATALYSTAI TECHNOLOGY PRIVATE LIMITED, Pune. Students talk to admission counsellors and college seniors, and use free predictors, cut-offs and guides for MBA (CAT), NEET, JEE, MHT-CET and study abroad. The MBA pages take fees, cut-offs and selection criteria from each institute's or exam body's own documents, link the source and show the date it was last checked. Predictions are estimates from past data, not a guarantee of a call or admission.
 
+Last updated: 20 December 2026
+
 ## After CAT 2026
 
 - [CAT 2026 answer key](https://procounsel.co.in/cat-2026-answer-key/): official provisional key status (released 3 Dec 2026, objections closed 10 Dec 2026), memory-based questions with solutions, slot by slot
@@ -41,6 +43,43 @@
 - [MBA fees and ROI calculator](https://procounsel.co.in/mba-fees-roi-calculator/): EMI, total cost and payback
 - [MBA colleges in Pune](https://procounsel.co.in/mba-colleges-in/pune/): NIRF-ranked colleges, fees and MAH-CET CAP closing percentiles
 - [MBA colleges in Mumbai](https://procounsel.co.in/mba-colleges-in/mumbai/): NIRF-ranked colleges, fees and MAH-CET CAP closing percentiles
+
+## IIM profiles
+
+Each IIM's own page gives its official minimum CAT percentiles by category, programme fee and median salary, each linked to the institute's document and dated, and links to its full fee, cut-off and placement pages.
+
+- [IIM Ahmedabad](https://procounsel.co.in/mba-colleges/iim-ahmedabad/): minimum CAT percentiles, fee and median salary from its official documents, with fee, cut-off and placement pages
+- [IIM Amritsar](https://procounsel.co.in/mba-colleges/iim-amritsar/): minimum CAT percentiles, fee and median salary from its official documents, with fee, cut-off and placement pages
+- [IIM Bangalore](https://procounsel.co.in/mba-colleges/iim-bangalore/): minimum CAT percentiles, fee and median salary from its official documents, with fee, cut-off and placement pages
+- [IIM Bodh Gaya](https://procounsel.co.in/mba-colleges/iim-bodh-gaya/): minimum CAT percentiles, fee and median salary from its official documents, with fee, cut-off and placement pages
+- [IIM Calcutta](https://procounsel.co.in/mba-colleges/iim-calcutta/): minimum CAT percentiles, fee and median salary from its official documents, with fee, cut-off and placement pages
+- [IIM Indore](https://procounsel.co.in/mba-colleges/iim-indore/): minimum CAT percentiles, fee and median salary from its official documents, with fee, cut-off and placement pages
+- [IIM Jammu](https://procounsel.co.in/mba-colleges/iim-jammu/): minimum CAT percentiles, fee and median salary from its official documents, with fee, cut-off and placement pages
+- [IIM Kashipur](https://procounsel.co.in/mba-colleges/iim-kashipur/): minimum CAT percentiles, fee and median salary from its official documents, with fee, cut-off and placement pages
+- [IIM Kozhikode](https://procounsel.co.in/mba-colleges/iim-kozhikode/): minimum CAT percentiles, fee and median salary from its official documents, with fee, cut-off and placement pages
+- [IIM Lucknow](https://procounsel.co.in/mba-colleges/iim-lucknow/): minimum CAT percentiles, fee and median salary from its official documents, with fee, cut-off and placement pages
+- [IIM Mumbai](https://procounsel.co.in/mba-colleges/iim-mumbai/): minimum CAT percentiles, fee and median salary from its official documents, with fee, cut-off and placement pages
+- [IIM Nagpur](https://procounsel.co.in/mba-colleges/iim-nagpur/): minimum CAT percentiles, fee and median salary from its official documents, with fee, cut-off and placement pages
+- [IIM Raipur](https://procounsel.co.in/mba-colleges/iim-raipur/): minimum CAT percentiles, fee and median salary from its official documents, with fee, cut-off and placement pages
+- [IIM Ranchi](https://procounsel.co.in/mba-colleges/iim-ranchi/): minimum CAT percentiles, fee and median salary from its official documents, with fee, cut-off and placement pages
+- [IIM Rohtak](https://procounsel.co.in/mba-colleges/iim-rohtak/): minimum CAT percentiles, fee and median salary from its official documents, with fee, cut-off and placement pages
+- [IIM Sambalpur](https://procounsel.co.in/mba-colleges/iim-sambalpur/): minimum CAT percentiles, fee and median salary from its official documents, with fee, cut-off and placement pages
+- [IIM Shillong](https://procounsel.co.in/mba-colleges/iim-shillong/): minimum CAT percentiles, fee and median salary from its official documents, with fee, cut-off and placement pages
+- [IIM Sirmaur](https://procounsel.co.in/mba-colleges/iim-sirmaur/): minimum CAT percentiles, fee and median salary from its official documents, with fee, cut-off and placement pages
+- [IIM Tiruchirappalli](https://procounsel.co.in/mba-colleges/iim-tiruchirappalli/): minimum CAT percentiles, fee and median salary from its official documents, with fee, cut-off and placement pages
+- [IIM Udaipur](https://procounsel.co.in/mba-colleges/iim-udaipur/): minimum CAT percentiles, fee and median salary from its official documents, with fee, cut-off and placement pages
+- [IIM Visakhapatnam](https://procounsel.co.in/mba-colleges/iim-visakhapatnam/): minimum CAT percentiles, fee and median salary from its official documents, with fee, cut-off and placement pages
+
+## Study abroad by category
+
+- [Universities abroad by category](https://procounsel.co.in/study-abroad/universities/): UK, USA, Australia and Ireland universities by study level (undergraduate, postgraduate, PhD, diploma), by way in (foundation and pathway, online, start in India) and by type (business schools, art and design schools)
+
+## Articles
+
+- [Blog](https://procounsel.co.in/admissions/blogs/): admission articles on MBA, JEE, NEET and careers
+- [CAT 2026 result: what to do at 50 to 85 percentile](https://procounsel.co.in/admissions/blogs/slug/cat-2026-result-50-to-85-percentile-what-to-do/): programmes whose published CAT figures fall in the 50 to 85 band, and the exams still ahead
+- [JEE Main 2027: percentile needed for NITs](https://procounsel.co.in/admissions/blogs/slug/jee-main-2027-percentile-needed-for-nit/): JoSAA closing ranks and the percentile they correspond to
+- [NEET 2026 MBBS cut-off for government colleges](https://procounsel.co.in/admissions/blogs/slug/neet-2026-mbbs-cutoff-government-colleges-mcc-round-wise/): MCC round-wise closing ranks
 
 ## Entrance exams and preparation
 

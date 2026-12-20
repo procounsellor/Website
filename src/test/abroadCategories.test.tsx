@@ -97,7 +97,8 @@ describe("category pages", () => {
     renderAt("/study-abroad/phd-universities");
     expect(screen.queryByRole("combobox", { name: "Study level" })).not.toBeInTheDocument();
     const n = universitiesInCategory(abroadCategoryBySlug("phd-universities")!).length;
-    expect(screen.getByText(new RegExp(`${n} on our list`))).toBeInTheDocument();
+    // In the hero and again in the page's FAQ answer.
+    expect(screen.getAllByText(new RegExp(`${n} on our list`)).length).toBeGreaterThan(0);
   });
 
   it("carries its own title, canonical and an ItemList of every university", async () => {

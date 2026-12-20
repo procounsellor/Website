@@ -1,3 +1,4 @@
+import { LeadParagraphs } from "@/lib/splitLead";
 import { ORGANIZATION_REF } from "@/lib/organizationSchema";
 import { wholeYearsExperience } from "@/lib/counsellorExperience";
 import QuickLeadForm from "@/components/leads/QuickLeadForm";
@@ -8,7 +9,7 @@ import PageSEO from "@/components/SEO/PageSEO";
 import SeoArticle from "@/components/SEO/SeoArticle";
 import { useAllCounselors } from "@/hooks/useCounselors";
 import { encodeCounselorId } from "@/lib/utils";
-import { getCityBySlug, buildCityContent, COUNSELLING_CITIES } from "@/lib/counsellingCities";
+import { getCityBySlug, buildCityContent, COUNSELLING_CITIES, CITY_CONTENT_UPDATED } from "@/lib/counsellingCities";
 import { collegesForCity } from "@/lib/cityColleges";
 import CityLocalColleges from "@/components/counselling/CityLocalColleges";
 import type { AllCounselor } from "@/types/academic";
@@ -56,6 +57,14 @@ export default function CounsellingCityPage() {
       areaServed: { "@type": "City", name: cityData.city, containedInPlace: { "@type": "State", name: cityData.state } },
       description: content.metaDescription,
       url: absoluteUrl(`/counselling/${cityData.slug}`),
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      name: content.metaTitle,
+      url: absoluteUrl(`/counselling/${cityData.slug}`),
+      publisher: ORGANIZATION_REF,
+      dateModified: CITY_CONTENT_UPDATED,
     },
     {
       "@context": "https://schema.org",
@@ -111,8 +120,14 @@ export default function CounsellingCityPage() {
             <h1 className="mt-5 text-3xl md:text-[42px] font-bold text-white leading-tight">
               {content.h1}
             </h1>
-            <p className="mt-4 text-gray-300 text-sm md:text-base max-w-2xl mx-auto leading-relaxed">
+            <LeadParagraphs className="mt-4 text-gray-300 text-sm md:text-base max-w-2xl mx-auto leading-relaxed">
               {content.intro}
+            </LeadParagraphs>
+            <p className="mt-3 text-xs text-gray-400">
+              Last updated{" "}
+              <time dateTime={CITY_CONTENT_UPDATED}>
+                {new Date(`${CITY_CONTENT_UPDATED}T00:00:00Z`).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" })}
+              </time>
             </p>
             <div className="mt-7 flex flex-wrap justify-center gap-3">
               <button

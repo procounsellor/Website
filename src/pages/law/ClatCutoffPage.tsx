@@ -1,3 +1,4 @@
+import { LeadParagraphs } from "@/lib/splitLead";
 import { Link } from "react-router-dom";
 import { ArrowRight, ExternalLink, Scale } from "lucide-react";
 import PageSEO from "@/components/SEO/PageSEO";
@@ -114,7 +115,7 @@ export default function ClatCutoffPage() {
             <Scale className="h-3.5 w-3.5" aria-hidden="true" /> Official allotment lists
           </span>
           <h1 className="mt-4 max-w-3xl font-[Poppins] text-[30px] font-bold leading-tight md:text-[42px]">CLAT cut-off 2026: NLU-wise closing ranks</h1>
-          <p className="mt-4 max-w-3xl font-[Poppins] text-[15.5px] leading-relaxed text-[#C3CBDD] md:text-[17px]">{ANSWER}</p>
+          <LeadParagraphs className="mt-4 max-w-3xl font-[Poppins] text-[15.5px] leading-relaxed text-[#C3CBDD] md:text-[17px]">{ANSWER}</LeadParagraphs>
           <p className="mt-3 font-[Poppins] text-[12.5px] text-white/60">
             From the Consortium of NLUs' {CLAT_CUTOFF_YEAR} UG allotment lists · By the ProCounsel counselling team · Checked{" "}
             <time dateTime={CLAT_CUTOFFS_CHECKED.iso}>{CLAT_CUTOFFS_CHECKED.label}</time>

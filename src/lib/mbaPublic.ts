@@ -431,6 +431,16 @@ export function schemaDates(path: string, dateModified?: string | null, datePubl
   return { ...(published ? { datePublished: published } : {}), ...(modified ? { dateModified: modified } : {}) };
 }
 
+/**
+ * The "Last updated" day a page shows: the same date its Article schema
+ * carries. A page first published after its data was last checked shows the
+ * publish day, because schemaDates lifts dateModified to it, and the visible
+ * date and the schema date must agree.
+ */
+export function shownUpdated(path: string, dateModified?: string | null): string | undefined {
+  return schemaDates(path, dateModified).dateModified ?? dateModified ?? undefined;
+}
+
 /** Article schema for an editorial page; author is the organisation unless a real person is named. */
 export function articleJsonLd({
   headline,

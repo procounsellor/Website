@@ -3,7 +3,7 @@ import { Link, useNavigate } from "react-router-dom";
 import { MapPin, ArrowRight, Users, Stethoscope, GraduationCap } from "lucide-react";
 import PageSEO from "@/components/SEO/PageSEO";
 import SeoArticle from "@/components/SEO/SeoArticle";
-import { COUNSELLING_CITIES } from "@/lib/counsellingCities";
+import { COUNSELLING_CITIES, CITY_CONTENT_UPDATED } from "@/lib/counsellingCities";
 import { COUNSELLING_CATEGORIES } from "@/lib/counsellingCategories";
 import { absoluteUrl } from "@/lib/siteUrl.mjs";
 
@@ -31,6 +31,14 @@ export default function CounsellingHub() {
       description:
         "Expert college admission and career counselling across India — connect with verified counsellors and college seniors for JEE, NEET, CUET, state exams, study abroad and course selection.",
       url: absoluteUrl("/counselling"),
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      name: "College Admission Counselling by City",
+      url: absoluteUrl("/counselling"),
+      publisher: ORGANIZATION_REF,
+      dateModified: CITY_CONTENT_UPDATED,
     },
     {
       "@context": "https://schema.org",

@@ -72,6 +72,13 @@ function hashSlug(slug: string): number {
   return h;
 }
 
+/**
+ * The day the city-page copy (template and city data in this file) was last
+ * changed. Shown on each city page and sent as its dateModified. Update it
+ * whenever the copy or the city data changes.
+ */
+export const CITY_CONTENT_UPDATED = "2026-12-20";
+
 export interface CityContent {
   metaTitle: string;
   metaDescription: string;
@@ -97,10 +104,14 @@ export function buildCityContent(c: CounsellingCity): CityContent {
   // Two rotating intro/section variants keyed off the slug so no two pages read identically.
   const variant = hashSlug(c.slug) % 2;
 
+  // Fact first: what the page offers, where, and for which exams — the answer
+  // to "admission counselling in <city>" — then the variant's framing.
+  const exams = stateExam ? `JEE Main, NEET, CUET and ${stateExam}` : "JEE Main, NEET and CUET";
+  const fact = `ProCounsel offers one-on-one college admission counselling in ${cityState} with verified counsellors, online: college shortlists, cut-offs, entrance-exam strategy, choice filling and counselling rounds for ${exams}.`;
   const intro =
     variant === 0
-      ? `Choosing the right college and career path in ${city} shouldn't come down to guesswork or well-meaning but generic advice. ProCounsel connects students and parents in ${cityState} with experienced, verified education counsellors who give personalised college admission counselling — from shortlisting colleges and understanding cut-offs to entrance-exam strategy, form filling, document verification and counselling rounds. ${examLine}, and the right guidance makes all the difference.`
-      : `Every year, thousands of students across ${city} and ${state} face the same overwhelming question — which college, which course, and how to actually get in. ProCounsel gives you honest, one-on-one college admission counselling in ${city} from verified counsellors who know how admissions really work. ${instituteLine}, so having someone map a clear, realistic plan for you is invaluable.`;
+      ? `${fact} Choosing the right college and career path in ${city} shouldn't come down to guesswork or well-meaning but generic advice. ${examLine}, and the right guidance makes all the difference.`
+      : `${fact} Every year, thousands of students across ${city} and ${state} face the same overwhelming question — which college, which course, and how to actually get in. ${instituteLine}, so having someone map a clear, realistic plan for you is invaluable.`;
 
   const sections: CityContent["sections"] = [
     {

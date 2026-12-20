@@ -31,6 +31,8 @@ import {
   itemListJsonLd,
   mbaCrumbs,
   type Faq,
+  webPageJsonLd,
+  LAST_VERIFIED_ISO,
 } from "@/lib/mbaPublic";
 
 /**
@@ -197,6 +199,7 @@ export default function CatPreviousYearPapers() {
   if (!isPublished(PYQ_PAPERS_PATH) || PAPERS.length === 0) return <Navigate to={FREE_MOCKS_PATH} replace />;
 
   const jsonLd = [
+    webPageJsonLd({ name: `CAT previous year papers ${SPAN}`, path: PYQ_PAPERS_PATH, dateModified: LAST_VERIFIED_ISO }),
     faqJsonLd(FAQS),
     breadcrumbJsonLd(CRUMBS, PYQ_PAPERS_PATH),
     itemListJsonLd(

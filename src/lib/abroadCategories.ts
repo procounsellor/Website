@@ -159,6 +159,14 @@ const DEFS: Omit<AbroadCategory, "path" | "label">[] = [
   },
 ];
 
+/**
+ * The day the study-abroad university pages (hub, country lists and these
+ * category pages) last changed, in their list data (abroadUniversities.ts) or
+ * their copy. Shown as dateModified, so the sitemap's lastmod. A test keeps it
+ * no older than the last commit to the list data.
+ */
+export const ABROAD_PAGES_UPDATED = "2026-12-20";
+
 export const ABROAD_CATEGORIES: AbroadCategory[] = DEFS.map((d) => ({
   ...d,
   label: ABROAD_CATEGORY_LABELS[d.slug],

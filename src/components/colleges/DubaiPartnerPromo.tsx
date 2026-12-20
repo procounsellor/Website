@@ -224,6 +224,17 @@ function StripDubaiItem({ campus: c, partner, page }: { campus: DubaiCampus; par
   );
 }
 
+/**
+ * The strip's second line. For an MBA college the course value is the degree
+ * ("MBA"); for an India or Dubai campus it is the country awarding the degree,
+ * so "Mumbai, UK" would read as if Mumbai were in the UK: say "UK degree".
+ */
+function stripPlace(f: NonNullable<ReturnType<typeof partnerFacts>>): string {
+  if (f.kind === "mba") return [f.city, f.courseValue].filter(Boolean).join(", ");
+  const degree = f.courseValue ? `${f.courseValue} degree` : null;
+  return [f.city, degree].filter(Boolean).join(" · ");
+}
+
 function StripPartnerItem({ partner: p, page }: { partner: LivePartner; page: string }) {
   const f = partnerFacts(p.slug);
   const track = () => trackEvent("partner_widget_click", { college: p.slug, page, target: "college_page" });
@@ -245,7 +256,7 @@ function StripPartnerItem({ partner: p, page }: { partner: LivePartner; page: st
         </Link>
         <span className="flex items-center gap-1 truncate font-[Poppins] text-[12px] text-gray-500">
           <MapPin className="h-3 w-3 shrink-0" aria-hidden="true" />
-          <span className="truncate">{[f.city, f.courseValue].filter(Boolean).join(", ")}</span>
+          <span className="truncate">{stripPlace(f)}</span>
         </span>
       </span>
       <PartnerApplyButton partner={p} page={page} formId={`partner_strip_${page}_${p.slug}`} className={APPLY_SM} closedClassName={CLOSED_SM}>

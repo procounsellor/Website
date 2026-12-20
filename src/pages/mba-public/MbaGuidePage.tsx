@@ -17,7 +17,15 @@ import {
   Th,
 } from "@/components/mba-public/MbaPublicUi";
 import { GUIDE_TOOL_PATHS, MBA_GUIDES, getGuide, type MbaGuide } from "@/content/mbaGuides";
-import { articleJsonLd, breadcrumbJsonLd, faqJsonLd, formatDay, isPublished, mbaCrumbs } from "@/lib/mbaPublic";
+import {
+  articleJsonLd,
+  breadcrumbJsonLd,
+  faqJsonLd,
+  formatDay,
+  isPublished,
+  mbaCrumbs,
+  shownUpdated,
+} from "@/lib/mbaPublic";
 import { MBA_PATHS } from "@/lib/mbaRoutes.mjs";
 import { stripTrailingSlash } from "@/lib/siteUrl.mjs";
 import PartnerCollegesWidget from "@/components/mba-public/PartnerCollegesWidget";
@@ -49,7 +57,7 @@ function Guide({ g }: { g: MbaGuide }) {
           eyebrow={g.group === "prep" ? "Exam preparation guide" : g.group === "interview" ? "Interview preparation guide" : "MBA guide"}
           title={g.h1}
           answer={<p>{g.answer}</p>}
-          updated={formatDay(g.updated)}
+          updated={formatDay(shownUpdated(g.path, g.updated))}
           officialData={false}
           leadExam={g.leadExam}
         />

@@ -47,7 +47,7 @@ import {
 
 const PATH = MBA_PATHS.catPercentileOptions;
 /** When this page's copy last changed (each figure carries its own verified date). */
-const UPDATED = "2026-12-17";
+const UPDATED = "2026-12-20";
 const TITLE = "MBA Colleges for 50–85 Percentile in CAT";
 const H1 = "CAT Percentile Between 50 and 85: Colleges and Your Options";
 const DESCRIPTION =
@@ -111,6 +111,46 @@ function OptionList({ rows, label }: { rows: OptionRow[]; label: string }) {
         </li>
       ))}
     </ul>
+  );
+}
+
+/**
+ * The whole page at a glance: one row per band, with how many programmes
+ * publish a General figure in it and the highest-figure examples. The same
+ * official figures as the lists below, just tabulated.
+ */
+function BandSummaryTable() {
+  return (
+    <div className="max-w-4xl overflow-x-auto rounded-2xl border border-slate-200 bg-white">
+      <table className="w-full min-w-[520px] text-left text-[14px] leading-6">
+        <caption className="px-4 pt-4 text-left font-[Poppins] text-[16px] font-semibold text-[#0E1629] sm:px-5">
+          CAT percentile bands from 50 to 85: programmes with a published General figure
+        </caption>
+        <thead className="text-[12px] uppercase tracking-wide text-slate-500">
+          <tr>
+            <th scope="col" className="px-4 py-3 sm:px-5">CAT percentile</th>
+            <th scope="col" className="px-4 py-3">Programmes</th>
+            <th scope="col" className="px-4 py-3 sm:pr-5">Examples (published figure)</th>
+          </tr>
+        </thead>
+        <tbody className="divide-y divide-slate-100">
+          {BANDS.map(({ band, rows }) => {
+            const top = [...rows].sort((a, b) => b.figure - a.figure).slice(0, 3);
+            return (
+              <tr key={band.id}>
+                <th scope="row" className="whitespace-nowrap px-4 py-3 font-semibold text-[#0E1629] sm:px-5">
+                  <a href={`#band-${band.id}`} className="hover:text-[#2F43F2]">{band.label}</a>
+                </th>
+                <td className="px-4 py-3 tabular-nums">{rows.length}</td>
+                <td className="px-4 py-3 text-slate-700 sm:pr-5">
+                  {top.length ? top.map((r) => `${plainName(r.name)} (${r.figure})`).join(", ") : "None published in this band"}
+                </td>
+              </tr>
+            );
+          })}
+        </tbody>
+      </table>
+    </div>
   );
 }
 
@@ -307,6 +347,8 @@ export default function CatPercentileOptions() {
             </Link>
             .
           </p>
+
+          <BandSummaryTable />
 
           {BANDS.map(({ band, rows, pages }) => (
             <Section

@@ -1,3 +1,4 @@
+import { splitLeadNode } from "@/lib/splitLead";
 import type { ReactNode } from "react";
 import {
   ArrowRight,
@@ -252,7 +253,7 @@ export function PartnerHero({
               {title}
             </h1>
             <div className="mt-4 max-w-3xl text-[15px] leading-7 text-slate-700">
-              {answer}
+              {splitLeadNode(answer)}
             </div>
             <Byline className="mt-4" updated={updated} />
             <VerifiedNote className="ml-0 mt-1 sm:ml-4 sm:mt-0" />

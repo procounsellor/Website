@@ -204,8 +204,12 @@ function PractiseCta({ examId, shortName }: { examId: string; shortName: string 
           )}
         </p>
       </div>
+      {/* The public mock-test page, not the signed-in app's /mba/mocks, which
+          robots.txt blocks: crawlers should not be sent to a page they may not
+          read. The public page has its own start button into the app. */}
       <Link
-        to={`/mba/mocks?exam=${encodeURIComponent(examId)}`}
+        to={isPublished(freeMockPath(examId)) ? freeMockPath(examId) : `/mba/mocks?exam=${encodeURIComponent(examId)}`}
+        rel={isPublished(freeMockPath(examId)) ? undefined : "nofollow"}
         className="inline-flex shrink-0 items-center justify-center rounded-xl bg-[#2F43F2] px-5 py-2.5 text-[14px] font-semibold text-white hover:opacity-90"
       >
         Practise {shortName}

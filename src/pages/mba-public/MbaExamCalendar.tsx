@@ -38,7 +38,7 @@ import {
 
 const PATH = MBA_PATHS.examCalendar;
 /** When this page's copy last changed (each date carries its own source). */
-const UPDATED = "2026-12-17";
+const UPDATED = "2026-12-20";
 const PUBLISHED = "2026-12-11";
 const TITLE = "MBA Exam Calendar 2027: XAT, NMAT, CMAT Dates";
 const H1 = "MBA Entrance Exam Calendar 2027: Every Date After CAT";
@@ -137,6 +137,46 @@ function Timeline({ items, label }: { items: { event: PlannerEvent; status: Plan
         <EventCard key={event.id} event={event} status={status} />
       ))}
     </ol>
+  );
+}
+
+/**
+ * Every dated step still ahead, for all exams, as one table: the planner below
+ * shows the same dates with what to do at each, filtered to your exams.
+ */
+function DatesTable({ today }: { today: string }) {
+  const all = plannerView(EVENTS, PLANNER_EXAM_IDS, today);
+  const rows = all.months.flatMap((m) => m.events);
+  if (!rows.length) return null;
+  return (
+    <div className="max-w-4xl overflow-x-auto rounded-2xl border border-slate-200 bg-white">
+      <table className="w-full min-w-[520px] text-left text-[14px] leading-6">
+        <caption className="px-4 pt-4 text-left font-[Poppins] text-[16px] font-semibold text-[#0E1629] sm:px-5">
+          MBA entrance exam dates still ahead
+        </caption>
+        <thead className="text-[12px] uppercase tracking-wide text-slate-500">
+          <tr>
+            <th scope="col" className="px-4 py-3 sm:px-5">Exam</th>
+            <th scope="col" className="px-4 py-3">Step</th>
+            <th scope="col" className="px-4 py-3">Date</th>
+            <th scope="col" className="px-4 py-3 sm:pr-5">Status</th>
+          </tr>
+        </thead>
+        <tbody className="divide-y divide-slate-100">
+          {rows.map(({ event, status }) => (
+            <tr key={event.id}>
+              <th scope="row" className="whitespace-nowrap px-4 py-3 font-semibold text-[#0E1629] sm:px-5">{EXAM_LABEL[event.exam]}</th>
+              <td className="px-4 py-3 text-slate-700">{event.title}</td>
+              <td className="px-4 py-3 text-slate-800">
+                {event.when}
+                {event.certainty === "expected" && event.start !== null && <span className="text-slate-500"> (tentative)</span>}
+              </td>
+              <td className="px-4 py-3 text-slate-600 sm:pr-5">{statusLabel(status)}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
   );
 }
 
@@ -292,6 +332,8 @@ export default function MbaExamCalendar() {
         <Hero crumbs={CRUMBS} eyebrow="MBA exam planner" title={H1} answer={answer} updated={formatDay(UPDATED)} leadExam="MBA" />
 
         <Container className="mt-8 space-y-12 text-[16px]">
+          <DatesTable today={today} />
+
           <Section id="planner" title="Your MBA exam timeline">
             <fieldset>
               <legend className="font-[Poppins] text-[16px] font-semibold text-[#0E1629]">Which exams are you taking?</legend>

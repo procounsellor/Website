@@ -8,6 +8,8 @@ import { INDIA_CAMPUSES_PATH, indiaCampusPath } from "@/lib/indiaCampusRoutes.mj
 import { usePartner } from "@/lib/partnerLinks";
 import { initialsOf, lakh } from "@/lib/partnerFacts";
 import { webPageJsonLd } from "@/lib/webPageSchema";
+import { campusFaqJsonLd, indiaCampusFaqs, indiaCampusLead } from "@/lib/campusAnswers";
+import { FaqList } from "@/components/campuses/FaqList";
 import { absoluteUrl } from "@/lib/siteUrl.mjs";
 import { trackEvent } from "@/lib/analytics";
 import { nameWithCity } from "@/lib/placeName";
@@ -73,7 +75,9 @@ export default function IndiaCampusPage() {
   const path = indiaCampusPath(campus.slug);
   const place = [campus.city, campus.state].join(", ");
   const others = INDIA_CAMPUSES.filter((c) => c.slug !== campus.slug);
+  const faqs = indiaCampusFaqs(campus);
   const jsonLd = [
+    ...(faqs.length ? [campusFaqJsonLd(faqs)] : []),
     ...webPageJsonLd({
       name: campusTitle(campus),
       description: campusDescription(campus),
@@ -126,12 +130,11 @@ export default function IndiaCampusPage() {
                 )}
               </div>
               <h1 className="mt-3 font-[Poppins] text-[26px] font-bold leading-tight md:text-[38px]">{campus.name}</h1>
-              <p className="mt-2 font-[Poppins] text-[15px] text-[#C3CBDD]">
-                India campus of {campus.parentUniversity}
-                <span className="mx-2" aria-hidden="true">·</span>
+              <p className="mt-3 max-w-2xl font-[Poppins] text-[15px] leading-relaxed text-[#C3CBDD]">{indiaCampusLead(campus)}</p>
+              <div className="mt-2 font-[Poppins] text-[13.5px] text-[#C3CBDD]/80">
                 <MapPin className="-mt-0.5 mr-1 inline h-4 w-4" aria-hidden="true" />
                 {place}
-              </p>
+              </div>
             </div>
           </div>
           <div className="mt-6 flex flex-wrap gap-3">
@@ -269,6 +272,12 @@ export default function IndiaCampusPage() {
                   <li key={h}>{h}</li>
                 ))}
               </ul>
+            </Section>
+          )}
+
+          {faqs.length > 0 && (
+            <Section title={`${campus.shortName}: quick answers`}>
+              <FaqList faqs={faqs} />
             </Section>
           )}
 

@@ -244,8 +244,10 @@ describe("page", () => {
     for (const id of ["CAT", "SNAP", "NMAT", "MAT", "CMAT", "MAH-MBA/MMS CET"]) {
       await act(async () => fireEvent.click(screen.getByRole("button", { name: id })));
     }
-    expect(screen.queryByText("SNAP 2026 result")).toBeNull();
-    expect(screen.getAllByText("XAT 2027 exam").length).toBeGreaterThan(0);
+    // The timeline (not the all-exams dates table above it) follows the picker.
+    const planner = within(document.getElementById("planner") as HTMLElement);
+    expect(planner.queryByText("SNAP 2026 result")).toBeNull();
+    expect(planner.getAllByText("XAT 2027 exam").length).toBeGreaterThan(0);
     expect(JSON.parse(window.localStorage.getItem("procounsel:mba-exam-planner") ?? "[]")).toEqual(["xat"]);
     expect(screen.getByRole("button", { name: /to your calendar/ })).toBeTruthy();
 
