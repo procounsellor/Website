@@ -4,6 +4,7 @@ import { ArrowRight } from "lucide-react";
 import { PhotoCredit } from "@/components/study-abroad/UniversityPhoto";
 import { useAbroadShowcase, type ShowcaseUniversity } from "@/hooks/useAbroadShowcase";
 import { ABROAD_COUNTRIES, UNIVERSITIES_PATH, abroadCountry } from "@/lib/abroadCountries";
+import { ABROAD_CATEGORY_LABELS, ABROAD_CATEGORY_SLUGS, abroadCategoryPath } from "@/lib/abroadCategoryRoutes.mjs";
 import { universityPath } from "@/lib/abroadUniversityView";
 import { IS_PRERENDER } from "@/lib/clientReady";
 import { getDestination } from "@/lib/studyAbroad";
@@ -114,6 +115,22 @@ export function AbroadUniversitiesShowcase() {
           <CountryCard key={c.id} id={c.id} cover={covers[c.id]} />
         ))}
       </ul>
+
+      <nav aria-label="Universities by category" className="mt-8">
+        <h3 className="font-[Poppins] text-[16px] font-semibold text-[#0E1629]">Browse by category</h3>
+        <ul className="mt-3 flex flex-wrap gap-2">
+          {ABROAD_CATEGORY_SLUGS.map((slug) => (
+            <li key={slug}>
+              <Link
+                to={abroadCategoryPath(slug)}
+                className="inline-flex min-h-11 items-center rounded-xl border border-[#E3E7F0] bg-white px-3.5 text-[13.5px] font-medium text-[#0E1629] transition-colors hover:border-[#182452]"
+              >
+                {ABROAD_CATEGORY_LABELS[slug]}
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </nav>
 
       {shown.length > 0 && (
         <div className="mt-10">

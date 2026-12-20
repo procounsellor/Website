@@ -199,6 +199,7 @@ const CounsellingCategoryPage = lazy(() => import('@/pages/counselling/Counselli
 // Slugs only — importing them from the page-data modules dragged 166 KB of
 // category and exam copy into the eager entry chunk. See lib/counsellingSlugs.
 import { COUNSELLING_CATEGORY_SLUGS, COUNSELLING_EXAM_SLUGS } from '@/lib/counsellingSlugs';
+import { ABROAD_CATEGORY_ROUTES } from "@/lib/abroadCategoryRoutes.mjs";
 
 export default function AppRoutes() {
     return (
@@ -387,6 +388,9 @@ export default function AppRoutes() {
                         <Route path='/study-abroad/universities' element={<StudyAbroadUniversitiesPage />} />
                         <Route path='/study-abroad/universities/:country' element={<StudyAbroadUniversitiesPage />} />
                         <Route path='/study-abroad/universities/:country/:slug' element={<StudyAbroadUniversityPage />} />
+                        {ABROAD_CATEGORY_ROUTES.map((path) => (
+                          <Route key={path} path={path} element={<StudyAbroadUniversitiesPage />} />
+                        ))}
 
                         {/* MBA (public, prerendered from src/data/mbaSnapshot.ts; official data only).
                             Each page checks isPublished() and sends the visitor up a level when
