@@ -131,8 +131,9 @@ describe("IndexNow and llms.txt", () => {
     const text = readFileSync(resolve(__dirname, "../../public/llms.txt"), "utf8");
     const urls = [...text.matchAll(/\]\((https:\/\/[^)]+)\)/g)].map((m) => m[1]);
     expect(urls.length).toBeGreaterThanOrEqual(25);
-    // Focused, not a sitemap: the CAT-season pages (result, cut-offs, SNAP/NMAT/XAT) took it past 60.
-    expect(urls.length).toBeLessThanOrEqual(75);
+    // Focused, not a sitemap: the CAT-season pages (result, cut-offs, SNAP/NMAT/XAT) took it past 60, and one
+    // link per IIM profile (the pages assistants cite most for fees and cut-offs) to about 100.
+    expect(urls.length).toBeLessThanOrEqual(110);
     for (const u of urls) expect(u, u).toMatch(/^https:\/\/procounsel\.co\.in\/([a-z0-9-]+\/)*$/);
   });
 });

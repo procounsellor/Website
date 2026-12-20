@@ -1,3 +1,4 @@
+import { splitLeadNode } from "@/lib/splitLead";
 import type { ReactNode } from "react";
 import QuickLeadForm from "@/components/leads/QuickLeadForm";
 import { Container, Crumbs, LinkCards, Section, type LinkItem } from "@/components/mba-public/MbaPublicUi";
@@ -71,7 +72,7 @@ export function JeeHero({
           <div className="min-w-0">
             <p className="mt-6 text-[14px] text-slate-500">{eyebrow}</p>
             <h1 className="mt-2 max-w-3xl font-[Poppins] text-[28px] font-semibold leading-tight sm:text-[36px]">{h1}</h1>
-            <div className="mt-4 max-w-3xl text-[16px] leading-7 text-slate-700">{answer}</div>
+            <div className="mt-4 max-w-3xl text-[16px] leading-7 text-slate-700">{splitLeadNode(answer)}</div>
             {children}
             <p className="mt-4 text-[13px] text-slate-500">
               Updated <time dateTime={updated.iso}>{updated.label}</time>

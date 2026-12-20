@@ -196,3 +196,108 @@ export function collegeDetailsDescription(f: CollegeSerpFacts): string | null {
   while (n < facts.length && build(n + 1).length <= DESCRIPTION_BUDGET) n += 1;
   return build(n);
 }
+
+/** "Govt" / "Pvt" style record values as words; null when unclear. */
+export function collegeTypeWord(value: string | null | undefined): "government" | "private" | null {
+  const v = (value ?? "").trim().toLowerCase();
+  if (/^(govt|government|public|state)\b/.test(v)) return "government";
+  if (/^(pvt|private)\b/.test(v)) return "private";
+  return null;
+}
+
+function establishedIn(value: string | null | undefined): string | null {
+  const v = (value ?? "").trim();
+  return /^(1[89]\d{2}|20[0-2]\d)$/.test(v) ? v : null;
+}
+
+function nirfPhrase(n: NirfRank): string {
+  const what = `NIRF${n.year ? ` ${n.year}` : ""}${n.category ? ` ${n.category}` : ""}`;
+  return n.isBand ? `in the ${n.rank} band of the ${what} ranking` : `${ordinal(Number(n.rank))} in the ${what} ranking`;
+}
+
+function ordinal(n: number): string {
+  const s = n % 100 >= 11 && n % 100 <= 13 ? "th" : (["th", "st", "nd", "rd"][n % 10] ?? "th");
+  return `${n}${s}`;
+}
+
+export interface CollegeLeadFacts extends CollegeSerpFacts {
+  collegeType?: string | null;
+  /** "City, State" as shown on the page. */
+  location?: string | null;
+}
+
+/**
+ * The answer-first lead for a college page: what the college is, where, how
+ * old, how it ranks and how you get in, built only from the record's own
+ * fields. Facts the record lacks are left out, never guessed.
+ */
+export function collegeDetailsLead(f: CollegeLeadFacts): string {
+  const name = f.name.trim();
+  const type = collegeTypeWord(f.collegeType);
+  const est = establishedIn(f.establishedYear);
+  const loc = (f.location ?? "").trim();
+  const nirf = parseNirf(f.nirfOverallRank);
+  const naac = naacGrade(f.naacGrade);
+  const exams = [...new Set((f.exams ?? []).map(examLabel).filter(Boolean))];
+  const parts: string[] = [];
+  const article = type ? (type === "private" ? "a private" : "a government") : "a";
+  parts.push(`${name} is ${article} college${loc ? ` in ${loc}` : ""}${est ? `, established in ${est}` : ""}.`);
+  if (nirf) parts.push(`It is ranked ${nirfPhrase(nirf)}.`);
+  if (naac) parts.push(`It holds NAAC grade ${naac}.`);
+  if (exams.length) parts.push(`Admission is through ${listJoin(exams.slice(0, 4), "or")}.`);
+  return parts.join(" ");
+}
+
+/**
+ * Short FAQs for a college page, each answered from the record. A question
+ * is only asked when the record holds its answer.
+ */
+export function collegeDetailsFaqs(f: CollegeLeadFacts & { address?: string | null; affiliatedTo?: string | null }): { question: string; answer: string }[] {
+  const name = f.name.trim();
+  const out: { question: string; answer: string }[] = [];
+  const loc = (f.location ?? "").trim();
+  const address = (f.address ?? "").trim();
+  const city = loc.split(",")[0].trim().toLowerCase();
+  const where = address ? `at ${address.replace(/[.,\s]+$/, "")}${loc && city && !address.toLowerCase().includes(city) ? `, ${loc}` : ""}` : `in ${loc}`;
+  if (address || loc) out.push({ question: `Where is ${name}?`, answer: `${name} is ${where}.` });
+  const type = collegeTypeWord(f.collegeType);
+  if (type) out.push({ question: `Is ${name} a government or private college?`, answer: `${name} is a ${type} college.` });
+  const est = establishedIn(f.establishedYear);
+  if (est) out.push({ question: `When was ${name} established?`, answer: `${name} was established in ${est}.` });
+  const nirf = parseNirf(f.nirfOverallRank);
+  if (nirf) out.push({ question: `What is ${name}'s NIRF ranking?`, answer: `${name} is ranked ${nirfPhrase(nirf)}.` });
+  const naac = naacGrade(f.naacGrade);
+  if (naac) out.push({ question: `What is ${name}'s NAAC grade?`, answer: `${name} holds NAAC grade ${naac}.` });
+  const exams = [...new Set((f.exams ?? []).map(examLabel).filter(Boolean))];
+  if (exams.length) out.push({ question: `Which entrance exams does ${name} accept?`, answer: `${name} admits students through ${listJoin(exams, "or")}, depending on the course.` });
+  const aff = (f.affiliatedTo ?? "").trim();
+  if (aff && !/^n\.?a\.?$/i.test(aff)) out.push({ question: `Which university is ${name} affiliated to?`, answer: `${name} is affiliated to ${aff}.` });
+  return out;
+}
+
+/** A record timestamp ({seconds}, {_seconds}, ISO string or epoch ms) as YYYY-MM-DD, or null. */
+export function recordDate(value: unknown): string | null {
+  let ms: number | null = null;
+  if (typeof value === "string" && /^\d{4}-\d{2}-\d{2}/.test(value)) return value.slice(0, 10);
+  if (typeof value === "number" && Number.isFinite(value)) ms = value > 1e12 ? value : value * 1000;
+  if (value && typeof value === "object") {
+    const o = value as Record<string, unknown>;
+    const s = typeof o.seconds === "number" ? o.seconds : typeof o._seconds === "number" ? o._seconds : null;
+    if (s !== null) ms = s * 1000;
+  }
+  if (ms === null) return null;
+  const d = new Date(ms);
+  return Number.isNaN(d.getTime()) || d.getUTCFullYear() < 2015 ? null : d.toISOString().slice(0, 10);
+}
+
+/**
+ * Unwraps links an editor's auto-linker made out of degree names: "B.Tech"
+ * looks like a domain, so it became <a href="http://B.Tech">. The words stay;
+ * only the bogus link goes. Real links are untouched.
+ */
+export function unlinkDegreeNames(html: string): string {
+  return html.replace(
+    /<a\b[^>]*\bhref="https?:\/\/((?:B|M|Ph)\.(?:Tech|E|Sc|Com|A|Des|Arch|Pharm|Ed|Plan|D|Phil|Voc|Lib|BA|CA|BA))\/?"[^>]*>([\s\S]*?)<\/a>/gi,
+    (_m, _host, text) => text,
+  );
+}

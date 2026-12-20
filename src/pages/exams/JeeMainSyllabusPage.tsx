@@ -1,3 +1,4 @@
+import { LeadParagraphs } from "@/lib/splitLead";
 import { Link } from "react-router-dom";
 import { ChevronDown, ExternalLink } from "lucide-react";
 import PageSEO from "@/components/SEO/PageSEO";
@@ -113,7 +114,7 @@ export default function JeeMainSyllabusPage() {
               <div className="min-w-0">
                 <p className="mt-6 text-[14px] text-slate-500">Paper 1 · B.E./B.Tech</p>
                 <h1 className="mt-2 max-w-3xl font-[Poppins] text-[28px] font-semibold leading-tight sm:text-[36px]">{C.h1}</h1>
-                <p className="mt-4 max-w-3xl text-[16px] leading-7 text-slate-700">{C.answer}</p>
+                <LeadParagraphs className="mt-4 max-w-3xl text-[16px] leading-7 text-slate-700">{C.answer}</LeadParagraphs>
                 <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:items-center">
                   <Link
                     to={MOCK_PATH}

@@ -1,4 +1,5 @@
 import { Suspense, lazy, useState, type ReactNode } from "react";
+import { splitLeadNode } from "@/lib/splitLead";
 import { Link, useLocation, useNavigate } from "react-router-dom";
 import { ArrowRight, ChevronRight, ExternalLink, ShieldCheck, UserCheck } from "lucide-react";
 import QuickLeadForm from "@/components/leads/QuickLeadForm";
@@ -132,7 +133,7 @@ export function Hero({
             <h1 className="mt-2 max-w-3xl font-[Poppins] text-[28px] font-semibold leading-tight sm:text-[36px]">
               {title}
             </h1>
-            <div className="mt-4 max-w-3xl text-[15px] leading-7 text-slate-700">{answer}</div>
+            <div className="mt-4 max-w-3xl text-[15px] leading-7 text-slate-700">{splitLeadNode(answer)}</div>
             <Byline className="mt-4" updated={updated ?? LAST_VERIFIED} />
             {officialData && <VerifiedNote className="ml-0 mt-1 sm:ml-4 sm:mt-0" />}
             {children}

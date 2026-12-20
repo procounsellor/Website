@@ -1,3 +1,4 @@
+import { splitLeadChildren, textOf } from "@/lib/splitLead";
 import { readFileSync } from "node:fs";
 import { describe, expect, it, vi } from "vitest";
 import { render, screen, waitFor, within } from "@testing-library/react";
@@ -83,7 +84,10 @@ describe("/jee-main-syllabus page", () => {
     renderAt(JEE_MAIN_SYLLABUS_PATH);
     expect(screen.getAllByRole("heading", { level: 1 })).toHaveLength(1);
     expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent(JEE_SYLLABUS_CONTENT.h1);
-    expect(screen.getByText(JEE_SYLLABUS_CONTENT.answer)).toBeInTheDocument();
+    // A long answer is split into two paragraphs at a sentence end; both halves are there.
+    const [lead, rest] = splitLeadChildren(JEE_SYLLABUS_CONTENT.answer);
+    expect(screen.getByText(textOf(lead))).toBeInTheDocument();
+    if (rest !== null) expect(screen.getByText(textOf(rest))).toBeInTheDocument();
 
     for (const s of JEE_SYLLABUS_SUBJECTS) {
       const section = document.getElementById(s.id)!;

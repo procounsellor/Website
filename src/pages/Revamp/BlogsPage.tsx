@@ -2,6 +2,19 @@ import Blogs from "@/components/Revamp/admissions/Blogs";
 import { Link } from "react-router-dom";
 import PageSEO from "@/components/SEO/PageSEO";
 import { absoluteUrl } from "@/lib/siteUrl.mjs";
+import { BLOGS_SNAPSHOT } from "@/data/blogsSnapshot";
+
+// The list changes when a post is published or edited, so its date is the
+// newest post's edit (or publish) time from the build snapshot.
+const newestPostMillis = Math.max(0, ...BLOGS_SNAPSHOT.map((b) => b.updatedAtMillis ?? b.publishedOnMillis ?? 0));
+const listUpdated = newestPostMillis > 0 ? new Date(newestPostMillis).toISOString().slice(0, 10) : null;
+const collectionJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  name: "Career Counselling Blog",
+  url: absoluteUrl("/admissions/blogs"),
+  ...(listUpdated ? { dateModified: listUpdated } : {}),
+};
 
 const breadcrumbJsonLd = {
   "@context": "https://schema.org",
@@ -20,7 +33,7 @@ export default function BlogsPage() {
         title="Career Counselling Blog | Expert Career Advice for Students"
         description="Guides on MBA, JEE, NEET and law admissions, college cut-offs, entrance exams and choosing a course or career, written by the ProCounsel team."
         canonical="/admissions/blogs"
-        jsonLd={breadcrumbJsonLd}
+        jsonLd={[collectionJsonLd, breadcrumbJsonLd]}
         keywords="career counselling blog, career coaching blog, study abroad guide, career guidance article, career counseling article, article on importance of career counselling, blog on career counselling"
       />
     <div

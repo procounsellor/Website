@@ -1,3 +1,4 @@
+import { unlinkDegreeNames } from "@/lib/collegeDetailsText";
 import { useState } from 'react';
 import { Globe, Phone, Mail, MapPin, X } from 'lucide-react';
 import type { CollegeDetails } from '@/types';
@@ -32,7 +33,7 @@ const InfoTab = ({ data }: InfoTabProps) => {
           <div 
             className={`text-[#718EBF] font-medium text-[14px] md:text-[16px] leading-[150%] transition-all duration-300 ${!isExpanded ? 'line-clamp-3' : ''}`}
             style={{ fontFamily: 'Poppins' }}
-            dangerouslySetInnerHTML={{ __html: data.collegeInfo }}
+            dangerouslySetInnerHTML={{ __html: unlinkDegreeNames(data.collegeInfo ?? '') }}
           />
           <button 
             onClick={() => setIsExpanded(!isExpanded)}

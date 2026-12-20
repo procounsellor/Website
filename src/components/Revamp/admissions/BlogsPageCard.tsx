@@ -136,12 +136,15 @@ export default function BlogsPageCard({
 
     <div className=" flex min-w-0 flex-1 flex-col justify-between">
       <div className="flex flex-col min-w-0">
-        <h3 className="text-(--text-main) font-medium text-[16px] line-clamp-2">
+        {/* The phone and desktop layouts are both in the HTML (CSS shows one),
+            so only the desktop title is an <h3> tag; this one is a heading for
+            assistive tech only, so the title is not a duplicate heading. */}
+        <p role="heading" aria-level={3} className="text-(--text-main) font-medium text-[16px] line-clamp-2">
           {/* Real anchor: crawlers cannot follow the card's onClick. */}
           <Link to={blogHref} onClick={(e) => e.stopPropagation()} className="hover:underline">
             {title}
           </Link>
-        </h3>
+        </p>
         <p className="mt-2 text-(--text-muted) text-[10px] font-normal">{publishedOn}</p>
       </div>
       <button
@@ -274,11 +277,11 @@ export default function BlogsPageCard({
             </span>
           </div>
 
-          <h2 className="mt-1.5 text-[16px] font-medium text-[#0E1629] leading-snug line-clamp-2">
+          <h3 className="mt-1.5 text-[16px] font-medium text-[#0E1629] leading-snug line-clamp-2">
             <Link to={blogHref} onClick={(e) => e.stopPropagation()} className="hover:underline">
               {title}
             </Link>
-          </h2>
+          </h3>
 
           <button
             type="button"

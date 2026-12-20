@@ -163,7 +163,7 @@ export const MBA_COLLEGE_CARDS: Record<string, MbaCollegeCard> = {
     "exams": [
       "CAT"
     ],
-    "deadline": "2026-11-25"
+    "deadline": "2026-11-26"
   },
   "globsyn-kolkata": {
     "name": "Globsyn Business School",

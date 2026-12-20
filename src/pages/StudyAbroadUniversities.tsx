@@ -32,6 +32,7 @@ import {
 import { trackEvent } from "@/lib/analytics";
 import {
   ABROAD_CATEGORIES,
+  ABROAD_PAGES_UPDATED,
   abroadCategoryByPath,
   universitiesInCategory,
   type AbroadCategory,
@@ -303,6 +304,32 @@ function UniversitiesPage({ country, category }: { country?: AbroadCountry; cate
     setApplying(u);
   };
 
+  // Category pages: three questions, each answered from the list on the page.
+  const categoryFaqs = category
+    ? [
+        {
+          question: `How many ${category.heading.charAt(0).toLowerCase()}${category.heading.slice(1)} can ProCounsel help me apply to?`,
+          answer: `${countrySummary(all)}.`,
+        },
+        {
+          question: "Which countries are on the list?",
+          answer: `${ABROAD_COUNTRIES.filter((c) => all.some((u) => u.country === c.id)).map((c) => c.short).join(", ")}. Use the country filter on this page to see one country at a time.`,
+        },
+        {
+          question: "Does ProCounsel charge for application help?",
+          answer: "No. A ProCounsel counsellor helps you shortlist and apply to the universities on this list free of charge.",
+        },
+      ]
+    : [];
+
+  const pageLd = (name: string, path: string) => ({
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    name,
+    url: absoluteUrl(path),
+    dateModified: ABROAD_PAGES_UPDATED,
+  });
+
   const seo = category
     ? {
         title: category.title,
@@ -310,6 +337,12 @@ function UniversitiesPage({ country, category }: { country?: AbroadCountry; cate
         canonical: category.path,
         jsonLd: [
           breadcrumbLd(trailFor(undefined, category)),
+          pageLd(category.heading, category.path),
+          {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            mainEntity: categoryFaqs.map((q) => ({ "@type": "Question", name: q.question, acceptedAnswer: { "@type": "Answer", text: q.answer } })),
+          },
           {
             "@context": "https://schema.org",
             "@type": "ItemList",
@@ -331,6 +364,7 @@ function UniversitiesPage({ country, category }: { country?: AbroadCountry; cate
         canonical: country.path,
         jsonLd: [
           breadcrumbLd(trailFor(country)),
+          pageLd(`Universities in ${country.inSentence}`, country.path),
           {
             "@context": "https://schema.org",
             "@type": "ItemList",
@@ -350,7 +384,7 @@ function UniversitiesPage({ country, category }: { country?: AbroadCountry; cate
         description:
           "Explore universities in the UK, USA, Australia and Ireland for Indian students: campus photos, study levels and pathway, online and India-start routes. Free shortlist from a counsellor.",
         canonical: UNIVERSITIES_PATH,
-        jsonLd: breadcrumbLd(trailFor()),
+        jsonLd: [breadcrumbLd(trailFor()), pageLd("Universities abroad for Indian students", UNIVERSITIES_PATH)],
       };
 
   return (
@@ -503,6 +537,22 @@ function UniversitiesPage({ country, category }: { country?: AbroadCountry; cate
                   </li>
                 ))}
               </ul>
+            </section>
+          )}
+
+          {categoryFaqs.length > 0 && (
+            <section aria-labelledby="category-faqs" className="mt-16 max-w-3xl">
+              <h2 id="category-faqs" className="font-[Poppins] text-[20px] font-semibold text-[#0E1629]">
+                Questions about {category!.label.toLowerCase()}
+              </h2>
+              <div className="mt-4 divide-y divide-[#E3E7F0] rounded-2xl border border-[#E3E7F0] bg-white">
+                {categoryFaqs.map((q) => (
+                  <div key={q.question} className="px-5 py-4">
+                    <h3 className="font-[Poppins] text-[15px] font-semibold text-[#0E1629]">{q.question}</h3>
+                    <p className="mt-1 text-[14px] leading-6 text-gray-600">{q.answer}</p>
+                  </div>
+                ))}
+              </div>
             </section>
           )}
 

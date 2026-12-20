@@ -24,7 +24,7 @@ import { mbaProfilePathFor } from "@/lib/collegeProfileAlias.mjs";
 import { ADMISSION_YEAR } from "@/lib/admissionYear";
 import { pastCycleYear } from "@/lib/pastCycle";
 import { EXAM_GUIDE_FOR_EXAM_ID } from "@/lib/examGuideColleges";
-import { acceptedExamName, collegeDetailsDescription, collegeDetailsTitle, type CollegeSerpFacts } from "@/lib/collegeDetailsText";
+import { acceptedExamName, collegeDetailsDescription, collegeDetailsFaqs, collegeDetailsLead, collegeDetailsTitle, recordDate, type CollegeSerpFacts } from "@/lib/collegeDetailsText";
 
 const COLLEGES_SEED = COLLEGES_SNAPSHOT as unknown as CollegeApiResponse[];
 
@@ -229,6 +229,16 @@ const CollegeDetailsPageNew = () => {
   };
   // Colleges that also have a verified MBA profile canonicalise to it, so the
   // two pages stop competing for the same search (see collegeProfileAlias.mjs).
+  const leadFacts = { ...serpFacts, collegeType: collegeData.collegeType, location };
+  const lead = collegeDetailsLead(leadFacts);
+  const faqs = collegeDetailsFaqs({
+    ...leadFacts,
+    address: collegeData.collegeFullAddress,
+    affiliatedTo: collegeData.universityAffiliatedTo,
+  });
+  // The record's own last-edit time, sent as dateModified (and so the
+  // sitemap's lastmod). Records without one get no date rather than a guess.
+  const recordUpdated = recordDate((collegeData as unknown as { updated?: unknown }).updated);
   const mbaProfilePath = mbaProfilePathFor(id);
   const canonicalPath = mbaProfilePath ?? `/college-details/${id}`;
 
@@ -260,7 +270,21 @@ const CollegeDetailsPageNew = () => {
             postalCode: String(collegeData.pincode ?? '').trim() || undefined,
             addressCountry: 'IN',
           },
-        }, {
+        }, ...(recordUpdated ? [{
+          '@context': 'https://schema.org',
+          '@type': 'WebPage',
+          name: collegeData.collegeName,
+          url: absoluteUrl(canonicalPath),
+          dateModified: recordUpdated,
+        }] : []), ...(faqs.length ? [{
+          '@context': 'https://schema.org',
+          '@type': 'FAQPage',
+          mainEntity: faqs.map((q) => ({
+            '@type': 'Question',
+            name: q.question,
+            acceptedAnswer: { '@type': 'Answer', text: q.answer },
+          })),
+        }] : []), {
           '@context': 'https://schema.org',
           '@type': 'BreadcrumbList',
           itemListElement: [
@@ -280,9 +304,7 @@ const CollegeDetailsPageNew = () => {
             className="text-[#8C8CA1] font-medium mt-1 md:mt-2 text-[14px] md:text-[18px] leading-[135%] md:leading-[125%]"
             style={{ fontFamily: 'Montserrat' }}
           >
-            {location
-              ? `Courses, fees, cutoffs, scholarships and placements at ${collegeData.collegeName}, ${location}.`
-              : 'Discover their expertise and find the right guidance for your future'}
+            {lead}
           </p>
           {mbaProfilePath && (
             <Link
@@ -327,6 +349,22 @@ const CollegeDetailsPageNew = () => {
                  </div>
                ))}
             </div>
+
+            {faqs.length > 0 && (
+              <section aria-labelledby="college-faqs" className="mt-10">
+                <h2 id="college-faqs" className="font-semibold text-[#0E1629] text-[18px] md:text-[22px]">
+                  {collegeData.collegeName}: quick answers
+                </h2>
+                <div className="mt-4 divide-y divide-[#E3E8F4] rounded-2xl border border-[#E3E8F4] bg-white">
+                  {faqs.map((q) => (
+                    <div key={q.question} className="px-4 py-3 md:px-5">
+                      <h3 className="text-[15px] font-semibold text-[#0E1629]">{q.question}</h3>
+                      <p className="mt-1 text-[14px] leading-6 text-[#4B5563]">{q.answer}</p>
+                    </div>
+                  ))}
+                </div>
+              </section>
+            )}
           </div>
 
           <div className="w-full lg:w-[30%] max-w-[400px] shrink-0 flex flex-col gap-6 sticky top-24 self-start h-fit">

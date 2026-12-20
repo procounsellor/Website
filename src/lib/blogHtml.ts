@@ -44,7 +44,24 @@ export function fillImageAlts(html: string, title: string): string {
 
 /** Links to the retired www host go straight to the live one, not through a redirect. */
 export function canonicalHostLinks(html: string): string {
-  return html.replace(/(href=["'])https?:\/\/www\.procounsel\.co\.in/gi, "$1https://procounsel.co.in");
+  return retiredPathLinks(html.replace(/(href=["'])https?:\/\/www\.procounsel\.co\.in/gi, "$1https://procounsel.co.in"));
+}
+
+/**
+ * Old site paths that now 301 elsewhere (see public/_redirects). Posts written
+ * before the move still link to them; pointing those links straight at the
+ * destination saves crawlers a redirect hop on every such link.
+ */
+const RETIRED_PATHS: [RegExp, string][] = [[/^\/courses(?:\/[^"'#?]*)?\/?(?=["'#?])/i, "/counselling/"]];
+
+export function retiredPathLinks(html: string): string {
+  return html.replace(/(href=["'])(https:\/\/procounsel\.co\.in)?(\/[^"']*)(["'])/gi, (match, open, host, path, close) => {
+    for (const [from, to] of RETIRED_PATHS) {
+      const probe = `${path}${close}`;
+      if (from.test(probe)) return `${open}${host ?? ""}${probe.replace(from, to).slice(0, -1)}${close}`;
+    }
+    return match;
+  });
 }
 
 const normalizeHeading = (value: string) =>

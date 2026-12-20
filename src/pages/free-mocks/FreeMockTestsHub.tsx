@@ -1,3 +1,4 @@
+import { LeadParagraphs } from "@/lib/splitLead";
 import { Link } from "react-router-dom";
 import { ArrowRight } from "lucide-react";
 import PageSEO from "@/components/SEO/PageSEO";
@@ -81,11 +82,9 @@ export default function FreeMockTestsHub() {
           <Container className="pb-10 pt-7 md:pb-14 md:pt-9">
             <Crumbs items={crumbs} />
             <h1 className="mt-6 max-w-3xl font-[Poppins] text-[28px] font-semibold leading-tight sm:text-[36px]">Free Mock Tests {Y}</h1>
-            <p className="mt-4 max-w-3xl text-[15px] leading-7 text-slate-700">
-              Take full-length online mock tests for JEE Main, NEET UG, CAT, XAT, SNAP, NMAT and CMAT for free, in each exam's latest pattern and
-              marking. Every test is timed like the real exam, scores you the moment you submit and comes with a solution
-              for every question, so you know exactly what to revise next.
-            </p>
+            <LeadParagraphs className="mt-4 max-w-3xl text-[15px] leading-7 text-slate-700">
+              {"Take full-length online mock tests for JEE Main, NEET UG, CAT, XAT, SNAP, NMAT and CMAT for free, in each exam's latest pattern and marking. Every test is timed like the real exam, scores you the moment you submit and comes with a solution for every question, so you know exactly what to revise next."}
+            </LeadParagraphs>
           </Container>
         </section>
 

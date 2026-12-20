@@ -7,6 +7,8 @@ import { DUBAI_CAMPUSES, type DubaiCampus } from "@/data/dubaiCampuses";
 import { DUBAI_CAMPUSES_PATH, dubaiCampusPath } from "@/lib/dubaiCampusRoutes.mjs";
 import { usePartner } from "@/lib/partnerLinks";
 import { webPageJsonLd } from "@/lib/webPageSchema";
+import { campusFaqJsonLd, dubaiCampusFaqs, dubaiCampusLead } from "@/lib/campusAnswers";
+import { FaqList } from "@/components/campuses/FaqList";
 import { absoluteUrl } from "@/lib/siteUrl.mjs";
 import { trackEvent } from "@/lib/analytics";
 
@@ -55,7 +57,9 @@ export default function DubaiCampusPage() {
   const path = dubaiCampusPath(campus.slug);
   const others = DUBAI_CAMPUSES.filter((c) => c.slug !== campus.slug);
   const applyUrl = partner?.applyLinks.length === 1 ? partner.applyLinks[0].url : (campus.admissionsUrl ?? campus.website);
+  const faqs = dubaiCampusFaqs(campus);
   const jsonLd = [
+    ...(faqs.length ? [campusFaqJsonLd(faqs)] : []),
     ...webPageJsonLd({
       name: title(campus),
       description: description(campus),
@@ -107,10 +111,11 @@ export default function DubaiCampusPage() {
                 )}
               </div>
               <h1 className="mt-3 font-[Poppins] text-[26px] font-bold leading-tight md:text-[38px]">{campus.name}</h1>
-              <p className="mt-2 font-[Poppins] text-[15px] text-[#C3CBDD]">
+              <p className="mt-3 max-w-2xl font-[Poppins] text-[15px] leading-relaxed text-[#C3CBDD]">{dubaiCampusLead(campus)}</p>
+              <div className="mt-2 font-[Poppins] text-[13.5px] text-[#C3CBDD]/80">
                 <MapPin className="-mt-0.5 mr-1 inline h-4 w-4" aria-hidden="true" />
                 {campus.area}, Dubai
-              </p>
+              </div>
               <p className="mt-3 max-w-xl font-[Poppins] text-[15px] leading-relaxed text-[#C3CBDD]">{campus.pitch}</p>
               <div id="apply" className="mt-6 flex scroll-mt-24 flex-wrap gap-3">
                 {partner ? (
@@ -235,6 +240,12 @@ export default function DubaiCampusPage() {
               ))}
             </ul>
           </Section>
+
+          {faqs.length > 0 && (
+            <Section title={`${campus.shortName}: quick answers`}>
+              <FaqList faqs={faqs} />
+            </Section>
+          )}
 
           <Section title="Sources">
             <p className="font-[Poppins] text-[13.5px] text-gray-600">

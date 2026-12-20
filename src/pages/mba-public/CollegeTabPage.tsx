@@ -35,6 +35,7 @@ import {
   ALL_COLLEGES,
   formatDay,
   lastCheckedIso,
+  shownUpdated,
   articleJsonLd,
   breadcrumbJsonLd,
   describeMinimum,
@@ -180,7 +181,7 @@ function TabLayout({
           eyebrow={[inst.city, inst.state].filter(Boolean).join(", ") || inst.name}
           title={h1}
           answer={answer}
-          updated={formatDay(lastCheckedIso(inst.sources))}
+          updated={formatDay(shownUpdated(path, lastCheckedIso(inst.sources)))}
           leadExam={acceptsCat ? "CAT" : (inst.acceptedExams[0] ? examShort(inst.acceptedExams[0]) : "CAT")}
           leadHeading={`Get help with ${inst.shortName}`}
           leadSubheading="A ProCounsel MBA counsellor will call you back about your chances, fees and the application. Free, no login needed."

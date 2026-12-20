@@ -123,7 +123,7 @@ describe("law college pages", () => {
     expect(screen.getByText("₹2.93 lakh first year")).toBeInTheDocument();
     expect(screen.getByText("₹13.95 lakh for the whole course")).toBeInTheDocument();
     expect(screen.getByText("100")).toBeInTheDocument();
-    expect(screen.getByText(/31st in NIRF 2024 Law/)).toBeInTheDocument();
+    expect(screen.getAllByText(/31st in NIRF 2024 Law/).length).toBeGreaterThan(0);
     expect(screen.getByRole("link", { name: /NIRF 2024 certificate/ })).toHaveAttribute("href", "https://www.mnlumumbai.edu.in/pdf/NIRF%20Rank31.pdf");
     expect(screen.getByRole("link", { name: /Official admissions page/ })).toHaveAttribute("href", c.admissionsUrl);
   });

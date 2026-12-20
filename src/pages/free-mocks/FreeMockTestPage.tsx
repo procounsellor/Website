@@ -1,3 +1,4 @@
+import { LeadParagraphs } from "@/lib/splitLead";
 import { Link } from "react-router-dom";
 import { Clock3, ExternalLink, FileText, ListChecks } from "lucide-react";
 import PageSEO from "@/components/SEO/PageSEO";
@@ -157,7 +158,7 @@ export default function FreeMockTestPage({ slug }: { slug: FreeMockSlug }) {
               <div className="min-w-0">
                 <p className="mt-6 text-[14px] text-slate-500">{mock.fullName}</p>
                 <h1 className="mt-2 max-w-3xl font-[Poppins] text-[28px] font-semibold leading-tight sm:text-[36px]">{mock.h1}</h1>
-                <p className="mt-4 max-w-3xl text-[15px] leading-7 text-slate-700">{mock.answer}</p>
+                <LeadParagraphs className="mt-4 max-w-3xl text-[15px] leading-7 text-slate-700">{mock.answer}</LeadParagraphs>
                 <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:items-center">
                   <StartMockButton testId={full.testId} label="Start the free mock" />
                   <a

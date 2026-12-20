@@ -1,3 +1,4 @@
+import { LeadParagraphs } from "@/lib/splitLead";
 import AfterCatLinks from "@/components/mba-public/AfterCatLinks";
 import { ORGANIZATION_REF } from "@/lib/organizationSchema";
 import { wholeYearsExperience } from "@/lib/counsellorExperience";
@@ -215,9 +216,9 @@ export default function CounsellingCategoryPage({ slug: slugProp }: { slug?: str
           <h1 className="font-[Poppins] text-[26px] md:text-[38px] font-semibold text-[#0E1629] leading-tight max-w-4xl">
             {category.h1}
           </h1>
-          <p className="mt-4 text-[15px] md:text-[16px] text-gray-600 leading-relaxed max-w-3xl">
+          <LeadParagraphs className="mt-4 text-[15px] md:text-[16px] text-gray-600 leading-relaxed max-w-3xl">
             {category.intro}
-          </p>
+          </LeadParagraphs>
 
           <div className="mt-7 flex flex-col sm:flex-row gap-3 sm:items-center">
             <button

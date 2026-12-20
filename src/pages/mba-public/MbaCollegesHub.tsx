@@ -31,6 +31,7 @@ import {
   mbaCrumbs,
   nirfFor,
   type Faq,
+  webPageJsonLd,
 } from "@/lib/mbaPublic";
 import { MBA_CITIES, MBA_PATHS, MBA_PERCENTILES, cityPath, percentilePath } from "@/lib/mbaRoutes.mjs";
 
@@ -89,6 +90,7 @@ export default function MbaCollegesHub() {
         description={description}
         canonical={PATH}
         jsonLd={[
+          webPageJsonLd({ name: "Best MBA Colleges in India: NIRF Ranking and Verified Profiles", path: PATH, dateModified: LAST_VERIFIED_ISO }),
           breadcrumbJsonLd(CRUMBS, PATH),
           itemListJsonLd(
             `NIRF ${year} Management ranking`,

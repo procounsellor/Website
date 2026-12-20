@@ -1,3 +1,4 @@
+import { LeadParagraphs } from "@/lib/splitLead";
 import { Link, Navigate, useParams } from "react-router-dom";
 import { CalendarClock, ExternalLink } from "lucide-react";
 import PageSEO from "@/components/SEO/PageSEO";
@@ -274,7 +275,7 @@ function GuideBody({ guide }: { guide: ExamGuide }) {
                 <h1 className="mt-2 max-w-3xl font-[Poppins] text-[28px] font-semibold leading-tight sm:text-[36px]">
                   {guide.h1}
                 </h1>
-                <p className="mt-4 max-w-3xl text-[15px] leading-7 text-slate-700">{guide.answer}</p>
+                <LeadParagraphs className="mt-4 max-w-3xl text-[15px] leading-7 text-slate-700">{guide.answer}</LeadParagraphs>
                 <p className="mt-4 text-[13px] text-slate-600">
                   Conducted by {guide.conductedBy}. Official site: <OfficialSiteLink guide={guide} />
                 </p>

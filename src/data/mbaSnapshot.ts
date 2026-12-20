@@ -9493,7 +9493,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "FMS Information Bulletin MBA Full-Time (2027-2029) & Doctoral Programme",
             "url": "https://www.fms.edu/static/programmes/MBA_2027.pdf",
             "year": 2027,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-20"
           },
           "intakeNote": "Batch 2027-29 sanctioned seats per Information Bulletin (Gen 101, SC 37, ST 19, OBC 69, EWS 25), plus supernumerary seats: PwD 12, CW 12, Foreign Students 25, Ward Teaching 6, Ward Non-Teaching 6, Orphan Quota 2.",
           "intakeSource": {
@@ -9501,7 +9501,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "FMS Information Bulletin MBA Full-Time (2027-2029) & Doctoral Programme",
             "url": "https://www.fms.edu/static/programmes/MBA_2027.pdf",
             "year": null,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-20"
           },
           "salaryNote": "2024-26 batch final placements. Official FMS Final Placement Report 2024-26: batch 307, 304 appeared, 287 placed, 3 placement holidays; 119 companies participated; average CTC 32.27 L, median CTC 29.59 L, top-100 average 45.19 L, highest CTC 1.1 Cr. Not stated as externally audited.",
           "salarySource": {
@@ -9509,13 +9509,13 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "FMS Delhi Final Placement Report, Batch of 2024-2026",
             "url": "https://www.fms.edu/static/corporate-relations/placementReports/Final_Placement_Report_2024-2026.pdf",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-20"
           }
         }
       ],
       "hasCutoffs": false,
       "dataFreshness": {
-        "retrievedAt": "2026-11-11",
+        "retrievedAt": "2026-12-20",
         "cutoffPolicyBatches": [],
         "note": "Official data retrieved on the date shown. Thresholds are minimum shortlisting criteria from each IIM's admission policy for the batch shown."
       },
@@ -9527,21 +9527,21 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "title": "FMS Information Bulletin MBA Full-Time (2027-2029) & Doctoral Programme",
           "url": "https://www.fms.edu/static/programmes/MBA_2027.pdf",
           "year": 2027,
-          "retrievedAt": "2026-11-11"
+          "retrievedAt": "2026-12-20"
         },
         {
           "kind": "official",
           "title": "FMS Delhi Final Placement Report, Batch of 2024-2026",
           "url": "https://www.fms.edu/static/corporate-relations/placementReports/Final_Placement_Report_2024-2026.pdf",
           "year": 2026,
-          "retrievedAt": "2026-11-11"
+          "retrievedAt": "2026-12-20"
         },
         {
           "kind": "official",
           "title": "FMS / University of Delhi Online Admissions 2027 portal (linked from fms.edu)",
           "url": "https://fmsadmissions.co.in/",
           "year": null,
-          "retrievedAt": "2026-11-11"
+          "retrievedAt": "2026-12-20"
         }
       ],
       "group": "Other",
@@ -9554,7 +9554,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
         "title": "FMS Information Bulletin MBA Full-Time (2027-2029) & Doctoral Programme",
         "url": "https://www.fms.edu/static/programmes/MBA_2027.pdf",
         "year": null,
-        "retrievedAt": "2026-11-11"
+        "retrievedAt": "2026-12-20"
       },
       "specialisations": [],
       "facts": [
@@ -9568,12 +9568,12 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "FMS / University of Delhi Online Admissions 2027 portal (linked from fms.edu)",
             "url": "https://fmsadmissions.co.in/",
             "year": null,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-20"
           }
         },
         {
           "label": "Application deadline",
-          "value": "25 Nov 2026",
+          "value": "26 Nov 2026",
           "note": "MBA Full-Time 2027-29 (CAT 2026 registration number required). Interviews: 2nd/3rd week of April 2027; result: 3rd/4th week of April 2027. Last date of admission / withdrawal: 31 Aug 2027 (bulletin). Application fee Rs 1000 (Rs 350 SC/ST/PwD).",
           "tentative": false,
           "source": {
@@ -9581,7 +9581,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "FMS / University of Delhi Online Admissions 2027 portal (linked from fms.edu)",
             "url": "https://fmsadmissions.co.in/",
             "year": null,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-20"
           }
         }
       ],
@@ -9611,12 +9611,12 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
         "title": "FMS Information Bulletin MBA Full-Time (2027-2029) & Doctoral Programme",
         "url": "https://www.fms.edu/static/programmes/MBA_2027.pdf",
         "year": null,
-        "retrievedAt": "2026-11-11"
+        "retrievedAt": "2026-12-20"
       },
       "nirfInstituteId": null,
       "keyDates": {
         "applicationOpens": "2026-10-26",
-        "applicationDeadline": "2026-11-25",
+        "applicationDeadline": "2026-11-26",
         "examDate": null,
         "notes": "MBA Full-Time 2027-29 (CAT 2026 registration number required). Interviews: 2nd/3rd week of April 2027; result: 3rd/4th week of April 2027. Last date of admission / withdrawal: 31 Aug 2027 (bulletin). Application fee Rs 1000 (Rs 350 SC/ST/PwD).",
         "tentative": false,
@@ -9625,7 +9625,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "title": "FMS / University of Delhi Online Admissions 2027 portal (linked from fms.edu)",
           "url": "https://fmsadmissions.co.in/",
           "year": null,
-          "retrievedAt": "2026-11-11"
+          "retrievedAt": "2026-12-20"
         }
       },
       "examCutoffs": []
@@ -14505,7 +14505,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "MDI Gurgaon PGDM admissions page (PGP 2027-29)",
             "url": "https://mdi.ac.in/admissions/post-graduate-diploma-in-management-pgdm",
             "year": 2027,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-20"
           },
           "intakeNote": "NIRF 2026 data submitted by MDI (hosted on mdi.ac.in): sanctioned intake 570 for all 2-year PG programmes combined (2024-25). Graduating 2024-26 PGDM batch had 313 students (placement report).",
           "intakeSource": {
@@ -14513,7 +14513,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "MDI Gurgaon NIRF 2026 submitted data (hosted on mdi.ac.in)",
             "url": "https://mdi.ac.in/resources/admin_uploads/about/nirf-2026.pdf",
             "year": null,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-20"
           },
           "salaryNote": "2024-26 batch final placements. Official MDI Final Placement Report 2024-26 (PGDM, 313 students): entire batch average 29.5 L, median 29.0 L; top-10 percentile average 45.7 L. Institute-wide: 157 recruiters, 189 PPOs, highest CTC 97.50 L (BFSI). Audit not stated.",
           "salarySource": {
@@ -14521,7 +14521,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "MDI Gurgaon Final Placement Report, Batch of 2024-26",
             "url": "https://mdi.ac.in/resources/admin_uploads/announcement/17810688232026-Placement_compressed.pdf",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-20"
           }
         },
         {
@@ -14538,7 +14538,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "MDI Gurgaon PGDM admissions page (PGP 2027-29)",
             "url": "https://mdi.ac.in/admissions/post-graduate-diploma-in-management-pgdm",
             "year": 2027,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-20"
           },
           "intakeNote": "Programme-specific seats not published; graduating 2024-26 PGDM-HRM batch had 124 students.",
           "intakeSource": null,
@@ -14548,13 +14548,13 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "MDI Gurgaon Final Placement Report, Batch of 2024-26",
             "url": "https://mdi.ac.in/resources/admin_uploads/announcement/17810688232026-Placement_compressed.pdf",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-20"
           }
         }
       ],
       "hasCutoffs": false,
       "dataFreshness": {
-        "retrievedAt": "2026-11-11",
+        "retrievedAt": "2026-12-20",
         "cutoffPolicyBatches": [],
         "note": "Official data retrieved on the date shown. Thresholds are minimum shortlisting criteria from each IIM's admission policy for the batch shown."
       },
@@ -14566,21 +14566,21 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "title": "MDI Gurgaon PGDM admissions page (PGP 2027-29)",
           "url": "https://mdi.ac.in/admissions/post-graduate-diploma-in-management-pgdm",
           "year": 2027,
-          "retrievedAt": "2026-11-11"
+          "retrievedAt": "2026-12-20"
         },
         {
           "kind": "official",
           "title": "MDI Gurgaon NIRF 2026 submitted data (hosted on mdi.ac.in)",
           "url": "https://mdi.ac.in/resources/admin_uploads/about/nirf-2026.pdf",
           "year": null,
-          "retrievedAt": "2026-11-11"
+          "retrievedAt": "2026-12-20"
         },
         {
           "kind": "official",
           "title": "MDI Gurgaon Final Placement Report, Batch of 2024-26",
           "url": "https://mdi.ac.in/resources/admin_uploads/announcement/17810688232026-Placement_compressed.pdf",
           "year": 2026,
-          "retrievedAt": "2026-11-11"
+          "retrievedAt": "2026-12-20"
         }
       ],
       "group": "Other",
@@ -14593,7 +14593,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
         "title": "MDI Gurgaon PGDM admissions page (PGP 2027-29)",
         "url": "https://mdi.ac.in/admissions/post-graduate-diploma-in-management-pgdm",
         "year": null,
-        "retrievedAt": "2026-11-11"
+        "retrievedAt": "2026-12-20"
       },
       "specialisations": [],
       "facts": [
@@ -14607,7 +14607,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "MDI Gurgaon PGDM admissions page (PGP 2027-29)",
             "url": "https://mdi.ac.in/admissions/post-graduate-diploma-in-management-pgdm",
             "year": null,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-20"
           }
         },
         {
@@ -14620,7 +14620,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "MDI Gurgaon PGDM admissions page (PGP 2027-29)",
             "url": "https://mdi.ac.in/admissions/post-graduate-diploma-in-management-pgdm",
             "year": null,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-20"
           }
         }
       ],
@@ -14644,7 +14644,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
         "title": "MDI Gurgaon PGDM admissions page (PGP 2027-29)",
         "url": "https://mdi.ac.in/admissions/post-graduate-diploma-in-management-pgdm",
         "year": null,
-        "retrievedAt": "2026-11-11"
+        "retrievedAt": "2026-12-20"
       },
       "nirfInstituteId": "IR-M-I-1170",
       "keyDates": {
@@ -14658,7 +14658,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "title": "MDI Gurgaon PGDM admissions page (PGP 2027-29)",
           "url": "https://mdi.ac.in/admissions/post-graduate-diploma-in-management-pgdm",
           "year": null,
-          "retrievedAt": "2026-11-11"
+          "retrievedAt": "2026-12-20"
         }
       },
       "examCutoffs": []
@@ -14876,13 +14876,13 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "intake": 600,
           "medianSalary": null,
           "medianSalaryYear": 2026,
-          "feeNote": "Fee for the 2026-28 batch. Official handout (NMAT 2026, admission batch 2027) lists the MBA Mumbai fee as INR 13,50,000 per annum for academic year 2026-28 'for information only'; total shown is 2 x per-annum figure. Fee for the 2027 intake (A.Y. 2027-28) will be intimated in the offer letter. Hostel not included. (MBA HR Mumbai: INR 12,75,000 per annum.)",
+          "feeNote": "Fee for the 2026-28 batch. Official handout (NMAT 2026, admission batch 2027) lists the MBA Mumbai fee as INR 13,50,000 per annum for academic year 2026-28 'for information only'; total shown is 2 x per-annum figure. Fee for the 2027 intake (A.Y. 2027-28) will be intimated in the offer letter. The handout does not state hostel charges. (MBA HR Mumbai: INR 12,75,000 per annum.)",
           "feeSource": {
             "kind": "official",
             "title": "NMIMS Admission Handout for Management Programs (NMAT 2026), batch 2027",
             "url": "https://nmat.nmims.edu/docs/Handout-Admission-NMAT-2026-Final.pdf",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-20"
           },
           "intakeNote": "MBA Mumbai seats for the 2025-2026 batch per NMIMS NMAT 2025 admission handout (subject to statutory approvals); 30% of seats offered to female candidates. Not restated in the NMAT 2026 handout.",
           "intakeSource": {
@@ -14890,7 +14890,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "NMIMS Admission Handout for Management Programs (NMAT MBA 2025)",
             "url": "https://nmat.nmims.edu/docs/NMAT-New-Handout-2025.pdf",
             "year": null,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-20"
           },
           "salaryNote": "2024-26 batch final placements (MBA Core). Final Placement Report 2025-26, MBA Core 2024-26: average CTC INR 24.6 lakh; highest INR 41.28 lakh; 190 recruiters; 28% of batch placed through PPOs. Median not published. MBA HR 2024-26 average INR 19.08 lakh. No audit stated.",
           "salarySource": null
@@ -14898,7 +14898,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       ],
       "hasCutoffs": false,
       "dataFreshness": {
-        "retrievedAt": "2026-11-11",
+        "retrievedAt": "2026-12-20",
         "cutoffPolicyBatches": [],
         "note": "Official data retrieved on the date shown. Thresholds are minimum shortlisting criteria from each IIM's admission policy for the batch shown."
       },
@@ -14910,14 +14910,14 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "title": "NMIMS Admission Handout for Management Programs (NMAT 2026), batch 2027",
           "url": "https://nmat.nmims.edu/docs/Handout-Admission-NMAT-2026-Final.pdf",
           "year": 2026,
-          "retrievedAt": "2026-11-11"
+          "retrievedAt": "2026-12-20"
         },
         {
           "kind": "official",
           "title": "NMIMS Admission Handout for Management Programs (NMAT MBA 2025)",
           "url": "https://nmat.nmims.edu/docs/NMAT-New-Handout-2025.pdf",
           "year": null,
-          "retrievedAt": "2026-11-11"
+          "retrievedAt": "2026-12-20"
         }
       ],
       "group": "Other",
@@ -14930,7 +14930,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
         "title": "NMIMS Admission Handout for Management Programs (NMAT 2026), batch 2027",
         "url": "https://nmat.nmims.edu/docs/Handout-Admission-NMAT-2026-Final.pdf",
         "year": null,
-        "retrievedAt": "2026-11-11"
+        "retrievedAt": "2026-12-20"
       },
       "specialisations": [],
       "facts": [
@@ -14944,7 +14944,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "NMIMS Admission Handout for Management Programs (NMAT 2026), batch 2027",
             "url": "https://nmat.nmims.edu/docs/Handout-Admission-NMAT-2026-Final.pdf",
             "year": null,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-20"
           }
         },
         {
@@ -14957,7 +14957,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "NMIMS Admission Handout for Management Programs (NMAT 2026), batch 2027",
             "url": "https://nmat.nmims.edu/docs/Handout-Admission-NMAT-2026-Final.pdf",
             "year": null,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-20"
           }
         }
       ],
@@ -14993,7 +14993,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
         "title": "NMIMS Admission Handout for Management Programs (NMAT 2026), batch 2027",
         "url": "https://nmat.nmims.edu/docs/Handout-Admission-NMAT-2026-Final.pdf",
         "year": null,
-        "retrievedAt": "2026-11-11"
+        "retrievedAt": "2026-12-20"
       },
       "nirfInstituteId": "IR-M-N-10",
       "keyDates": {
@@ -15007,7 +15007,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "title": "NMIMS Admission Handout for Management Programs (NMAT 2026), batch 2027",
           "url": "https://nmat.nmims.edu/docs/Handout-Admission-NMAT-2026-Final.pdf",
           "year": null,
-          "retrievedAt": "2026-11-11"
+          "retrievedAt": "2026-12-20"
         }
       },
       "examCutoffs": []
@@ -16241,9 +16241,9 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "SIBM Pune - Fees Structure Batch 2026-2028 (MBA)",
             "url": "https://sibm.edu/mobile/assets/mobile/pdf/mbafee2026-28.pdf",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-20"
           },
-          "intakeNote": "Official pages conflict: the SIBM mobile MBA page states intake '240 Students' while the desktop MBA page states '180 students' (both retrieved 2026-11-11). Reservations within intake: SC 15%, ST 7.5%, PwD 3%; international 15% and 2 Kashmiri-migrant seats above intake.",
+          "intakeNote": "Official pages conflict: the SIBM mobile MBA page states intake '240 Students' while the desktop MBA page states '180 students' (both re-checked 2026-12-20). Reservations within intake: SC 15%, ST 7.5%, PwD 3%; international 15% on the desktop MBA page (the mobile MBA page now states 25%; retrieved 2026-12-20) and 2 Kashmiri-migrant seats above intake.",
           "intakeSource": null,
           "salaryNote": "2024-26 batch final placements (Campus Recruitment Programme 2025). Official CRP 2025 report for the MBA batch of 2024-26: highest CTC Rs 74.84 LPA, average Rs 28.18 LPA, median Rs 27.00 LPA; 110+ recruiters; 132 PPOs. Not stated as audited.",
           "salarySource": {
@@ -16251,13 +16251,13 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "SIBM Pune Placement Report - Campus Recruitment Programme 2025 (MBA batch 2024-26)",
             "url": "https://sibm.edu/mobile/assets/pdf/CRPReport2025.pdf",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-20"
           }
         }
       ],
       "hasCutoffs": false,
       "dataFreshness": {
-        "retrievedAt": "2026-11-11",
+        "retrievedAt": "2026-12-20",
         "cutoffPolicyBatches": [],
         "note": "Official data retrieved on the date shown. Thresholds are minimum shortlisting criteria from each IIM's admission policy for the batch shown."
       },
@@ -16269,28 +16269,28 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "title": "SIBM Pune - Fees Structure Batch 2026-2028 (MBA)",
           "url": "https://sibm.edu/mobile/assets/mobile/pdf/mbafee2026-28.pdf",
           "year": 2026,
-          "retrievedAt": "2026-11-11"
+          "retrievedAt": "2026-12-20"
         },
         {
           "kind": "official",
           "title": "SIBM Pune Placement Report - Campus Recruitment Programme 2025 (MBA batch 2024-26)",
           "url": "https://sibm.edu/mobile/assets/pdf/CRPReport2025.pdf",
           "year": 2026,
-          "retrievedAt": "2026-11-11"
+          "retrievedAt": "2026-12-20"
         },
         {
           "kind": "official",
           "title": "SIBM Pune MBA important dates (SNAP 2026)",
           "url": "https://sibm.edu/mba_importantdates",
           "year": null,
-          "retrievedAt": "2026-11-11"
+          "retrievedAt": "2026-12-20"
         },
         {
           "kind": "official",
           "title": "SNAP 2026 official site - GE-PI structure and final merit weightage",
           "url": "https://www.snaptest.org/blogs/whats-next-after-clearing-snap-ge-pi-structure-and-timelines",
           "year": null,
-          "retrievedAt": "2026-11-11"
+          "retrievedAt": "2026-12-20"
         }
       ],
       "group": "Other",
@@ -16303,7 +16303,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
         "title": "SIBM Pune MBA important dates (SNAP 2026)",
         "url": "https://sibm.edu/mba_importantdates",
         "year": null,
-        "retrievedAt": "2026-11-11"
+        "retrievedAt": "2026-12-20"
       },
       "specialisations": [
         "Marketing",
@@ -16316,14 +16316,14 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
         {
           "label": "Application deadline",
           "value": "12 Dec 2026",
-          "note": "For MBA 2027-29: SNAP registration & payment closes 25 Nov 2026; SNAP CBT dates 13, 19 and 26 Dec 2026 (best of up to 3 attempts); SNAP result 12 Jan 2027; SIBM programme registration closes 12 Dec 2026; shortlist 19 Jan 2027; GE-PI slot booking 20-24 Jan 2027; GE-PI 3-7 & 10-14 Feb 2027 (online); first merit list 26 Feb 2027; fee deadline 13 Mar 2027; programme starts 2 Jun 2027.",
+          "note": "For MBA 2027-29: SNAP registration & payment closed 30 Nov 2026; SNAP CBT dates 13, 19 and 26 Dec 2026 (best of up to 3 attempts); SNAP result 12 Jan 2027; SIBM programme registration closes 12 Dec 2026; shortlist 19 Jan 2027; GE-PI slot booking 20-24 Jan 2027; GE-PI 3-7 & 10-14 Feb 2027 (online); first merit list 26 Feb 2027; fee deadline 13 Mar 2027; programme starts 2 Jun 2027.",
           "tentative": false,
           "source": {
             "kind": "official",
             "title": "SIBM Pune MBA important dates (SNAP 2026)",
             "url": "https://sibm.edu/mba_importantdates",
             "year": null,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-20"
           }
         }
       ],
@@ -16353,21 +16353,21 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
         "title": "SNAP 2026 official site - GE-PI structure and final merit weightage",
         "url": "https://www.snaptest.org/blogs/whats-next-after-clearing-snap-ge-pi-structure-and-timelines",
         "year": null,
-        "retrievedAt": "2026-11-11"
+        "retrievedAt": "2026-12-20"
       },
       "nirfInstituteId": "IR-M-C-19343",
       "keyDates": {
         "applicationOpens": null,
         "applicationDeadline": "2026-12-12",
         "examDate": "2026-12-13",
-        "notes": "For MBA 2027-29: SNAP registration & payment closes 25 Nov 2026; SNAP CBT dates 13, 19 and 26 Dec 2026 (best of up to 3 attempts); SNAP result 12 Jan 2027; SIBM programme registration closes 12 Dec 2026; shortlist 19 Jan 2027; GE-PI slot booking 20-24 Jan 2027; GE-PI 3-7 & 10-14 Feb 2027 (online); first merit list 26 Feb 2027; fee deadline 13 Mar 2027; programme starts 2 Jun 2027.",
+        "notes": "For MBA 2027-29: SNAP registration & payment closed 30 Nov 2026; SNAP CBT dates 13, 19 and 26 Dec 2026 (best of up to 3 attempts); SNAP result 12 Jan 2027; SIBM programme registration closes 12 Dec 2026; shortlist 19 Jan 2027; GE-PI slot booking 20-24 Jan 2027; GE-PI 3-7 & 10-14 Feb 2027 (online); first merit list 26 Feb 2027; fee deadline 13 Mar 2027; programme starts 2 Jun 2027.",
         "tentative": false,
         "source": {
           "kind": "official",
           "title": "SIBM Pune MBA important dates (SNAP 2026)",
           "url": "https://sibm.edu/mba_importantdates",
           "year": null,
-          "retrievedAt": "2026-11-11"
+          "retrievedAt": "2026-12-20"
         }
       },
       "examCutoffs": []
@@ -19669,7 +19669,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "NMAT by GMAC Exam - Terms and Conditions (India, Sri Lanka, Bhutan, Nepal, Bangladesh) PDF",
             "url": "https://www.mba.com/-/media/mbasite/nmat-modular/terms-condition-india-sri-lanka-bhutan-nepal-bangladesh.pdf",
             "year": null,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-20"
           }
         },
         {
@@ -19682,7 +19682,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "NMAT by GMAC Exam - Terms and Conditions (India, Sri Lanka, Bhutan, Nepal, Bangladesh) PDF",
             "url": "https://www.mba.com/-/media/mbasite/nmat-modular/terms-condition-india-sri-lanka-bhutan-nepal-bangladesh.pdf",
             "year": null,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-20"
           }
         },
         {
@@ -19708,7 +19708,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "NMAT by GMAC Exam - Terms and Conditions (India, Sri Lanka, Bhutan, Nepal, Bangladesh) PDF",
             "url": "https://www.mba.com/-/media/mbasite/nmat-modular/terms-condition-india-sri-lanka-bhutan-nepal-bangladesh.pdf",
             "year": null,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-20"
           }
         },
         {
@@ -19721,7 +19721,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "NMAT 2026-27: Key info, dates, fees, registration process (GMAC)",
             "url": "https://www.gmac.com/resources/learners/how-to-apply/exams-preparation/nmat-exam",
             "year": null,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-20"
           }
         },
         {
@@ -19734,7 +19734,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "NMAT by GMAC Exam - Terms and Conditions (India, Sri Lanka, Bhutan, Nepal, Bangladesh) PDF",
             "url": "https://www.mba.com/-/media/mbasite/nmat-modular/terms-condition-india-sri-lanka-bhutan-nepal-bangladesh.pdf",
             "year": null,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-20"
           }
         },
         {
@@ -19747,7 +19747,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "NMAT by GMAC Exam - Terms and Conditions (India, Sri Lanka, Bhutan, Nepal, Bangladesh) PDF",
             "url": "https://www.mba.com/-/media/mbasite/nmat-modular/terms-condition-india-sri-lanka-bhutan-nepal-bangladesh.pdf",
             "year": null,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-20"
           }
         },
         {
@@ -19760,7 +19760,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "NMAT by GMAC Exam - Terms and Conditions (India, Sri Lanka, Bhutan, Nepal, Bangladesh) PDF",
             "url": "https://www.mba.com/-/media/mbasite/nmat-modular/terms-condition-india-sri-lanka-bhutan-nepal-bangladesh.pdf",
             "year": null,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-20"
           }
         },
         {
@@ -19773,7 +19773,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "NMAT by GMAC Exam - Terms and Conditions (India, Sri Lanka, Bhutan, Nepal, Bangladesh) PDF",
             "url": "https://www.mba.com/-/media/mbasite/nmat-modular/terms-condition-india-sri-lanka-bhutan-nepal-bangladesh.pdf",
             "year": null,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-20"
           }
         },
         {
@@ -19786,7 +19786,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "NMAT by GMAC Exam - Terms and Conditions (India, Sri Lanka, Bhutan, Nepal, Bangladesh) PDF",
             "url": "https://www.mba.com/-/media/mbasite/nmat-modular/terms-condition-india-sri-lanka-bhutan-nepal-bangladesh.pdf",
             "year": null,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-20"
           }
         },
         {
@@ -19799,7 +19799,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
             "title": "NMAT by GMAC Exam - Terms and Conditions (India, Sri Lanka, Bhutan, Nepal, Bangladesh) PDF",
             "url": "https://www.mba.com/-/media/mbasite/nmat-modular/terms-condition-india-sri-lanka-bhutan-nepal-bangladesh.pdf",
             "year": null,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-20"
           }
         }
       ],
@@ -19940,14 +19940,14 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "title": "NMAT by GMAC Exam - Terms and Conditions (India, Sri Lanka, Bhutan, Nepal, Bangladesh) PDF",
           "url": "https://www.mba.com/-/media/mbasite/nmat-modular/terms-condition-india-sri-lanka-bhutan-nepal-bangladesh.pdf",
           "year": null,
-          "retrievedAt": "2026-11-11"
+          "retrievedAt": "2026-12-20"
         },
         {
           "kind": "official",
           "title": "NMAT 2026-27: Key info, dates, fees, registration process (GMAC)",
           "url": "https://www.gmac.com/resources/learners/how-to-apply/exams-preparation/nmat-exam",
           "year": null,
-          "retrievedAt": "2026-11-11"
+          "retrievedAt": "2026-12-20"
         }
       ]
     },

@@ -8,6 +8,8 @@ import { CLAT_CUTOFFS_2026, CLAT_CUTOFF_YEAR } from "@/data/clatCutoffs2026";
 import { initialsOf } from "@/lib/partnerFacts";
 import { feeLine, feeTotalLine } from "@/lib/lawFees";
 import { webPageJsonLd } from "@/lib/webPageSchema";
+import { campusFaqJsonLd, lawCollegeFaqs, lawCollegeLead } from "@/lib/campusAnswers";
+import { FaqList } from "@/components/campuses/FaqList";
 import { nameWithCity } from "@/lib/placeName";
 import { absoluteUrl } from "@/lib/siteUrl.mjs";
 
@@ -93,7 +95,9 @@ export default function LawCollegePage() {
     { icon: MapPin, label: "Campus", value: college.address },
   ].filter((f): f is { icon: typeof CalendarDays; label: string; value: string } => !!f.value);
 
+  const faqs = lawCollegeFaqs(college, cutoffs, CLAT_CUTOFF_YEAR);
   const jsonLd = [
+    ...(faqs.length ? [campusFaqJsonLd(faqs)] : []),
     ...webPageJsonLd({
       name: lawTitle(college),
       description: lawDescription(college),
@@ -148,7 +152,10 @@ export default function LawCollegePage() {
                 })}
               </div>
               <h1 className="mt-3 font-[Poppins] text-[26px] font-bold leading-tight md:text-[38px]">{college.name}</h1>
-              <p className="mt-2 font-[Poppins] text-[15px] text-[#C3CBDD]">
+              <p className="mt-3 max-w-2xl font-[Poppins] text-[15px] leading-relaxed text-[#C3CBDD]">
+                {lawCollegeLead(college, cutoffs, CLAT_CUTOFF_YEAR)}
+              </p>
+              <div className="mt-2 font-[Poppins] text-[13.5px] text-[#C3CBDD]/80">
                 <MapPin className="-mt-0.5 mr-1 inline h-4 w-4" aria-hidden="true" />
                 {place}
                 {college.affiliation && (
@@ -157,7 +164,7 @@ export default function LawCollegePage() {
                     {college.affiliation}
                   </>
                 )}
-              </p>
+              </div>
             </div>
           </div>
           <div className="mt-6 flex flex-wrap gap-3">
@@ -282,6 +289,12 @@ export default function LawCollegePage() {
                   <li key={h}>{h}</li>
                 ))}
               </ul>
+            </Section>
+          )}
+
+          {faqs.length > 0 && (
+            <Section title={`${college.shortName}: quick answers`}>
+              <FaqList faqs={faqs} />
             </Section>
           )}
 
