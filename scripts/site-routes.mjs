@@ -11,6 +11,7 @@ import { FREE_MOCK_ROUTES } from "../src/lib/freeMockRoutes.mjs";
 import { JEE_RESULT_ROUTES } from "../src/lib/jeeResultRoutes.mjs";
 import { SNAP_ANSWER_KEY_ROUTES } from "../src/lib/snapAnswerKeyRoutes.mjs";
 import { XAT_RESULT_ROUTES } from "../src/lib/xatRoutes.mjs";
+import { ABROAD_CATEGORY_ROUTES } from "../src/lib/abroadCategoryRoutes.mjs";
 import { isDeadlinePast } from "../src/lib/deadlineStatus.mjs";
 import { abroadUniversityRoutes, indexableAbroadUniversityRoutes } from "./abroad-universities.mjs";
 
@@ -131,6 +132,8 @@ export const STATIC_ROUTES = [
   "/study-abroad/universities/usa",
   "/study-abroad/universities/australia",
   "/study-abroad/universities/ireland",
+  // University categories: level, route and specialist school (src/lib/abroadCategoryRoutes.mjs).
+  ...ABROAD_CATEGORY_ROUTES,
   "/about",
 
   // Admissions sub-pages
