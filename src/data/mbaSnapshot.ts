@@ -1099,13 +1099,13 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "intake": 598,
           "medianSalary": 3475000,
           "medianSalaryYear": 2026,
-          "feeNote": "PGP 2024-26 (domestic) programme fee: tuition, library, hostel rent, insurance etc.; mess advance and caution deposits extra. A newer official fee could not be verified.",
+          "feeNote": "PGP 2026-28 (domestic) programme fee for two years: tuition, library, hostel rent, insurance etc. The one-time caution deposit of INR 30,000 and the mess advance of INR 30,000 each term are paid separately; taxes extra if applicable.",
           "feeSource": {
             "kind": "official",
-            "title": "IIMB PGP Programme Expenses (official page; text as captured by Internet Archive on 2026-04-16 at http://web.archive.org/web/20260416141558/https://www.iimb.ac.in/pgp-programme-expenses)",
-            "url": "https://www.iimb.ac.in/pgp-programme-expenses",
-            "year": 2024,
-            "retrievedAt": "2026-11-11"
+            "title": "IIMB PGP - Financial Aid and Scholarships: Programme Expenses (PGP 2026-28, Domestic)",
+            "url": "https://www.iimb.ac.in/programmes/pgp/financial-aid-scholarships",
+            "year": 2026,
+            "retrievedAt": "2026-12-20"
           },
           "intakeNote": "NIRF 2025 sanctioned intake (academic year 2023-24) for all 2-year PG programmes of the institute combined, not only this programme.",
           "intakeSource": {
@@ -1127,7 +1127,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       ],
       "hasCutoffs": true,
       "dataFreshness": {
-        "retrievedAt": "2026-12-19",
+        "retrievedAt": "2026-12-20",
         "cutoffPolicyBatches": [
           "2026-28"
         ],
@@ -1339,10 +1339,10 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       "sources": [
         {
           "kind": "official",
-          "title": "IIMB PGP Programme Expenses (official page; text as captured by Internet Archive on 2026-04-16 at http://web.archive.org/web/20260416141558/https://www.iimb.ac.in/pgp-programme-expenses)",
-          "url": "https://www.iimb.ac.in/pgp-programme-expenses",
-          "year": 2024,
-          "retrievedAt": "2026-11-11"
+          "title": "IIMB PGP - Financial Aid and Scholarships: Programme Expenses (PGP 2026-28, Domestic)",
+          "url": "https://www.iimb.ac.in/programmes/pgp/financial-aid-scholarships",
+          "year": 2026,
+          "retrievedAt": "2026-12-20"
         },
         {
           "kind": "official",
