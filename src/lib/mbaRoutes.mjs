@@ -458,15 +458,18 @@ export function publishedFreeMockExams(snapshot) {
   return Object.keys(PUBLISHED_MOCKS).filter((id) => PUBLISHED_MOCKS[id] > 0 && have.has(id) && id !== "cat");
 }
 
-/**
- * The one General, non-PwD overall figure an institute is placed in a band by:
- * its latest batch (from 2025-27 on), the all-gender (or male/default) row,
- * the lowest stage figure published for that batch. Null when it publishes no
- * current overall figure.
- */
 /** Figures for batches starting before this year are too old to place anyone in a band. */
 export const OLDEST_BAND_BATCH_YEAR = 2025;
 
+/**
+ * The one General, non-PwD overall figure an institute is placed in a band by:
+ * its latest batch (from 2025-27 on), the all-gender (or male/default) row,
+ * the lowest stage figure published for that batch. A row that applies only
+ * with work experience (minWorkExMonths: IIM Sambalpur's 85 for men with 12+
+ * months, against 90 otherwise) is left out when an unconditional row exists,
+ * so the figure holds for a fresher. Null when it publishes no current overall
+ * figure.
+ */
 export function bandFigure(records, category = "General") {
   const startYear = (r) => Number(/(\d{4})/.exec(String(r.policyBatch ?? r.label ?? ""))?.[1] ?? 0);
   const general = (records ?? []).filter(
@@ -481,8 +484,10 @@ export function bandFigure(records, category = "General") {
   const batchOf = (r) => String(r.policyBatch ?? r.label ?? "");
   const latest = general.map(batchOf).sort().pop();
   const rows = general.filter((r) => batchOf(r) === latest);
-  const plain = rows.filter((r) => !r.gender || r.gender === "Male");
-  return Math.min(...(plain.length ? plain : rows).map((r) => r.overall));
+  const byGender = rows.filter((r) => !r.gender || r.gender === "Male");
+  const pool = byGender.length ? byGender : rows;
+  const unconditional = pool.filter((r) => r.minWorkExMonths === null || r.minWorkExMonths === undefined);
+  return Math.min(...(unconditional.length ? unconditional : pool).map((r) => r.overall));
 }
 
 /**

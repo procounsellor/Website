@@ -50,6 +50,8 @@ export interface BandRecord {
   pwd: boolean;
   overall: number | null;
   gender?: string | null;
+  /** Set when the figure applies only with this much work experience (IIM Sambalpur). */
+  minWorkExMonths?: number | null;
   policyBatch?: string;
   label?: string;
 }

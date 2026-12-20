@@ -9,7 +9,7 @@ import type {
   CompositeRule,
   MbaCollege,
 } from "@/data/mbaSnapshotTypes";
-import { MBA_INSTITUTES, nirfFor, programsWithCutoffs } from "@/lib/mbaPublic";
+import { LATEST_POLICY_BATCH, MBA_INSTITUTES, PREVIOUS_POLICY_BATCH, nirfFor, programsWithCutoffs } from "@/lib/mbaPublic";
 
 /**
  * The IIM call predictor and the shortlisting-criteria pages.
@@ -251,10 +251,12 @@ const SECTIONS: [keyof Pick<Cutoff, "overall" | "varc" | "dilr" | "qa">, string]
  * Among one (category, PwD, gender) group, the record for this work experience: a
  * record with minWorkExMonths (IIM Sambalpur's General men: 85 with 12+ months of
  * relevant experience) applies when the student has that much, otherwise the
- * unconditional one. Same rule as the API's _by_work_ex.
+ * unconditional one. Same rule as the API's _by_work_ex, except that when every
+ * record carries a work-ex condition the student does not meet there is no
+ * record (null: not checked), never one whose condition they fail.
  */
 export function pickByWorkEx(group: Cutoff[], workexMonths: number): Cutoff | null {
-  const base = group.find((r) => r.minWorkExMonths == null) ?? group[0] ?? null;
+  const base = group.find((r) => r.minWorkExMonths == null) ?? null;
   const conditional = group
     .filter((r) => r.minWorkExMonths != null)
     .sort((a, b) => (b.minWorkExMonths ?? 0) - (a.minWorkExMonths ?? 0));
@@ -277,9 +279,12 @@ export function checkMinimum(inst: MbaCollege, p: Profile): MinimumCheck {
   const group = exact.length ? exact : rows.filter((r) => r.gender === null);
   const record = pickByWorkEx(group, p.workexMonths);
   if (!record) {
-    const why = rows.length
-      ? `The ${batch} policy publishes no minimum for ${label} (${p.gender}).`
-      : `The ${batch} policy publishes no minimum for ${label}.`;
+    const months = group.length ? Math.min(...group.map((r) => r.minWorkExMonths ?? Infinity)) : Infinity;
+    const why = Number.isFinite(months)
+      ? `The ${batch} policy publishes a minimum for ${label} (${p.gender}) only with at least ${months} months of relevant work experience.`
+      : rows.length
+        ? `The ${batch} policy publishes no minimum for ${label} (${p.gender}).`
+        : `The ${batch} policy publishes no minimum for ${label}.`;
     return { ...empty, status: "unknown", policyBatch: batch, reason: [why, inst.cutoffNotes].filter(Boolean).join(" "), source: latest[0].source };
   }
   const failedOn: string[] = [];
@@ -362,9 +367,10 @@ export function shareSummary(rows: IimPrediction[]): string {
 
 // ── Display helpers shared by the predictor and the criteria pages ───────────
 
+/** Batch names come from the data (LATEST_POLICY_BATCH), so the labels move to the next cycle with it. */
 export const STATUS_LABEL: Record<CompositePolicy["status"], string> = {
-  published: "2027-29 policy",
-  previous_policy: "2026-28 policy (2027-29 not yet published)",
+  published: `${LATEST_POLICY_BATCH} policy`,
+  previous_policy: `${PREVIOUS_POLICY_BATCH} policy (${LATEST_POLICY_BATCH} not yet published)`,
   not_published: "No shortlisting weights published",
 };
 

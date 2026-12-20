@@ -434,7 +434,9 @@ export default function PercentileColleges({ p }: { p: number }) {
             lead={
               <p>
                 General category, non-PwD. Each row is the latest official figure we hold; the overall value is in bold,
-                then the sectional minimums. You must clear every one of them, not only the overall.
+                then the sectional minimums. You must clear every one of them, not only the overall. Where a programme
+                sets a lower figure for women or for candidates with work experience, it is placed by the figure for
+                men without work experience; the lower one is shown in the row.
               </p>
             }
           >
@@ -451,7 +453,7 @@ export default function PercentileColleges({ p }: { p: number }) {
             <Section
               id="above"
               title={`Which programmes need more than ${pctWord(p)}?`}
-              lead={<p>Their published General overall figure is above {p}, so this percentile is below their minimum.</p>}
+              lead={<p>Their published General overall figure is above {p}, so this percentile is below their minimum (for men without work experience, where a programme sets separate figures).</p>}
             >
               <FilteredBand rows={below} facts={facts} filters={filters} caption={`Programmes whose General overall CAT figure is above ${p}`} />
             </Section>

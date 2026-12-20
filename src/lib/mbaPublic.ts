@@ -301,6 +301,33 @@ export function cutoffSources(): OfficialSource[] {
 
 export const POLICY_BATCHES = MBA_SNAPSHOT.dataFreshness.cutoffPolicyBatches;
 
+/** "2026-28" for "2027-29": the batch that started a year earlier (null when the label is not "YYYY-YY"). */
+export function previousBatch(batch: string | null | undefined): string | null {
+  const m = /^(\d{4})-(\d{2})$/.exec(batch ?? "");
+  if (!m) return null;
+  const end = (Number(m[2]) + 99) % 100;
+  return `${Number(m[1]) - 1}-${String(end).padStart(2, "0")}`;
+}
+
+/** The CAT year a batch is admitted through: 2026 for "2027-29" (null when the label is not "YYYY-YY"). */
+export function catYearForBatch(batch: string | null | undefined): number | null {
+  const m = /^(\d{4})-\d{2}$/.exec(batch ?? "");
+  return m ? Number(m[1]) - 1 : null;
+}
+
+/**
+ * The newest policy batch in the data ("2027-29", the batch admitted through
+ * CAT 2026), and the one before it. Every page that names the current or the
+ * previous batch reads these, so the labels move with the data each cycle.
+ * Same "latest" as INSTITUTES_ON_LATEST_BATCH below (the cut-off batches),
+ * falling back to the shortlisting formulas only if those list none.
+ */
+export const LATEST_POLICY_BATCH: string =
+  [...POLICY_BATCHES].sort().pop() ??
+  (MBA_SNAPSHOT.composite ?? []).map((c) => c.policyBatch).sort().pop() ??
+  "";
+export const PREVIOUS_POLICY_BATCH: string = previousBatch(LATEST_POLICY_BATCH) ?? "";
+
 /** Institutes whose latest thresholds are already for the 2027-29 batch (CAT 2026). */
 export const INSTITUTES_ON_LATEST_BATCH = (() => {
   const latest = [...POLICY_BATCHES].sort().pop();
@@ -651,7 +678,7 @@ export interface PercentileRow {
   programme: string;
   batch: string;
   kind: "minimum" | "shortlisting" | "closing" | "final";
-  records: Pick<Cutoff, "overall" | "varc" | "dilr" | "qa" | "gender">[];
+  records: Pick<Cutoff, "overall" | "varc" | "dilr" | "qa" | "gender" | "minWorkExMonths">[];
   /** The figure the institute is placed in a band by (see bandFigure in mbaRoutes.mjs). */
   figure: number | null;
   notes: string | null;

@@ -46,9 +46,12 @@ import {
   INSTITUTES_ON_LATEST_BATCH,
   INSTITUTES_WITH_LATEST_POLICY,
   LAST_VERIFIED_ISO,
+  LATEST_POLICY_BATCH,
+  PREVIOUS_POLICY_BATCH,
   formatDay,
   MBA_INSTITUTES,
   breadcrumbJsonLd,
+  catYearForBatch,
   faqJsonLd,
   howToJsonLd,
   institutePath,
@@ -56,6 +59,7 @@ import {
   joinNames,
   mbaCrumbs,
   overallRange,
+  thresholdRows,
   type Faq,
   type HowToStep,
 } from "@/lib/mbaPublic";
@@ -72,6 +76,19 @@ const UPDATED_ISO = catPageUpdated(BUILD_DATE, LAST_VERIFIED_ISO);
 const NOTED = MBA_INSTITUTES.filter((i) => i.cutoffNotes);
 
 const YEAR = CAT_LATEST.year;
+
+/** Batch names from the data, so the FAQ moves to the next cycle with it. */
+const BATCH_NOW = LATEST_POLICY_BATCH;
+const BATCH_BEFORE = PREVIOUS_POLICY_BATCH;
+const MOSTLY_PREVIOUS = INSTITUTES_ON_LATEST_BATCH.length * 2 < COUNT;
+/** An IIM whose latest policy has no NC-OBC row (IIM Shillong, while it holds), for the "Can't tell" FAQ. */
+const NO_NC_OBC_ROW = (() => {
+  const lacking = MBA_INSTITUTES.flatMap((i) => {
+    const row = thresholdRows(i, "NC-OBC", false)[0];
+    return row && row.records.length === 0 ? [{ slug: i.slug, name: i.shortName, batch: row.policyBatch }] : [];
+  });
+  return lacking.find((x) => x.slug === "iim-shillong") ?? lacking[0] ?? null;
+})();
 const CRUMBS = mbaCrumbs({ name: "CAT college predictor" });
 
 const STEPS: HowToStep[] = [
@@ -81,7 +98,7 @@ const STEPS: HowToStep[] = [
   },
   {
     name: "Pick category, PwD and gender",
-    text: "IIMs publish separate minimums for General, EWS, NC-OBC, SC and ST, for PwD candidates, and some for men and women.",
+    text: "IIMs publish separate minimums for General, EWS, NC-OBC, SC and ST, for PwD candidates, and some for men and women. A policy can also set a lower minimum with work experience, so add your months if you have any.",
   },
   {
     name: "Check against every IIM",
@@ -104,7 +121,7 @@ const READING: { label: string; body: string }[] = [
   },
   {
     label: "Can't tell yet",
-    body: "The policy needs something you did not enter (a sectional percentile or your gender), or it publishes no minimum for your category. Add the missing detail or read the policy linked in the result.",
+    body: "The policy needs something you did not enter (a sectional percentile, your gender or your work experience), or it publishes no minimum for your category. Add the missing detail or read the policy linked in the result.",
   },
 ];
 const PERCENTILE_LINKS = MBA_PERCENTILES.filter((p) => isPublished(percentilePath(p))).map((p) => ({
@@ -131,11 +148,13 @@ const FAQS: Faq[] = [
   },
   {
     q: "What does 'Can't tell yet' mean in my result?",
-    a: "Either the IIM sets a minimum for a section you left blank, it publishes no minimum for your category (for example IIM Shillong has no NC-OBC row in its 2026-28 policy), or it sets gender-specific minimums and you did not give your gender. Fill in the missing detail and check again, or read the policy linked in the result.",
+    a: `Either the IIM sets a minimum for a section you left blank, it publishes no minimum for your category${NO_NC_OBC_ROW ? ` (for example ${NO_NC_OBC_ROW.name} has no NC-OBC row in its ${NO_NC_OBC_ROW.batch} policy)` : ""}, it sets gender-specific minimums and you did not give your gender, or it sets a lower minimum with work experience and the answer depends on the months you left blank. Fill in the missing detail and check again, or read the policy linked in the result.`,
   },
   {
-    q: "Why are most thresholds from the 2026-28 policy and not 2027-29?",
-    a: `${PUBLISHED} have published policies for the 2027-29 batch (CAT 2026); the predictor uses 2027-29 minimums for ${LATEST}. For the other IIMs it uses the latest minimums we hold, from the 2026-28 policy (CAT 2025), and each row shows which batch it comes from. Thresholds can change when a new policy is released.`,
+    q: MOSTLY_PREVIOUS
+      ? `Why are most thresholds from the ${BATCH_BEFORE} policy and not ${BATCH_NOW}?`
+      : `Why are some thresholds still from the ${BATCH_BEFORE} policy?`,
+    a: `${PUBLISHED} have published policies for the ${BATCH_NOW} batch (CAT ${catYearForBatch(BATCH_NOW)}); the predictor uses ${BATCH_NOW} minimums for ${LATEST}. For the other IIMs it uses the latest minimums we hold, from the ${BATCH_BEFORE} policy (CAT ${catYearForBatch(BATCH_BEFORE)}), and each row shows which batch it comes from. Thresholds can change when a new policy is released.`,
   },
   {
     q: "If I score exactly the minimum, do I pass?",
