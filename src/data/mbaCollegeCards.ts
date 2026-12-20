@@ -429,7 +429,7 @@ export const MBA_COLLEGE_CARDS: Record<string, MbaCollegeCard> = {
     "state": "Maharashtra",
     "website": "https://iimmumbai.ac.in",
     "degree": "MBA",
-    "fee": 2100000,
+    "fee": 2500000,
     "exams": [
       "CAT"
     ],
