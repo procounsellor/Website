@@ -194,7 +194,7 @@ export const MBA_COLLEGE_CARDS: Record<string, MbaCollegeCard> = {
       "XAT",
       "GMAT"
     ],
-    "deadline": "2026-11-26"
+    "deadline": "2027-01-02"
   },
   "ibs-hyderabad": {
     "name": "ICFAI Business School, Hyderabad (IFHE)",
@@ -631,7 +631,7 @@ export const MBA_COLLEGE_CARDS: Record<string, MbaCollegeCard> = {
     "state": "Delhi",
     "website": "https://www.imi.edu/delhi/",
     "degree": "PGDM",
-    "fee": 2354000,
+    "fee": 2403000,
     "exams": [
       "CAT",
       "XAT",
@@ -674,7 +674,7 @@ export const MBA_COLLEGE_CARDS: Record<string, MbaCollegeCard> = {
       "XAT",
       "GMAT"
     ],
-    "deadline": "2026-11-27"
+    "deadline": "2026-11-28"
   },
   "imt-hyderabad": {
     "name": "Institute of Management Technology, Hyderabad",
@@ -832,7 +832,7 @@ export const MBA_COLLEGE_CARDS: Record<string, MbaCollegeCard> = {
       "NMAT",
       "CMAT"
     ],
-    "deadline": null
+    "deadline": "2027-01-20"
   },
   "lexicon-mile-pune": {
     "name": "Lexicon Management Institute of Leadership and Excellence (Lexicon MILE), Pune",

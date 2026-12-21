@@ -28,9 +28,12 @@ import {
   CAT_2026_KEY_DATES,
   IIM_CUTOFFS_PATH,
   LAST_VERIFIED_ISO,
+  LATEST_POLICY_BATCH,
   MBA_INSTITUTES,
   NIRF,
+  PREVIOUS_POLICY_BATCH,
   breadcrumbJsonLd,
+  catYearForBatch,
   faqJsonLd,
   howToJsonLd,
   isPublished,
@@ -67,7 +70,7 @@ const PATH = MBA_PATHS.callPredictor;
 const CRUMBS = mbaCrumbs({ name: "IIM call predictor" });
 const COUNT = MBA_INSTITUTES.length;
 const byStatus = (s: string) => COMPOSITE_POLICIES.filter((c) => c.status === s);
-const PUBLISHED_2027 = byStatus("published").map((c) => c.shortName);
+const PUBLISHED_LATEST = byStatus("published").map((c) => c.shortName);
 const PREVIOUS = byStatus("previous_policy").map((c) => c.shortName);
 const NO_WEIGHTS = byStatus("not_published").map((c) => c.shortName);
 const RESULT_DATE = CAT_2026_KEY_DATES.find((d) => d.label === "Result");
@@ -104,8 +107,8 @@ const FAQS: Faq[] = [
     a: "It is an estimate, not a call. IIMs publish their minimum percentiles and their formulas, but not the composite score at which interview calls stopped, and that depends on everyone who applied. So the tool tells you where you clear the official minimums, by how many percentile points, and what your composite is under each formula. It never says you will or will not get a call.",
   },
   {
-    q: "Which IIMs have published their 2027-29 shortlisting policy?",
-    a: `As of the last check, ${joinNames(PUBLISHED_2027)} had published the policy for the batch admitted through CAT 2026. For ${PREVIOUS.length} others the tool uses the 2026-28 policy and labels it, because that is the latest official one. ${joinNames(NO_WEIGHTS)} name the factors they use but publish no shortlisting weights, so no composite is shown for them.`,
+    q: `Which IIMs have published their ${LATEST_POLICY_BATCH} shortlisting policy?`,
+    a: `As of the last check, ${joinNames(PUBLISHED_LATEST)} had published the policy for the batch admitted through CAT ${catYearForBatch(LATEST_POLICY_BATCH)}. For ${PREVIOUS.length} others the tool uses the ${PREVIOUS_POLICY_BATCH} policy and labels it, because that is the latest official one. ${joinNames(NO_WEIGHTS)} name the factors they use but publish no shortlisting weights, so no composite is shown for them.`,
   },
   {
     q: "Why can't it calculate my composite for some IIMs?",
@@ -307,6 +310,7 @@ export default function IimCallPredictor() {
       category: last.category,
       pwd: last.pwd === true,
       gender: last.gender ?? "",
+      workexMonths: last.workExMonths != null ? String(last.workExMonths) : d.workexMonths,
     }));
   }, []);
 

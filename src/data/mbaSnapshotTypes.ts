@@ -300,6 +300,122 @@ export interface MbaSnapshot {
   /** Each IIM's interview-shortlisting composite formula (composite/), sorted by slug. */
   composite: CompositePolicy[];
   nirf: NirfRanking | null;
+  /** CAT College Predictor 2.0: one criteria file per college that validates, sorted by slug. */
+  admissionCriteria: AdmissionCriteria[];
+  /** The colleges the predictor lists, in display order (empty until the data lands). */
+  predictorRoster: PredictorRosterEntry[];
+  /** Per roster college: each figure's verified flag, source, read date and staleness. */
+  verification: VerificationEntry[];
+  /** The generation date staleness is measured from (YYYY-MM-DD). */
+  verificationAsOf: string | null;
   /** The CAP list's metadata; its rows live in src/data/mahCapCutoffs.ts. */
   capMeta: (CapMeta & { cityCounts: Record<string, number>; rows: number }) | null;
+}
+
+// ── CAT College Predictor 2.0 (admission-criteria/<slug>.json, predictor-roster.json) ──
+
+export type PredictorSegment = "iim" | "government" | "private" | "international";
+/**
+ * min_percentile: a published minimum CAT percentile; past_closing_percentile: where a
+ * past batch closed (a reference, not a rule); composite_cutoff: a cut-off on the
+ * institute's own composite score; none: the institute says no percentile applies.
+ */
+export type CriterionKind = "min_percentile" | "past_closing_percentile" | "composite_cutoff" | "none";
+/** Which gate the figure guards. */
+export type CriterionGate = "minimum_eligibility" | "shortlist" | "admission";
+export type CriterionCategory = MbaCategory | "All";
+
+export interface CriteriaSource {
+  title: string;
+  url: string;
+  /** YYYY-MM-DD */
+  retrievedAt: string;
+}
+
+export interface AdmissionCriterion {
+  kind: CriterionKind;
+  gate: CriterionGate;
+  /** The batch the figure was published for ("2026-28"); can be older than the admission batch. */
+  batch: string;
+  category: CriterionCategory;
+  /** null = applies whatever the PwD status. */
+  pwd: boolean | null;
+  /** null = applies to every gender. */
+  gender: MbaGender | null;
+  minWorkExMonths: number | null;
+  overall: number | null;
+  varc: number | null;
+  dilr: number | null;
+  qa: number | null;
+  /** composite_cutoff only: what the score is, its maximum and the cut-off. */
+  metric: string | null;
+  scale: number | null;
+  value: number | null;
+  source: CriteriaSource;
+  /** Read in the official source (the verbatim quote stays in the data repo). */
+  verified: boolean;
+  note: string | null;
+}
+
+export interface AcademicMinimums {
+  graduationPct: number | null;
+  reservedGraduationPct: number | null;
+  otherRules: string[];
+  finalYearAllowed: boolean | null;
+  source: CriteriaSource;
+  /** True when the data holds a verbatim quote for these minimums. */
+  verified: boolean;
+}
+
+/** What one college requires for the admission batch, normalised for the predictor. */
+export interface AdmissionCriteria {
+  slug: string;
+  name: string;
+  segment: PredictorSegment;
+  programme: string;
+  /** "2027-29" */
+  admissionBatch: string;
+  catYear: number;
+  /** null = not stated in any official source we read. */
+  acceptsCat: boolean | null;
+  acceptsCatSource: CriteriaSource | null;
+  otherExams: string[];
+  academicMinimums: AcademicMinimums | null;
+  criteria: AdmissionCriterion[];
+  /** Why there is no figure, for a college without criteria. */
+  noCutoffReason: string | null;
+  lastReviewedAt: string;
+  staleAfterDays: number;
+}
+
+export interface PredictorRosterEntry {
+  slug: string;
+  segment: PredictorSegment;
+  /** The /mba-colleges/<slug> profile, when there is one. */
+  profileSlug: string | null;
+  /** The Dubai campus page, for international colleges. */
+  dubaiSlug: string | null;
+  displayOrder: number;
+}
+
+export interface VerificationField {
+  /** "acceptsCat", "academicMinimums" or "criteria[i]". */
+  field: string;
+  label: string;
+  verified: boolean;
+  sourceUrl: string | null;
+  retrievedAt: string | null;
+  /** The read is older than the college's staleAfterDays on the generation date. */
+  stale: boolean;
+  /** Criteria only: the batch the figure is for. */
+  batch: string | null;
+}
+
+export interface VerificationEntry {
+  slug: string;
+  name: string | null;
+  segment: PredictorSegment;
+  /** False when the roster college has no valid admission-criteria file. */
+  hasCriteria: boolean;
+  fields: VerificationField[];
 }

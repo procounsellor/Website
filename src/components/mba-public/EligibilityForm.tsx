@@ -1,4 +1,4 @@
-import { useId, type FormEvent } from "react";
+import { useId, type FormEvent, type ReactNode } from "react";
 import { Loader2 } from "lucide-react";
 import { MBA_CATEGORIES, type MbaCategory, type MbaGender } from "@/api/mba";
 import {
@@ -18,8 +18,12 @@ const GENDERS: { id: MbaGender | ""; label: string }[] = [
   { id: "Transgender", label: "Transgender" },
 ];
 
+/** Digits only: work experience is whole months. */
+const cleanMonths = (raw: string) => raw.replace(/\D/g, "").slice(0, 3);
+
 /**
- * Category, PwD, gender and the four percentiles. Controlled: the parent owns
+ * Category, PwD, gender, the four percentiles and (optional) months of work
+ * experience. Controlled: the parent owns
  * the draft, validation and the request. Used by the public tool and by the
  * student app's Colleges page.
  */
@@ -30,6 +34,7 @@ export default function EligibilityForm({
   onSubmit,
   pending,
   submitLabel = "Check against IIM minimums",
+  extra,
 }: {
   draft: EligibilityDraft;
   errors: EligibilityErrors;
@@ -37,6 +42,8 @@ export default function EligibilityForm({
   onSubmit: () => void;
   pending: boolean;
   submitLabel?: string;
+  /** More fields, rendered after work experience and before the button (the all-colleges predictor's profile). */
+  extra?: ReactNode;
 }) {
   const uid = useId();
   const set = <K extends keyof EligibilityDraft>(key: K, value: EligibilityDraft[K]) =>
@@ -130,6 +137,37 @@ export default function EligibilityForm({
         Use the percentiles on your CAT scorecard. Leave a section blank if you do not have it yet; IIMs that set a
         minimum for that section will show as &ldquo;not checked&rdquo; rather than pass.
       </p>
+
+      <div className="grid gap-4 sm:grid-cols-4">
+        <div>
+          <label htmlFor={`${uid}-workExMonths`} className={labelClass}>
+            Work experience (months)
+          </label>
+          <input
+            id={`${uid}-workExMonths`}
+            type="text"
+            inputMode="numeric"
+            autoComplete="off"
+            placeholder="optional"
+            value={draft.workExMonths}
+            onChange={(e) => set("workExMonths", cleanMonths(e.target.value))}
+            aria-invalid={!!errors.workExMonths}
+            aria-describedby={`${uid}-workExMonths-hint${errors.workExMonths ? ` ${uid}-workExMonths-err` : ""}`}
+            className={fieldClass}
+          />
+          {errors.workExMonths && (
+            <p id={`${uid}-workExMonths-err`} className="mt-1 text-[12px] text-red-600">
+              {errors.workExMonths}
+            </p>
+          )}
+        </div>
+        <p id={`${uid}-workExMonths-hint`} className="self-end text-[12px] leading-5 text-slate-500 sm:col-span-3">
+          Full-time work experience in whole months, counted up to the cut-off date in the IIM&rsquo;s admission
+          policy. A few IIMs set a lower minimum for candidates with work experience; enter 0 if you have none.
+        </p>
+      </div>
+
+      {extra}
 
       <button
         type="submit"

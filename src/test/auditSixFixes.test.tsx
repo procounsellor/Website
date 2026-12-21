@@ -47,7 +47,9 @@ describe("blog bodies", () => {
   });
 
   it("points www links at the live host", () => {
-    expect(canonicalHostLinks('<a href="https://www.procounsel.co.in/courses">')).toBe('<a href="https://procounsel.co.in/courses">');
+    expect(canonicalHostLinks('<a href="https://www.procounsel.co.in/mba-colleges/">')).toBe('<a href="https://procounsel.co.in/mba-colleges/">');
+    // Retired paths are also moved to their live page (see retiredPathLinks.test.ts).
+    expect(canonicalHostLinks('<a href="https://www.procounsel.co.in/courses">')).toBe('<a href="https://procounsel.co.in/counselling/">');
   });
 });
 

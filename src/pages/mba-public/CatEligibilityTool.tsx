@@ -10,7 +10,9 @@ import LoginGate from "@/components/leads/LoginGate";
 import { useSignedIn } from "@/lib/loginGate";
 import WhatsAppShare from "@/components/predictors/WhatsAppShare";
 import { bucket, trackEvent } from "@/lib/analytics";
-import EligibilityForm from "@/components/mba-public/EligibilityForm";
+import CollegePredictorForm from "@/components/mba-public/CollegePredictorForm";
+import PredictorTierResults from "@/components/mba-public/PredictorTierResults";
+import PredictorPopups from "@/components/mba-public/PredictorPopups";
 import EligibilityResults from "@/components/mba-public/EligibilityResults";
 import ThresholdTable from "@/components/mba-public/ThresholdTable";
 import {
@@ -46,9 +48,12 @@ import {
   INSTITUTES_ON_LATEST_BATCH,
   INSTITUTES_WITH_LATEST_POLICY,
   LAST_VERIFIED_ISO,
+  LATEST_POLICY_BATCH,
+  PREVIOUS_POLICY_BATCH,
   formatDay,
   MBA_INSTITUTES,
   breadcrumbJsonLd,
+  catYearForBatch,
   faqJsonLd,
   howToJsonLd,
   institutePath,
@@ -56,10 +61,19 @@ import {
   joinNames,
   mbaCrumbs,
   overallRange,
+  thresholdRows,
   type Faq,
   type HowToStep,
 } from "@/lib/mbaPublic";
 import { MBA_PATHS, MBA_PERCENTILES, percentilePath } from "@/lib/mbaRoutes.mjs";
+import { SNAPSHOT_PREDICTOR_DATA, TIER_LABEL, predictColleges, tierCounts, type PredictorOutput } from "@/lib/catCollegePredictor";
+import {
+  EMPTY_PROFILE_EXTRAS,
+  validatePredictorProfile,
+  type PredictorProfile,
+  type ProfileExtrasDraft,
+  type ProfileExtrasErrors,
+} from "@/lib/mbaProfileInput";
 import { absoluteUrl } from "@/lib/siteUrl.mjs";
 import { readNumberParam } from "@/lib/predictorPrefill";
 
@@ -72,6 +86,19 @@ const UPDATED_ISO = catPageUpdated(BUILD_DATE, LAST_VERIFIED_ISO);
 const NOTED = MBA_INSTITUTES.filter((i) => i.cutoffNotes);
 
 const YEAR = CAT_LATEST.year;
+
+/** Batch names from the data, so the FAQ moves to the next cycle with it. */
+const BATCH_NOW = LATEST_POLICY_BATCH;
+const BATCH_BEFORE = PREVIOUS_POLICY_BATCH;
+const MOSTLY_PREVIOUS = INSTITUTES_ON_LATEST_BATCH.length * 2 < COUNT;
+/** An IIM whose latest policy has no NC-OBC row (IIM Shillong, while it holds), for the "Can't tell" FAQ. */
+const NO_NC_OBC_ROW = (() => {
+  const lacking = MBA_INSTITUTES.flatMap((i) => {
+    const row = thresholdRows(i, "NC-OBC", false)[0];
+    return row && row.records.length === 0 ? [{ slug: i.slug, name: i.shortName, batch: row.policyBatch }] : [];
+  });
+  return lacking.find((x) => x.slug === "iim-shillong") ?? lacking[0] ?? null;
+})();
 const CRUMBS = mbaCrumbs({ name: "CAT college predictor" });
 
 const STEPS: HowToStep[] = [
@@ -81,7 +108,7 @@ const STEPS: HowToStep[] = [
   },
   {
     name: "Pick category, PwD and gender",
-    text: "IIMs publish separate minimums for General, EWS, NC-OBC, SC and ST, for PwD candidates, and some for men and women.",
+    text: "IIMs publish separate minimums for General, EWS, NC-OBC, SC and ST, for PwD candidates, and some for men and women. A policy can also set a lower minimum with work experience, so add your months if you have any.",
   },
   {
     name: "Check against every IIM",
@@ -104,7 +131,7 @@ const READING: { label: string; body: string }[] = [
   },
   {
     label: "Can't tell yet",
-    body: "The policy needs something you did not enter (a sectional percentile or your gender), or it publishes no minimum for your category. Add the missing detail or read the policy linked in the result.",
+    body: "The policy needs something you did not enter (a sectional percentile, your gender or your work experience), or it publishes no minimum for your category. Add the missing detail or read the policy linked in the result.",
   },
 ];
 const PERCENTILE_LINKS = MBA_PERCENTILES.filter((p) => isPublished(percentilePath(p))).map((p) => ({
@@ -131,11 +158,13 @@ const FAQS: Faq[] = [
   },
   {
     q: "What does 'Can't tell yet' mean in my result?",
-    a: "Either the IIM sets a minimum for a section you left blank, it publishes no minimum for your category (for example IIM Shillong has no NC-OBC row in its 2026-28 policy), or it sets gender-specific minimums and you did not give your gender. Fill in the missing detail and check again, or read the policy linked in the result.",
+    a: `Either the IIM sets a minimum for a section you left blank, it publishes no minimum for your category${NO_NC_OBC_ROW ? ` (for example ${NO_NC_OBC_ROW.name} has no NC-OBC row in its ${NO_NC_OBC_ROW.batch} policy)` : ""}, it sets gender-specific minimums and you did not give your gender, or it sets a lower minimum with work experience and the answer depends on the months you left blank. Fill in the missing detail and check again, or read the policy linked in the result.`,
   },
   {
-    q: "Why are most thresholds from the 2026-28 policy and not 2027-29?",
-    a: `${PUBLISHED} have published policies for the 2027-29 batch (CAT 2026); the predictor uses 2027-29 minimums for ${LATEST}. For the other IIMs it uses the latest minimums we hold, from the 2026-28 policy (CAT 2025), and each row shows which batch it comes from. Thresholds can change when a new policy is released.`,
+    q: MOSTLY_PREVIOUS
+      ? `Why are most thresholds from the ${BATCH_BEFORE} policy and not ${BATCH_NOW}?`
+      : `Why are some thresholds still from the ${BATCH_BEFORE} policy?`,
+    a: `${PUBLISHED} have published policies for the ${BATCH_NOW} batch (CAT ${catYearForBatch(BATCH_NOW)}); the predictor uses ${BATCH_NOW} minimums for ${LATEST}. For the other IIMs it uses the latest minimums we hold, from the ${BATCH_BEFORE} policy (CAT ${catYearForBatch(BATCH_BEFORE)}), and each row shows which batch it comes from. Thresholds can change when a new policy is released.`,
   },
   {
     q: "If I score exactly the minimum, do I pass?",
@@ -162,11 +191,24 @@ function eligibilityShareSummary(result: EligibilityResponse): string {
   return `My CAT check: I clear the published minimum percentiles at ${meets_minimum} of ${total} IIM programmes checked. Check yours against every IIM's official minimum:`;
 }
 
+/** How many roster colleges the all-colleges list covers (0 until the data lands). */
+const ROSTER_COUNT = SNAPSHOT_PREDICTOR_DATA.roster.length;
+
+/** Share text for the all-colleges list: tier counts only, never the student's figures. */
+function predictorShareSummary(output: PredictorOutput): string {
+  const c = tierCounts(output);
+  const parts = (["SAFER", "TARGET", "DREAM", "PROFILE_BASED"] as const).filter((t) => c[t] > 0).map((t) => `${c[t]} ${TIER_LABEL[t]}`);
+  return `I checked my CAT profile against the published criteria of ${output.rows.length} MBA colleges${parts.length ? ` (${parts.join(", ")})` : ""}. Check yours:`;
+}
+
 export default function CatEligibilityTool() {
   const signedIn = useSignedIn();
   const [draft, setDraft] = useState<EligibilityDraft>(EMPTY_DRAFT);
   const [errors, setErrors] = useState<EligibilityErrors>({});
   const [result, setResult] = useState<EligibilityResponse | null>(null);
+  const [extras, setExtras] = useState<ProfileExtrasDraft>(EMPTY_PROFILE_EXTRAS);
+  const [extraErrors, setExtraErrors] = useState<ProfileExtrasErrors>({});
+  const [prediction, setPrediction] = useState<{ output: PredictorOutput; profile: PredictorProfile } | null>(null);
   const check = useEligibilityCheck();
   const resultRef = useRef<HTMLDivElement>(null);
   const formRef = useRef<HTMLHeadingElement>(null);
@@ -189,9 +231,21 @@ export default function CatEligibilityTool() {
 
   const submit = () => {
     const { input, errors: found } = validateDraft(draft);
+    const v2 = validatePredictorProfile(draft, extras);
     setErrors(found);
-    if (!input) return;
+    setExtraErrors(v2.errors);
+    if (!input || !v2.profile) return;
     saveLastEligibilityInput(input);
+    // The all-colleges list (2.0) is computed here from the bundled criteria, so it
+    // shows even when the IIM checker cannot be reached.
+    const output = predictColleges(v2.profile);
+    setPrediction({ output, profile: v2.profile });
+    trackEvent("mba_college_predictor_used", {
+      tool: "cat_predictor_v2",
+      percentile_bucket: bucket(v2.profile.overall),
+      results: output.groups.SAFER.length + output.groups.TARGET.length,
+    });
+    requestAnimationFrame(() => resultRef.current?.scrollIntoView?.({ behavior: "smooth", block: "start" }));
     check.mutate(input, {
       onSuccess: (data) => {
         setResult(data);
@@ -257,11 +311,21 @@ export default function CatEligibilityTool() {
         <Container className="mt-6 space-y-12">
           <Card>
             <h2 ref={formRef} className="scroll-mt-28 font-[Poppins] text-[18px] font-semibold">Check your percentile</h2>
+            {ROSTER_COUNT > 0 && (
+              <p className="mt-1 text-[13px] leading-6 text-slate-600">
+                One check, two results: every IIM&rsquo;s published minimums, and the all-colleges list (2.0) that places{" "}
+                {ROSTER_COUNT} IIMs, IIT schools, government and private B-schools and Dubai campuses in Dream, Target,
+                Profile-based and Safer tiers from each college&rsquo;s own published criteria.
+              </p>
+            )}
             <div className="mt-4">
-              <EligibilityForm
+              <CollegePredictorForm
                 draft={draft}
+                extras={extras}
                 errors={errors}
+                extraErrors={extraErrors}
                 onChange={setDraft}
+                onExtrasChange={setExtras}
                 onSubmit={submit}
                 pending={check.isPending}
               />
@@ -281,15 +345,20 @@ export default function CatEligibilityTool() {
             )}
           </Card>
 
-          {result && (
+          {(result || prediction) && (
             <div ref={resultRef} className="scroll-mt-24 space-y-8">
               <LoginGate
                 tool="cat_eligibility"
-                search={{ exam: "CAT", tool: "College Predictor", summary: eligibilityShareSummary(result) }}
+                search={{
+                  exam: "CAT",
+                  tool: "College Predictor",
+                  summary: result ? eligibilityShareSummary(result) : prediction ? predictorShareSummary(prediction.output) : "",
+                }}
                 title="Your IIM list is ready"
                 message="Log in free with your mobile number to see which IIMs' minimums your percentile clears. It takes 20 seconds and your result opens right here."
                 button="Log in to see my IIM list"
               >
+              {result && (
               <Section title="Your result">
                 <WhatsAppShare
                   summary={eligibilityShareSummary(result)}
@@ -297,12 +366,43 @@ export default function CatEligibilityTool() {
                   predictor="cat_eligibility_tool"
                   className="mb-5"
                 />
+                {prediction && (
+                  <a
+                    href="#all-colleges"
+                    className="mb-5 flex items-center justify-between gap-3 rounded-xl border border-blue-200 bg-blue-50 px-4 py-3 text-[14px] font-semibold text-blue-800 hover:bg-blue-100"
+                  >
+                    <span>
+                      See all {prediction.output.rows.length} colleges: IIMs, IITs, FMS, private B-schools and Dubai
+                    </span>
+                    <span aria-hidden>↓</span>
+                  </a>
+                )}
                 <EligibilityResults response={result} institutePathFor={institutePath} />
               </Section>
+              )}
+              {prediction && (
+                <Section
+                  id="all-colleges"
+                  title="All colleges: IIMs, IITs, FMS, private B-schools and Dubai"
+                  lead={
+                    <p>
+                      Each college placed by its own published criteria for your category, PwD status, gender, work
+                      experience and academics. Tiers are rules, not odds.
+                    </p>
+                  }
+                >
+                  <PredictorTierResults
+                    output={prediction.output}
+                    overallPercentile={prediction.profile.overall}
+                    graduationBasis={prediction.profile.graduationBasis}
+                    announce={signedIn}
+                  />
+                </Section>
+              )}
               </LoginGate>
               {signedIn && (
                 <QuickLeadForm
-                  intent={`CAT college predictor: ${eligibilityShareSummary(result)}`}
+                  intent={`CAT college predictor: ${result ? eligibilityShareSummary(result) : prediction ? predictorShareSummary(prediction.output) : ""}`}
                   course="MBA"
                   exam="CAT"
                   formId="cat_eligibility_result"
@@ -397,6 +497,8 @@ export default function CatEligibilityTool() {
 
           <MbaConversion intent="CAT college predictor enquiry" formId="cat_college_predictor_page" />
         </Container>
+        {/* Admin-managed pop-ups after the 2.0 results render (pc:predictor-results). */}
+        <PredictorPopups />
       </PageShell>
     </>
   );

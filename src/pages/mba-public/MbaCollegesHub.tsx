@@ -177,7 +177,7 @@ export default function MbaCollegesHub() {
             {isPublished(MBA_PATHS.compare) && (
               <p className="mt-3 text-[13.5px]">
                 <Link to={MBA_PATHS.compare} className="font-medium text-[#2F43F2] hover:underline">
-                  Compare up to four of these colleges side by side
+                  Compare up to five of these colleges side by side
                 </Link>
               </p>
             )}

@@ -606,6 +606,7 @@ const TOOLS: LinkItem[] = [
   { to: MBA_PATHS.pyqPapers, label: "CAT previous year papers", detail: "Actual papers as free timed tests in the app" },
   { to: MBA_PATHS.compare, label: "Compare MBA colleges", detail: "Fees, median salary and CAT figures side by side" },
   { to: MBA_PATHS.roiCalculator, label: "MBA fees and ROI calculator", detail: "EMI, total cost and payback" },
+  { to: MBA_PATHS.bestRoi, label: "Best ROI MBA colleges", detail: "Published median salary ÷ total fee, ranked" },
   { to: MBA_PATHS.deadlines, label: "MBA admission deadlines", detail: "Official application and exam dates" },
 ];
 

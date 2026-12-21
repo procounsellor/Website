@@ -209,7 +209,7 @@ const policyPoint = (c: MbaCollege | undefined, says: RegExp, text: string): Pol
   return c && rec ? { c, text, batch: rec.policyBatch, source: rec.source } : null;
 };
 
-/** The General, non-PwD overall figure an IIM places applicants by (male/all-gender row). */
+/** The General, non-PwD overall figure an IIM places applicants by (male/all-gender row, without work experience). */
 const generalOverall = (c: MbaCollege | undefined): number | null => {
   if (!c) return null;
   const rows = thresholdRows(c, "General", false);
@@ -1460,7 +1460,7 @@ export const MBA_GUIDES: MbaGuide[] = [
       {
         q: "Can I get into an IIM with 90 percentile?",
         a: IIM_AT_OR_BELOW_90.length
-          ? `${IIM_AT_OR_BELOW_90.length} of the ${IIM_COUNT} IIMs we track publish a General overall minimum of 90 or below (for men, where the policy splits by gender), so 90 can make you eligible for consideration there if your sectional percentiles clear their minimums too. Interview calls usually need more, and composite scores decide who is shortlisted.`
+          ? `${IIM_AT_OR_BELOW_90.length} of the ${IIM_COUNT} IIMs we track publish a General overall minimum of 90 or below (the figure for men without work experience, where the policy sets separate ones), so 90 can make you eligible for consideration there if your sectional percentiles clear their minimums too. Interview calls usually need more, and composite scores decide who is shortlisted.`
           : "A 90 percentile clears some IIMs' published minimums, but interview calls usually need more, and composite scores decide who is shortlisted.",
       },
       {
@@ -1587,7 +1587,7 @@ export const MBA_GUIDES: MbaGuide[] = [
       {
         q: "Is 90 percentile good in CAT?",
         a: IIM_AT_OR_BELOW_90.length
-          ? `It clears the published General overall minimum at ${IIM_AT_OR_BELOW_90.length} of the ${IIM_COUNT} IIMs we track (for men, where the policy splits by gender), subject to sectional minimums, and many other B-schools. Interview calls at most IIMs usually need more.`
+          ? `It clears the published General overall minimum at ${IIM_AT_OR_BELOW_90.length} of the ${IIM_COUNT} IIMs we track (the figure for men without work experience, where the policy sets separate ones), subject to sectional minimums, and many other B-schools. Interview calls at most IIMs usually need more.`
           : "It clears some IIMs' published minimums and many other B-schools' figures. Interview calls at most IIMs usually need more.",
       },
       {

@@ -477,3 +477,147 @@ describe("composite/ (IIM shortlisting formulas)", () => {
     expect(snap.composite.map((c) => c.slug)).toEqual(snap.institutes.map((i) => i.slug).sort());
   });
 });
+
+describe("admission-criteria/ and predictor-roster.json (CAT College Predictor 2.0)", () => {
+  const src = (title: string, retrievedAt = "2026-12-20") => ({ title, url: `https://example.ac.in/${encodeURIComponent(title)}`, retrievedAt });
+  const criterion = (over: Record<string, unknown> = {}) => ({
+    kind: "min_percentile",
+    gate: "minimum_eligibility",
+    batch: "2027-29",
+    category: "General",
+    pwd: false,
+    gender: null,
+    minWorkExMonths: null,
+    overall: 85,
+    varc: 75,
+    dilr: null,
+    qa: null,
+    metric: null,
+    scale: null,
+    value: null,
+    source: src("Policy"),
+    quote: "VERBATIM minimum 85",
+    verified: true,
+    note: null,
+    ...over,
+  });
+  const criteriaFile = (over: Record<string, unknown> = {}) => ({
+    slug: "test-school",
+    name: "Test School of Management",
+    segment: "private",
+    programme: "PGDM",
+    admissionBatch: "2027-29",
+    catYear: 2026,
+    acceptsCat: true,
+    acceptsCatSource: src("Admissions page"),
+    otherExams: ["XAT 2027"],
+    academicMinimums: { graduationPct: 50, reservedGraduationPct: 45, otherRules: ["Reserved figure applies to SC and ST candidates."], finalYearAllowed: true, source: src("Eligibility page"), quote: "VERBATIM 50%" },
+    criteria: [criterion()],
+    noCutoffReason: null,
+    lastReviewedAt: "2026-12-21",
+    staleAfterDays: 400,
+    notes: [],
+    ...over,
+  });
+  const roster = [
+    { slug: "test-school", segment: "private", profileSlug: "test-school", dubaiSlug: null, displayOrder: 2 },
+    { slug: "no-file-yet", segment: "government", profileSlug: null, dubaiSlug: null, displayOrder: 1 },
+  ];
+
+  it("emits criteria without quotes, the roster in display order and a verification list", () => {
+    const snap = buildMbaSnapshot({
+      ...fixture(),
+      admissionCriteria: [{ slug: "test-school", data: criteriaFile() }],
+      predictorRoster: roster,
+      asOf: "2026-12-21",
+    });
+    expect(JSON.stringify(snap.admissionCriteria)).not.toContain("VERBATIM");
+    // File-level working notes stay in the data repo.
+    expect(snap.admissionCriteria[0]).not.toHaveProperty("notes");
+    expect(snap.admissionCriteria).toHaveLength(1);
+    expect(snap.admissionCriteria[0].academicMinimums?.verified).toBe(true);
+    expect(snap.admissionCriteria[0].criteria[0]).toMatchObject({ overall: 85, varc: 75, verified: true, source: { retrievedAt: "2026-12-20" } });
+    expect(snap.predictorRoster.map((r: { slug: string }) => r.slug)).toEqual(["no-file-yet", "test-school"]);
+    expect(snap.verificationAsOf).toBe("2026-12-21");
+    const [missing, school] = snap.verification;
+    expect(missing).toEqual({ slug: "no-file-yet", name: null, segment: "government", hasCriteria: false, fields: [] });
+    expect(school.hasCriteria).toBe(true);
+    expect(school.fields.map((f: { field: string }) => f.field)).toEqual(["acceptsCat", "academicMinimums", "criteria[0]"]);
+    expect(school.fields[2]).toMatchObject({ verified: true, batch: "2027-29", stale: false, retrievedAt: "2026-12-20", sourceUrl: expect.stringMatching(/^https:/) });
+  });
+
+  it("marks a read older than staleAfterDays on the generation date as stale", () => {
+    const old = criteriaFile({ criteria: [criterion({ batch: "2021-23", kind: "past_closing_percentile", gate: "admission", source: src("Disclosure 2021", "2025-11-01") })] });
+    const snap = buildMbaSnapshot({ ...fixture(), admissionCriteria: [{ slug: "test-school", data: old }], predictorRoster: roster, asOf: "2026-12-21" });
+    const field = snap.verification[1].fields[2];
+    expect(field).toMatchObject({ batch: "2021-23", stale: true });
+    // Exactly staleAfterDays old is not yet stale.
+    const edge = criteriaFile({ criteria: [criterion({ source: src("Policy", "2025-11-16") })] });
+    const snap2 = buildMbaSnapshot({ ...fixture(), admissionCriteria: [{ slug: "test-school", data: edge }], predictorRoster: roster, asOf: "2026-12-21" });
+    expect(snap2.verification[1].fields[2].stale).toBe(false);
+  });
+
+  it("leaves out an invalid file (it stays in the roster as not verified) and tolerates no data at all", () => {
+    const bad = [
+      criteriaFile({ criteria: [criterion({ verified: false, note: null })] }),
+      criteriaFile({ criteria: [criterion({ kind: "composite_cutoff", overall: null, varc: null, metric: "Score", scale: 100, value: 120 })] }),
+      criteriaFile({ acceptsCat: false, criteria: [criterion()] }),
+      criteriaFile({ criteria: [], noCutoffReason: null }),
+      criteriaFile({ criteria: [criterion({ batch: "2027-30" })] }),
+      criteriaFile({ slug: "other" }),
+    ];
+    for (const data of bad) {
+      const snap = buildMbaSnapshot({ ...fixture(), admissionCriteria: [{ slug: "test-school", data }], predictorRoster: roster, asOf: "2026-12-21" });
+      expect(snap.admissionCriteria).toHaveLength(0);
+      expect(snap.verification[1]).toMatchObject({ slug: "test-school", hasCriteria: false });
+    }
+    const none = buildMbaSnapshot({ ...fixture(), asOf: "2026-12-21" });
+    expect(none.admissionCriteria).toEqual([]);
+    expect(none.predictorRoster).toEqual([]);
+    expect(none.verification).toEqual([]);
+  });
+
+  it("keeps an unverified criterion with its note, and drops a duplicate or malformed roster entry", () => {
+    const unverified = criteriaFile({ criteria: [criterion({ verified: false, note: "Batch uncertain.", quote: undefined })] });
+    const snap = buildMbaSnapshot({
+      ...fixture(),
+      admissionCriteria: [{ slug: "test-school", data: unverified }],
+      predictorRoster: [...roster, { ...roster[0], displayOrder: 9 }, { slug: "Bad Slug", segment: "iim", displayOrder: 3 }],
+      asOf: "2026-12-21",
+    });
+    expect(snap.admissionCriteria[0].criteria[0]).toMatchObject({ verified: false, note: "Batch uncertain." });
+    expect(snap.predictorRoster).toHaveLength(2);
+    expect(snap.verification[1].fields[2].verified).toBe(false);
+  });
+
+  it("main() reads both from the data directory, and works without them", async () => {
+    const dir = mkdtempSync(join(tmpdir(), "mba-snap-"));
+    mkdirSync(join(dir, "data", "programs"), { recursive: true });
+    mkdirSync(join(dir, "data", "admission-criteria"), { recursive: true });
+    const data = fixture();
+    writeFileSync(join(dir, "data", "cat_exam.json"), JSON.stringify(data.catExam));
+    writeFileSync(join(dir, "data", "programs", "iim-test.json"), JSON.stringify(data.programs[0].data));
+    writeFileSync(join(dir, "data", "admission-criteria", "test-school.json"), JSON.stringify(criteriaFile()));
+    writeFileSync(join(dir, "data", "predictor-roster.json"), JSON.stringify(roster));
+    const tsPath = join(dir, "mbaSnapshot.ts");
+    const result = await main({ dataDir: join(dir, "data"), tsPath, routesPath: join(dir, "routes.json"), capPath: join(dir, "cap.ts") });
+    expect(result.written).toBe(true);
+    const text = readFileSync(tsPath, "utf8");
+    expect(text).toContain('"predictorRoster"');
+    expect(text).toContain('"test-school"');
+    expect(text).not.toContain("VERBATIM");
+  });
+
+  it("the committed snapshot: every roster college has a verification entry, every criterion a source and batch", () => {
+    const snap = MBA_SNAPSHOT;
+    expect(snap.verification.map((v) => v.slug)).toEqual(snap.predictorRoster.map((r) => r.slug));
+    for (const c of snap.admissionCriteria) {
+      expect(JSON.stringify(c)).not.toContain('"quote"');
+      for (const r of c.criteria) {
+        expect(r.batch).toMatch(/^\d{4}-\d{2}$/);
+        expect(r.source.url).toMatch(/^https?:\/\//);
+        expect(r.source.retrievedAt).toMatch(/^\d{4}-\d{2}-\d{2}$/);
+      }
+    }
+  });
+});

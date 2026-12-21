@@ -157,7 +157,8 @@ export default function Cat2026Result() {
             ) : (
               <p>
                 The CAT 2026 result has not been declared yet. The CAT Centre says it is likely by the first week of January
-                2027, with scorecards in your login on iimcat.ac.in. Response sheets and the provisional answer key came out
+                2027, and your scorecard, with your scaled score and percentile for each section and overall, will be in your
+                login on iimcat.ac.in. Response sheets and the provisional answer key came out
                 on 3 December 2026 and objections closed on 10 December; the final answer key comes next.
               </p>
             )

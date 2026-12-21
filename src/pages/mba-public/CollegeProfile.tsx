@@ -14,7 +14,7 @@ import {
 } from "@/components/mba-public/PartnerCollegeUi";
 import PageSEO from "@/components/SEO/PageSEO";
 import { LeadHooks } from "@/components/mba-public/LeadHooks";
-import { CollegeTabNav, CutoffMinimums, OnThisPage, ProgramFacts, SelectionSteps } from "@/components/mba-public/CollegeSections";
+import { CollegeTabNav, CutoffMinimums, OnThisPage, ProgramFacts, SelectionSteps, WhyChooseSection } from "@/components/mba-public/CollegeSections";
 import {
   Cite,
   Container,
@@ -83,6 +83,7 @@ import {
   percentilePath,
   specialisationPath,
 } from "@/lib/mbaRoutes.mjs";
+import { whyChooseSection } from "@/lib/mbaWhyChoose";
 
 /** The partner page's key numbers: only figures the page already shows, each from its official source. */
 function keyStats(inst: MbaCollege, main: ProgramDetail | undefined): KeyStat[] {
@@ -152,6 +153,7 @@ function Page({ inst }: { inst: MbaCollege }) {
   const generalOverall = general ? Math.min(...general.records.map((r) => r.overall ?? Infinity)) : null;
   const band = bandFor(Number.isFinite(generalOverall ?? NaN) ? generalOverall : null);
   const nirf = nirfFor(inst);
+  const why = whyChooseSection(inst);
   const faqs = buildFaqs(inst, partner !== null);
   const batch = general?.policyBatch ?? inst.cutoffs[0]?.policyBatch;
   // Says up front whether the figure is last cycle's, so the first sentence never passes it off as CAT 2026's.
@@ -213,6 +215,7 @@ function Page({ inst }: { inst: MbaCollege }) {
   const title = `${inst.shortName}: Admission 2027, ${acceptsCat ? "CAT Cut-off, " : ""}Fees and Placements`;
   const tocItems = [
     { id: "overview", label: "At a glance", show: true },
+    { id: "why-choose", label: `Why choose ${inst.shortName}`, show: why.length > 0 },
     { id: "minimums", label: "CAT percentile required", show: codes.length > 0 },
     { id: "selection", label: "Selection process", show: inst.selectionProcess.length > 0 },
     { id: "programmes", label: "Fees and salaries", show: true },
@@ -410,6 +413,8 @@ function Page({ inst }: { inst: MbaCollege }) {
               </tbody>
             </TableWrap>
           </Section>
+
+          <WhyChooseSection shortName={inst.shortName} bullets={why} />
 
           {codes.length > 0 && (
             <Section

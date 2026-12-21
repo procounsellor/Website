@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState, type FormEvent } from "react";
 import { readNumberParam } from "@/lib/predictorPrefill";
 import { Link } from "react-router-dom";
 import { MBA_CATEGORIES, type MbaCategory } from "@/api/mba";
-import { institutePath } from "@/lib/mbaPublic";
+import { LATEST_POLICY_BATCH, institutePath } from "@/lib/mbaPublic";
 import { MBA_PATHS, percentilePath } from "@/lib/mbaRoutes.mjs";
 import { bandFor, minimumsFor, verdictFor, type Verdict } from "@/lib/percentileQuickCheck";
 import { bucket, trackEvent } from "@/lib/analytics";
@@ -152,7 +152,7 @@ export default function PercentileQuickCheck() {
           <p className="mt-4 max-w-3xl text-[12.5px] leading-5 text-slate-500">
             A minimum is the lowest percentile an IIM will consider, not the score at which its calls close. Sectional
             minimums, academics and work experience also count; the two tools below check them. Each IIM&rsquo;s latest
-            published policy is used: the 2027-29 minimums where out, otherwise last year&rsquo;s.
+            published policy is used: the {LATEST_POLICY_BATCH} minimums where out, otherwise last year&rsquo;s.
           </p>
           <div className="mt-4 flex flex-wrap gap-3">
             <Link

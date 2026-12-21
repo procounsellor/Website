@@ -18,6 +18,7 @@ import {
   type CollegeKind,
   type CollegeSummary,
   type EligibilityResponse,
+  type EligibilityResult,
   type EligibilityStatus,
 } from '@/api/mba';
 import { useMbaShell } from '@/lib/mbaShellContext';
@@ -25,10 +26,13 @@ import { bucket, trackEvent } from '@/lib/analytics';
 import {
   EMPTY_DRAFT,
   draftFromInput,
+  instituteEligibility,
   loadLastEligibilityInput,
+  resultsBySlug,
   saveLastEligibilityInput,
   validateDraft,
   type EligibilityDraft,
+  type InstituteEligibility,
   type EligibilityErrors,
 } from '@/lib/mbaEligibilityInput';
 import { formatDay, formatInr, institutePath, isPublished } from '@/lib/mbaPublic';
@@ -40,15 +44,23 @@ const STATUS_CHIP: Record<EligibilityStatus, { label: string; cls: string }> = {
   below_minimum: { label: 'Below minimum', cls: 'bg-rose-50 text-rose-700 border-rose-200' },
 };
 
-/** Best status across an institute's programmes (meets > unknown > below). */
-function statusBySlug(res: EligibilityResponse | null): Map<string, EligibilityStatus> {
-  const rank: Record<EligibilityStatus, number> = { meets_minimum: 0, unknown: 1, below_minimum: 2 };
-  const out = new Map<string, EligibilityStatus>();
-  for (const r of res?.results ?? []) {
-    const prev = out.get(r.slug);
-    if (!prev || rank[r.status] < rank[prev]) out.set(r.slug, r.status);
-  }
-  return out;
+/**
+ * The chip names the programme it is for when an institute has several: the
+ * flagship's status ("Meets minimum · PGP"), or, without a flagship, the most
+ * conservative one and how far it reaches.
+ */
+function chipLabel(e: InstituteEligibility, programmesListed: number): string {
+  const label = STATUS_CHIP[e.status].label;
+  if (e.programmes <= 1 && programmesListed <= 1) return label;
+  if (e.flagship) return e.programCode ? `${label} · ${e.programCode}` : label;
+  return e.status === 'meets_minimum' ? `${label} · all programmes` : `${label} · at least one programme`;
+}
+
+function chipTitle(e: InstituteEligibility): string | undefined {
+  if (e.programmes <= 1) return e.programCode ? `For ${e.programCode}, the programme with published minimums.` : undefined;
+  return e.flagship
+    ? `For the flagship programme${e.programCode ? ` (${e.programCode})` : ''}. ${e.programmes - 1} other programme${e.programmes === 2 ? ' is' : 's are'} in the full result.`
+    : `Summarises ${e.programmes} programmes; see the full result for each.`;
 }
 
 function useDebounced<T>(value: T, ms: number): T {
@@ -142,16 +154,17 @@ function CollegeDetailsAction({ inst, onOpen }: { inst: CollegeSummary; onOpen: 
 
 function InstituteCard({
   inst,
-  status,
+  results,
   saved,
   onOpen,
 }: {
   inst: CollegeSummary;
-  status: EligibilityStatus | undefined;
+  results: EligibilityResult[] | undefined;
   saved: boolean;
   onOpen: () => void;
 }) {
   const main = inst.programs[0];
+  const eligibility = results ? instituteEligibility(results, inst.programs.map((p) => p.code)) : null;
   const kindLabel = inst.kind === 'iim' ? 'IIM' : (inst.type && TYPE_LABEL[inst.type]) || null;
   return (
     <article className="ss-panel flex flex-col gap-3 p-4">
@@ -163,9 +176,12 @@ function InstituteCard({
             {kindLabel && ` · ${kindLabel}`}
           </p>
         </div>
-        {status && (
-          <span className={`shrink-0 rounded-full border px-2.5 py-0.5 font-[Poppins] text-[11px] font-semibold ${STATUS_CHIP[status].cls}`}>
-            {STATUS_CHIP[status].label}
+        {eligibility && (
+          <span
+            title={chipTitle(eligibility)}
+            className={`shrink-0 rounded-full border px-2.5 py-0.5 font-[Poppins] text-[11px] font-semibold ${STATUS_CHIP[eligibility.status].cls}`}
+          >
+            {chipLabel(eligibility, inst.programs.length)}
           </span>
         )}
       </div>
@@ -278,7 +294,7 @@ export default function MbaColleges() {
   const [result, setResult] = useState<EligibilityResponse | null>(null);
   const [showFull, setShowFull] = useState(false);
   const check = useEligibilityCheck();
-  const statuses = useMemo(() => statusBySlug(result), [result]);
+  const bySlug = useMemo(() => resultsBySlug(result?.results), [result]);
 
   const cities = list.data?.cities ?? [];
   const filtered = !!(q || city || kind);
@@ -435,7 +451,7 @@ export default function MbaColleges() {
               <InstituteCard
                 key={inst.slug}
                 inst={inst}
-                status={statuses.get(inst.slug)}
+                results={bySlug.get(inst.slug)}
                 saved={savedSlugs.has(inst.slug)}
                 onOpen={() => setOpenSlug(inst.slug)}
               />
@@ -443,7 +459,8 @@ export default function MbaColleges() {
           </div>
           <p className="font-[Poppins] text-[11.5px] text-[var(--neutral-500)]">
             Every figure comes from the institute&rsquo;s own documents; &ldquo;Not published&rdquo; means we found no
-            official number. Eligibility chips cover the IIMs&rsquo; published minimums only.
+            official number. Eligibility chips cover the IIMs&rsquo; published minimums only; where an IIM has several
+            programmes, the chip is for the programme it names (its flagship) and the full result lists the rest.
           </p>
         </>
       )}

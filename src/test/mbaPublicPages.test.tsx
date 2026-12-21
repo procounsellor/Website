@@ -35,6 +35,7 @@ import MbaGuidePage from "@/pages/mba-public/MbaGuidePage";
 import MbaResourcesHub from "@/pages/mba-public/MbaResourcesHub";
 import MbaCompare from "@/pages/mba-public/MbaCompare";
 import MbaRoiCalculator from "@/pages/mba-public/MbaRoiCalculator";
+import MbaRoiFinder from "@/pages/mba-public/MbaRoiFinder";
 import MbaDeadlines from "@/pages/mba-public/MbaDeadlines";
 import MbaEligibility from "@/pages/mba-public/MbaEligibility";
 import MbaCourses from "@/pages/mba-public/MbaCourses";
@@ -89,6 +90,7 @@ function MbaRoutes() {
       <Route path="/mba-colleges" element={<MbaCollegesHub />} />
       <Route path="/mba-colleges/iim-cutoffs" element={<IimCutoffs />} />
       <Route path="/mba-colleges/compare" element={<MbaCompare />} />
+      <Route path="/mba-colleges/best-roi" element={<MbaRoiFinder />} />
       <Route path="/mba-colleges/:slug" element={<MbaCollegeSlug />} />
       <Route path="/mba-colleges/:slug/shortlisting-criteria" element={<IimShortlistingCollege />} />
       <Route path="/mba-colleges/:slug/:tab" element={<CollegeTabPage />} />
@@ -167,9 +169,10 @@ describe("MBA route list", () => {
     }
   });
 
-  it("the MBA tools and planning pages are live: compare, ROI calculator, deadlines, eligibility, courses", () => {
+  it("the MBA tools and planning pages are live: compare, best ROI, ROI calculator, deadlines, eligibility, courses", () => {
     for (const r of [
       MBA_PATHS.compare,
+      MBA_PATHS.bestRoi,
       MBA_PATHS.roiCalculator,
       MBA_PATHS.deadlines,
       MBA_PATHS.eligibility,
@@ -253,6 +256,18 @@ describe("MBA tools", () => {
     expect(screen.getByRole("heading", { level: 2, name: /How do IIM Ahmedabad, IIM Bangalore, IIM Calcutta compare\?/ })).toBeInTheDocument();
     expect(screen.getAllByText(/a year \(\d{4}\)/).length).toBeGreaterThan(0);
     expect(hrefs().some((h) => h.startsWith("https://wa.me/"))).toBe(true);
+  });
+
+  it("the compare page takes five colleges from the URL and drops a sixth", async () => {
+    renderAt(`${MBA_PATHS.compare}?c=iim-ahmedabad,iim-bangalore,iim-calcutta,iim-lucknow,iim-kozhikode,iim-indore`);
+    await waitFor(() =>
+      expect(
+        screen.getByRole("heading", { level: 2, name: /How do IIM Ahmedabad, IIM Bangalore, IIM Calcutta, IIM Lucknow, IIM Kozhikode compare\?/ }),
+      ).toBeInTheDocument(),
+    );
+    expect(screen.queryByRole("heading", { level: 2, name: /IIM Indore/ })).toBeNull();
+    expect(screen.getAllByRole("columnheader")).toHaveLength(6);
+    expect(screen.getByRole("combobox", { name: /You are comparing 5 colleges, the most at once/ })).toBeDisabled();
   });
 
   it("a college profile links to the comparison", () => {

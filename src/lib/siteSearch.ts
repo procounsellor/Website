@@ -109,6 +109,7 @@ const PAGES: Page[] = [
   ["MBA eligibility", "Who can apply to MBA programmes", "/mba-eligibility", "admission", "mba eligibility criteria graduation percentage", 8],
   ["MBA fees", "Fees of MBA colleges compared", "/mba-fees", "admission", "mba fees fee structure cost pgdm", 9],
   ["MBA fees and ROI calculator", "Fees against expected salary", "/mba-fees-roi-calculator", "admission", "mba fees roi calculator loan salary", 7],
+  ["Best ROI MBA colleges", "Programmes ranked by median salary to fee", "/mba-colleges/best-roi", "admission", "best roi mba colleges return on investment fee salary", 7],
   ["MBA placements", "Placement reports of MBA colleges", "/mba-placements", "admission", "mba placements salary package", 8],
   ["MBA scholarships", "Scholarships for MBA students", "/mba-resources/mba-scholarships", "admission", "mba scholarship scholarships financial aid", 9],
   ["MBA counselling", "Free counselling for MBA admission", "/mba-counselling", "admission", "mba counselling admission pgdm", 8],

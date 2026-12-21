@@ -99,10 +99,13 @@ describe("compare URL state (src/lib/mbaCompare.ts)", () => {
     for (const s of DEFAULT_COMPARE) expect(valid.has(s)).toBe(true);
   });
 
-  it("parses ?c= into valid, unique slugs, at most four", () => {
+  it("parses ?c= into valid, unique slugs, at most five", () => {
+    expect(MAX_COMPARE).toBe(5);
     expect(parseCompareParam(" IIM-Ahmedabad,iim-ahmedabad,,not-a-college,fms-delhi", valid)).toEqual(["iim-ahmedabad", "fms-delhi"]);
-    const five = [...valid].slice(0, 5).join(",");
-    expect(parseCompareParam(five, valid)).toHaveLength(MAX_COMPARE);
+    const six = [...valid].slice(0, 6);
+    expect(parseCompareParam(six.slice(0, 5).join(","), valid)).toEqual(six.slice(0, 5));
+    expect(parseCompareParam(six.join(","), valid)).toEqual(six.slice(0, 5));
+    expect(compareSearch(six)).toBe(`?c=${six.slice(0, 5).join(",")}`);
     expect(parseCompareParam(null, valid)).toEqual([]);
   });
 
@@ -123,13 +126,16 @@ describe("compare URL state (src/lib/mbaCompare.ts)", () => {
     );
   });
 
-  it("adds up to four and removes", () => {
+  it("adds up to five, ignores a sixth, and removes", () => {
     let s = ["a"];
     s = addToSelection(s, "a");
     expect(s).toEqual(["a"]);
     s = addToSelection(addToSelection(addToSelection(s, "b"), "c"), "d");
-    expect(addToSelection(s, "e")).toEqual(["a", "b", "c", "d"]);
-    expect(removeFromSelection(s, "b")).toEqual(["a", "c", "d"]);
+    s = addToSelection(s, "e");
+    expect(s).toEqual(["a", "b", "c", "d", "e"]);
+    expect(addToSelection(s, "f")).toEqual(["a", "b", "c", "d", "e"]);
+    expect(removeFromSelection(s, "b")).toEqual(["a", "c", "d", "e"]);
+    expect(addToSelection(removeFromSelection(s, "b"), "f")).toEqual(["a", "c", "d", "e", "f"]);
   });
 });
 

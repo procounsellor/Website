@@ -125,7 +125,7 @@ export const PREDICTORS: PredictorItem[] = [
     title: "Compare MBA Colleges",
     exam: "CAT / MBA",
     description:
-      "Put up to four IIMs and B-schools side by side: fees, median salaries, CAT figures and NIRF rank, from official sources.",
+      "Put up to five IIMs and B-schools side by side: fees, median salaries, CAT figures and NIRF rank, from official sources.",
     path: "/mba-colleges/compare",
     icon: <Scale className="h-6 w-6" />,
     accent: "#7B1FA2",

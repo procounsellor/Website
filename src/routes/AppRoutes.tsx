@@ -142,6 +142,7 @@ const MbaGuidePage = lazy(() => import('@/pages/mba-public/MbaGuidePage'));
 const MbaResourcesHubPage = lazy(() => import('@/pages/mba-public/MbaResourcesHub'));
 const MbaComparePage = lazy(() => import('@/pages/mba-public/MbaCompare'));
 const MbaRoiCalculatorPage = lazy(() => import('@/pages/mba-public/MbaRoiCalculator'));
+const MbaRoiFinderPage = lazy(() => import('@/pages/mba-public/MbaRoiFinder'));
 const MbaDeadlinesPage = lazy(() => import('@/pages/mba-public/MbaDeadlines'));
 const MbaEligibilityPage = lazy(() => import('@/pages/mba-public/MbaEligibility'));
 const MbaCoursesPage = lazy(() => import('@/pages/mba-public/MbaCourses'));
@@ -419,6 +420,7 @@ export default function AppRoutes() {
                         <Route path='/mba-colleges' element={<MbaCollegesHubPage />} />
                         <Route path='/mba-colleges/iim-cutoffs' element={<IimCutoffsPage />} />
                         <Route path='/mba-colleges/compare' element={<MbaComparePage />} />
+                        <Route path='/mba-colleges/best-roi' element={<MbaRoiFinderPage />} />
                         {/* Institute profiles and mba-colleges-at-<N>-percentile pages share this flat namespace. */}
                         <Route path='/mba-colleges/:slug' element={<MbaCollegeSlugPage />} />
                         {/* One IIM's interview-shortlisting formula, under its profile URL. */}
