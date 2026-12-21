@@ -53,12 +53,15 @@ function ResultRow({
               Not checked (add your percentile): {r.notChecked.map(partLabel).join(", ")}
             </p>
           )}
-          {r.thresholds && (
+          {r.thresholds && Object.values(r.thresholds).some((v) => v !== null) ? (
             <p className="mt-2 text-[13px] text-slate-700">
               Minimums used: overall {pct(r.thresholds.overall)} · VARC {pct(r.thresholds.varc)} · DILR{" "}
               {pct(r.thresholds.dilr)} · QA {pct(r.thresholds.qa)}
             </p>
-          )}
+          ) : r.thresholds ? (
+            // A policy that sets no CAT percentile minimum (IIM Bangalore 2027-29): the notes say what applies.
+            <p className="mt-2 text-[13px] text-slate-700">No CAT percentile minimum in this policy.</p>
+          ) : null}
           {/* wrap-anywhere: one note carries a long unbroken PDF URL that made the page scroll sideways on phones. */}
           {r.notes && <p className="mt-2 text-[12.5px] leading-5 text-slate-500 wrap-anywhere">{r.notes}</p>}
           {r.source && (

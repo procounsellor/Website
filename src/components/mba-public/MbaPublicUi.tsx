@@ -247,9 +247,11 @@ export function MinimumsCaveat({ children }: { children?: ReactNode }) {
 }
 
 /** Overall and sectional minimums for one record: "95 · 85 / 85 / 85". */
-type Figures = Pick<Cutoff, "overall" | "varc" | "dilr" | "qa" | "gender" | "minWorkExMonths">;
+type Figures = Pick<Cutoff, "overall" | "varc" | "dilr" | "qa" | "gender" | "minWorkExMonths" | "noPercentileMinimum">;
 
 export function ThresholdFigures({ record }: { record: Figures }) {
+  // The policy sets no CAT percentile minimum (IIM Bangalore 2027-29): a "—" would read as "not published".
+  if (record.noPercentileMinimum) return <span className="font-medium text-emerald-800">No percentile minimum</span>;
   const sectional = [record.varc, record.dilr, record.qa];
   const hasSectional = sectional.some((v) => v !== null);
   return (

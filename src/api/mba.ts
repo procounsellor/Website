@@ -503,6 +503,11 @@ export interface Cutoff {
   varc: number | null;
   dilr: number | null;
   qa: number | null;
+  /**
+   * True when this batch's policy publishes no CAT percentile minimum (IIM Bangalore 2027-29: only a positive raw
+   * score in every section). All four thresholds are null and `notes` says what applies; absent/false otherwise.
+   */
+  noPercentileMinimum?: boolean;
   notes: string | null;
   source: OfficialSource;
 }

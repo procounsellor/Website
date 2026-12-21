@@ -6,7 +6,7 @@ import { isPast } from "@/lib/mbaDeadlines";
 import {
   INSTITUTES_ON_LATEST_BATCH,
   INSTITUTES_WITH_LATEST_POLICY,
-  LATEST_POLICY_REPRINTS_MINIMUMS,
+  LATEST_POLICY_SETS_NO_MINIMUM,
   NIRF,
   describeMinimum,
   flagship,
@@ -16,8 +16,10 @@ import {
   formatLakh,
   isPublished,
   nirfFor,
+  previousHeldBatch,
   programsWithCutoffs,
   seatSummary,
+  setsNoMinimum,
   thresholdRows,
   type Faq,
 } from "@/lib/mbaPublic";
@@ -60,8 +62,8 @@ export const catYearOf = (batch: string | null | undefined): number | null => {
 export function lastCycleNote(inst: Pick<MbaCollege, "slug" | "shortName" | "group">, batch: string | null | undefined): string | null {
   const cat = catYearOf(batch);
   if (cat === null || cat >= CAT_2026_BATCH - 1) return null;
-  if (LATEST_POLICY_REPRINTS_MINIMUMS.some((i) => i.slug === inst.slug))
-    return `These are the cut-offs it applied to CAT ${cat}: its 2027-29 policy is out but sets no CAT 2026 minimums in advance.`;
+  if (LATEST_POLICY_SETS_NO_MINIMUM.some((i) => i.slug === inst.slug))
+    return `These are the cut-offs it applied to CAT ${cat}: its 2027-29 policy is out but sets no CAT 2026 minimums.`;
   if (inst.group === "IIM" && INSTITUTES_WITH_LATEST_POLICY.some((i) => i.slug === inst.slug) && !INSTITUTES_ON_LATEST_BATCH.some((i) => i.slug === inst.slug))
     return `That is last cycle's figure (CAT ${cat}); its 2027-29 policy is out, but its CAT 2026 minimums are not published yet.`;
   if (inst.group === "IIM" && !INSTITUTES_WITH_LATEST_POLICY.some((i) => i.slug === inst.slug)) {
@@ -70,6 +72,28 @@ export function lastCycleNote(inst: Pick<MbaCollege, "slug" | "shortName" | "gro
     return `That is last cycle's figure (CAT ${cat}); its 2027-29 policy for CAT 2026 was not out when we last checked${checked ? ` on ${checked}` : ""}.`;
   }
   return `That is last cycle's figure (CAT ${cat}); the one for CAT 2026 can change.`;
+}
+
+/**
+ * For an institute whose latest policy sets no CAT percentile minimum (IIM Bangalore 2027-29): that policy's
+ * own note on what applies instead, then (withLastYear) last batch's General, non-PwD figure as last year's. Null for every
+ * other institute. The note is written for students (POST /eligibility returns it too); "(not checked here)"
+ * is about the eligibility check, so a page drops it.
+ */
+export function noMinimumSentence(inst: MbaCollege, withLastYear = true): string | null {
+  const code = programsWithCutoffs(inst)[0];
+  const general = code ? thresholdRows(inst, "General", false)[0] : undefined;
+  if (!general || !setsNoMinimum(general.records)) return null;
+  const note = general.records.find((r) => r.notes)?.notes?.replace(/\s*\(not checked here\)/g, "") ?? null;
+  const lead = note ? sentence(note) : `${inst.shortName}'s ${general.policyBatch} admission policy sets no minimum CAT percentile.`;
+  if (!withLastYear) return lead;
+  const prevBatch = previousHeldBatch(inst, code);
+  const prev = prevBatch ? thresholdRows(inst, "General", false, prevBatch)[0] : undefined;
+  const prevText = prev && prev.records.length ? describeMinimum(prev.records) : null;
+  const cat = catYearOf(prevBatch);
+  return prevText
+    ? `${lead} For reference, the cut-offs it applied to CAT ${cat} (batch ${prevBatch}) were ${prevText} for General, non-PwD candidates.`
+    : lead;
 }
 
 /** "₹2.04 L", "₹23.5 L": a fee short enough for a search-result title. */
@@ -194,7 +218,13 @@ export function buildFaqs(inst: MbaCollege, isPartner = false): Faq[] {
   const cycle = generalText ? lastCycleNote(inst, general!.policyBatch) : null;
   const nirf = nirfFor(inst);
   const faqs: Faq[] = [];
-  if (generalText) {
+  const noMinimum = noMinimumSentence(inst);
+  if (noMinimum) {
+    faqs.push({
+      q: `What is the minimum CAT percentile for ${inst.shortName}?`,
+      a: `${noMinimum} The percentile actually needed for an interview call is usually much higher.`,
+    });
+  } else if (generalText) {
     faqs.push({
       q: `What is the minimum CAT percentile for ${inst.shortName}?`,
       a: `For a General, non-PwD candidate, ${inst.shortName}'s ${general!.policyBatch} admission policy sets a minimum of ${generalText}.${cycle ? ` ${cycle}` : ""} This is the threshold to be considered at the first shortlisting stage, not the percentile at which interview calls close, which is usually higher.`,

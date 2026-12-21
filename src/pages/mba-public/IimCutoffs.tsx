@@ -26,7 +26,7 @@ import {
   IIM_CUTOFFS_PATH,
   INSTITUTES_ON_LATEST_BATCH,
   INSTITUTES_WITH_LATEST_POLICY,
-  LATEST_POLICY_REPRINTS_MINIMUMS,
+  LATEST_POLICY_SETS_NO_MINIMUM,
   LATEST_POLICY_WITHOUT_MINIMUMS,
   LAST_VERIFIED,
   LAST_VERIFIED_ISO,
@@ -53,14 +53,14 @@ const SC = overallRange("SC");
 const LATEST = joinNames(INSTITUTES_ON_LATEST_BATCH.map((i) => i.shortName));
 /** Every IIM with a 2027-29 policy, and those whose new minimums this table does not have yet. */
 const PUBLISHED = joinNames(INSTITUTES_WITH_LATEST_POLICY.map((i) => i.shortName));
-const REPRINTS = LATEST_POLICY_REPRINTS_MINIMUMS.map((i) => i.shortName);
-const PENDING = LATEST_POLICY_WITHOUT_MINIMUMS.filter((i) => !LATEST_POLICY_REPRINTS_MINIMUMS.includes(i)).map((i) => i.shortName);
+const NO_MINIMUM = LATEST_POLICY_SETS_NO_MINIMUM.map((i) => i.shortName);
+const PENDING = LATEST_POLICY_WITHOUT_MINIMUMS.filter((i) => !LATEST_POLICY_SETS_NO_MINIMUM.includes(i)).map((i) => i.shortName);
 const PENDING_NOTE =
   (PENDING.length
     ? ` ${joinNames(PENDING)} ${PENDING.length === 1 ? "has" : "have"} also published a 2027-29 policy, but not ${PENDING.length === 1 ? "its" : "their"} CAT 2026 minimums yet; until ${PENDING.length === 1 ? "they are" : "those are"} added here, ${PENDING.length === 1 ? "its row shows" : "their rows show"} the 2026-28 figures.`
     : "") +
-  (REPRINTS.length
-    ? ` ${joinNames(REPRINTS)}'s 2027-29 policy sets no CAT 2026 minimums in advance: it reprints the cut-offs applied to CAT 2025 (batch 2026-28), which ${REPRINTS.length === 1 ? "its row shows" : "their rows show"}.`
+  (NO_MINIMUM.length
+    ? ` ${joinNames(NO_MINIMUM)}'s 2027-29 policy sets no CAT 2026 percentile minimum, so ${NO_MINIMUM.length === 1 ? "its row says" : "their rows say"} so; the cut-offs ${NO_MINIMUM.length === 1 ? "it" : "they"} applied to CAT 2025 (batch 2026-28) are on ${NO_MINIMUM.length === 1 ? "its page" : "their pages"} as last year's.`
     : "");
 const SOURCES = cutoffSources();
 const NOTED = MBA_INSTITUTES.filter((i) => i.cutoffNotes);
@@ -75,7 +75,8 @@ const PERCENTILE_LINKS = MBA_PERCENTILES.filter((p) => isPublished(percentilePat
 const YEAR = CAT_LATEST.year;
 /** The batch CAT {YEAR} scores are used for; rows from any older policy are last year's. */
 const CURRENT_BATCH = [...POLICY_BATCHES].sort().at(-1) ?? "";
-const ON_CURRENT = INSTITUTES_ON_LATEST_BATCH.length;
+/** Rows already for CAT {YEAR}: 2027-29 minimums, plus 2027-29 policies that set none (IIM Bangalore). */
+const ON_CURRENT = INSTITUTES_ON_LATEST_BATCH.length + LATEST_POLICY_SETS_NO_MINIMUM.length;
 
 const FAQS: Faq[] = [
   {

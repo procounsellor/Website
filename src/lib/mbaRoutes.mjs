@@ -470,22 +470,19 @@ export const OLDEST_BAND_BATCH_YEAR = 2025;
  * with work experience (minWorkExMonths: IIM Sambalpur's 85 for men with 12+
  * months, against 90 otherwise) is left out when an unconditional row exists,
  * so the figure holds for a fresher. Null when it publishes no current overall
- * figure.
+ * figure. The latest batch is chosen before looking for an overall figure: a
+ * latest policy that sets no CAT percentile minimum (IIM Bangalore 2027-29,
+ * `noPercentileMinimum`) means no band figure, never last batch's.
  */
 export function bandFigure(records, category = "General") {
   const startYear = (r) => Number(/(\d{4})/.exec(String(r.policyBatch ?? r.label ?? ""))?.[1] ?? 0);
-  const general = (records ?? []).filter(
-    (r) =>
-      r.category === category &&
-      !r.pwd &&
-      r.overall !== null &&
-      r.overall !== undefined &&
-      startYear(r) >= OLDEST_BAND_BATCH_YEAR,
+  const mine = (records ?? []).filter(
+    (r) => r.category === category && !r.pwd && startYear(r) >= OLDEST_BAND_BATCH_YEAR,
   );
-  if (general.length === 0) return null;
   const batchOf = (r) => String(r.policyBatch ?? r.label ?? "");
-  const latest = general.map(batchOf).sort().pop();
-  const rows = general.filter((r) => batchOf(r) === latest);
+  const latest = mine.map(batchOf).sort().pop();
+  const rows = mine.filter((r) => batchOf(r) === latest && r.overall !== null && r.overall !== undefined);
+  if (rows.length === 0) return null;
   const byGender = rows.filter((r) => !r.gender || r.gender === "Male");
   const pool = byGender.length ? byGender : rows;
   const unconditional = pool.filter((r) => r.minWorkExMonths === null || r.minWorkExMonths === undefined);

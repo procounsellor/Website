@@ -210,7 +210,7 @@ function CompareTable({ colleges }: { colleges: MbaCollege[] }) {
           const sectional = [rec.varc, rec.dilr, rec.qa].some((v) => v !== null) ? ` · ${[rec.varc, rec.dilr, rec.qa].map(pct).join(" / ")}` : "";
           return (
             <Cell source={r.source} note={`${CUTOFF_KIND_LABEL[r.kind]}, ${r.batch}${r.records.length > 1 ? " (varies by gender; see profile)" : ""}. Not an admission cut-off.`} label={`${c.shortName} CAT figure`}>
-              {rec.overall !== null ? `${rec.overall} percentile` : "Sectional only"}
+              {r.noMinimum ? "No percentile minimum" : rec.overall !== null ? `${rec.overall} percentile` : "Sectional only"}
               <span className="font-normal text-slate-500">{sectional}</span>
             </Cell>
           );

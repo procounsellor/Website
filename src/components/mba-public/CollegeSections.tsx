@@ -6,14 +6,17 @@ import type { CatCutoffRecord, ExamCutoff, MbaCollege } from "@/data/mbaSnapshot
 import { MBA_SNAPSHOT } from "@/data/mbaSnapshot";
 import {
   IIM_CUTOFFS_PATH,
+  catYearForBatch,
   formatDuration,
   formatInr,
   institutePath,
   isPublished,
+  previousHeldBatch,
   programsWithCutoffs,
+  setsNoMinimum,
   thresholdRows,
 } from "@/lib/mbaPublic";
-import { TAB_ROW, bandFor, capRound, examShort } from "@/lib/mbaCollegeText";
+import { TAB_ROW, bandFor, capRound, examShort, noMinimumSentence } from "@/lib/mbaCollegeText";
 import { DEFAULT_COMPARE, comparePath } from "@/lib/mbaCompare";
 import { MIN_WHY_CHOOSE_BULLETS, type WhyChooseBullet } from "@/lib/mbaWhyChoose";
 import {
@@ -194,6 +197,79 @@ export function ProgramFacts({ program }: { program: ProgramDetail }) {
 
 // ── Cut-offs ────────────────────────────────────────────────────────────────
 
+/** One programme's minimum CAT percentiles by category for one policy batch (the latest unless named). */
+function MinimumsTable({ inst, code, batch, caption, note }: { inst: MbaCollege; code: string; batch?: string; caption: string; note?: string }) {
+  const nonPwd = MBA_CATEGORIES.map((c) => thresholdRows(inst, c.id, false, batch).find((r) => r.programCode === code)!);
+  const pwdRows = MBA_CATEGORIES.map((c) => thresholdRows(inst, c.id, true, batch).find((r) => r.programCode === code)!);
+  const latest = nonPwd[0];
+  // Cut-off records' `notes` are the data team's research notes (how a row
+  // was coded, conflicts between documents), not copy: they are never
+  // rendered. What a reader needs is in the table and the cited policy.
+  return (
+    <>
+      <TableWrap caption={caption}>
+        <thead>
+          <tr>
+            <Th>Category</Th>
+            <Th>Non-PwD</Th>
+            <Th>PwD</Th>
+          </tr>
+        </thead>
+        <tbody>
+          {MBA_CATEGORIES.map((c, i) => (
+            <tr key={c.id}>
+              <Td className="font-medium">{c.label}</Td>
+              <Td>
+                <ThresholdCell records={nonPwd[i].records} />
+              </Td>
+              <Td>
+                <ThresholdCell records={pwdRows[i].records} />
+              </Td>
+            </tr>
+          ))}
+        </tbody>
+      </TableWrap>
+      <p className="mt-2 text-[12.5px] text-slate-500">
+        Policy batch {latest.policyBatch}.{note ? ` ${note}` : ""} <Cite source={latest.source} />
+      </p>
+    </>
+  );
+}
+
+/**
+ * A programme whose latest policy sets no CAT percentile minimum (IIM Bangalore 2027-29, `noPercentileMinimum`
+ * records): what the policy says instead, then the batch before's table, labelled as last year's.
+ */
+export function NoMinimumCutoffs({ inst, code }: { inst: MbaCollege; code: string }) {
+  const latest = thresholdRows(inst, "General", false).find((r) => r.programCode === code)!;
+  const prev = previousHeldBatch(inst, code);
+  const cat = catYearForBatch(prev);
+  const statement =
+    (code === programsWithCutoffs(inst)[0] && noMinimumSentence(inst, false)) ||
+    `${inst.shortName}'s ${latest.policyBatch} admission policy sets no minimum CAT percentile.`;
+  return (
+    <>
+      <p className="rounded-2xl border border-emerald-200 bg-emerald-50 p-4 text-[13.5px] leading-6 text-emerald-900">
+        <strong>No CAT percentile minimum for the {latest.policyBatch} batch.</strong> {statement} <Cite source={latest.source} />
+      </p>
+      {prev && (
+        <div className="mt-4">
+          <h3 className="mb-2 font-[Poppins] text-[15px] font-semibold">
+            Last year&rsquo;s cut-offs ({prev} batch{cat !== null ? `, CAT ${cat}` : ""})
+          </h3>
+          <MinimumsTable
+            inst={inst}
+            code={code}
+            batch={prev}
+            caption={`${inst.shortName} ${code} cut-offs for the ${prev} batch${cat !== null ? ` (CAT ${cat})` : ""}`}
+            note={`Last year's cut-offs, shown for reference; they are not ${cat !== null ? `CAT ${cat + 1}` : "this year's"} minimums.`}
+          />
+        </div>
+      )}
+    </>
+  );
+}
+
 /** The minimum CAT percentiles by category from an IIM's admission policy (inst.cutoffs). */
 export function CutoffMinimums({ inst }: { inst: MbaCollege }) {
   const codes = programsWithCutoffs(inst);
@@ -201,41 +277,23 @@ export function CutoffMinimums({ inst }: { inst: MbaCollege }) {
   return (
     <div className="space-y-6">
       {codes.map((code) => {
-        const nonPwd = MBA_CATEGORIES.map((c) => thresholdRows(inst, c.id, false).find((r) => r.programCode === code)!);
-        const pwdRows = MBA_CATEGORIES.map((c) => thresholdRows(inst, c.id, true).find((r) => r.programCode === code)!);
         const program = inst.programs.find((p) => p.code === code);
-        const latest = nonPwd[0];
-        // Cut-off records' `notes` are the data team's research notes (how a row
-        // was coded, conflicts between documents), not copy: they are never
-        // rendered. What a reader needs is in the table and the cited policy.
+        const latest = thresholdRows(inst, "General", false).find((r) => r.programCode === code)!;
+        const heading = codes.length > 1 && <h3 className="mb-2 font-[Poppins] text-[16px] font-semibold">{program?.name ?? code}</h3>;
+        // The latest policy sets no CAT percentile minimum (IIM Bangalore 2027-29): say so, then last year's table
+        // labelled as last year's, never as this year's minimums.
+        if (setsNoMinimum(latest.records)) {
+          return (
+            <div key={code}>
+              {heading}
+              <NoMinimumCutoffs inst={inst} code={code} />
+            </div>
+          );
+        }
         return (
           <div key={code}>
-            {codes.length > 1 && <h3 className="mb-2 font-[Poppins] text-[16px] font-semibold">{program?.name ?? code}</h3>}
-            <TableWrap caption={`${inst.shortName} ${code} minimum CAT percentiles by category`}>
-              <thead>
-                <tr>
-                  <Th>Category</Th>
-                  <Th>Non-PwD</Th>
-                  <Th>PwD</Th>
-                </tr>
-              </thead>
-              <tbody>
-                {MBA_CATEGORIES.map((c, i) => (
-                  <tr key={c.id}>
-                    <Td className="font-medium">{c.label}</Td>
-                    <Td>
-                      <ThresholdCell records={nonPwd[i].records} />
-                    </Td>
-                    <Td>
-                      <ThresholdCell records={pwdRows[i].records} />
-                    </Td>
-                  </tr>
-                ))}
-              </tbody>
-            </TableWrap>
-            <p className="mt-2 text-[12.5px] text-slate-500">
-              Policy batch {latest.policyBatch}. <Cite source={latest.source} />
-            </p>
+            {heading}
+            <MinimumsTable inst={inst} code={code} caption={`${inst.shortName} ${code} minimum CAT percentiles by category`} />
           </div>
         );
       })}

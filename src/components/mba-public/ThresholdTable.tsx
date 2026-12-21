@@ -1,7 +1,7 @@
 import { Fragment } from "react";
 import { Link } from "react-router-dom";
 import type { MbaCategory } from "@/api/mba";
-import { allThresholdRows, institutePath, pct, recordAudience, rowLabel } from "@/lib/mbaPublic";
+import { allThresholdRows, institutePath, pct, recordAudience, rowLabel, setsNoMinimum } from "@/lib/mbaPublic";
 import { TableWrap, Td, Th } from "./MbaPublicUi";
 
 /**
@@ -51,6 +51,23 @@ export default function ThresholdTable({
               {row.institute.shortName} admission policy
             </a>
           );
+          if (setsNoMinimum(row.records)) {
+            // The policy sets no CAT percentile minimum (IIM Bangalore 2027-29): "—" in every column would read as
+            // "not published".
+            return (
+              <tr key={key}>
+                <Td>{name}</Td>
+                <Td>{row.policyBatch}</Td>
+                <Td className="text-emerald-800">
+                  <span className="block min-w-[180px] font-medium">No CAT percentile minimum in this policy.</span>
+                </Td>
+                <Td />
+                <Td />
+                <Td />
+                <Td>{source}</Td>
+              </tr>
+            );
+          }
           if (row.records.length === 0) {
             return (
               <tr key={key}>

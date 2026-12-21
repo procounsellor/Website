@@ -232,6 +232,9 @@ export default function PercentileColleges({ p }: { p: number }) {
   const meets =general.filter((r) => bandStatus(r, p) === "meets");
   const below = general.filter((r) => bandStatus(r, p) === "below");
   const noOverall = general.filter((r) => bandStatus(r, p) === "no-overall");
+  // Latest policy sets no CAT percentile minimum at all (IIM Bangalore 2027-29): in no band; own table and answer line.
+  const noMinimum = general.filter((r) => bandStatus(r, p) === "no-minimum");
+  const noMinimumIims = [...new Set(noMinimum.filter((r) => r.isIim).map((r) => r.name.replace(/ \(.*\)$/, "")))];
   const iimMeets = meets.filter((r) => r.isIim);
   const iimNames = [...new Set(iimMeets.map((r) => r.name.replace(/ \(.*\)$/, "")))];
   const otherMeets = meets.filter((r) => !r.isIim);
@@ -249,7 +252,9 @@ export default function PercentileColleges({ p }: { p: number }) {
     const ok = percentileRows(c.id as MbaCategory).filter((r) => r.isIim && bandStatus(r, p) === "meets");
     return { category: c.label, count: new Set(ok.map((r) => r.slug ?? r.name)).size };
   });
-  const iimsWithOverall = new Set(general.filter((r) => r.isIim && bandStatus(r, p) !== "no-overall").map((r) => r.slug ?? r.name)).size;
+  const iimsWithOverall = new Set(
+    general.filter((r) => r.isIim && (bandStatus(r, p) === "meets" || bandStatus(r, p) === "below")).map((r) => r.slug ?? r.name),
+  ).size;
   const sectionalOnlyIims = [...new Set(noOverall.filter((r) => r.isIim).map((r) => r.name.replace(/ \(.*\)$/, "")))];
   const reservedHits = iimByCategory.filter((c) => c.count > 0);
   const reservedLine = reservedHits.length
@@ -280,13 +285,17 @@ export default function PercentileColleges({ p }: { p: number }) {
     "A minimum is not a call: each IIM ranks eligible applicants on a composite of CAT, academics, work experience and diversity, and the percentile at which calls go out is usually higher.";
 
   const siblings = MBA_PERCENTILES.filter((x) => x !== p && isPublished(percentilePath(x)));
-  const sources = [...meets, ...below, ...noOverall].map((r) => r.source);
+  const sources = [...meets, ...below, ...noOverall, ...noMinimum].map((r) => r.source);
 
   const answer = (
     <>
     <p>
       <strong className="font-semibold text-[#0E1629]">Can you get an IIM with {pctWord(p)}?</strong> {verdict}
-      {sectionalOnlyIims.length > 0 ? ` ${joinNames(sectionalOnlyIims)} ${sectionalOnlyIims.length > 1 ? "set" : "sets"} sectional minimums only, with no overall figure.` : ""} {notACall}
+      {sectionalOnlyIims.length > 0 ? ` ${joinNames(sectionalOnlyIims)} ${sectionalOnlyIims.length > 1 ? "set" : "sets"} sectional minimums only, with no overall figure.` : ""}
+      {noMinimumIims.length > 0
+        ? ` ${joinNames(noMinimumIims)} ${noMinimumIims.length > 1 ? "set" : "sets"} no CAT percentile minimum at all in ${noMinimumIims.length > 1 ? "their" : "its"} latest policy, so ${noMinimumIims.length > 1 ? "they are" : "it is"} in no band here.`
+        : ""}{" "}
+      {notACall}
     </p>
     <p className="mt-3">
       {iimNames.length > 0 && iimNames.length <= 6 ? `The IIMs within reach: ${joinNames(iimNames)}. ` : ""}
@@ -466,6 +475,21 @@ export default function PercentileColleges({ p }: { p: number }) {
               lead={<p>These publish no General overall minimum, so eligibility depends on your sectional percentiles.</p>}
             >
               <FilteredBand rows={noOverall} facts={facts} filters={filters} caption="Programmes with sectional minimums only" />
+            </Section>
+          )}
+
+          {noMinimum.length > 0 && (
+            <Section
+              id="no-minimum"
+              title="Which programmes set no CAT percentile minimum?"
+              lead={
+                <p>
+                  Their latest admission policy publishes no minimum CAT percentile, so they are in no band. The policy&rsquo;s
+                  other CAT conditions (such as a positive score in every section) still apply.
+                </p>
+              }
+            >
+              <FilteredBand rows={noMinimum} facts={facts} filters={filters} caption="Programmes with no CAT percentile minimum" />
             </Section>
           )}
 

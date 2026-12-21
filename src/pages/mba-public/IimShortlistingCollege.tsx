@@ -27,9 +27,13 @@ import {
   getInstitute,
   isPublished,
   mbaCrumbs,
+  programsWithCutoffs,
+  setsNoMinimum,
   thresholdRows,
   type Faq,
 } from "@/lib/mbaPublic";
+import { NoMinimumCutoffs } from "@/components/mba-public/CollegeSections";
+import { noMinimumSentence } from "@/lib/mbaCollegeText";
 import { MBA_PATHS, collegePath, shortlistingPath } from "@/lib/mbaRoutes.mjs";
 import {
   EXAMPLE_PROFILE,
@@ -61,13 +65,17 @@ const FACTORS: [string, string[]][] = [
   ["academic discipline", ["discipline"]],
 ];
 
-function plainAnswer(policy: CompositePolicy): string | null {
+/** `noMinimum`: the latest policy sets no CAT percentile minimum (IIM Bangalore 2027-29), so there is none to clear. */
+function plainAnswer(policy: CompositePolicy, noMinimum = false): string | null {
   const names = FACTORS.filter(([, inputs]) => inputs.some((i) => usesInput(policy, i).length > 0)).map(([label]) => label);
+  const gate = noMinimum ? "once you meet its CAT conditions (it sets no minimum percentile)" : "once you clear its minimum CAT percentiles";
   if (isCatOnly(policy) || names.length === 1) {
-    return `${policy.shortName} ranks candidates for the interview shortlist on their CAT score alone, once they clear its minimum percentiles.`;
+    return noMinimum
+      ? `${policy.shortName} ranks candidates for the interview shortlist on their CAT score alone, ${gate}.`
+      : `${policy.shortName} ranks candidates for the interview shortlist on their CAT score alone, once they clear its minimum percentiles.`;
   }
   if (names.length === 0) return null;
-  return `${policy.shortName} shortlists for the interview on a composite of ${names.slice(0, -1).join(", ")} and ${names.at(-1)}, once you clear its minimum CAT percentiles.`;
+  return `${policy.shortName} shortlists for the interview on a composite of ${names.slice(0, -1).join(", ")} and ${names.at(-1)}, ${gate}.`;
 }
 
 function faqsFor(inst: MbaCollege, policy: CompositePolicy): Faq[] {
@@ -86,7 +94,9 @@ function faqsFor(inst: MbaCollege, policy: CompositePolicy): Faq[] {
         ? `Yes. Under the ${batch} policy work experience carries up to ${workex.map((c) => c.maxPoints ?? "an unstated number of").join(" + ")} points. ${workex[0].note ?? ""}`.trim()
         : `Not at the shortlisting stage under the ${batch} policy. ${isCatOnly(policy) ? "The interview shortlist is ranked on CAT alone; work experience can count later, in the final merit list." : ""}`.trim(),
     },
-    ...(general
+    ...(noMinimumSentence(inst)
+      ? [{ q: `What is the minimum CAT percentile for ${name}?`, a: noMinimumSentence(inst)! }]
+      : general
       ? [
           {
             q: `What is the minimum CAT percentile for ${name}?`,
@@ -189,6 +199,8 @@ export default function IimShortlistingCollege() {
     pwd: thresholdRows(inst, category, true)[0],
   }));
   const cutoffSource = cutoffRows.find((r) => r.nonPwd)?.nonPwd?.source;
+  // Latest policy with no CAT percentile minimum (IIM Bangalore 2027-29): say so and show last year's table as such.
+  const noMinimum = setsNoMinimum(cutoffRows[0].nonPwd?.records ?? []);
   const seoTitle = policy.status === "published" ? `${name} Shortlisting Criteria ${batch}` : `${name} Shortlisting Criteria`;
   const jsonLd = [
     articleJsonLd({
@@ -217,7 +229,7 @@ export default function IimShortlistingCollege() {
           updated={updated}
           answer={
             <>
-              {plainAnswer(policy) && <p>{plainAnswer(policy)}</p>}
+              {plainAnswer(policy, noMinimum) && <p>{plainAnswer(policy, noMinimum)}</p>}
               <p className="mt-3">
                 <strong className="font-semibold text-[#0E1629]">The formula:</strong> {policy.formulaSummary}
               </p>
@@ -280,35 +292,41 @@ export default function IimShortlistingCollege() {
 
           <Section
             id="minimums"
-            title={`${name} minimum CAT percentiles by category`}
-            lead={<p>Overall, then VARC / DILR / QA. Candidates below these are not scored at all.</p>}
+            title={noMinimum ? `Does ${name} set a minimum CAT percentile?` : `${name} minimum CAT percentiles by category`}
+            lead={noMinimum ? undefined : <p>Overall, then VARC / DILR / QA. Candidates below these are not scored at all.</p>}
           >
-            <TableWrap caption={`${name} minimum CAT percentiles`}>
-              <thead>
-                <tr>
-                  <Th>Category</Th>
-                  <Th>Non-PwD</Th>
-                  <Th>PwD</Th>
-                </tr>
-              </thead>
-              <tbody>
-                {cutoffRows.map((r) => (
-                  <tr key={r.category}>
-                    <Td className="font-semibold">{r.category}</Td>
-                    <Td>
-                      <ThresholdCell records={r.nonPwd?.records ?? []} />
-                    </Td>
-                    <Td>
-                      <ThresholdCell records={r.pwd?.records ?? []} />
-                    </Td>
-                  </tr>
-                ))}
-              </tbody>
-            </TableWrap>
-            {cutoffSource && (
-              <p className="mt-2">
-                <Cite source={cutoffSource} />
-              </p>
+            {noMinimum ? (
+              <NoMinimumCutoffs inst={inst} code={programsWithCutoffs(inst)[0]} />
+            ) : (
+              <>
+                <TableWrap caption={`${name} minimum CAT percentiles`}>
+                  <thead>
+                    <tr>
+                      <Th>Category</Th>
+                      <Th>Non-PwD</Th>
+                      <Th>PwD</Th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {cutoffRows.map((r) => (
+                      <tr key={r.category}>
+                        <Td className="font-semibold">{r.category}</Td>
+                        <Td>
+                          <ThresholdCell records={r.nonPwd?.records ?? []} />
+                        </Td>
+                        <Td>
+                          <ThresholdCell records={r.pwd?.records ?? []} />
+                        </Td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </TableWrap>
+                {cutoffSource && (
+                  <p className="mt-2">
+                    <Cite source={cutoffSource} />
+                  </p>
+                )}
+              </>
             )}
             {inst.cutoffNotes && <p className="mt-2 text-[13px] leading-6 text-slate-600">{inst.cutoffNotes}</p>}
             <div className="mt-4">

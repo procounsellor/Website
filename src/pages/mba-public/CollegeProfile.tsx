@@ -69,6 +69,7 @@ import {
   lastCycleNote,
   examShort,
   listJoin,
+  noMinimumSentence,
   officialBrochure,
   profileTitle,
   programmeLabel,
@@ -150,6 +151,8 @@ function Page({ inst }: { inst: MbaCollege }) {
   const main = flagship(inst);
   const general = codes.length ? thresholdRows(inst, "General", false)[0] : undefined;
   const generalText = general && general.records.length ? describeMinimum(general.records) : null;
+  // A latest policy with no CAT percentile minimum (IIM Bangalore 2027-29) says so instead of quoting a figure.
+  const noMinimum = noMinimumSentence(inst);
   const generalOverall = general ? Math.min(...general.records.map((r) => r.overall ?? Infinity)) : null;
   const band = bandFor(Number.isFinite(generalOverall ?? NaN) ? generalOverall : null);
   const nirf = nirfFor(inst);
@@ -175,7 +178,9 @@ function Page({ inst }: { inst: MbaCollege }) {
 
   const answer = (
     <p>
-      {generalText ? (
+      {noMinimum ? (
+        <>{noMinimum} </>
+      ) : generalText ? (
         <>
           {inst.shortName}&rsquo;s {batch} admission policy sets a minimum CAT percentile of {generalText} for General,
           non-PwD candidates. {cycleNote ? `${cycleNote} ` : ""}
@@ -195,7 +200,9 @@ function Page({ inst }: { inst: MbaCollege }) {
   const place = inst.city && !inst.shortName.includes(inst.city) ? `, ${inst.city}` : "";
   const examList = inst.acceptedExams.slice(0, 4).map(examShort).join(", ");
   const core = [
-    generalText
+    noMinimum
+      ? `${inst.shortName} CAT cut-off: its ${batch} admission policy sets no minimum percentile.`
+      : generalText
       ? `${inst.shortName} CAT cut-off (${batch}, General minimum): ${generalText}.`
       : `${inst.shortName}${place}: ${degreeKinds(inst)} admission${examList ? ` via ${examList}` : ", fees and placements"}.`,
     main?.feeTotal ? `Fee ${formatInr(main.feeTotal)}.` : "",
