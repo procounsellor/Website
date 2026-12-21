@@ -1,0 +1,2480 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`the real roster (bundled snapshot) > full output for EWS male final-year 88.0, no gender 1`] = `
+[
+  {
+    "batch": "2027-29",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "IIM Ahmedabad 2027-29: published minimum is 95 (overall); you entered 88.",
+      "IIM Ahmedabad 2027-29: published minimum is 85 (QA); you entered 80.",
+      "Enter your graduation % to check the 50% academic minimum.",
+    ],
+    "slug": "iim-ahmedabad",
+    "tier": "BELOW_MINIMUM",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "IIMB publishes no CAT 2026 percentile minimum: the only CAT 2026 floor is a positive raw score in every section.",
+    ],
+    "slug": "iim-bangalore",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "Enter your DILR percentile to check the 65 sectional minimum.",
+      "Enter your graduation % to check the 60% academic minimum.",
+    ],
+    "slug": "iim-kozhikode",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2026-28 figures (last published; figures move every year)",
+    "gate": "Shortlist",
+    "history": [],
+    "reasons": [
+      "Published DMS IIT Delhi shortlisting index cut-off 36 of 100 (2026-28, shortlist gate), per DMS IIT Delhi - Shortlisting and Admission Criteria for MBA & MBA (Telecom) 2026-2028; figures move every year; it depends on parts we can't compute: scores and weights this form does not collect.",
+      "Enter your graduation % to check the 60% academic minimum.",
+    ],
+    "slug": "dms-iit-delhi",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "Enter your DILR percentile to check the 77 sectional minimum.",
+    ],
+    "slug": "iim-lucknow",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2026-28 figures; 2027-29 policy not yet published",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "Enter your DILR percentile to check the 65 sectional minimum.",
+    ],
+    "slug": "iim-mumbai",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "Enter your DILR percentile to check the 65 sectional minimum.",
+    ],
+    "slug": "iim-calcutta",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "IIM Indore 2027-29: published minimum is 90 (overall); you entered 88.",
+    ],
+    "slug": "iim-indore",
+    "tier": "BELOW_MINIMUM",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "No published cut-off",
+    "history": [],
+    "reasons": [
+      "MDI publishes no CAT percentile cut-off. Stage I shortlisting uses a weighted score: CAT 65%, Class X 5%, Class XII 5%, graduation 5%, academic diversity 5%, gender diversity 5%, work experience 10%.",
+      "Enter your graduation % to check the 50% academic minimum.",
+    ],
+    "slug": "mdi-gurgaon",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "Not verified",
+    "history": [
+      [
+        "Not Verified",
+      ],
+      [
+        "Not Verified",
+      ],
+      [
+        "Not Verified",
+      ],
+      [
+        "Not Verified",
+      ],
+      [
+        "Not Verified",
+      ],
+      [
+        "Not Verified",
+      ],
+      [
+        "Not Verified",
+      ],
+      [
+        "Not Verified",
+      ],
+      [
+        "Not Verified",
+      ],
+      [
+        "Not Verified",
+      ],
+      [
+        "Not Verified",
+      ],
+      [
+        "Not Verified",
+      ],
+    ],
+    "reasons": [
+      "We have not verified this college's 2027-29 criteria yet.",
+      "Enter your graduation % to check the 60% academic minimum.",
+    ],
+    "slug": "sjmsom-iit-bombay",
+    "tier": "NOT_VERIFIED",
+  },
+  {
+    "batch": "2026-28 figures; 2027-29 policy not yet published",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "Enter your DILR percentile to check the 60 sectional minimum.",
+    ],
+    "slug": "iim-raipur",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2026-28 figures; 2027-29 policy not yet published",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "IIM Tiruchirappalli 2026-28: published minimum is 89 (overall); you entered 88.",
+    ],
+    "slug": "iim-tiruchirappalli",
+    "tier": "BELOW_MINIMUM",
+  },
+  {
+    "batch": "2026-28 figures; 2027-29 policy not yet published",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "IIM Ranchi 2026-28: published minimum is 89 (overall); you entered 88.",
+    ],
+    "slug": "iim-ranchi",
+    "tier": "BELOW_MINIMUM",
+  },
+  {
+    "batch": "2026-28 figures; 2027-29 policy not yet published",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "IIM Rohtak 2026-28: published minimum is 93 (overall); you entered 88.",
+    ],
+    "slug": "iim-rohtak",
+    "tier": "BELOW_MINIMUM",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "Enter your DILR percentile to check the 75 sectional minimum.",
+      "Enter your graduation % to check the 50% academic minimum.",
+    ],
+    "slug": "spjimr-mumbai",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2026-28 figures; 2027-29 policy not yet published",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "Enter your DILR percentile to check the 55 sectional minimum.",
+    ],
+    "slug": "iim-udaipur",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2026-28 figures; 2027-29 policy not yet published",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "Enter your DILR percentile to check the 60 sectional minimum.",
+      "Enter your graduation % to check the 50% academic minimum.",
+    ],
+    "slug": "iim-kashipur",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2026-28 figures; 2027-29 policy not yet published",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "Enter your DILR percentile to check the 55 sectional minimum.",
+    ],
+    "slug": "iim-nagpur",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2026-28 figures; 2027-29 policy not yet published",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "Enter your DILR percentile to check the 63 sectional minimum.",
+    ],
+    "slug": "iim-visakhapatnam",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "No published cut-off",
+    "history": [],
+    "reasons": [
+      "IMT publishes no cut-off or selection weights; it shortlists on "academic performance, competitive exam scores, work experience (if any), professional qualifications and overall profile".",
+      "Enter your graduation % to check the 50% academic minimum.",
+    ],
+    "slug": "imt-ghaziabad",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2026-28 figures; 2027-29 policy not yet published",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "Enter your DILR percentile to check the 50 sectional minimum.",
+      "Enter your graduation % to check the 50% academic minimum.",
+    ],
+    "slug": "iim-bodh-gaya",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2026-28 figures; 2027-29 policy not yet published",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "You meet IIM Sambalpur's 2026-28 minimums. IIMs shortlist by a composite score and do not publish the score where calls stop.",
+    ],
+    "slug": "iim-sambalpur",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2026-28 figures; 2027-29 policy not yet published",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "IIM Jammu 2026-28: the published figures differ by gender. Choose your gender to check them.",
+    ],
+    "slug": "iim-jammu",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "No published cut-off",
+    "history": [],
+    "reasons": [
+      "Great Lakes publishes no CAT cut-off or selection weights for the PGDM.",
+      "Enter your graduation % to check the 50% academic minimum.",
+    ],
+    "slug": "great-lakes-chennai",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2026-28 figures; 2027-29 policy not yet published",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "Enter your DILR percentile to check the 75 sectional minimum.",
+    ],
+    "slug": "iim-shillong",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "No published cut-off",
+    "history": [],
+    "reasons": [
+      "IMI publishes no cut-off: "Our selection process is based on a holistic evaluation process that considers past academic background, quality of work experience (if any), test scores and other factors. There is no fixed cut-off."",
+      "Enter your graduation % to check the 50% academic minimum.",
+    ],
+    "slug": "imi-delhi",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2026-28 figures; 2027-29 policy not yet published",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "IIM Sirmaur 2026-28: the published figures differ by gender. Choose your gender to check them.",
+    ],
+    "slug": "iim-sirmaur",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "IIM Amritsar 2027-29: published minimum is 90 (overall); you entered 88.",
+    ],
+    "slug": "iim-amritsar",
+    "tier": "BELOW_MINIMUM",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "No published cut-off",
+    "history": [],
+    "reasons": [
+      "KJSIM does not publish its cut-off: "Candidates are shortlisted based on meeting or exceeding the national-level entrance exam (CAT / XAT / GMAT / NMAT / CMAT) cutoffs set by KJSIM."",
+      "Enter your graduation % to check the 50% academic minimum.",
+    ],
+    "slug": "kjsim-mumbai",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "Only a stale figure",
+    "history": [
+      [
+        "Stale",
+      ],
+    ],
+    "reasons": [
+      "Birla Institute of Management Technology (BIMTECH), Greater Noida's last published figure is too old to compare with 2027-29; it is shown for reference only.",
+      "Enter your graduation % to check the 50% academic minimum.",
+    ],
+    "slug": "bimtech-greater-noida",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "No published cut-off",
+    "history": [],
+    "reasons": [
+      "The Department publishes no CAT cut-off: "The Department will shortlist the candidates for GD and/or PI based on their CAT score. The cut-off shall be decided by the Admission Committee."",
+      "Enter your graduation % to check the 50% academic minimum.",
+    ],
+    "slug": "dse-commerce-delhi",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "No published cut-off",
+    "history": [],
+    "reasons": [
+      "DFBE publishes no CAT minimum or cut-off; the bulletin says only: "The final merit list combines CAT, academic record, etc." (CAT percentile/score 70%, Class X 10%, Class XII 10%, Mathematics in XII 2.5%, preferred degree 5%, female candidates 2.5%).",
+      "Enter your graduation % to check the 50% academic minimum.",
+    ],
+    "slug": "du-dfbe",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2026-28 figures (last published; figures move every year)",
+    "gate": "Shortlist",
+    "history": [],
+    "reasons": [
+      "Published DoMS IIT Madras composite score (CS) cut-off 31.48 of 100 (2026-28, shortlist gate), per DoMS IIT Madras - MBA Admission Report 2026-2028; figures move every year; it depends on parts we can't compute: scores and weights this form does not collect.",
+      "Enter your graduation % to check the 60% academic minimum.",
+    ],
+    "slug": "doms-iit-madras",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "No published cut-off",
+    "history": [],
+    "reasons": [
+      "DoMS IIT Roorkee publishes no percentile, composite or sectional cut-off: "Initial shortlisting of candidates, for sending the invitation letters for Interviews shall be done based on their performance in CAT 2025."",
+      "Enter your graduation % to check the 60% academic minimum.",
+    ],
+    "slug": "doms-iit-roorkee",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2026-28 figures (last published; figures move every year)",
+    "gate": "Shortlist",
+    "history": [],
+    "reasons": [
+      "Published FMS composite score (weighted CAT sectional scores, VARC 40 / DILR 30 / QA 30, +5 for women) cut-off 37.03 of 105 (2026-28, shortlist gate), per FMS Delhi - Notice (16 Mar 2026): Shortlisting of Candidates for Interview Process for Admission to MBA Full Time Programme 2026-28; figures move every year; it depends on parts we can't compute: scores and weights this form does not collect.",
+      "Enter your graduation % to check the 45% academic minimum.",
+    ],
+    "slug": "fms-delhi",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2025-27 figures (last published; figures move every year)",
+    "gate": "Admission",
+    "history": [],
+    "reasons": [
+      "FORE School of Management, New Delhi 2025-27: no figure is published for EWS (published for General).",
+      "Enter your graduation % to check the 50% academic minimum.",
+    ],
+    "slug": "fore-delhi",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2025-27 figures (last published; figures move every year)",
+    "gate": "Admission",
+    "history": [],
+    "reasons": [
+      "Goa Institute of Management (GIM) 2025-27: no figure is published for EWS (published for General).",
+      "Enter your graduation % to check the 50% academic minimum.",
+    ],
+    "slug": "gim-goa",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "Not verified",
+    "history": [
+      [
+        "Not Verified",
+      ],
+    ],
+    "reasons": [
+      "We have not verified this college's 2027-29 criteria yet.",
+      "Enter your graduation % to check the 60% academic minimum.",
+    ],
+    "slug": "liba-chennai",
+    "tier": "NOT_VERIFIED",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "Own admission process",
+    "history": [],
+    "reasons": [
+      "S P Jain School of Global Management, Dubai admits through its own process. CAT is among the scores it accepts (S P Jain School of Global Management, Dubai - Global MBA admissions (February 2027 intake)).",
+      "SP Jain publishes no CAT cut-off: one of GMAT, GRE, CAT (within 2 years) or SPJAT is required, with the minimum score set in its Postgraduate Admission and Selection Policy, which is not published on the admissions page. Shortlisting weighs academics, work experience, English and test results, then essays, a case analysis, a Business Creativity Test and a personal interview.",
+    ],
+    "slug": "sp-jain-dubai",
+    "tier": "INTERNATIONAL",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "Own admission process",
+    "history": [],
+    "reasons": [
+      "Symbiosis International University, Dubai admits through its own process. Its official pages do not state whether CAT is accepted.",
+      "SIU Dubai's MBA names no entrance exam: admission is on a bachelor's degree with at least 50%, English proficiency and a personal interview, so there is no CAT cut-off.",
+    ],
+    "slug": "siu-dubai",
+    "tier": "INTERNATIONAL",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "No published cut-off",
+    "history": [],
+    "reasons": [
+      "TAPMI publishes no cut-off or selection weights: Stage I shortlists on the best valid score and profile, then GD and PI.",
+      "Enter your graduation % to check the 50% academic minimum.",
+    ],
+    "slug": "tapmi-manipal",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "Vinod Gupta School of Management (VGSoM), IIT Kharagpur 2027-29: its published eligibility says "Degree must be a Bachelor's of at least 4 years in engineering/technology/pharmacy (a 5-year dual degree counts), or a Master's in Science/Economics/Commerce with Mathematics or Statistics at Bachelor's level; a 3-year BA/BCom/BSc alone is not eligible." You said your degree is not a 4-year degree or a qualifying master's.",
+    ],
+    "slug": "vgsom-iit-kharagpur",
+    "tier": "BELOW_MINIMUM",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "No published cut-off",
+    "history": [],
+    "reasons": [
+      "XIM publishes no CAT cut-off before its interview shortlist ("The shortlist will be published on the XIM website (first week of February, tentative)"); "Separate cut-off marks may apply for candidates who are permanent residents of Odisha."",
+      "Enter your graduation % to check the 55% academic minimum.",
+    ],
+    "slug": "xim-bhubaneswar",
+    "tier": "PROFILE_BASED",
+  },
+]
+`;
+
+exports[`the real roster (bundled snapshot) > full output for General 99.2 engineer, 24 months 1`] = `
+[
+  {
+    "batch": "2027-29",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "You meet IIM Ahmedabad's 2027-29 minimums. IIMs shortlist by a composite score and do not publish the score where calls stop.",
+      "Estimated composite from its 2027-29 formula: 88.06 of 100 (an upper bound: the pool-normalised part is taken at its maximum).",
+    ],
+    "slug": "iim-ahmedabad",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "IIMB publishes no CAT 2026 percentile minimum: the only CAT 2026 floor is a positive raw score in every section.",
+    ],
+    "slug": "iim-bangalore",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "You meet IIM Kozhikode's 2027-29 minimums. IIMs shortlist by a composite score and do not publish the score where calls stop.",
+    ],
+    "slug": "iim-kozhikode",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2026-28 figures (last published; figures move every year)",
+    "gate": "Shortlist",
+    "history": [],
+    "reasons": [
+      "Published DMS IIT Delhi shortlisting index cut-off 45 of 100 (2026-28, shortlist gate), per DMS IIT Delhi - Shortlisting and Admission Criteria for MBA & MBA (Telecom) 2026-2028; figures move every year; it depends on parts we can't compute: scores and weights this form does not collect.",
+    ],
+    "slug": "dms-iit-delhi",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "You meet IIM Lucknow's 2027-29 minimums. IIMs shortlist by a composite score and do not publish the score where calls stop.",
+    ],
+    "slug": "iim-lucknow",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2026-28 figures; 2027-29 policy not yet published",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "You meet IIM Mumbai's 2026-28 minimums. IIMs shortlist by a composite score and do not publish the score where calls stop.",
+    ],
+    "slug": "iim-mumbai",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "You meet IIM Calcutta's 2027-29 minimums. IIMs shortlist by a composite score and do not publish the score where calls stop.",
+    ],
+    "slug": "iim-calcutta",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "You meet IIM Indore's 2027-29 minimums. IIMs shortlist by a composite score and do not publish the score where calls stop.",
+    ],
+    "slug": "iim-indore",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "No published cut-off",
+    "history": [],
+    "reasons": [
+      "MDI publishes no CAT percentile cut-off. Stage I shortlisting uses a weighted score: CAT 65%, Class X 5%, Class XII 5%, graduation 5%, academic diversity 5%, gender diversity 5%, work experience 10%.",
+    ],
+    "slug": "mdi-gurgaon",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "Not verified",
+    "history": [
+      [
+        "Not Verified",
+      ],
+      [
+        "Not Verified",
+      ],
+      [
+        "Not Verified",
+      ],
+      [
+        "Not Verified",
+      ],
+      [
+        "Not Verified",
+      ],
+      [
+        "Not Verified",
+      ],
+      [
+        "Not Verified",
+      ],
+      [
+        "Not Verified",
+      ],
+      [
+        "Not Verified",
+      ],
+      [
+        "Not Verified",
+      ],
+      [
+        "Not Verified",
+      ],
+      [
+        "Not Verified",
+      ],
+    ],
+    "reasons": [
+      "We have not verified this college's 2027-29 criteria yet.",
+    ],
+    "slug": "sjmsom-iit-bombay",
+    "tier": "NOT_VERIFIED",
+  },
+  {
+    "batch": "2026-28 figures; 2027-29 policy not yet published",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "You meet IIM Raipur's 2026-28 minimums. IIMs shortlist by a composite score and do not publish the score where calls stop.",
+    ],
+    "slug": "iim-raipur",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2026-28 figures; 2027-29 policy not yet published",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "You meet IIM Tiruchirappalli's 2026-28 minimums. IIMs shortlist by a composite score and do not publish the score where calls stop.",
+    ],
+    "slug": "iim-tiruchirappalli",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2026-28 figures; 2027-29 policy not yet published",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "You meet IIM Ranchi's 2026-28 minimums. IIMs shortlist by a composite score and do not publish the score where calls stop.",
+    ],
+    "slug": "iim-ranchi",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2026-28 figures; 2027-29 policy not yet published",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "You meet IIM Rohtak's 2026-28 minimums. IIMs shortlist by a composite score and do not publish the score where calls stop.",
+    ],
+    "slug": "iim-rohtak",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "You meet the published minimum to apply; selection above it is by profile, and no shortlist figure is published.",
+    ],
+    "slug": "spjimr-mumbai",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2026-28 figures; 2027-29 policy not yet published",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "You meet IIM Udaipur's 2026-28 minimums. IIMs shortlist by a composite score and do not publish the score where calls stop.",
+    ],
+    "slug": "iim-udaipur",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2026-28 figures; 2027-29 policy not yet published",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "You meet IIM Kashipur's 2026-28 minimums. IIMs shortlist by a composite score and do not publish the score where calls stop.",
+    ],
+    "slug": "iim-kashipur",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2026-28 figures; 2027-29 policy not yet published",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "You meet IIM Nagpur's 2026-28 minimums. IIMs shortlist by a composite score and do not publish the score where calls stop.",
+    ],
+    "slug": "iim-nagpur",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2026-28 figures; 2027-29 policy not yet published",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "You meet IIM Visakhapatnam's 2026-28 minimums. IIMs shortlist by a composite score and do not publish the score where calls stop.",
+    ],
+    "slug": "iim-visakhapatnam",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "No published cut-off",
+    "history": [],
+    "reasons": [
+      "IMT publishes no cut-off or selection weights; it shortlists on "academic performance, competitive exam scores, work experience (if any), professional qualifications and overall profile".",
+    ],
+    "slug": "imt-ghaziabad",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2026-28 figures; 2027-29 policy not yet published",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "You meet IIM Bodh Gaya's 2026-28 minimums. IIMs shortlist by a composite score and do not publish the score where calls stop.",
+    ],
+    "slug": "iim-bodh-gaya",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2026-28 figures; 2027-29 policy not yet published",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "You meet IIM Sambalpur's 2026-28 minimums. IIMs shortlist by a composite score and do not publish the score where calls stop.",
+      "Estimated composite from its 2026-28 formula: 61.51 of 75.",
+    ],
+    "slug": "iim-sambalpur",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2026-28 figures; 2027-29 policy not yet published",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "You meet IIM Jammu's 2026-28 minimums. IIMs shortlist by a composite score and do not publish the score where calls stop.",
+    ],
+    "slug": "iim-jammu",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "No published cut-off",
+    "history": [],
+    "reasons": [
+      "Great Lakes publishes no CAT cut-off or selection weights for the PGDM.",
+    ],
+    "slug": "great-lakes-chennai",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2026-28 figures; 2027-29 policy not yet published",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "You meet IIM Shillong's 2026-28 minimums. IIMs shortlist by a composite score and do not publish the score where calls stop.",
+      "Estimated composite from its 2026-28 formula: 89.93 of 100 (an upper bound: the pool-normalised part is taken at its maximum).",
+    ],
+    "slug": "iim-shillong",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "No published cut-off",
+    "history": [],
+    "reasons": [
+      "IMI publishes no cut-off: "Our selection process is based on a holistic evaluation process that considers past academic background, quality of work experience (if any), test scores and other factors. There is no fixed cut-off."",
+    ],
+    "slug": "imi-delhi",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2026-28 figures; 2027-29 policy not yet published",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "You meet IIM Sirmaur's 2026-28 minimums. IIMs shortlist by a composite score and do not publish the score where calls stop.",
+    ],
+    "slug": "iim-sirmaur",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "You meet IIM Amritsar's 2027-29 minimums. IIMs shortlist by a composite score and do not publish the score where calls stop.",
+    ],
+    "slug": "iim-amritsar",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "No published cut-off",
+    "history": [],
+    "reasons": [
+      "KJSIM does not publish its cut-off: "Candidates are shortlisted based on meeting or exceeding the national-level entrance exam (CAT / XAT / GMAT / NMAT / CMAT) cutoffs set by KJSIM."",
+    ],
+    "slug": "kjsim-mumbai",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "Only a stale figure",
+    "history": [
+      [
+        "Stale",
+      ],
+    ],
+    "reasons": [
+      "Birla Institute of Management Technology (BIMTECH), Greater Noida's last published figure is too old to compare with 2027-29; it is shown for reference only.",
+    ],
+    "slug": "bimtech-greater-noida",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "No published cut-off",
+    "history": [],
+    "reasons": [
+      "The Department publishes no CAT cut-off: "The Department will shortlist the candidates for GD and/or PI based on their CAT score. The cut-off shall be decided by the Admission Committee."",
+    ],
+    "slug": "dse-commerce-delhi",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "No published cut-off",
+    "history": [],
+    "reasons": [
+      "DFBE publishes no CAT minimum or cut-off; the bulletin says only: "The final merit list combines CAT, academic record, etc." (CAT percentile/score 70%, Class X 10%, Class XII 10%, Mathematics in XII 2.5%, preferred degree 5%, female candidates 2.5%).",
+    ],
+    "slug": "du-dfbe",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2026-28 figures (last published; figures move every year)",
+    "gate": "Shortlist",
+    "history": [],
+    "reasons": [
+      "Published DoMS IIT Madras composite score (CS) cut-off 39.35 of 100 (2026-28, shortlist gate), per DoMS IIT Madras - MBA Admission Report 2026-2028; figures move every year; it depends on parts we can't compute: scores and weights this form does not collect.",
+    ],
+    "slug": "doms-iit-madras",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "No published cut-off",
+    "history": [],
+    "reasons": [
+      "DoMS IIT Roorkee publishes no percentile, composite or sectional cut-off: "Initial shortlisting of candidates, for sending the invitation letters for Interviews shall be done based on their performance in CAT 2025."",
+    ],
+    "slug": "doms-iit-roorkee",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2026-28 figures (last published; figures move every year)",
+    "gate": "Shortlist",
+    "history": [],
+    "reasons": [
+      "Published FMS composite score (weighted CAT sectional scores, VARC 40 / DILR 30 / QA 30, +5 for women) cut-off 46.74 of 105 (2026-28, shortlist gate), per FMS Delhi - Notice (16 Mar 2026): Shortlisting of Candidates for Interview Process for Admission to MBA Full Time Programme 2026-28; figures move every year; it depends on parts we can't compute: scores and weights this form does not collect.",
+    ],
+    "slug": "fms-delhi",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2025-27 figures (last published; figures move every year)",
+    "gate": "Admission",
+    "history": [],
+    "reasons": [
+      "FORE School of Management, New Delhi's closing percentile (admission gate) for 2025-27 was 80, per FORE School of Management - Mandatory Disclosure (updated December 04, 2025); figures move every year.",
+      "You entered 99.2: 5 or more percentile points above it.",
+    ],
+    "slug": "fore-delhi",
+    "tier": "SAFER",
+  },
+  {
+    "batch": "2025-27 figures (last published; figures move every year)",
+    "gate": "Admission",
+    "history": [],
+    "reasons": [
+      "Goa Institute of Management (GIM)'s closing percentile (admission gate) for 2025-27 was 90, per Goa Institute of Management - Mandatory Disclosure 2025-26; figures move every year.",
+      "You entered 99.2: 5 or more percentile points above it.",
+    ],
+    "slug": "gim-goa",
+    "tier": "SAFER",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "Not verified",
+    "history": [
+      [
+        "Not Verified",
+      ],
+    ],
+    "reasons": [
+      "We have not verified this college's 2027-29 criteria yet.",
+    ],
+    "slug": "liba-chennai",
+    "tier": "NOT_VERIFIED",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "Own admission process",
+    "history": [],
+    "reasons": [
+      "S P Jain School of Global Management, Dubai admits through its own process. CAT is among the scores it accepts (S P Jain School of Global Management, Dubai - Global MBA admissions (February 2027 intake)).",
+      "SP Jain publishes no CAT cut-off: one of GMAT, GRE, CAT (within 2 years) or SPJAT is required, with the minimum score set in its Postgraduate Admission and Selection Policy, which is not published on the admissions page. Shortlisting weighs academics, work experience, English and test results, then essays, a case analysis, a Business Creativity Test and a personal interview.",
+    ],
+    "slug": "sp-jain-dubai",
+    "tier": "INTERNATIONAL",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "Own admission process",
+    "history": [],
+    "reasons": [
+      "Symbiosis International University, Dubai admits through its own process. Its official pages do not state whether CAT is accepted.",
+      "SIU Dubai's MBA names no entrance exam: admission is on a bachelor's degree with at least 50%, English proficiency and a personal interview, so there is no CAT cut-off.",
+    ],
+    "slug": "siu-dubai",
+    "tier": "INTERNATIONAL",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "No published cut-off",
+    "history": [],
+    "reasons": [
+      "TAPMI publishes no cut-off or selection weights: Stage I shortlists on the best valid score and profile, then GD and PI.",
+    ],
+    "slug": "tapmi-manipal",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "You meet the published minimum to apply; selection above it is by profile, and no shortlist figure is published.",
+    ],
+    "slug": "vgsom-iit-kharagpur",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "No published cut-off",
+    "history": [],
+    "reasons": [
+      "XIM publishes no CAT cut-off before its interview shortlist ("The shortlist will be published on the XIM website (first week of February, tentative)"); "Separate cut-off marks may apply for candidates who are permanent residents of Odisha."",
+    ],
+    "slug": "xim-bhubaneswar",
+    "tier": "PROFILE_BASED",
+  },
+]
+`;
+
+exports[`the real roster (bundled snapshot) > full output for General male fresher 95.5 1`] = `
+[
+  {
+    "batch": "2027-29",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "You meet IIM Ahmedabad's 2027-29 minimums. IIMs shortlist by a composite score and do not publish the score where calls stop.",
+      "Estimated composite from its 2027-29 formula: 78.65 of 100 (an upper bound: the pool-normalised part is taken at its maximum).",
+    ],
+    "slug": "iim-ahmedabad",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "IIMB publishes no CAT 2026 percentile minimum: the only CAT 2026 floor is a positive raw score in every section.",
+    ],
+    "slug": "iim-bangalore",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "You meet IIM Kozhikode's 2027-29 minimums. IIMs shortlist by a composite score and do not publish the score where calls stop.",
+    ],
+    "slug": "iim-kozhikode",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2026-28 figures (last published; figures move every year)",
+    "gate": "Shortlist",
+    "history": [],
+    "reasons": [
+      "Published DMS IIT Delhi shortlisting index cut-off 45 of 100 (2026-28, shortlist gate), per DMS IIT Delhi - Shortlisting and Admission Criteria for MBA & MBA (Telecom) 2026-2028; figures move every year; it depends on parts we can't compute: scores and weights this form does not collect.",
+    ],
+    "slug": "dms-iit-delhi",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "You meet IIM Lucknow's 2027-29 minimums. IIMs shortlist by a composite score and do not publish the score where calls stop.",
+    ],
+    "slug": "iim-lucknow",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2026-28 figures; 2027-29 policy not yet published",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "You meet IIM Mumbai's 2026-28 minimums. IIMs shortlist by a composite score and do not publish the score where calls stop.",
+    ],
+    "slug": "iim-mumbai",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "You meet IIM Calcutta's 2027-29 minimums. IIMs shortlist by a composite score and do not publish the score where calls stop.",
+    ],
+    "slug": "iim-calcutta",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "You meet IIM Indore's 2027-29 minimums. IIMs shortlist by a composite score and do not publish the score where calls stop.",
+    ],
+    "slug": "iim-indore",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "No published cut-off",
+    "history": [],
+    "reasons": [
+      "MDI publishes no CAT percentile cut-off. Stage I shortlisting uses a weighted score: CAT 65%, Class X 5%, Class XII 5%, graduation 5%, academic diversity 5%, gender diversity 5%, work experience 10%.",
+    ],
+    "slug": "mdi-gurgaon",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "Not verified",
+    "history": [
+      [
+        "Not Verified",
+      ],
+      [
+        "Not Verified",
+      ],
+      [
+        "Not Verified",
+      ],
+      [
+        "Not Verified",
+      ],
+      [
+        "Not Verified",
+      ],
+      [
+        "Not Verified",
+      ],
+      [
+        "Not Verified",
+      ],
+      [
+        "Not Verified",
+      ],
+      [
+        "Not Verified",
+      ],
+      [
+        "Not Verified",
+      ],
+      [
+        "Not Verified",
+      ],
+      [
+        "Not Verified",
+      ],
+    ],
+    "reasons": [
+      "We have not verified this college's 2027-29 criteria yet.",
+    ],
+    "slug": "sjmsom-iit-bombay",
+    "tier": "NOT_VERIFIED",
+  },
+  {
+    "batch": "2026-28 figures; 2027-29 policy not yet published",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "You meet IIM Raipur's 2026-28 minimums. IIMs shortlist by a composite score and do not publish the score where calls stop.",
+    ],
+    "slug": "iim-raipur",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2026-28 figures; 2027-29 policy not yet published",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "You meet IIM Tiruchirappalli's 2026-28 minimums. IIMs shortlist by a composite score and do not publish the score where calls stop.",
+    ],
+    "slug": "iim-tiruchirappalli",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2026-28 figures; 2027-29 policy not yet published",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "You meet IIM Ranchi's 2026-28 minimums. IIMs shortlist by a composite score and do not publish the score where calls stop.",
+    ],
+    "slug": "iim-ranchi",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2026-28 figures; 2027-29 policy not yet published",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "IIM Rohtak 2026-28: published minimum is 97 (overall); you entered 95.5.",
+    ],
+    "slug": "iim-rohtak",
+    "tier": "BELOW_MINIMUM",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "You meet the published minimum to apply; selection above it is by profile, and no shortlist figure is published.",
+    ],
+    "slug": "spjimr-mumbai",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2026-28 figures; 2027-29 policy not yet published",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "You meet IIM Udaipur's 2026-28 minimums. IIMs shortlist by a composite score and do not publish the score where calls stop.",
+    ],
+    "slug": "iim-udaipur",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2026-28 figures; 2027-29 policy not yet published",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "You meet IIM Kashipur's 2026-28 minimums. IIMs shortlist by a composite score and do not publish the score where calls stop.",
+    ],
+    "slug": "iim-kashipur",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2026-28 figures; 2027-29 policy not yet published",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "You meet IIM Nagpur's 2026-28 minimums. IIMs shortlist by a composite score and do not publish the score where calls stop.",
+    ],
+    "slug": "iim-nagpur",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2026-28 figures; 2027-29 policy not yet published",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "You meet IIM Visakhapatnam's 2026-28 minimums. IIMs shortlist by a composite score and do not publish the score where calls stop.",
+    ],
+    "slug": "iim-visakhapatnam",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "No published cut-off",
+    "history": [],
+    "reasons": [
+      "IMT publishes no cut-off or selection weights; it shortlists on "academic performance, competitive exam scores, work experience (if any), professional qualifications and overall profile".",
+    ],
+    "slug": "imt-ghaziabad",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2026-28 figures; 2027-29 policy not yet published",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "You meet IIM Bodh Gaya's 2026-28 minimums. IIMs shortlist by a composite score and do not publish the score where calls stop.",
+    ],
+    "slug": "iim-bodh-gaya",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2026-28 figures; 2027-29 policy not yet published",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "You meet IIM Sambalpur's 2026-28 minimums. IIMs shortlist by a composite score and do not publish the score where calls stop.",
+      "Estimated composite from its 2026-28 formula: 43.46 of 75.",
+    ],
+    "slug": "iim-sambalpur",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2026-28 figures; 2027-29 policy not yet published",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "You meet IIM Jammu's 2026-28 minimums. IIMs shortlist by a composite score and do not publish the score where calls stop.",
+    ],
+    "slug": "iim-jammu",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "No published cut-off",
+    "history": [],
+    "reasons": [
+      "Great Lakes publishes no CAT cut-off or selection weights for the PGDM.",
+    ],
+    "slug": "great-lakes-chennai",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2026-28 figures; 2027-29 policy not yet published",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "You meet IIM Shillong's 2026-28 minimums. IIMs shortlist by a composite score and do not publish the score where calls stop.",
+      "Estimated composite from its 2026-28 formula: 77.19 of 100 (an upper bound: the pool-normalised part is taken at its maximum).",
+    ],
+    "slug": "iim-shillong",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "No published cut-off",
+    "history": [],
+    "reasons": [
+      "IMI publishes no cut-off: "Our selection process is based on a holistic evaluation process that considers past academic background, quality of work experience (if any), test scores and other factors. There is no fixed cut-off."",
+    ],
+    "slug": "imi-delhi",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2026-28 figures; 2027-29 policy not yet published",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "You meet IIM Sirmaur's 2026-28 minimums. IIMs shortlist by a composite score and do not publish the score where calls stop.",
+    ],
+    "slug": "iim-sirmaur",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "You meet IIM Amritsar's 2027-29 minimums. IIMs shortlist by a composite score and do not publish the score where calls stop.",
+    ],
+    "slug": "iim-amritsar",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "No published cut-off",
+    "history": [],
+    "reasons": [
+      "KJSIM does not publish its cut-off: "Candidates are shortlisted based on meeting or exceeding the national-level entrance exam (CAT / XAT / GMAT / NMAT / CMAT) cutoffs set by KJSIM."",
+    ],
+    "slug": "kjsim-mumbai",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "Only a stale figure",
+    "history": [
+      [
+        "Stale",
+      ],
+    ],
+    "reasons": [
+      "Birla Institute of Management Technology (BIMTECH), Greater Noida's last published figure is too old to compare with 2027-29; it is shown for reference only.",
+    ],
+    "slug": "bimtech-greater-noida",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "No published cut-off",
+    "history": [],
+    "reasons": [
+      "The Department publishes no CAT cut-off: "The Department will shortlist the candidates for GD and/or PI based on their CAT score. The cut-off shall be decided by the Admission Committee."",
+    ],
+    "slug": "dse-commerce-delhi",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "No published cut-off",
+    "history": [],
+    "reasons": [
+      "DFBE publishes no CAT minimum or cut-off; the bulletin says only: "The final merit list combines CAT, academic record, etc." (CAT percentile/score 70%, Class X 10%, Class XII 10%, Mathematics in XII 2.5%, preferred degree 5%, female candidates 2.5%).",
+    ],
+    "slug": "du-dfbe",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2026-28 figures (last published; figures move every year)",
+    "gate": "Shortlist",
+    "history": [],
+    "reasons": [
+      "Published DoMS IIT Madras composite score (CS) cut-off 39.35 of 100 (2026-28, shortlist gate), per DoMS IIT Madras - MBA Admission Report 2026-2028; figures move every year; it depends on parts we can't compute: scores and weights this form does not collect.",
+    ],
+    "slug": "doms-iit-madras",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "No published cut-off",
+    "history": [],
+    "reasons": [
+      "DoMS IIT Roorkee publishes no percentile, composite or sectional cut-off: "Initial shortlisting of candidates, for sending the invitation letters for Interviews shall be done based on their performance in CAT 2025."",
+    ],
+    "slug": "doms-iit-roorkee",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2026-28 figures (last published; figures move every year)",
+    "gate": "Shortlist",
+    "history": [],
+    "reasons": [
+      "Published FMS composite score (weighted CAT sectional scores, VARC 40 / DILR 30 / QA 30, +5 for women) cut-off 46.74 of 105 (2026-28, shortlist gate), per FMS Delhi - Notice (16 Mar 2026): Shortlisting of Candidates for Interview Process for Admission to MBA Full Time Programme 2026-28; figures move every year; it depends on parts we can't compute: scores and weights this form does not collect.",
+    ],
+    "slug": "fms-delhi",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2025-27 figures (last published; figures move every year)",
+    "gate": "Admission",
+    "history": [],
+    "reasons": [
+      "FORE School of Management, New Delhi's closing percentile (admission gate) for 2025-27 was 80, per FORE School of Management - Mandatory Disclosure (updated December 04, 2025); figures move every year.",
+      "You entered 95.5: 5 or more percentile points above it.",
+    ],
+    "slug": "fore-delhi",
+    "tier": "SAFER",
+  },
+  {
+    "batch": "2025-27 figures (last published; figures move every year)",
+    "gate": "Admission",
+    "history": [],
+    "reasons": [
+      "Goa Institute of Management (GIM)'s closing percentile (admission gate) for 2025-27 was 90, per Goa Institute of Management - Mandatory Disclosure 2025-26; figures move every year.",
+      "You entered 95.5: 5 or more percentile points above it.",
+    ],
+    "slug": "gim-goa",
+    "tier": "SAFER",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "Not verified",
+    "history": [
+      [
+        "Not Verified",
+      ],
+    ],
+    "reasons": [
+      "We have not verified this college's 2027-29 criteria yet.",
+    ],
+    "slug": "liba-chennai",
+    "tier": "NOT_VERIFIED",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "Own admission process",
+    "history": [],
+    "reasons": [
+      "S P Jain School of Global Management, Dubai admits through its own process. CAT is among the scores it accepts (S P Jain School of Global Management, Dubai - Global MBA admissions (February 2027 intake)).",
+      "SP Jain publishes no CAT cut-off: one of GMAT, GRE, CAT (within 2 years) or SPJAT is required, with the minimum score set in its Postgraduate Admission and Selection Policy, which is not published on the admissions page. Shortlisting weighs academics, work experience, English and test results, then essays, a case analysis, a Business Creativity Test and a personal interview.",
+    ],
+    "slug": "sp-jain-dubai",
+    "tier": "INTERNATIONAL",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "Own admission process",
+    "history": [],
+    "reasons": [
+      "Symbiosis International University, Dubai admits through its own process. Its official pages do not state whether CAT is accepted.",
+      "SIU Dubai's MBA names no entrance exam: admission is on a bachelor's degree with at least 50%, English proficiency and a personal interview, so there is no CAT cut-off.",
+    ],
+    "slug": "siu-dubai",
+    "tier": "INTERNATIONAL",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "No published cut-off",
+    "history": [],
+    "reasons": [
+      "TAPMI publishes no cut-off or selection weights: Stage I shortlists on the best valid score and profile, then GD and PI.",
+    ],
+    "slug": "tapmi-manipal",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "Vinod Gupta School of Management (VGSoM), IIT Kharagpur 2027-29: its published eligibility says "Degree must be a Bachelor's of at least 4 years in engineering/technology/pharmacy (a 5-year dual degree counts), or a Master's in Science/Economics/Commerce with Mathematics or Statistics at Bachelor's level; a 3-year BA/BCom/BSc alone is not eligible." You said your degree is not a 4-year degree or a qualifying master's.",
+    ],
+    "slug": "vgsom-iit-kharagpur",
+    "tier": "BELOW_MINIMUM",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "No published cut-off",
+    "history": [],
+    "reasons": [
+      "XIM publishes no CAT cut-off before its interview shortlist ("The shortlist will be published on the XIM website (first week of February, tentative)"); "Separate cut-off marks may apply for candidates who are permanent residents of Odisha."",
+    ],
+    "slug": "xim-bhubaneswar",
+    "tier": "PROFILE_BASED",
+  },
+]
+`;
+
+exports[`the real roster (bundled snapshot) > full output for NC-OBC PwD female 81.4 1`] = `
+[
+  {
+    "batch": "2027-29",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "IIM Ahmedabad 2027-29: published minimum is 70 (DILR); you entered 65.",
+    ],
+    "slug": "iim-ahmedabad",
+    "tier": "BELOW_MINIMUM",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "IIMB publishes no CAT 2026 percentile minimum: the only CAT 2026 floor is a positive raw score in every section.",
+    ],
+    "slug": "iim-bangalore",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "IIM Kozhikode 2027-29: published graduation minimum is 60%; you entered 58%.",
+    ],
+    "slug": "iim-kozhikode",
+    "tier": "BELOW_MINIMUM",
+  },
+  {
+    "batch": "2026-28 figures (last published; figures move every year)",
+    "gate": "Shortlist",
+    "history": [],
+    "reasons": [
+      "Published DMS IIT Delhi shortlisting index cut-off 20 of 100 (2026-28, shortlist gate), per DMS IIT Delhi - Shortlisting and Admission Criteria for MBA & MBA (Telecom) 2026-2028; figures move every year; it depends on parts we can't compute: scores and weights this form does not collect.",
+    ],
+    "slug": "dms-iit-delhi",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "You meet IIM Lucknow's 2027-29 minimums. IIMs shortlist by a composite score and do not publish the score where calls stop.",
+    ],
+    "slug": "iim-lucknow",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2026-28 figures; 2027-29 policy not yet published",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "You meet IIM Mumbai's 2026-28 minimums. IIMs shortlist by a composite score and do not publish the score where calls stop.",
+    ],
+    "slug": "iim-mumbai",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "You meet IIM Calcutta's 2027-29 minimums. IIMs shortlist by a composite score and do not publish the score where calls stop.",
+    ],
+    "slug": "iim-calcutta",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "You meet IIM Indore's 2027-29 minimums. IIMs shortlist by a composite score and do not publish the score where calls stop.",
+    ],
+    "slug": "iim-indore",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "No published cut-off",
+    "history": [],
+    "reasons": [
+      "MDI publishes no CAT percentile cut-off. Stage I shortlisting uses a weighted score: CAT 65%, Class X 5%, Class XII 5%, graduation 5%, academic diversity 5%, gender diversity 5%, work experience 10%.",
+    ],
+    "slug": "mdi-gurgaon",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "Not verified",
+    "history": [
+      [
+        "Not Verified",
+      ],
+      [
+        "Not Verified",
+      ],
+      [
+        "Not Verified",
+      ],
+      [
+        "Not Verified",
+      ],
+      [
+        "Not Verified",
+      ],
+      [
+        "Not Verified",
+      ],
+      [
+        "Not Verified",
+      ],
+      [
+        "Not Verified",
+      ],
+      [
+        "Not Verified",
+      ],
+      [
+        "Not Verified",
+      ],
+      [
+        "Not Verified",
+      ],
+      [
+        "Not Verified",
+      ],
+    ],
+    "reasons": [
+      "We have not verified this college's 2027-29 criteria yet.",
+    ],
+    "slug": "sjmsom-iit-bombay",
+    "tier": "NOT_VERIFIED",
+  },
+  {
+    "batch": "2026-28 figures; 2027-29 policy not yet published",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "You meet IIM Raipur's 2026-28 minimums. IIMs shortlist by a composite score and do not publish the score where calls stop.",
+    ],
+    "slug": "iim-raipur",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2026-28 figures; 2027-29 policy not yet published",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "You meet IIM Tiruchirappalli's 2026-28 minimums. IIMs shortlist by a composite score and do not publish the score where calls stop.",
+    ],
+    "slug": "iim-tiruchirappalli",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2026-28 figures; 2027-29 policy not yet published",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "You meet IIM Ranchi's 2026-28 minimums. IIMs shortlist by a composite score and do not publish the score where calls stop.",
+    ],
+    "slug": "iim-ranchi",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2026-28 figures; 2027-29 policy not yet published",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "You meet IIM Rohtak's 2026-28 minimums. IIMs shortlist by a composite score and do not publish the score where calls stop.",
+    ],
+    "slug": "iim-rohtak",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "SPJIMR 2027-29: published minimum is 85 (overall); you entered 81.4.",
+      "SPJIMR 2027-29: published minimum is 75 (VARC); you entered 70.",
+      "SPJIMR 2027-29: published minimum is 75 (DILR); you entered 65.",
+      "SPJIMR 2027-29: published minimum is 75 (QA); you entered 72.",
+    ],
+    "slug": "spjimr-mumbai",
+    "tier": "BELOW_MINIMUM",
+  },
+  {
+    "batch": "2026-28 figures; 2027-29 policy not yet published",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "You meet IIM Udaipur's 2026-28 minimums. IIMs shortlist by a composite score and do not publish the score where calls stop.",
+    ],
+    "slug": "iim-udaipur",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2026-28 figures; 2027-29 policy not yet published",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "You meet IIM Kashipur's 2026-28 minimums. IIMs shortlist by a composite score and do not publish the score where calls stop.",
+    ],
+    "slug": "iim-kashipur",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2026-28 figures; 2027-29 policy not yet published",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "You meet IIM Nagpur's 2026-28 minimums. IIMs shortlist by a composite score and do not publish the score where calls stop.",
+    ],
+    "slug": "iim-nagpur",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2026-28 figures; 2027-29 policy not yet published",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "You meet IIM Visakhapatnam's 2026-28 minimums. IIMs shortlist by a composite score and do not publish the score where calls stop.",
+    ],
+    "slug": "iim-visakhapatnam",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "No published cut-off",
+    "history": [],
+    "reasons": [
+      "IMT publishes no cut-off or selection weights; it shortlists on "academic performance, competitive exam scores, work experience (if any), professional qualifications and overall profile".",
+    ],
+    "slug": "imt-ghaziabad",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2026-28 figures; 2027-29 policy not yet published",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "You meet IIM Bodh Gaya's 2026-28 minimums. IIMs shortlist by a composite score and do not publish the score where calls stop.",
+    ],
+    "slug": "iim-bodh-gaya",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2026-28 figures; 2027-29 policy not yet published",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "You meet IIM Sambalpur's 2026-28 minimums. IIMs shortlist by a composite score and do not publish the score where calls stop.",
+      "Estimated composite from its 2026-28 formula: 40.19 of 75.",
+    ],
+    "slug": "iim-sambalpur",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2026-28 figures; 2027-29 policy not yet published",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "You meet IIM Jammu's 2026-28 minimums. IIMs shortlist by a composite score and do not publish the score where calls stop.",
+    ],
+    "slug": "iim-jammu",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "No published cut-off",
+    "history": [],
+    "reasons": [
+      "Great Lakes publishes no CAT cut-off or selection weights for the PGDM.",
+    ],
+    "slug": "great-lakes-chennai",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2026-28 figures; 2027-29 policy not yet published",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "You meet IIM Shillong's 2026-28 minimums. IIMs shortlist by a composite score and do not publish the score where calls stop.",
+      "Estimated composite from its 2026-28 formula: 63.25 of 100 (an upper bound: the pool-normalised part is taken at its maximum).",
+    ],
+    "slug": "iim-shillong",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "No published cut-off",
+    "history": [],
+    "reasons": [
+      "IMI publishes no cut-off: "Our selection process is based on a holistic evaluation process that considers past academic background, quality of work experience (if any), test scores and other factors. There is no fixed cut-off."",
+    ],
+    "slug": "imi-delhi",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2026-28 figures; 2027-29 policy not yet published",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "You meet IIM Sirmaur's 2026-28 minimums. IIMs shortlist by a composite score and do not publish the score where calls stop.",
+    ],
+    "slug": "iim-sirmaur",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "You meet IIM Amritsar's 2027-29 minimums. IIMs shortlist by a composite score and do not publish the score where calls stop.",
+    ],
+    "slug": "iim-amritsar",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "No published cut-off",
+    "history": [],
+    "reasons": [
+      "KJSIM does not publish its cut-off: "Candidates are shortlisted based on meeting or exceeding the national-level entrance exam (CAT / XAT / GMAT / NMAT / CMAT) cutoffs set by KJSIM."",
+    ],
+    "slug": "kjsim-mumbai",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "Only a stale figure",
+    "history": [
+      [
+        "Stale",
+      ],
+    ],
+    "reasons": [
+      "Birla Institute of Management Technology (BIMTECH), Greater Noida's last published figure is too old to compare with 2027-29; it is shown for reference only.",
+    ],
+    "slug": "bimtech-greater-noida",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "No published cut-off",
+    "history": [],
+    "reasons": [
+      "The Department publishes no CAT cut-off: "The Department will shortlist the candidates for GD and/or PI based on their CAT score. The cut-off shall be decided by the Admission Committee."",
+    ],
+    "slug": "dse-commerce-delhi",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "No published cut-off",
+    "history": [],
+    "reasons": [
+      "DFBE publishes no CAT minimum or cut-off; the bulletin says only: "The final merit list combines CAT, academic record, etc." (CAT percentile/score 70%, Class X 10%, Class XII 10%, Mathematics in XII 2.5%, preferred degree 5%, female candidates 2.5%).",
+    ],
+    "slug": "du-dfbe",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2026-28 figures (last published; figures move every year)",
+    "gate": "Shortlist",
+    "history": [],
+    "reasons": [
+      "Published DoMS IIT Madras composite score (CS) cut-off 23.61 of 100 (2026-28, shortlist gate), per DoMS IIT Madras - MBA Admission Report 2026-2028; figures move every year; it depends on parts we can't compute: scores and weights this form does not collect.",
+    ],
+    "slug": "doms-iit-madras",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "No published cut-off",
+    "history": [],
+    "reasons": [
+      "DoMS IIT Roorkee publishes no percentile, composite or sectional cut-off: "Initial shortlisting of candidates, for sending the invitation letters for Interviews shall be done based on their performance in CAT 2025."",
+    ],
+    "slug": "doms-iit-roorkee",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2026-28 figures (last published; figures move every year)",
+    "gate": "Shortlist",
+    "history": [],
+    "reasons": [
+      "Published FMS composite score (weighted CAT sectional scores, VARC 40 / DILR 30 / QA 30, +5 for women) cut-off 24.25 of 105 (2026-28, shortlist gate), per FMS Delhi - Notice (16 Mar 2026): Shortlisting of Candidates for Interview Process for Admission to MBA Full Time Programme 2026-28; figures move every year; it depends on parts we can't compute: scores and weights this form does not collect.",
+    ],
+    "slug": "fms-delhi",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2025-27 figures (last published; figures move every year)",
+    "gate": "Admission",
+    "history": [],
+    "reasons": [
+      "FORE School of Management, New Delhi 2025-27: no figure is published for NC-OBC (PwD) (published for General).",
+    ],
+    "slug": "fore-delhi",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2025-27 figures (last published; figures move every year)",
+    "gate": "Admission",
+    "history": [],
+    "reasons": [
+      "Goa Institute of Management (GIM) 2025-27: no figure is published for NC-OBC (PwD) (published for General).",
+    ],
+    "slug": "gim-goa",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "Minimum eligibility",
+    "history": [
+      [
+        "Not Verified",
+      ],
+    ],
+    "reasons": [
+      "Loyola Institute of Business Administration (LIBA), Chennai 2027-29: published graduation minimum is 60%; you entered 58%.",
+    ],
+    "slug": "liba-chennai",
+    "tier": "BELOW_MINIMUM",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "Own admission process",
+    "history": [],
+    "reasons": [
+      "S P Jain School of Global Management, Dubai admits through its own process. CAT is among the scores it accepts (S P Jain School of Global Management, Dubai - Global MBA admissions (February 2027 intake)).",
+      "SP Jain publishes no CAT cut-off: one of GMAT, GRE, CAT (within 2 years) or SPJAT is required, with the minimum score set in its Postgraduate Admission and Selection Policy, which is not published on the admissions page. Shortlisting weighs academics, work experience, English and test results, then essays, a case analysis, a Business Creativity Test and a personal interview.",
+    ],
+    "slug": "sp-jain-dubai",
+    "tier": "INTERNATIONAL",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "Own admission process",
+    "history": [],
+    "reasons": [
+      "Symbiosis International University, Dubai admits through its own process. Its official pages do not state whether CAT is accepted.",
+      "SIU Dubai's MBA names no entrance exam: admission is on a bachelor's degree with at least 50%, English proficiency and a personal interview, so there is no CAT cut-off.",
+    ],
+    "slug": "siu-dubai",
+    "tier": "INTERNATIONAL",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "No published cut-off",
+    "history": [],
+    "reasons": [
+      "TAPMI publishes no cut-off or selection weights: Stage I shortlists on the best valid score and profile, then GD and PI.",
+    ],
+    "slug": "tapmi-manipal",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "Vinod Gupta School of Management (VGSoM), IIT Kharagpur 2027-29: its published eligibility says "Degree must be a Bachelor's of at least 4 years in engineering/technology/pharmacy (a 5-year dual degree counts), or a Master's in Science/Economics/Commerce with Mathematics or Statistics at Bachelor's level; a 3-year BA/BCom/BSc alone is not eligible." You said your degree is not a 4-year degree or a qualifying master's.",
+    ],
+    "slug": "vgsom-iit-kharagpur",
+    "tier": "BELOW_MINIMUM",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "No published cut-off",
+    "history": [],
+    "reasons": [
+      "XIM publishes no CAT cut-off before its interview shortlist ("The shortlist will be published on the XIM website (first week of February, tentative)"); "Separate cut-off marks may apply for candidates who are permanent residents of Odisha."",
+    ],
+    "slug": "xim-bhubaneswar",
+    "tier": "PROFILE_BASED",
+  },
+]
+`;
+
+exports[`the real roster (bundled snapshot) > full output for SC female 72.3 1`] = `
+[
+  {
+    "batch": "2027-29",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "IIM Ahmedabad 2027-29: published minimum is 85 (overall); you entered 72.3.",
+    ],
+    "slug": "iim-ahmedabad",
+    "tier": "BELOW_MINIMUM",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "IIMB publishes no CAT 2026 percentile minimum: the only CAT 2026 floor is a positive raw score in every section.",
+    ],
+    "slug": "iim-bangalore",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "Enter your VARC percentile to check the 55 sectional minimum.",
+      "Enter your DILR percentile to check the 55 sectional minimum.",
+      "Enter your QA percentile to check the 55 sectional minimum.",
+    ],
+    "slug": "iim-kozhikode",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2026-28 figures (last published; figures move every year)",
+    "gate": "Shortlist",
+    "history": [],
+    "reasons": [
+      "Published DMS IIT Delhi shortlisting index cut-off 32.5 of 100 (2026-28, shortlist gate), per DMS IIT Delhi - Shortlisting and Admission Criteria for MBA & MBA (Telecom) 2026-2028; figures move every year; it depends on parts we can't compute: scores and weights this form does not collect.",
+    ],
+    "slug": "dms-iit-delhi",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "Enter your VARC percentile to check the 55 sectional minimum.",
+      "Enter your DILR percentile to check the 55 sectional minimum.",
+      "Enter your QA percentile to check the 55 sectional minimum.",
+    ],
+    "slug": "iim-lucknow",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2026-28 figures; 2027-29 policy not yet published",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "Enter your VARC percentile to check the 65 sectional minimum.",
+      "Enter your DILR percentile to check the 60 sectional minimum.",
+      "Enter your QA percentile to check the 60 sectional minimum.",
+    ],
+    "slug": "iim-mumbai",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "Enter your VARC percentile to check the 65 sectional minimum.",
+      "Enter your DILR percentile to check the 60 sectional minimum.",
+      "Enter your QA percentile to check the 60 sectional minimum.",
+    ],
+    "slug": "iim-calcutta",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "Enter your VARC percentile to check the 55 sectional minimum.",
+      "Enter your DILR percentile to check the 55 sectional minimum.",
+      "Enter your QA percentile to check the 55 sectional minimum.",
+    ],
+    "slug": "iim-indore",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "No published cut-off",
+    "history": [],
+    "reasons": [
+      "MDI publishes no CAT percentile cut-off. Stage I shortlisting uses a weighted score: CAT 65%, Class X 5%, Class XII 5%, graduation 5%, academic diversity 5%, gender diversity 5%, work experience 10%.",
+    ],
+    "slug": "mdi-gurgaon",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "Not verified",
+    "history": [
+      [
+        "Not Verified",
+      ],
+      [
+        "Not Verified",
+      ],
+      [
+        "Not Verified",
+      ],
+      [
+        "Not Verified",
+      ],
+      [
+        "Not Verified",
+      ],
+      [
+        "Not Verified",
+      ],
+      [
+        "Not Verified",
+      ],
+      [
+        "Not Verified",
+      ],
+      [
+        "Not Verified",
+      ],
+      [
+        "Not Verified",
+      ],
+      [
+        "Not Verified",
+      ],
+      [
+        "Not Verified",
+      ],
+    ],
+    "reasons": [
+      "We have not verified this college's 2027-29 criteria yet.",
+    ],
+    "slug": "sjmsom-iit-bombay",
+    "tier": "NOT_VERIFIED",
+  },
+  {
+    "batch": "2026-28 figures; 2027-29 policy not yet published",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "Enter your VARC percentile to check the 45 sectional minimum.",
+      "Enter your DILR percentile to check the 45 sectional minimum.",
+      "Enter your QA percentile to check the 45 sectional minimum.",
+    ],
+    "slug": "iim-raipur",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2026-28 figures; 2027-29 policy not yet published",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "IIM Tiruchirappalli 2026-28: published minimum is 75 (overall); you entered 72.3.",
+    ],
+    "slug": "iim-tiruchirappalli",
+    "tier": "BELOW_MINIMUM",
+  },
+  {
+    "batch": "2026-28 figures; 2027-29 policy not yet published",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "IIM Ranchi 2026-28: published minimum is 75 (overall); you entered 72.3.",
+    ],
+    "slug": "iim-ranchi",
+    "tier": "BELOW_MINIMUM",
+  },
+  {
+    "batch": "2026-28 figures; 2027-29 policy not yet published",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "You meet IIM Rohtak's 2026-28 minimums. IIMs shortlist by a composite score and do not publish the score where calls stop.",
+    ],
+    "slug": "iim-rohtak",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "SPJIMR 2027-29: published minimum is 85 (overall); you entered 72.3.",
+    ],
+    "slug": "spjimr-mumbai",
+    "tier": "BELOW_MINIMUM",
+  },
+  {
+    "batch": "2026-28 figures; 2027-29 policy not yet published",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "Enter your VARC percentile to check the 45 sectional minimum.",
+      "Enter your DILR percentile to check the 45 sectional minimum.",
+      "Enter your QA percentile to check the 45 sectional minimum.",
+    ],
+    "slug": "iim-udaipur",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2026-28 figures; 2027-29 policy not yet published",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "Enter your VARC percentile to check the 45 sectional minimum.",
+      "Enter your DILR percentile to check the 45 sectional minimum.",
+      "Enter your QA percentile to check the 45 sectional minimum.",
+    ],
+    "slug": "iim-kashipur",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2026-28 figures; 2027-29 policy not yet published",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "Enter your VARC percentile to check the 40 sectional minimum.",
+      "Enter your DILR percentile to check the 40 sectional minimum.",
+      "Enter your QA percentile to check the 40 sectional minimum.",
+    ],
+    "slug": "iim-nagpur",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2026-28 figures; 2027-29 policy not yet published",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "Enter your VARC percentile to check the 40 sectional minimum.",
+      "Enter your DILR percentile to check the 40 sectional minimum.",
+      "Enter your QA percentile to check the 40 sectional minimum.",
+    ],
+    "slug": "iim-visakhapatnam",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "No published cut-off",
+    "history": [],
+    "reasons": [
+      "IMT publishes no cut-off or selection weights; it shortlists on "academic performance, competitive exam scores, work experience (if any), professional qualifications and overall profile".",
+    ],
+    "slug": "imt-ghaziabad",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2026-28 figures; 2027-29 policy not yet published",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "Enter your VARC percentile to check the 40 sectional minimum.",
+      "Enter your DILR percentile to check the 40 sectional minimum.",
+      "Enter your QA percentile to check the 40 sectional minimum.",
+    ],
+    "slug": "iim-bodh-gaya",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2026-28 figures; 2027-29 policy not yet published",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "You meet IIM Sambalpur's 2026-28 minimums. IIMs shortlist by a composite score and do not publish the score where calls stop.",
+    ],
+    "slug": "iim-sambalpur",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2026-28 figures; 2027-29 policy not yet published",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "Enter your VARC percentile to check the 41 sectional minimum.",
+      "Enter your DILR percentile to check the 41 sectional minimum.",
+      "Enter your QA percentile to check the 41 sectional minimum.",
+    ],
+    "slug": "iim-jammu",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "No published cut-off",
+    "history": [],
+    "reasons": [
+      "Great Lakes publishes no CAT cut-off or selection weights for the PGDM.",
+    ],
+    "slug": "great-lakes-chennai",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2026-28 figures; 2027-29 policy not yet published",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "Enter your VARC percentile to check the 60 sectional minimum.",
+      "Enter your DILR percentile to check the 60 sectional minimum.",
+      "Enter your QA percentile to check the 60 sectional minimum.",
+    ],
+    "slug": "iim-shillong",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "No published cut-off",
+    "history": [],
+    "reasons": [
+      "IMI publishes no cut-off: "Our selection process is based on a holistic evaluation process that considers past academic background, quality of work experience (if any), test scores and other factors. There is no fixed cut-off."",
+    ],
+    "slug": "imi-delhi",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2026-28 figures; 2027-29 policy not yet published",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "Enter your VARC percentile to check the 40 sectional minimum.",
+      "Enter your DILR percentile to check the 40 sectional minimum.",
+      "Enter your QA percentile to check the 40 sectional minimum.",
+    ],
+    "slug": "iim-sirmaur",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "Enter your VARC percentile to check the 52 sectional minimum.",
+      "Enter your DILR percentile to check the 50 sectional minimum.",
+      "Enter your QA percentile to check the 55 sectional minimum.",
+    ],
+    "slug": "iim-amritsar",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "No published cut-off",
+    "history": [],
+    "reasons": [
+      "KJSIM does not publish its cut-off: "Candidates are shortlisted based on meeting or exceeding the national-level entrance exam (CAT / XAT / GMAT / NMAT / CMAT) cutoffs set by KJSIM."",
+    ],
+    "slug": "kjsim-mumbai",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "Only a stale figure",
+    "history": [
+      [
+        "Stale",
+      ],
+    ],
+    "reasons": [
+      "Birla Institute of Management Technology (BIMTECH), Greater Noida's last published figure is too old to compare with 2027-29; it is shown for reference only.",
+    ],
+    "slug": "bimtech-greater-noida",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "No published cut-off",
+    "history": [],
+    "reasons": [
+      "The Department publishes no CAT cut-off: "The Department will shortlist the candidates for GD and/or PI based on their CAT score. The cut-off shall be decided by the Admission Committee."",
+    ],
+    "slug": "dse-commerce-delhi",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "No published cut-off",
+    "history": [],
+    "reasons": [
+      "DFBE publishes no CAT minimum or cut-off; the bulletin says only: "The final merit list combines CAT, academic record, etc." (CAT percentile/score 70%, Class X 10%, Class XII 10%, Mathematics in XII 2.5%, preferred degree 5%, female candidates 2.5%).",
+    ],
+    "slug": "du-dfbe",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2026-28 figures (last published; figures move every year)",
+    "gate": "Shortlist",
+    "history": [],
+    "reasons": [
+      "Published DoMS IIT Madras composite score (CS) cut-off 23.61 of 100 (2026-28, shortlist gate), per DoMS IIT Madras - MBA Admission Report 2026-2028; figures move every year; it depends on parts we can't compute: scores and weights this form does not collect.",
+    ],
+    "slug": "doms-iit-madras",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "No published cut-off",
+    "history": [],
+    "reasons": [
+      "DoMS IIT Roorkee publishes no percentile, composite or sectional cut-off: "Initial shortlisting of candidates, for sending the invitation letters for Interviews shall be done based on their performance in CAT 2025."",
+    ],
+    "slug": "doms-iit-roorkee",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2026-28 figures (last published; figures move every year)",
+    "gate": "Shortlist",
+    "history": [],
+    "reasons": [
+      "Published FMS composite score (weighted CAT sectional scores, VARC 40 / DILR 30 / QA 30, +5 for women) cut-off 29.37 of 105 (2026-28, shortlist gate), per FMS Delhi - Notice (16 Mar 2026): Shortlisting of Candidates for Interview Process for Admission to MBA Full Time Programme 2026-28; figures move every year; it depends on parts we can't compute: scores and weights this form does not collect.",
+    ],
+    "slug": "fms-delhi",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2025-27 figures (last published; figures move every year)",
+    "gate": "Admission",
+    "history": [],
+    "reasons": [
+      "FORE School of Management, New Delhi 2025-27: no figure is published for SC (published for General).",
+    ],
+    "slug": "fore-delhi",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2025-27 figures (last published; figures move every year)",
+    "gate": "Admission",
+    "history": [],
+    "reasons": [
+      "Goa Institute of Management (GIM) 2025-27: no figure is published for SC (published for General).",
+    ],
+    "slug": "gim-goa",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "Not verified",
+    "history": [
+      [
+        "Not Verified",
+      ],
+    ],
+    "reasons": [
+      "We have not verified this college's 2027-29 criteria yet.",
+    ],
+    "slug": "liba-chennai",
+    "tier": "NOT_VERIFIED",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "Own admission process",
+    "history": [],
+    "reasons": [
+      "S P Jain School of Global Management, Dubai admits through its own process. CAT is among the scores it accepts (S P Jain School of Global Management, Dubai - Global MBA admissions (February 2027 intake)).",
+      "SP Jain publishes no CAT cut-off: one of GMAT, GRE, CAT (within 2 years) or SPJAT is required, with the minimum score set in its Postgraduate Admission and Selection Policy, which is not published on the admissions page. Shortlisting weighs academics, work experience, English and test results, then essays, a case analysis, a Business Creativity Test and a personal interview.",
+    ],
+    "slug": "sp-jain-dubai",
+    "tier": "INTERNATIONAL",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "Own admission process",
+    "history": [],
+    "reasons": [
+      "Symbiosis International University, Dubai admits through its own process. Its official pages do not state whether CAT is accepted.",
+      "SIU Dubai's MBA names no entrance exam: admission is on a bachelor's degree with at least 50%, English proficiency and a personal interview, so there is no CAT cut-off.",
+    ],
+    "slug": "siu-dubai",
+    "tier": "INTERNATIONAL",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "No published cut-off",
+    "history": [],
+    "reasons": [
+      "TAPMI publishes no cut-off or selection weights: Stage I shortlists on the best valid score and profile, then GD and PI.",
+    ],
+    "slug": "tapmi-manipal",
+    "tier": "PROFILE_BASED",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "Minimum eligibility",
+    "history": [],
+    "reasons": [
+      "Vinod Gupta School of Management (VGSoM), IIT Kharagpur 2027-29: its published eligibility says "Degree must be a Bachelor's of at least 4 years in engineering/technology/pharmacy (a 5-year dual degree counts), or a Master's in Science/Economics/Commerce with Mathematics or Statistics at Bachelor's level; a 3-year BA/BCom/BSc alone is not eligible." You said your degree is not a 4-year degree or a qualifying master's.",
+    ],
+    "slug": "vgsom-iit-kharagpur",
+    "tier": "BELOW_MINIMUM",
+  },
+  {
+    "batch": "2027-29",
+    "gate": "No published cut-off",
+    "history": [],
+    "reasons": [
+      "XIM publishes no CAT cut-off before its interview shortlist ("The shortlist will be published on the XIM website (first week of February, tentative)"); "Separate cut-off marks may apply for candidates who are permanent residents of Odisha."",
+    ],
+    "slug": "xim-bhubaneswar",
+    "tier": "PROFILE_BASED",
+  },
+]
+`;
