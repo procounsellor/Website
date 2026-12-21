@@ -216,7 +216,7 @@ describe("shared slot and frequency", () => {
     expect(screen.queryByRole("dialog")).toBeNull();
   });
 
-  it("cooldown, session cap and once-per-N-days", () => {
+  it("cooldown, session cap and the weekly cap", () => {
     const now = Date.UTC(2026, 11, 21, 12);
     const H = 3600_000;
     const freq = (f: Partial<PopupConfig["frequency"]>) => ({ enabled: true, frequency: { cooldownHours: 24, maxPerSession: 1, maxPerDays: 0, ...f } });
@@ -229,9 +229,13 @@ describe("shared slot and frequency", () => {
     expect(canShowPopup("lowCatGuidance", freq({}), now)).toBe(false); // 24 h cooldown
     expect(canShowPopup("lowCatGuidance", freq({ cooldownHours: 1 }), now)).toBe(true);
 
-    localStorage.setItem(popupStorageKey("lowCatGuidance"), JSON.stringify([now - 49 * H]));
-    expect(canShowPopup("lowCatGuidance", freq({ maxPerDays: 3 }), now)).toBe(false); // once per 3 days
-    expect(canShowPopup("lowCatGuidance", freq({ maxPerDays: 2 }), now)).toBe(true);
+    // maxPerDays = at most N shows in any 7 days (weekly cap); shows older than 7 days don't count.
+    localStorage.setItem(popupStorageKey("lowCatGuidance"), JSON.stringify([now - 8 * 24 * H, now - 5 * 24 * H, now - 3 * 24 * H, now - 49 * H]));
+    expect(canShowPopup("lowCatGuidance", freq({ maxPerDays: 3 }), now)).toBe(false); // 3 shows in the last 7 days
+    expect(canShowPopup("lowCatGuidance", freq({ maxPerDays: 4 }), now)).toBe(true);
+    expect(canShowPopup("lowCatGuidance", freq({ maxPerDays: 0 }), now)).toBe(true); // no weekly cap
+    localStorage.setItem(popupStorageKey("lowCatGuidance"), JSON.stringify([now - 7 * 24 * H, now - 49 * H]));
+    expect(canShowPopup("lowCatGuidance", freq({ maxPerDays: 2 }), now)).toBe(true); // exactly 7 days old has dropped out
 
     localStorage.clear();
     recordPopupShown("lowCatGuidance", now - 48 * H);

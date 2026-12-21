@@ -10,9 +10,9 @@ import type { PopupFrequency, PopupId } from "@/api/mbaSiteConfig";
  * A pop-up may show when it is enabled and all of these hold:
  * - `cooldownHours` have passed since it was last shown;
  * - it has shown fewer than `maxPerSession` times this session (0 = never);
- * - `maxPerDays` > 0: it has not shown in the last `maxPerDays` days, i.e. at
- *   most once per N days (0 = no day limit). The backend names but does not
- *   define this field, so this is the reading used here.
+ * - `maxPerDays` > 0: it has shown fewer than `maxPerDays` times in the last
+ *   7 days, a weekly cap (0 = no weekly cap). Same definition as the backend
+ *   docs and the admin form ("Max per 7 days").
  *
  * Never during server rendering or react-snap prerender, and never when the
  * browser's storage cannot be read (the limits could not be kept).
@@ -20,6 +20,8 @@ import type { PopupFrequency, PopupId } from "@/api/mbaSiteConfig";
 
 const DAY_MS = 24 * 60 * 60 * 1000;
 const HOUR_MS = 60 * 60 * 1000;
+/** The window `maxPerDays` counts over. */
+export const WEEK_MS = 7 * DAY_MS;
 /** Kept history: the longest window any setting can ask about (30 days), at most 50 entries. */
 const KEEP_MS = 31 * DAY_MS;
 const KEEP_MAX = 50;
@@ -67,7 +69,7 @@ export function canShowPopup(
   if (session >= maxPerSession) return false;
   const last = shows.length > 0 ? Math.max(...shows) : null;
   if (last !== null && now - last < cooldownHours * HOUR_MS) return false;
-  if (maxPerDays > 0 && last !== null && now - last < maxPerDays * DAY_MS) return false;
+  if (maxPerDays > 0 && shows.filter((t) => now - t < WEEK_MS).length >= maxPerDays) return false;
   return true;
 }
 
