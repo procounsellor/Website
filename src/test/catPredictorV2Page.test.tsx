@@ -58,7 +58,7 @@ describe("CAT College Predictor 2.0 on /cat-college-predictor", () => {
     expect(screen.getByLabelText("Graduation stream")).toBeInTheDocument();
     expect(screen.getByLabelText(/final year of my degree/)).toBeInTheDocument();
     expect(screen.getByLabelText(/4-year degree/)).toBeInTheDocument();
-    expect(screen.queryByText("All colleges (2.0)")).not.toBeInTheDocument();
+    expect(screen.queryByText("All colleges: IIMs, IITs, FMS, private B-schools and Dubai")).not.toBeInTheDocument();
     expect(post).not.toHaveBeenCalled();
   });
 
@@ -83,14 +83,14 @@ describe("CAT College Predictor 2.0 on /cat-college-predictor", () => {
     expect(check.mock.calls[0][0]).toEqual({ category: "General", pwd: false, gender: "Male", overall: 95.5, varc: 90, dilr: 88, qa: 92 });
     expect(JSON.parse(localStorage.getItem("pc:mbaEligibilityInput") || "null")).toMatchObject({ overall: 95.5 });
 
-    const section = (await screen.findByText("All colleges (2.0)")).closest("section")!;
+    const section = (await screen.findByText("All colleges: IIMs, IITs, FMS, private B-schools and Dubai")).closest("section")!;
     // Signed out: blurred behind the gate, and no pop-up event yet.
     expect(screen.getByRole("button", { name: "Log in to see my IIM list" })).toBeInTheDocument();
     expect(section.closest("[inert]")).not.toBeNull();
     expect(events).toEqual([]);
 
     act(() => useAuthStore.setState({ isAuthenticated: true }));
-    const open = screen.getByText("All colleges (2.0)").closest("section")!;
+    const open = screen.getByText("All colleges: IIMs, IITs, FMS, private B-schools and Dubai").closest("section")!;
     expect(open.closest("[inert]")).toBeNull();
     await waitFor(() => expect(events).toEqual([95.5]));
     expect(within(open).getByRole("heading", { name: /^Profile-based \(\d+\)$/ })).toBeInTheDocument();
@@ -108,7 +108,7 @@ describe("CAT College Predictor 2.0 on /cat-college-predictor", () => {
     renderPage();
     await user.type(screen.getByLabelText("Overall percentile *"), "72.3");
     await user.click(screen.getByRole("button", { name: "Check IIMs and all colleges" }));
-    expect(await screen.findByText("All colleges (2.0)")).toBeInTheDocument();
+    expect(await screen.findByText("All colleges: IIMs, IITs, FMS, private B-schools and Dubai")).toBeInTheDocument();
     expect(await screen.findByText(/The checker could not be reached/)).toBeInTheDocument();
   });
 

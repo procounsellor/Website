@@ -366,13 +366,24 @@ export default function CatEligibilityTool() {
                   predictor="cat_eligibility_tool"
                   className="mb-5"
                 />
+                {prediction && (
+                  <a
+                    href="#all-colleges"
+                    className="mb-5 flex items-center justify-between gap-3 rounded-xl border border-blue-200 bg-blue-50 px-4 py-3 text-[14px] font-semibold text-blue-800 hover:bg-blue-100"
+                  >
+                    <span>
+                      See all {prediction.output.rows.length} colleges: IIMs, IITs, FMS, private B-schools and Dubai
+                    </span>
+                    <span aria-hidden>↓</span>
+                  </a>
+                )}
                 <EligibilityResults response={result} institutePathFor={institutePath} />
               </Section>
               )}
               {prediction && (
                 <Section
                   id="all-colleges"
-                  title="All colleges (2.0)"
+                  title="All colleges: IIMs, IITs, FMS, private B-schools and Dubai"
                   lead={
                     <p>
                       Each college placed by its own published criteria for your category, PwD status, gender, work
