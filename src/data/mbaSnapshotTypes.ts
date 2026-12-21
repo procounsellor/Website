@@ -386,7 +386,6 @@ export interface AdmissionCriteria {
   noCutoffReason: string | null;
   lastReviewedAt: string;
   staleAfterDays: number;
-  notes: string[];
 }
 
 export interface PredictorRosterEntry {

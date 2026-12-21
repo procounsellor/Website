@@ -1273,7 +1273,7 @@ export function buildAdmissionCriteria(raw, expectedSlug) {
     noCutoffReason: raw.criteria.length === 0 ? noCutoffReason : null,
     lastReviewedAt: raw.lastReviewedAt,
     staleAfterDays: raw.staleAfterDays,
-    notes: (Array.isArray(raw.notes) ? raw.notes : []).filter((x) => strOrNull(x)),
+    // The file-level `notes` are the researchers' working notes (field names, HTTP errors): never shipped.
   };
 }
 

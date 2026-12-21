@@ -53,7 +53,6 @@ const file = (over: Partial<AdmissionCriteria> = {}): AdmissionCriteria => ({
   noCutoffReason: null,
   lastReviewedAt: "2026-12-21",
   staleAfterDays: 400,
-  notes: [],
   ...over,
 });
 

@@ -532,6 +532,8 @@ describe("admission-criteria/ and predictor-roster.json (CAT College Predictor 2
       asOf: "2026-12-21",
     });
     expect(JSON.stringify(snap.admissionCriteria)).not.toContain("VERBATIM");
+    // File-level working notes stay in the data repo.
+    expect(snap.admissionCriteria[0]).not.toHaveProperty("notes");
     expect(snap.admissionCriteria).toHaveLength(1);
     expect(snap.admissionCriteria[0].academicMinimums?.verified).toBe(true);
     expect(snap.admissionCriteria[0].criteria[0]).toMatchObject({ overall: 85, varc: 75, verified: true, source: { retrievedAt: "2026-12-20" } });

@@ -103,7 +103,6 @@ export interface PredictorRow {
   history: HistoryRow[];
   composite: CompositeEstimate | null;
   otherRules: string[];
-  notes: string[];
   nirfRank: number | null;
   /** Our page for the college (profile or Dubai campus), when there is one. */
   path: string | null;
@@ -322,7 +321,6 @@ function evaluateCollege(
     history: [],
     composite: null,
     otherRules: c?.academicMinimums?.otherRules ?? [],
-    notes: c?.notes ?? [],
   };
   const done = (tier: Tier, reasons: string[], extra: Partial<PredictorRow> = {}) => ({ ...base, ...extra, tier, reasons: [...reasons, ...(extra.reasons ?? [])] });
 

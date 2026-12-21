@@ -26626,11 +26626,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       ],
       "noCutoffReason": null,
       "lastReviewedAt": "2026-12-21",
-      "staleAfterDays": 400,
-      "notes": [
-        "Selection weights: extempore + PI 25%, entrance percentile 35%, past academics 10%, engineering degree 10%, work experience 10%, regional (non-UP/NCR) 5%, female 5%.",
-        "Application deadline 31 Dec 2026."
-      ]
+      "staleAfterDays": 400
     },
     {
       "slug": "dms-iit-delhi",
@@ -26803,11 +26799,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       ],
       "noCutoffReason": null,
       "lastReviewedAt": "2026-12-21",
-      "staleAfterDays": 400,
-      "notes": [
-        "Cut-offs are for 2026-28 (CAT 2025); the 2027-29 shortlisting criteria were not yet posted on 20 Dec 2026.",
-        "MBA (Telecom) 2026-28 index cut-offs: GEN 44.00, EWS 35.50, OBC 35.50, SC 30.00, ST 21.00, PwD 13.00."
-      ]
+      "staleAfterDays": 400
     },
     {
       "slug": "doms-iit-madras",
@@ -26983,11 +26975,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       ],
       "noCutoffReason": null,
       "lastReviewedAt": "2026-12-21",
-      "staleAfterDays": 400,
-      "notes": [
-        "Cut-offs are the lowest composite score shortlisted for PI in 2026-28 (CAT 2025); the 2027-29 weights are not yet displayed on the admissions page.",
-        "2026-28 final overall-score cut-offs (after PI and WAT) for reference: General 42.9412, EWS and OBC 34.353, SC/ST/PwD 25.7647."
-      ]
+      "staleAfterDays": 400
     },
     {
       "slug": "doms-iit-roorkee",
@@ -27023,11 +27011,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       "criteria": [],
       "noCutoffReason": "DoMS IIT Roorkee publishes no percentile, composite or sectional cut-off: \"Initial shortlisting of candidates, for sending the invitation letters for Interviews shall be done based on their performance in CAT 2025.\"",
       "lastReviewedAt": "2026-12-21",
-      "staleAfterDays": 400,
-      "notes": [
-        "Latest published cycle is 2026-28 (CAT 2025); no 2027-29 brochure was posted on 20 Dec 2026.",
-        "95 seats through CAT for 2026-28 (https://ir.iitr.ac.in/pdf/MBA_IB_2026.pdf)."
-      ]
+      "staleAfterDays": 400
     },
     {
       "slug": "dse-commerce-delhi",
@@ -27062,12 +27046,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       "criteria": [],
       "noCutoffReason": "The Department publishes no CAT cut-off: \"The Department will shortlist the candidates for GD and/or PI based on their CAT score. The cut-off shall be decided by the Admission Committee.\"",
       "lastReviewedAt": "2026-12-21",
-      "staleAfterDays": 400,
-      "notes": [
-        "One CAT-based application covers MBA(IB), MBA(HRD) and MBA(BA) with programme preferences.",
-        "Latest brochure is for 2026-27 (CAT 2025); the 2027-29 entry on https://www.commerce.du.ac.in/admission reads 'To be announced soon' (20 Dec 2026).",
-        "The brochure adds: 'Overall negative CAT Scores will not be considered.'"
-      ]
+      "staleAfterDays": 400
     },
     {
       "slug": "du-dfbe",
@@ -27103,11 +27082,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       "criteria": [],
       "noCutoffReason": "DFBE publishes no CAT minimum or cut-off; the bulletin says only: \"The final merit list combines CAT, academic record, etc.\" (CAT percentile/score 70%, Class X 10%, Class XII 10%, Mathematics in XII 2.5%, preferred degree 5%, female candidates 2.5%).",
       "lastReviewedAt": "2026-12-21",
-      "staleAfterDays": 400,
-      "notes": [
-        "DFBE was created in 2019 by merging the Departments of Business Economics and Financial Studies (https://www.du.ac.in/index.php?page=department-of-finance-and-business-economics).",
-        "The bulletin describes no interview stage. Applications for 2027-28: 27 Nov 2026 to 31 Jan 2027."
-      ]
+      "staleAfterDays": 400
     },
     {
       "slug": "fms-delhi",
@@ -27281,12 +27256,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       ],
       "noCutoffReason": null,
       "lastReviewedAt": "2026-12-21",
-      "staleAfterDays": 400,
-      "notes": [
-        "Cut-offs are for the 2026-28 batch (CAT 2025); the 2027-29 (CAT 2026) shortlist cut-offs are expected around March 2027.",
-        "Supernumerary quotas also had 2026-28 cut-offs: CW5 23.419, WT1 22.481, WNT1 5.578, Orphan (male) 26.73, Orphan (female) 18.172; CW1-CW4 'All Candidates'.",
-        "2025-27 (CAT 2024) cut-offs for reference: General 51.103, EWS 40.796, OBC 39.154, SC 31.887, ST 23.424, PwD 27.304."
-      ]
+      "staleAfterDays": 400
     },
     {
       "slug": "fore-delhi",
@@ -27346,10 +27316,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       ],
       "noCutoffReason": null,
       "lastReviewedAt": "2026-12-21",
-      "staleAfterDays": 400,
-      "notes": [
-        "Application deadline 20 Dec 2026 (admissions.fsm.ac.in)."
-      ]
+      "staleAfterDays": 400
     },
     {
       "slug": "gim-goa",
@@ -27409,11 +27376,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       ],
       "noCutoffReason": null,
       "lastReviewedAt": "2026-12-21",
-      "staleAfterDays": 400,
-      "notes": [
-        "Earlier batches (same disclosure): 2024-26 CAT 90; 2023-25 CAT 87.",
-        "Selection weights: exam score 40%, past academics 15%, work experience 10%, face-to-face evaluation 30%, profile/diversity 5%."
-      ]
+      "staleAfterDays": 400
     },
     {
       "slug": "great-lakes-chennai",
@@ -27450,10 +27413,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       "criteria": [],
       "noCutoffReason": "Great Lakes publishes no CAT cut-off or selection weights for the PGDM.",
       "lastReviewedAt": "2026-12-21",
-      "staleAfterDays": 400,
-      "notes": [
-        "CAT 2025 and CAT 2026 scores are both accepted. Cycle deadlines: 2 Dec 2026, 2 Jan 2027, later cycles TBD."
-      ]
+      "staleAfterDays": 400
     },
     {
       "slug": "iim-ahmedabad",
@@ -27717,8 +27677,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       ],
       "noCutoffReason": null,
       "lastReviewedAt": "2026-12-21",
-      "staleAfterDays": 400,
-      "notes": []
+      "staleAfterDays": 400
     },
     {
       "slug": "iim-amritsar",
@@ -27969,8 +27928,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       ],
       "noCutoffReason": null,
       "lastReviewedAt": "2026-12-21",
-      "staleAfterDays": 400,
-      "notes": []
+      "staleAfterDays": 400
     },
     {
       "slug": "iim-bangalore",
@@ -28014,10 +27972,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       ],
       "noCutoffReason": null,
       "lastReviewedAt": "2026-12-21",
-      "staleAfterDays": 400,
-      "notes": [
-        "The 2027-29 procedure prints last batch's cut-offs for reference only ('Cut-offs for the batch of 2026-28, based on CAT 2025'): General 85 overall (VARC 80, DILR 75, QA 75); EWS and NC-OBC 75 (70/65/65); SC 70 (65/60/60); ST 65 (55/55/55); PwD 60 (50/50/50). They are not CAT 2026 minimums."
-      ]
+      "staleAfterDays": 400
     },
     {
       "slug": "iim-bodh-gaya",
@@ -28281,10 +28236,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       ],
       "noCutoffReason": null,
       "lastReviewedAt": "2026-12-21",
-      "staleAfterDays": 400,
-      "notes": [
-        "2027-29 policy not yet published; the criteria are the 2026-28 (CAT 2025) minimums."
-      ]
+      "staleAfterDays": 400
     },
     {
       "slug": "iim-calcutta",
@@ -28535,8 +28487,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       ],
       "noCutoffReason": null,
       "lastReviewedAt": "2026-12-21",
-      "staleAfterDays": 400,
-      "notes": []
+      "staleAfterDays": 400
     },
     {
       "slug": "iim-indore",
@@ -28787,8 +28738,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       ],
       "noCutoffReason": null,
       "lastReviewedAt": "2026-12-21",
-      "staleAfterDays": 400,
-      "notes": []
+      "staleAfterDays": 400
     },
     {
       "slug": "iim-jammu",
@@ -29499,10 +29449,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       ],
       "noCutoffReason": null,
       "lastReviewedAt": "2026-12-21",
-      "staleAfterDays": 400,
-      "notes": [
-        "2027-29 policy not yet published; the criteria are the 2026-28 (CAT 2025) minimums."
-      ]
+      "staleAfterDays": 400
     },
     {
       "slug": "iim-kashipur",
@@ -29766,10 +29713,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       ],
       "noCutoffReason": null,
       "lastReviewedAt": "2026-12-21",
-      "staleAfterDays": 400,
-      "notes": [
-        "2027-29 policy not yet published; the criteria are the 2026-28 (CAT 2025) minimums."
-      ]
+      "staleAfterDays": 400
     },
     {
       "slug": "iim-kozhikode",
@@ -30034,8 +29978,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       ],
       "noCutoffReason": null,
       "lastReviewedAt": "2026-12-21",
-      "staleAfterDays": 400,
-      "notes": []
+      "staleAfterDays": 400
     },
     {
       "slug": "iim-lucknow",
@@ -30286,8 +30229,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       ],
       "noCutoffReason": null,
       "lastReviewedAt": "2026-12-21",
-      "staleAfterDays": 400,
-      "notes": []
+      "staleAfterDays": 400
     },
     {
       "slug": "iim-mumbai",
@@ -30538,10 +30480,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       ],
       "noCutoffReason": null,
       "lastReviewedAt": "2026-12-21",
-      "staleAfterDays": 400,
-      "notes": [
-        "2027-29 policy not yet published; the criteria are the 2026-28 (CAT 2025) minimums."
-      ]
+      "staleAfterDays": 400
     },
     {
       "slug": "iim-nagpur",
@@ -30792,10 +30731,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       ],
       "noCutoffReason": null,
       "lastReviewedAt": "2026-12-21",
-      "staleAfterDays": 400,
-      "notes": [
-        "2027-29 policy not yet published; the criteria are the 2026-28 (CAT 2025) minimums."
-      ]
+      "staleAfterDays": 400
     },
     {
       "slug": "iim-raipur",
@@ -31046,10 +30982,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       ],
       "noCutoffReason": null,
       "lastReviewedAt": "2026-12-21",
-      "staleAfterDays": 400,
-      "notes": [
-        "2027-29 policy not yet published; the criteria are the 2026-28 (CAT 2025) minimums."
-      ]
+      "staleAfterDays": 400
     },
     {
       "slug": "iim-ranchi",
@@ -31300,10 +31233,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       ],
       "noCutoffReason": null,
       "lastReviewedAt": "2026-12-21",
-      "staleAfterDays": 400,
-      "notes": [
-        "2027-29 policy not yet published; the criteria are the 2026-28 (CAT 2025) minimums."
-      ]
+      "staleAfterDays": 400
     },
     {
       "slug": "iim-rohtak",
@@ -31554,10 +31484,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       ],
       "noCutoffReason": null,
       "lastReviewedAt": "2026-12-21",
-      "staleAfterDays": 400,
-      "notes": [
-        "2027-29 policy not yet published; the criteria are the 2026-28 (CAT 2025) minimums."
-      ]
+      "staleAfterDays": 400
     },
     {
       "slug": "iim-sambalpur",
@@ -31854,11 +31781,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       ],
       "noCutoffReason": null,
       "lastReviewedAt": "2026-12-21",
-      "staleAfterDays": 400,
-      "notes": [
-        "2027-29 policy not yet published; the criteria are the 2026-28 (CAT 2025) minimums.",
-        "IIM Sambalpur's General minimum is 90 overall for men, lowered to 85 for men with at least one year (12 months) of relevant work experience (paid, full-time, after graduation; internships and articleship do not count) and for all women. The policy does not mention transgender candidates, so no General minimum is shown for them."
-      ]
+      "staleAfterDays": 400
     },
     {
       "slug": "iim-shillong",
@@ -32086,11 +32009,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       ],
       "noCutoffReason": null,
       "lastReviewedAt": "2026-12-21",
-      "staleAfterDays": 400,
-      "notes": [
-        "2027-29 policy not yet published; the criteria are the 2026-28 (CAT 2025) minimums.",
-        "IIM Shillong's 2026-28 policy sets sectional minimums only (no overall minimum) and has no NC-OBC row."
-      ]
+      "staleAfterDays": 400
     },
     {
       "slug": "iim-sirmaur",
@@ -32571,10 +32490,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       ],
       "noCutoffReason": null,
       "lastReviewedAt": "2026-12-21",
-      "staleAfterDays": 400,
-      "notes": [
-        "2027-29 policy not yet published; the criteria are the 2026-28 (CAT 2025) minimums."
-      ]
+      "staleAfterDays": 400
     },
     {
       "slug": "iim-tiruchirappalli",
@@ -32825,10 +32741,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       ],
       "noCutoffReason": null,
       "lastReviewedAt": "2026-12-21",
-      "staleAfterDays": 400,
-      "notes": [
-        "2027-29 policy not yet published; the criteria are the 2026-28 (CAT 2025) minimums."
-      ]
+      "staleAfterDays": 400
     },
     {
       "slug": "iim-udaipur",
@@ -33079,10 +32992,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       ],
       "noCutoffReason": null,
       "lastReviewedAt": "2026-12-21",
-      "staleAfterDays": 400,
-      "notes": [
-        "IIM Udaipur's 2027-29 policy is published but lists every CAT 2026 cut-off as 'TBA'; the criteria are the 2026-28 (CAT 2025) minimums."
-      ]
+      "staleAfterDays": 400
     },
     {
       "slug": "iim-visakhapatnam",
@@ -33333,10 +33243,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       ],
       "noCutoffReason": null,
       "lastReviewedAt": "2026-12-21",
-      "staleAfterDays": 400,
-      "notes": [
-        "2027-29 policy not yet published; the criteria are the 2026-28 (CAT 2025) minimums."
-      ]
+      "staleAfterDays": 400
     },
     {
       "slug": "imi-delhi",
@@ -33372,10 +33279,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       "criteria": [],
       "noCutoffReason": "IMI publishes no cut-off: \"Our selection process is based on a holistic evaluation process that considers past academic background, quality of work experience (if any), test scores and other factors. There is no fixed cut-off.\"",
       "lastReviewedAt": "2026-12-21",
-      "staleAfterDays": 400,
-      "notes": [
-        "Application deadline 19 Dec 2026 (passed)."
-      ]
+      "staleAfterDays": 400
     },
     {
       "slug": "imt-ghaziabad",
@@ -33409,10 +33313,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       "criteria": [],
       "noCutoffReason": "IMT publishes no cut-off or selection weights; it shortlists on \"academic performance, competitive exam scores, work experience (if any), professional qualifications and overall profile\".",
       "lastReviewedAt": "2026-12-21",
-      "staleAfterDays": 400,
-      "notes": [
-        "Accepted tests: CAT 2026 / XAT 2027 / GMAT conducted from July 1, 2022. Deadline 28 Nov 2026 (closed)."
-      ]
+      "staleAfterDays": 400
     },
     {
       "slug": "kjsim-mumbai",
@@ -33451,11 +33352,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       "criteria": [],
       "noCutoffReason": "KJSIM does not publish its cut-off: \"Candidates are shortlisted based on meeting or exceeding the national-level entrance exam (CAT / XAT / GMAT / NMAT / CMAT) cutoffs set by KJSIM.\"",
       "lastReviewedAt": "2026-12-21",
-      "staleAfterDays": 400,
-      "notes": [
-        "Candidates below the merit cut-off are automatically considered for the profile-based shortlist.",
-        "Application deadline 20 Jan 2027."
-      ]
+      "staleAfterDays": 400
     },
     {
       "slug": "liba-chennai",
@@ -33515,11 +33412,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       ],
       "noCutoffReason": null,
       "lastReviewedAt": "2026-12-21",
-      "staleAfterDays": 400,
-      "notes": [
-        "'A CAT 2026 or XAT 2027 score is a prerequisite. Candidates are shortlisted on these scores only, then called for a group discussion and personal interview.' A landing-page step also lists MAT/CMAT/GMAT/ATMA (inconsistent).",
-        "www.liba.edu/admissions/ returned HTTP 403 on 20 Dec 2026 and was not retried."
-      ]
+      "staleAfterDays": 400
     },
     {
       "slug": "mdi-gurgaon",
@@ -33555,10 +33448,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       "criteria": [],
       "noCutoffReason": "MDI publishes no CAT percentile cut-off. Stage I shortlisting uses a weighted score: CAT 65%, Class X 5%, Class XII 5%, graduation 5%, academic diversity 5%, gender diversity 5%, work experience 10%.",
       "lastReviewedAt": "2026-12-21",
-      "staleAfterDays": 400,
-      "notes": [
-        "'Applicants must have a COMMON ADMISSION TEST (CAT 2026) to be eligible for admission to the PGDM' (admissions page). Registration closed 28 Nov 2026."
-      ]
+      "staleAfterDays": 400
     },
     {
       "slug": "siu-dubai",
@@ -33589,10 +33479,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       "criteria": [],
       "noCutoffReason": "SIU Dubai's MBA names no entrance exam: admission is on a bachelor's degree with at least 50%, English proficiency and a personal interview, so there is no CAT cut-off.",
       "lastReviewedAt": "2026-12-21",
-      "staleAfterDays": 400,
-      "notes": [
-        "acceptsCat is null: the MBA page (read 21 Dec 2026) does not mention CAT or any other entrance test, and the ProCounsel Dubai profile records that SET and SNAP scores are not needed for the Dubai campus."
-      ]
+      "staleAfterDays": 400
     },
     {
       "slug": "sjmsom-iit-bombay",
@@ -33905,11 +33792,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       ],
       "noCutoffReason": null,
       "lastReviewedAt": "2026-12-21",
-      "staleAfterDays": 400,
-      "notes": [
-        "Cut-offs are for 2026-28 (CAT 2025). For 2027-29 SJMSOM shortlists for PI (10-14 March 2027) on: CAT 2026 overall scaled score 75%, Class 12 5%, UG 10%, PG/professional 5% (3% other PG), work experience 5% (https://www.som.iitb.ac.in/pi-shortlisting-criteria/).",
-        "Women applicants 'may be shortlisted to improve gender diversity without giving any additional weightage' (2027 criteria page)."
-      ]
+      "staleAfterDays": 400
     },
     {
       "slug": "sp-jain-dubai",
@@ -33947,12 +33830,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       "criteria": [],
       "noCutoffReason": "SP Jain publishes no CAT cut-off: one of GMAT, GRE, CAT (within 2 years) or SPJAT is required, with the minimum score set in its Postgraduate Admission and Selection Policy, which is not published on the admissions page. Shortlisting weighs academics, work experience, English and test results, then essays, a case analysis, a Business Creativity Test and a personal interview.",
       "lastReviewedAt": "2026-12-21",
-      "staleAfterDays": 400,
-      "notes": [
-        "Separate from SPJIMR Mumbai (roster entry spjimr-mumbai).",
-        "One-year programme starting 22 Feb 2027; admissionBatch is the predictor's CAT 2026 cycle label.",
-        "Scholarship bands (not admission cut-offs): up to USD 5,000 for CAT 90-94 percentile, up to USD 10,000 for CAT 95+ (https://www.spjain.ae/programs/postgraduate/scholarships)."
-      ]
+      "staleAfterDays": 400
     },
     {
       "slug": "spjimr-mumbai",
@@ -34011,11 +33889,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       ],
       "noCutoffReason": null,
       "lastReviewedAt": "2026-12-21",
-      "staleAfterDays": 400,
-      "notes": [
-        "Not the same institution as S P Jain School of Global Management (Dubai/Singapore/Sydney), which is the separate roster entry sp-jain-dubai.",
-        "Meeting the minimum does not guarantee an interview: shortlists are profile-based (Phase 1) and profile-cum-score based (Phase 2)."
-      ]
+      "staleAfterDays": 400
     },
     {
       "slug": "tapmi-manipal",
@@ -34051,11 +33925,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       "criteria": [],
       "noCutoffReason": "TAPMI publishes no cut-off or selection weights: Stage I shortlists on the best valid score and profile, then GD and PI.",
       "lastReviewedAt": "2026-12-21",
-      "staleAfterDays": 400,
-      "notes": [
-        "'The MBA program accepts CAT, XAT and GMAT scores. All other programs accept CAT, XAT, GMAT and NMAT by GMAC scores.' NMAT is not accepted for the flagship MBA.",
-        "Applications close 31 Dec 2026."
-      ]
+      "staleAfterDays": 400
     },
     {
       "slug": "vgsom-iit-kharagpur",
@@ -34231,11 +34101,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       ],
       "noCutoffReason": null,
       "lastReviewedAt": "2026-12-21",
-      "staleAfterDays": 400,
-      "notes": [
-        "The minimum is an eligibility floor, not the shortlist cut-off: eligible applicants are then ranked on CAT 2026 overall scaled score (out of 20) + Application Rating, with 2 marks added for women. The actual shortlist cut-off is not published.",
-        "No sectional minimum."
-      ]
+      "staleAfterDays": 400
     },
     {
       "slug": "xim-bhubaneswar",
@@ -34272,11 +34138,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       "criteria": [],
       "noCutoffReason": "XIM publishes no CAT cut-off before its interview shortlist (\"The shortlist will be published on the XIM website (first week of February, tentative)\"); \"Separate cut-off marks may apply for candidates who are permanent residents of Odisha.\"",
       "lastReviewedAt": "2026-12-21",
-      "staleAfterDays": 400,
-      "notes": [
-        "Not XLRI Jamshedpur, which does not accept CAT.",
-        "Application deadline 31 Dec 2026."
-      ]
+      "staleAfterDays": 400
     }
   ],
   "predictorRoster": [
