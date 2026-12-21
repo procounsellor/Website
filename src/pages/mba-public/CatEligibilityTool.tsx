@@ -12,6 +12,7 @@ import WhatsAppShare from "@/components/predictors/WhatsAppShare";
 import { bucket, trackEvent } from "@/lib/analytics";
 import CollegePredictorForm from "@/components/mba-public/CollegePredictorForm";
 import PredictorTierResults from "@/components/mba-public/PredictorTierResults";
+import PredictorPopups from "@/components/mba-public/PredictorPopups";
 import EligibilityResults from "@/components/mba-public/EligibilityResults";
 import ThresholdTable from "@/components/mba-public/ThresholdTable";
 import {
@@ -485,6 +486,8 @@ export default function CatEligibilityTool() {
 
           <MbaConversion intent="CAT college predictor enquiry" formId="cat_college_predictor_page" />
         </Container>
+        {/* Admin-managed pop-ups after the 2.0 results render (pc:predictor-results). */}
+        <PredictorPopups />
       </PageShell>
     </>
   );
