@@ -169,6 +169,12 @@ const STATUS_PILL = {
   unknown: { text: "Can't tell", cls: "bg-slate-50 text-slate-700 border-slate-200" },
 } as const;
 
+/** "IIM Bangalore": the IIMs whose latest policy sets no CAT percentile minimum, or "" when none. */
+const noMinimumNames = (rows: IimPrediction[]) =>
+  joinNames(rows.filter((r) => r.minimum.record?.noPercentileMinimum).map((r) => r.inst.shortName));
+
+const NO_MINIMUM_PILL = { text: "No CAT percentile minimum", cls: STATUS_PILL.meets.cls };
+
 const fmt = (n: number) => String(Math.round(n * 100) / 100);
 
 function pointsList(scores: ComponentScore[]) {
@@ -180,7 +186,10 @@ function pointsList(scores: ComponentScore[]) {
 
 function ResultRow({ row }: { row: IimPrediction }) {
   const { inst, minimum, composite, nirfRank } = row;
-  const pill = STATUS_PILL[minimum.status];
+  // A policy with no CAT percentile minimum (IIM Bangalore 2027-29) is "met" by everyone, but there is no minimum
+  // to clear: say so, with what applies instead.
+  const noMinimum = minimum.record?.noPercentileMinimum === true;
+  const pill = noMinimum ? NO_MINIMUM_PILL : STATUS_PILL[minimum.status];
   const criteria = shortlistingPath(inst.slug);
   const to = isPublished(criteria) ? criteria : collegePath(inst.slug);
   const policy = composite.policy;
@@ -208,7 +217,11 @@ function ResultRow({ row }: { row: IimPrediction }) {
         </span>
       </div>
       <p className="mt-2 text-[13.5px] leading-6 text-slate-700">
-        {minimum.record ? (
+        {noMinimum ? (
+          <>
+            {minimum.policyBatch} policy: {minimum.reason}
+          </>
+        ) : minimum.record ? (
           <>
             Minimum {minimum.record.overall !== null ? <strong>{minimum.record.overall}</strong> : "—"} overall
             {[minimum.record.varc, minimum.record.dilr, minimum.record.qa].some((v) => v !== null) && (
@@ -505,6 +518,13 @@ export default function IimCallPredictor() {
                   <p className="mt-3 max-w-3xl text-[12.5px] leading-6 text-slate-500">
                     IIMs are listed in NIRF {NIRF?.year} Management rank order, not by your chances. Clearing a minimum makes you eligible to be ranked;
                     actual calls usually go to candidates well above it. All figures are estimates.
+                    {noMinimumNames(rows) && (
+                      <>
+                        {" "}
+                        {noMinimumNames(rows)} sets no CAT percentile minimum in its latest policy, so it is counted as cleared;
+                        its other conditions are in its row.
+                      </>
+                    )}
                   </p>
                   <WhatsAppShare summary={shareSummary(rows)} path={PATH} predictor="iim_call_predictor" className="my-4" />
                   <ol className="grid gap-3 lg:grid-cols-2">

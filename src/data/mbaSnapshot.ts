@@ -1129,11 +1129,222 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       "dataFreshness": {
         "retrievedAt": "2026-12-20",
         "cutoffPolicyBatches": [
-          "2026-28"
+          "2026-28",
+          "2027-29"
         ],
         "note": "Official data retrieved on the date shown. Thresholds are minimum shortlisting criteria from each IIM's admission policy for the batch shown."
       },
       "cutoffs": [
+        {
+          "policyBatch": "2027-29",
+          "stage": "shortlisting",
+          "programCode": "PGP",
+          "category": "General",
+          "pwd": false,
+          "gender": null,
+          "overall": null,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "noPercentileMinimum": true,
+          "notes": "IIM Bangalore publishes no CAT 2026 percentile minimum for the 2027-29 batch; candidates need a positive raw score in every section (not checked here). The percentile table in its policy is the 2026-28 batch's.",
+          "source": {
+            "kind": "official",
+            "title": "IIM Bangalore - Post Graduate Programme in Management (PGP) (MBA) 2027-29 Admission Procedure",
+            "url": "https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admissions-process-2027.pdf",
+            "year": 2026,
+            "retrievedAt": "2026-12-20"
+          }
+        },
+        {
+          "policyBatch": "2027-29",
+          "stage": "shortlisting",
+          "programCode": "PGP",
+          "category": "NC-OBC",
+          "pwd": false,
+          "gender": null,
+          "overall": null,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "noPercentileMinimum": true,
+          "notes": "IIM Bangalore publishes no CAT 2026 percentile minimum for the 2027-29 batch; candidates need a positive raw score in every section (not checked here). The percentile table in its policy is the 2026-28 batch's.",
+          "source": {
+            "kind": "official",
+            "title": "IIM Bangalore - Post Graduate Programme in Management (PGP) (MBA) 2027-29 Admission Procedure",
+            "url": "https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admissions-process-2027.pdf",
+            "year": 2026,
+            "retrievedAt": "2026-12-20"
+          }
+        },
+        {
+          "policyBatch": "2027-29",
+          "stage": "shortlisting",
+          "programCode": "PGP",
+          "category": "EWS",
+          "pwd": false,
+          "gender": null,
+          "overall": null,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "noPercentileMinimum": true,
+          "notes": "IIM Bangalore publishes no CAT 2026 percentile minimum for the 2027-29 batch; candidates need a positive raw score in every section (not checked here). The percentile table in its policy is the 2026-28 batch's.",
+          "source": {
+            "kind": "official",
+            "title": "IIM Bangalore - Post Graduate Programme in Management (PGP) (MBA) 2027-29 Admission Procedure",
+            "url": "https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admissions-process-2027.pdf",
+            "year": 2026,
+            "retrievedAt": "2026-12-20"
+          }
+        },
+        {
+          "policyBatch": "2027-29",
+          "stage": "shortlisting",
+          "programCode": "PGP",
+          "category": "SC",
+          "pwd": false,
+          "gender": null,
+          "overall": null,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "noPercentileMinimum": true,
+          "notes": "IIM Bangalore publishes no CAT 2026 percentile minimum for the 2027-29 batch; candidates need a positive raw score in every section (not checked here). The percentile table in its policy is the 2026-28 batch's.",
+          "source": {
+            "kind": "official",
+            "title": "IIM Bangalore - Post Graduate Programme in Management (PGP) (MBA) 2027-29 Admission Procedure",
+            "url": "https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admissions-process-2027.pdf",
+            "year": 2026,
+            "retrievedAt": "2026-12-20"
+          }
+        },
+        {
+          "policyBatch": "2027-29",
+          "stage": "shortlisting",
+          "programCode": "PGP",
+          "category": "ST",
+          "pwd": false,
+          "gender": null,
+          "overall": null,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "noPercentileMinimum": true,
+          "notes": "IIM Bangalore publishes no CAT 2026 percentile minimum for the 2027-29 batch; candidates need a positive raw score in every section (not checked here). The percentile table in its policy is the 2026-28 batch's.",
+          "source": {
+            "kind": "official",
+            "title": "IIM Bangalore - Post Graduate Programme in Management (PGP) (MBA) 2027-29 Admission Procedure",
+            "url": "https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admissions-process-2027.pdf",
+            "year": 2026,
+            "retrievedAt": "2026-12-20"
+          }
+        },
+        {
+          "policyBatch": "2027-29",
+          "stage": "shortlisting",
+          "programCode": "PGP",
+          "category": "General",
+          "pwd": true,
+          "gender": null,
+          "overall": null,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "noPercentileMinimum": true,
+          "notes": "IIM Bangalore publishes no CAT 2026 percentile minimum for the 2027-29 batch; candidates need a positive raw score in every section (not checked here). The percentile table in its policy is the 2026-28 batch's.",
+          "source": {
+            "kind": "official",
+            "title": "IIM Bangalore - Post Graduate Programme in Management (PGP) (MBA) 2027-29 Admission Procedure",
+            "url": "https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admissions-process-2027.pdf",
+            "year": 2026,
+            "retrievedAt": "2026-12-20"
+          }
+        },
+        {
+          "policyBatch": "2027-29",
+          "stage": "shortlisting",
+          "programCode": "PGP",
+          "category": "NC-OBC",
+          "pwd": true,
+          "gender": null,
+          "overall": null,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "noPercentileMinimum": true,
+          "notes": "IIM Bangalore publishes no CAT 2026 percentile minimum for the 2027-29 batch; candidates need a positive raw score in every section (not checked here). The percentile table in its policy is the 2026-28 batch's.",
+          "source": {
+            "kind": "official",
+            "title": "IIM Bangalore - Post Graduate Programme in Management (PGP) (MBA) 2027-29 Admission Procedure",
+            "url": "https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admissions-process-2027.pdf",
+            "year": 2026,
+            "retrievedAt": "2026-12-20"
+          }
+        },
+        {
+          "policyBatch": "2027-29",
+          "stage": "shortlisting",
+          "programCode": "PGP",
+          "category": "EWS",
+          "pwd": true,
+          "gender": null,
+          "overall": null,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "noPercentileMinimum": true,
+          "notes": "IIM Bangalore publishes no CAT 2026 percentile minimum for the 2027-29 batch; candidates need a positive raw score in every section (not checked here). The percentile table in its policy is the 2026-28 batch's.",
+          "source": {
+            "kind": "official",
+            "title": "IIM Bangalore - Post Graduate Programme in Management (PGP) (MBA) 2027-29 Admission Procedure",
+            "url": "https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admissions-process-2027.pdf",
+            "year": 2026,
+            "retrievedAt": "2026-12-20"
+          }
+        },
+        {
+          "policyBatch": "2027-29",
+          "stage": "shortlisting",
+          "programCode": "PGP",
+          "category": "SC",
+          "pwd": true,
+          "gender": null,
+          "overall": null,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "noPercentileMinimum": true,
+          "notes": "IIM Bangalore publishes no CAT 2026 percentile minimum for the 2027-29 batch; candidates need a positive raw score in every section (not checked here). The percentile table in its policy is the 2026-28 batch's.",
+          "source": {
+            "kind": "official",
+            "title": "IIM Bangalore - Post Graduate Programme in Management (PGP) (MBA) 2027-29 Admission Procedure",
+            "url": "https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admissions-process-2027.pdf",
+            "year": 2026,
+            "retrievedAt": "2026-12-20"
+          }
+        },
+        {
+          "policyBatch": "2027-29",
+          "stage": "shortlisting",
+          "programCode": "PGP",
+          "category": "ST",
+          "pwd": true,
+          "gender": null,
+          "overall": null,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "noPercentileMinimum": true,
+          "notes": "IIM Bangalore publishes no CAT 2026 percentile minimum for the 2027-29 batch; candidates need a positive raw score in every section (not checked here). The percentile table in its policy is the 2026-28 batch's.",
+          "source": {
+            "kind": "official",
+            "title": "IIM Bangalore - Post Graduate Programme in Management (PGP) (MBA) 2027-29 Admission Procedure",
+            "url": "https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admissions-process-2027.pdf",
+            "year": 2026,
+            "retrievedAt": "2026-12-20"
+          }
+        },
         {
           "policyBatch": "2026-28",
           "stage": "shortlisting",
@@ -1335,7 +1546,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           }
         }
       ],
-      "cutoffNotes": "These are last batch's cut-offs (2026-28, applied to CAT 2025), not CAT 2026 minimums. For CAT 2026 IIMB's 2027-29 procedure (https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admissions-process-2027.pdf, retrieved 2026-12-20) states only: 'Only candidates obtaining a minimum raw score that is positive in all sections of CAT-2026 will be considered. The percentile cut-off scores for admission, applied to CAT 2025, are shown in Table 1 in Annexure I.' Annexure I is headed 'Cut-offs for the batch of 2026-28, based on CAT 2025'.",
+      "cutoffNotes": "The 2026-28 figures are last batch's cut-offs (applied to CAT 2025), not CAT 2026 minimums: for the 2027-29 batch IIMB sets no percentile minimum. For CAT 2026 IIMB's 2027-29 procedure (https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admissions-process-2027.pdf, retrieved 2026-12-20) states only: 'Only candidates obtaining a minimum raw score that is positive in all sections of CAT-2026 will be considered. The percentile cut-off scores for admission, applied to CAT 2025, are shown in Table 1 in Annexure I.' Annexure I is headed 'Cut-offs for the batch of 2026-28, based on CAT 2025'.",
       "sources": [
         {
           "kind": "official",
@@ -1360,6 +1571,13 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
         },
         {
           "kind": "official",
+          "title": "IIM Bangalore - Post Graduate Programme in Management (PGP) (MBA) 2027-29 Admission Procedure",
+          "url": "https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admissions-process-2027.pdf",
+          "year": 2026,
+          "retrievedAt": "2026-12-20"
+        },
+        {
+          "kind": "official",
           "title": "IIM Bangalore — PGP (MBA) 2027-29 Admission Procedure, Annexure I: Cut-offs for the batch of 2026-28, based on CAT 2025",
           "url": "https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admissions-process-2027.pdf",
           "year": 2025,
@@ -1373,10 +1591,10 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       ],
       "acceptedExamsSource": {
         "kind": "official",
-        "title": "IIM Bangalore — PGP (MBA) 2027-29 Admission Procedure, Annexure I: Cut-offs for the batch of 2026-28, based on CAT 2025",
+        "title": "IIM Bangalore - Post Graduate Programme in Management (PGP) (MBA) 2027-29 Admission Procedure",
         "url": "https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admissions-process-2027.pdf",
-        "year": 2025,
-        "retrievedAt": "2026-12-19"
+        "year": 2026,
+        "retrievedAt": "2026-12-20"
       },
       "specialisations": [],
       "facts": [],

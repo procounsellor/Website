@@ -226,12 +226,26 @@ export interface ThresholdRow {
   source: OfficialSource;
 }
 
-/** Latest policy batch's records for one programme of an institute. */
-function latestRecords(inst: InstituteDetail, programCode: string): Cutoff[] {
+/** One policy batch's records for one programme of an institute: the latest batch unless one is named. */
+function latestRecords(inst: InstituteDetail, programCode: string, batch?: string): Cutoff[] {
   const forProgram = inst.cutoffs.filter((c) => c.programCode === programCode);
   if (forProgram.length === 0) return [];
-  const batch = forProgram.map((c) => c.policyBatch).sort().pop()!;
-  return forProgram.filter((c) => c.policyBatch === batch);
+  const chosen = batch ?? forProgram.map((c) => c.policyBatch).sort().pop()!;
+  return forProgram.filter((c) => c.policyBatch === chosen);
+}
+
+/**
+ * True when these records (one batch) say the policy sets no CAT percentile minimum at all
+ * (`noPercentileMinimum`: IIM Bangalore 2027-29, whose only CAT 2026 floor is a positive raw score in every
+ * section). Such records carry no figures; their notes say what applies instead.
+ */
+export const setsNoMinimum = (records: readonly Pick<Cutoff, "noPercentileMinimum">[]): boolean =>
+  records.length > 0 && records.every((r) => r.noPercentileMinimum === true);
+
+/** The batch before the latest one held for a programme ("2026-28" when the latest is "2027-29"), or null. */
+export function previousHeldBatch(inst: InstituteDetail, programCode: string): string | null {
+  const batches = [...new Set(inst.cutoffs.filter((c) => c.programCode === programCode).map((c) => c.policyBatch))].sort();
+  return batches.length > 1 ? batches[batches.length - 2] : null;
 }
 
 /** Programme codes that have thresholds, in the institute's programme order. */
@@ -258,9 +272,12 @@ export function thresholdRows(
   inst: InstituteDetail,
   category: MbaCategory,
   pwd: boolean,
+  /** A batch other than the latest (e.g. last year's table under a policy that sets no minimum). */
+  batch?: string,
 ): ThresholdRow[] {
-  return programsWithCutoffs(inst).map((code) => {
-    const latest = latestRecords(inst, code);
+  return programsWithCutoffs(inst).flatMap((code) => {
+    const latest = latestRecords(inst, code, batch);
+    if (latest.length === 0) return [];
     const records = latest
       .filter((c) => c.category === category && c.pwd === pwd)
       .sort(
@@ -328,10 +345,13 @@ export const LATEST_POLICY_BATCH: string =
   "";
 export const PREVIOUS_POLICY_BATCH: string = previousBatch(LATEST_POLICY_BATCH) ?? "";
 
-/** Institutes whose latest thresholds are already for the 2027-29 batch (CAT 2026). */
+/**
+ * Institutes whose latest minimums are already for the 2027-29 batch (CAT 2026). A 2027-29 policy that sets no
+ * CAT percentile minimum (IIM Bangalore: `noPercentileMinimum` records) is not counted: it has no minimums to list.
+ */
 export const INSTITUTES_ON_LATEST_BATCH = (() => {
   const latest = [...POLICY_BATCHES].sort().pop();
-  return MBA_INSTITUTES.filter((i) => i.cutoffs.some((c) => c.policyBatch === latest));
+  return MBA_INSTITUTES.filter((i) => i.cutoffs.some((c) => c.policyBatch === latest && !c.noPercentileMinimum));
 })();
 
 /**
@@ -350,20 +370,13 @@ export const INSTITUTES_WITH_LATEST_POLICY = (() => {
 export const LATEST_POLICY_WITHOUT_MINIMUMS = INSTITUTES_WITH_LATEST_POLICY.filter((i) => !INSTITUTES_ON_LATEST_BATCH.includes(i));
 
 /**
- * Of those, the ones whose latest-batch policy sets no new minimums in advance
- * and only reprints last year's (IIM Bangalore): the minimums we hold cite that
- * same latest-batch document. Nothing is waiting to be added for these.
+ * Of those, the ones whose latest-batch policy sets no CAT percentile minimum at all (IIM Bangalore 2027-29: only a
+ * positive raw score in every section), recorded as `noPercentileMinimum` cut-off records. Nothing is waiting to be
+ * added for these; the figures we hold from the batch before are last year's.
  */
-export const LATEST_POLICY_REPRINTS_MINIMUMS = (() => {
+export const LATEST_POLICY_SETS_NO_MINIMUM = (() => {
   const latest = [...POLICY_BATCHES].sort().pop();
-  const urls = new Map((MBA_SNAPSHOT.composite ?? []).filter((c) => c.policyBatch === latest).map((c) => [c.slug, c.source.url]));
-  // Same URL is not enough: IIM Udaipur's page now shows 2027-29 (minimums
-  // "TBA") while the minimums we hold were read from its 2026-28 version, so
-  // the cut-off source must also name the latest batch.
-  return LATEST_POLICY_WITHOUT_MINIMUMS.filter((i) => {
-    const url = urls.get(i.slug);
-    return !!url && !!latest && i.cutoffs.some((c) => c.source.url === url && c.source.title.includes(latest));
-  });
+  return LATEST_POLICY_WITHOUT_MINIMUMS.filter((i) => i.cutoffs.some((c) => c.policyBatch === latest && c.noPercentileMinimum));
 })();
 
 /** The flagship (first) programme. */
@@ -653,10 +666,11 @@ function sectionalPhrase(r: Cutoff): string {
 /**
  * Plain-English minimum for one group's record(s), e.g.
  * "95 overall and 85 in each section" or "91 overall (Male), 89 overall (Female)".
- * Returns null when there is no record.
+ * Returns null when there is no record, or when the policy sets no CAT percentile
+ * minimum (setsNoMinimum: there is no figure to describe; see noMinimumSentence).
  */
 export function describeMinimum(records: Cutoff[]): string | null {
-  if (records.length === 0) return null;
+  if (records.length === 0 || setsNoMinimum(records)) return null;
   const one = (r: Cutoff) => {
     const sectional = sectionalPhrase(r);
     if (r.overall === null) return sectional ? `no overall minimum but ${sectional}` : "no CAT percentile minimum";
@@ -678,9 +692,11 @@ export interface PercentileRow {
   programme: string;
   batch: string;
   kind: "minimum" | "shortlisting" | "closing" | "final";
-  records: Pick<Cutoff, "overall" | "varc" | "dilr" | "qa" | "gender" | "minWorkExMonths">[];
+  records: Pick<Cutoff, "overall" | "varc" | "dilr" | "qa" | "gender" | "minWorkExMonths" | "noPercentileMinimum">[];
   /** The figure the institute is placed in a band by (see bandFigure in mbaRoutes.mjs). */
   figure: number | null;
+  /** The latest policy sets no CAT percentile minimum at all (IIM Bangalore 2027-29): in no band, and not "sectional only". */
+  noMinimum: boolean;
   notes: string | null;
   source: OfficialSource;
 }
@@ -693,9 +709,10 @@ export const CUTOFF_KIND_LABEL: Record<PercentileRow["kind"], string> = {
   final: "Previous-year final cut-off",
 };
 
-export type BandStatus = "meets" | "below" | "no-overall";
+export type BandStatus = "meets" | "below" | "no-overall" | "no-minimum";
 
 export function bandStatus(row: PercentileRow, p: number): BandStatus {
+  if (row.noMinimum) return "no-minimum";
   if (row.figure === null) return "no-overall";
   return row.figure <= p ? "meets" : "below";
 }
@@ -724,6 +741,7 @@ export function percentileRows(category: MbaCategory, pwd = false): PercentileRo
         kind: "minimum",
         records: row.records,
         figure: pwd ? null : bandFigure(row.records, category),
+        noMinimum: setsNoMinimum(row.records),
         notes: row.records.find((r) => r.notes)?.notes ?? null,
         source: row.source,
       });
@@ -750,6 +768,7 @@ export function percentileRows(category: MbaCategory, pwd = false): PercentileRo
         kind,
         records: group,
         figure: pwd ? null : bandFigure(group, category),
+        noMinimum: false,
         notes: group.find((r) => r.notes)?.notes ?? null,
         source: group[0].source,
       });

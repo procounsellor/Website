@@ -47,7 +47,10 @@ export function deriveCatLadder(snapshot: MbaSnapshot): CatLadder {
   const entries: { cutoff: number; school: LadderSchool }[] = [];
 
   for (const iim of snapshot.institutes) {
-    const c = iim.cutoffs.find((x) => x.category === "General" && !x.pwd && x.gender === null && x.overall !== null);
+    // Latest batch only: a latest policy with no CAT percentile minimum (IIM Bangalore 2027-29) leaves the IIM off.
+    const general = iim.cutoffs.filter((x) => x.category === "General" && !x.pwd && x.gender === null);
+    const latest = general.map((x) => x.policyBatch).sort().pop();
+    const c = general.find((x) => x.policyBatch === latest && x.overall !== null);
     if (!c || c.overall === null) continue;
     entries.push({
       cutoff: c.overall,

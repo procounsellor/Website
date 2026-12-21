@@ -235,7 +235,10 @@ export interface MinimumCheck {
   programCode: string | null;
   failedOn: string[];
   notChecked: string[];
-  /** Why the status is unknown when no record applies. */
+  /**
+   * Why the status is unknown when no record applies; for a policy that sets no CAT percentile minimum
+   * (record.noPercentileMinimum), the record's notes on what applies instead.
+   */
   reason: string | null;
   source: OfficialSource | null;
 }
@@ -286,6 +289,11 @@ export function checkMinimum(inst: MbaCollege, p: Profile): MinimumCheck {
         ? `The ${batch} policy publishes no minimum for ${label} (${p.gender}).`
         : `The ${batch} policy publishes no minimum for ${label}.`;
     return { ...empty, status: "unknown", policyBatch: batch, reason: [why, inst.cutoffNotes].filter(Boolean).join(" "), source: latest[0].source };
+  }
+  if (record.noPercentileMinimum) {
+    // The latest policy sets no CAT percentile minimum (IIM Bangalore 2027-29); its notes say what applies instead
+    // (a positive raw score in every section, not checked here). Older batches' figures do not apply.
+    return { record, programCode: code, policyBatch: batch, failedOn: [], notChecked: [], status: "meets", reason: record.notes, source: record.source };
   }
   const failedOn: string[] = [];
   const notChecked: string[] = [];

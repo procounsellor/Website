@@ -18,6 +18,7 @@ import {
 } from "@/content/mbaInterviewGuides";
 import { MBA_SNAPSHOT } from "@/data/mbaSnapshot";
 import { BUILD_DATE } from "@/lib/clientReady";
+import { noMinimumSentence } from "@/lib/mbaCollegeText";
 import { catHeld } from "@/lib/catSeason";
 import { SNAP_ANSWER_KEY_PATH } from "@/lib/snapAnswerKeyRoutes.mjs";
 import type { MbaCollege } from "@/data/mbaSnapshotTypes";
@@ -1592,9 +1593,23 @@ export const MBA_GUIDES: MbaGuide[] = [
       },
       {
         q: "What percentile do you need for IIM Ahmedabad, Bangalore or Calcutta?",
-        a: [IIMA, IIM_BANGALORE, IIM_CALCUTTA].every((c) => generalMinimumPhrase(c))
-          ? `Their published General minimums are ${generalMinimumPhrase(IIMA)} (${IIMA!.shortName}), ${generalMinimumPhrase(IIM_BANGALORE)} (${IIM_BANGALORE!.shortName}) and ${generalMinimumPhrase(IIM_CALCUTTA)} (${IIM_CALCUTTA!.shortName}). Those who actually get calls usually score well above these minimums.`
-          : "Each publishes its minimums in its admission policy; those who get calls usually score well above them.",
+        a: (() => {
+          const three = [IIMA, IIM_BANGALORE, IIM_CALCUTTA];
+          // An IIM whose latest policy sets no CAT percentile minimum (IIM Bangalore 2027-29) is said so, with last year's figure.
+          const figures = three.filter((c) => generalMinimumPhrase(c)) as MbaCollege[];
+          const none = three.filter((c) => c && !generalMinimumPhrase(c) && noMinimumSentence(c)) as MbaCollege[];
+          if (figures.length + none.length < three.length) {
+            return "Each publishes its minimums in its admission policy; those who get calls usually score well above them.";
+          }
+          const listed = figures.map((c) => `${generalMinimumPhrase(c)} (${c.shortName})`);
+          return [
+            figures.length ? `Their published General minimums are ${listed.length > 1 ? `${listed.slice(0, -1).join(", ")} and ${listed.at(-1)}` : listed[0]}.` : "",
+            ...none.map((c) => noMinimumSentence(c)!),
+            "Those who actually get calls usually score well above these minimums.",
+          ]
+            .filter(Boolean)
+            .join(" ");
+        })(),
       },
       {
         q: "Is a minimum percentile the same as a cut-off?",

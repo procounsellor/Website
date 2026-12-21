@@ -63,6 +63,7 @@ import {
   lastCycleDeadlineText,
   examShort,
   lastCycleNote,
+  noMinimumSentence,
   listJoin,
   officialBrochure,
   programmeLabel,
@@ -463,6 +464,8 @@ function CutoffPage({ inst, partner }: { inst: MbaCollege; partner: boolean }) {
   const general = policy ? thresholdRows(inst, "General", false)[0] : undefined;
   const generalText = general && general.records.length ? describeMinimum(general.records) : null;
   const cycle = generalText ? lastCycleNote(inst, general!.policyBatch) : null;
+  // A latest policy with no CAT percentile minimum (IIM Bangalore 2027-29) says so instead of quoting a figure.
+  const noMinimum = noMinimumSentence(inst);
   const generalOverall = general ? Math.min(...general.records.map((r) => r.overall ?? Infinity)) : null;
   // Published cut-offs (cat-cutoffs/): for an IIM they repeat its policy minimums, so only non-IIMs show them.
   // With a policy on the page, its minimum is already shown: only other stages (shortlisting, closing, final) add anything.
@@ -532,13 +535,17 @@ function CutoffPage({ inst, partner }: { inst: MbaCollege; partner: boolean }) {
           ? `${inst.shortName} cut-off: ${pct2(leadCut.overall)} ${searchExam(leadCut.examId)} percentile for ${leadCut.category.replace(/\s*\(.*\)$/, "")}${
               leadCut.batch ? ` (${leadCut.batch})` : ""
             }, from the official cut-off list. Every figure links to its source.`
+          : noMinimum
+          ? `${inst.shortName} CAT cut-off: its ${general!.policyBatch} policy sets no minimum CAT percentile. Last year's cut-offs by category and section, with sources.`
           : generalText
           ? `${inst.shortName} CAT cut-off: minimum ${generalText} for General (${cycle ? `CAT ${catYearOf(general!.policyBatch)}, ` : ""}${general!.policyBatch} policy). Every category and section, with sources.`
           : `${inst.shortName} CAT cut-off${genPublished ? `: ${genPublished.overall} overall for General (${genPublished.label})` : ""}, by stage and category, from the institute's own document.`
       }
       answer={
         <p>
-          {generalText ? (
+          {noMinimum ? (
+            <>{noMinimum} </>
+          ) : generalText ? (
             <>
               {inst.shortName}&rsquo;s {general!.policyBatch} admission policy sets a minimum CAT percentile of {generalText} for General,
               non-PwD candidates to be considered for shortlisting. {cycle ? `${cycle} ` : ""}

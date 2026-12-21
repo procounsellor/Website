@@ -156,6 +156,13 @@ export function buildInstitute(raw, expectedSlug) {
     if (!strOrNull(c.policyBatch)) throw new Error(`${at}: missing policyBatch`);
     const source = officialSource(c.source, at);
     if (!source) throw new Error(`${at}: missing source`);
+    // The batch's policy sets no CAT percentile minimum (IIM Bangalore 2027-29): no thresholds, notes say what applies.
+    const noMinimum = c.noPercentileMinimum === true;
+    const thresholds = [c.overall, c.varc, c.dilr, c.qa].map(numOrNull);
+    if (noMinimum && (thresholds.some((v) => v !== null) || !strOrNull(c.notes))) {
+      throw new Error(`${at}: a noPercentileMinimum record needs notes and no thresholds`);
+    }
+    if (!noMinimum && thresholds.every((v) => v === null)) throw new Error(`${at}: cutoff record without any threshold`);
     return {
       policyBatch: c.policyBatch,
       stage: "shortlisting",
@@ -169,6 +176,7 @@ export function buildInstitute(raw, expectedSlug) {
       varc: numOrNull(c.varc),
       dilr: numOrNull(c.dilr),
       qa: numOrNull(c.qa),
+      ...(noMinimum ? { noPercentileMinimum: true } : {}),
       notes: strOrNull(c.notes),
       source,
     };

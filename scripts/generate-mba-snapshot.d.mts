@@ -18,6 +18,8 @@ import type {
 
 export declare const FRESHNESS_NOTE: string;
 export declare function stripQuotes<T>(value: T): T;
+/** data/mba/programs/<slug>.json → one IIM (quotes stripped); throws when invalid. */
+export declare function buildInstitute(raw: unknown, expectedSlug?: string): MbaSnapshot["institutes"][number];
 export declare function buildCollege(raw: unknown, expectedSlug?: string): MbaCollege;
 export declare function buildExamInfo(raw: unknown, expectedId?: string): ExamInfo;
 export declare function buildCatCutoffSet(raw: unknown, expectedSlug?: string): Omit<CatCutoffSet, "profileSlug">;

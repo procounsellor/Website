@@ -33,7 +33,8 @@ function page() {
 }
 
 /** Programme rows across the band tables (each programme's first line carries its name cell). */
-const tableRows = () => Array.from(document.querySelectorAll("#meets tbody tr, #above tbody tr, #sectional-only tbody tr"));
+const tableRows = () =>
+  Array.from(document.querySelectorAll("#meets tbody tr, #above tbody tr, #sectional-only tbody tr, #no-minimum tbody tr"));
 
 afterEach(() => {
   cleanup();
