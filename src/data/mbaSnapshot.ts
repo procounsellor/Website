@@ -1335,7 +1335,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           }
         }
       ],
-      "cutoffNotes": null,
+      "cutoffNotes": "These are last batch's cut-offs (2026-28, applied to CAT 2025), not CAT 2026 minimums. For CAT 2026 IIMB's 2027-29 procedure (https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admissions-process-2027.pdf, retrieved 2026-12-20) states only: 'Only candidates obtaining a minimum raw score that is positive in all sections of CAT-2026 will be considered. The percentile cut-off scores for admission, applied to CAT 2025, are shown in Table 1 in Annexure I.' Annexure I is headed 'Cut-offs for the batch of 2026-28, based on CAT 2025'.",
       "sources": [
         {
           "kind": "official",
@@ -8966,10 +8966,10 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "feeNote": "Fee for the 2027-29 (as stated on MBA Admission Process 2027 page) batch. Tuition only: INR 12.00 lakh for the entire programme, payable in 4 equal semester instalments; exact fee indicated in offer letter. 2025-27 batch per semester: tuition 3,00,000 + other charges 22,400 + institute residence fee 8,600 (SC/ST/PwD pay only other charges and residence fee). Hostel/mess not included.",
           "feeSource": {
             "kind": "official",
-            "title": "DMS IIT Delhi MBA Admission page (Admission Process 2027)",
+            "title": "DMS IIT Delhi MBA Admission page - Tentative Dates for MBA (re-checked)",
             "url": "https://dms.iitd.ac.in/admission-mba/",
             "year": 2027,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-20"
           },
           "intakeNote": "Programme seat count not found on official DMS pages.",
           "intakeSource": null,
@@ -8985,7 +8985,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       ],
       "hasCutoffs": false,
       "dataFreshness": {
-        "retrievedAt": "2026-11-11",
+        "retrievedAt": "2026-12-20",
         "cutoffPolicyBatches": [],
         "note": "Official data retrieved on the date shown. Thresholds are minimum shortlisting criteria from each IIM's admission policy for the batch shown."
       },
@@ -8994,10 +8994,10 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       "sources": [
         {
           "kind": "official",
-          "title": "DMS IIT Delhi MBA Admission page (Admission Process 2027)",
+          "title": "DMS IIT Delhi MBA Admission page - Tentative Dates for MBA (re-checked)",
           "url": "https://dms.iitd.ac.in/admission-mba/",
           "year": 2027,
-          "retrievedAt": "2026-11-11"
+          "retrievedAt": "2026-12-20"
         },
         {
           "kind": "official",
@@ -9021,10 +9021,10 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       ],
       "acceptedExamsSource": {
         "kind": "official",
-        "title": "DMS IIT Delhi MBA Admission page (Admission Process 2027)",
+        "title": "DMS IIT Delhi MBA Admission page - Tentative Dates for MBA (re-checked)",
         "url": "https://dms.iitd.ac.in/admission-mba/",
         "year": null,
-        "retrievedAt": "2026-11-11"
+        "retrievedAt": "2026-12-20"
       },
       "specialisations": [],
       "facts": [
@@ -9113,23 +9113,23 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "tentative": false,
           "source": {
             "kind": "official",
-            "title": "DMS IIT Delhi MBA Admission page (Admission Process 2027)",
+            "title": "DMS IIT Delhi MBA Admission page - Tentative Dates for MBA (re-checked)",
             "url": "https://dms.iitd.ac.in/admission-mba/",
             "year": null,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-20"
           }
         },
         {
           "label": "Application deadline",
           "value": "25 Jan 2027",
-          "note": "MBA Admission Process 2027 (tentative): online application starts 30 Nov 2026; last date 25 Jan 2027; PI dates TBA; results first week of May 2027.",
+          "note": "MBA Admission Process 2027 (tentative): online application starts 30 Nov 2026; last date 25 Jan 2027; personal interviews 22-26 Feb 2027 (Monday to Friday) at IIT Delhi; results first week of May 2027.",
           "tentative": false,
           "source": {
             "kind": "official",
-            "title": "DMS IIT Delhi MBA Admission page (Admission Process 2027)",
+            "title": "DMS IIT Delhi MBA Admission page - Tentative Dates for MBA (re-checked)",
             "url": "https://dms.iitd.ac.in/admission-mba/",
             "year": null,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-20"
           }
         }
       ],
@@ -9166,14 +9166,14 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
         "applicationOpens": "2026-11-30",
         "applicationDeadline": "2027-01-25",
         "examDate": null,
-        "notes": "MBA Admission Process 2027 (tentative): online application starts 30 Nov 2026; last date 25 Jan 2027; PI dates TBA; results first week of May 2027.",
+        "notes": "MBA Admission Process 2027 (tentative): online application starts 30 Nov 2026; last date 25 Jan 2027; personal interviews 22-26 Feb 2027 (Monday to Friday) at IIT Delhi; results first week of May 2027.",
         "tentative": true,
         "source": {
           "kind": "official",
-          "title": "DMS IIT Delhi MBA Admission page (Admission Process 2027)",
+          "title": "DMS IIT Delhi MBA Admission page - Tentative Dates for MBA (re-checked)",
           "url": "https://dms.iitd.ac.in/admission-mba/",
           "year": null,
-          "retrievedAt": "2026-11-11"
+          "retrievedAt": "2026-12-20"
         }
       },
       "examCutoffs": []
@@ -9538,6 +9538,20 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
         },
         {
           "kind": "official",
+          "title": "FMS Notice (16 Mar 2026): Shortlisting of Candidates for Interview Process for Admission to MBA Full Time Programme 2026-28 (listed under fms.edu Results and Notifications)",
+          "url": "https://firebasestorage.googleapis.com/v0/b/fms-website-5b8c4.appspot.com/o/results%2Fmba-full-time%2F2026%2FNotice%3A-Shortlisting-of-candidates-for-Interview-Process-for-admission-to-MBA-Full-Time-Programme-2026-28-2026-1773674746888.pdf?alt=media&token=ba639f5b-bf5e-40a5-b0bc-fce38e221d3b",
+          "year": 2025,
+          "retrievedAt": "2026-12-20"
+        },
+        {
+          "kind": "official",
+          "title": "FMS Notice (17 Mar 2025): Shortlisting of Candidates for Interview Process for Admission to MBA Full Time Programme 2025-27 (listed under fms.edu Results and Notifications)",
+          "url": "https://firebasestorage.googleapis.com/v0/b/fms-website-5b8c4.appspot.com/o/results%2Fmba-full-time%2F2025%2FNotice%3A-Shortlisting-of-candidates-for-Interview-Process-for-admission-to-MBA-Full-Time-Programme-2025-27-1742296936992.pdf?alt=media&token=b42a7187-4d2e-43b2-a33a-829204240b30",
+          "year": 2024,
+          "retrievedAt": "2026-12-20"
+        },
+        {
+          "kind": "official",
           "title": "FMS / University of Delhi Online Admissions 2027 portal (linked from fms.edu)",
           "url": "https://fmsadmissions.co.in/",
           "year": null,
@@ -9558,6 +9572,162 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       },
       "specialisations": [],
       "facts": [
+        {
+          "label": "Shortlisting cut-off, General (2026-28)",
+          "value": "46.739 — FMS composite score for the interview shortlist, NOT a CAT percentile: CAT 2025 sectional scores weighted VARC 40%, DILR 30%, QA 30%, each divided by that section's maximum marks, so the scale is 0-100 (women get +5, so up to 105); rounded to 3 decimals",
+          "note": "A composite or index score, not a CAT percentile.",
+          "tentative": false,
+          "source": {
+            "kind": "official",
+            "title": "FMS Notice (16 Mar 2026): Shortlisting of Candidates for Interview Process for Admission to MBA Full Time Programme 2026-28 (listed under fms.edu Results and Notifications)",
+            "url": "https://firebasestorage.googleapis.com/v0/b/fms-website-5b8c4.appspot.com/o/results%2Fmba-full-time%2F2026%2FNotice%3A-Shortlisting-of-candidates-for-Interview-Process-for-admission-to-MBA-Full-Time-Programme-2026-28-2026-1773674746888.pdf?alt=media&token=ba639f5b-bf5e-40a5-b0bc-fce38e221d3b",
+            "year": 2025,
+            "retrievedAt": "2026-12-20"
+          }
+        },
+        {
+          "label": "Shortlisting cut-off, EWS (2026-28)",
+          "value": "37.031 — FMS composite score for the interview shortlist, NOT a CAT percentile: CAT 2025 sectional scores weighted VARC 40%, DILR 30%, QA 30%, each divided by that section's maximum marks, so the scale is 0-100 (women get +5, so up to 105); rounded to 3 decimals",
+          "note": "A composite or index score, not a CAT percentile.",
+          "tentative": false,
+          "source": {
+            "kind": "official",
+            "title": "FMS Notice (16 Mar 2026): Shortlisting of Candidates for Interview Process for Admission to MBA Full Time Programme 2026-28 (listed under fms.edu Results and Notifications)",
+            "url": "https://firebasestorage.googleapis.com/v0/b/fms-website-5b8c4.appspot.com/o/results%2Fmba-full-time%2F2026%2FNotice%3A-Shortlisting-of-candidates-for-Interview-Process-for-admission-to-MBA-Full-Time-Programme-2026-28-2026-1773674746888.pdf?alt=media&token=ba639f5b-bf5e-40a5-b0bc-fce38e221d3b",
+            "year": 2025,
+            "retrievedAt": "2026-12-20"
+          }
+        },
+        {
+          "label": "Shortlisting cut-off, OBC (2026-28)",
+          "value": "35.189 — FMS composite score for the interview shortlist, NOT a CAT percentile: CAT 2025 sectional scores weighted VARC 40%, DILR 30%, QA 30%, each divided by that section's maximum marks, so the scale is 0-100 (women get +5, so up to 105); rounded to 3 decimals",
+          "note": "A composite or index score, not a CAT percentile.",
+          "tentative": false,
+          "source": {
+            "kind": "official",
+            "title": "FMS Notice (16 Mar 2026): Shortlisting of Candidates for Interview Process for Admission to MBA Full Time Programme 2026-28 (listed under fms.edu Results and Notifications)",
+            "url": "https://firebasestorage.googleapis.com/v0/b/fms-website-5b8c4.appspot.com/o/results%2Fmba-full-time%2F2026%2FNotice%3A-Shortlisting-of-candidates-for-Interview-Process-for-admission-to-MBA-Full-Time-Programme-2026-28-2026-1773674746888.pdf?alt=media&token=ba639f5b-bf5e-40a5-b0bc-fce38e221d3b",
+            "year": 2025,
+            "retrievedAt": "2026-12-20"
+          }
+        },
+        {
+          "label": "Shortlisting cut-off, SC (2026-28)",
+          "value": "29.37 — FMS composite score for the interview shortlist, NOT a CAT percentile: CAT 2025 sectional scores weighted VARC 40%, DILR 30%, QA 30%, each divided by that section's maximum marks, so the scale is 0-100 (women get +5, so up to 105); rounded to 3 decimals",
+          "note": "A composite or index score, not a CAT percentile.",
+          "tentative": false,
+          "source": {
+            "kind": "official",
+            "title": "FMS Notice (16 Mar 2026): Shortlisting of Candidates for Interview Process for Admission to MBA Full Time Programme 2026-28 (listed under fms.edu Results and Notifications)",
+            "url": "https://firebasestorage.googleapis.com/v0/b/fms-website-5b8c4.appspot.com/o/results%2Fmba-full-time%2F2026%2FNotice%3A-Shortlisting-of-candidates-for-Interview-Process-for-admission-to-MBA-Full-Time-Programme-2026-28-2026-1773674746888.pdf?alt=media&token=ba639f5b-bf5e-40a5-b0bc-fce38e221d3b",
+            "year": 2025,
+            "retrievedAt": "2026-12-20"
+          }
+        },
+        {
+          "label": "Shortlisting cut-off, ST (2026-28)",
+          "value": "23.14 — FMS composite score for the interview shortlist, NOT a CAT percentile: CAT 2025 sectional scores weighted VARC 40%, DILR 30%, QA 30%, each divided by that section's maximum marks, so the scale is 0-100 (women get +5, so up to 105); rounded to 3 decimals",
+          "note": "A composite or index score, not a CAT percentile.",
+          "tentative": false,
+          "source": {
+            "kind": "official",
+            "title": "FMS Notice (16 Mar 2026): Shortlisting of Candidates for Interview Process for Admission to MBA Full Time Programme 2026-28 (listed under fms.edu Results and Notifications)",
+            "url": "https://firebasestorage.googleapis.com/v0/b/fms-website-5b8c4.appspot.com/o/results%2Fmba-full-time%2F2026%2FNotice%3A-Shortlisting-of-candidates-for-Interview-Process-for-admission-to-MBA-Full-Time-Programme-2026-28-2026-1773674746888.pdf?alt=media&token=ba639f5b-bf5e-40a5-b0bc-fce38e221d3b",
+            "year": 2025,
+            "retrievedAt": "2026-12-20"
+          }
+        },
+        {
+          "label": "Shortlisting cut-off, PWD (2026-28)",
+          "value": "24.247 — FMS composite score for the interview shortlist, NOT a CAT percentile: CAT 2025 sectional scores weighted VARC 40%, DILR 30%, QA 30%, each divided by that section's maximum marks, so the scale is 0-100 (women get +5, so up to 105); rounded to 3 decimals",
+          "note": "A composite or index score, not a CAT percentile.",
+          "tentative": false,
+          "source": {
+            "kind": "official",
+            "title": "FMS Notice (16 Mar 2026): Shortlisting of Candidates for Interview Process for Admission to MBA Full Time Programme 2026-28 (listed under fms.edu Results and Notifications)",
+            "url": "https://firebasestorage.googleapis.com/v0/b/fms-website-5b8c4.appspot.com/o/results%2Fmba-full-time%2F2026%2FNotice%3A-Shortlisting-of-candidates-for-Interview-Process-for-admission-to-MBA-Full-Time-Programme-2026-28-2026-1773674746888.pdf?alt=media&token=ba639f5b-bf5e-40a5-b0bc-fce38e221d3b",
+            "year": 2025,
+            "retrievedAt": "2026-12-20"
+          }
+        },
+        {
+          "label": "Shortlisting cut-off, General (2025-27)",
+          "value": "51.103 — FMS composite score for the interview shortlist, NOT a CAT percentile: CAT 2024 sectional scores weighted VARC 40%, DILR 30%, QA 30%, each divided by that section's maximum marks, so the scale is 0-100 (women get +5, so up to 105); rounded to 3 decimals",
+          "note": "A composite or index score, not a CAT percentile.",
+          "tentative": false,
+          "source": {
+            "kind": "official",
+            "title": "FMS Notice (17 Mar 2025): Shortlisting of Candidates for Interview Process for Admission to MBA Full Time Programme 2025-27 (listed under fms.edu Results and Notifications)",
+            "url": "https://firebasestorage.googleapis.com/v0/b/fms-website-5b8c4.appspot.com/o/results%2Fmba-full-time%2F2025%2FNotice%3A-Shortlisting-of-candidates-for-Interview-Process-for-admission-to-MBA-Full-Time-Programme-2025-27-1742296936992.pdf?alt=media&token=b42a7187-4d2e-43b2-a33a-829204240b30",
+            "year": 2024,
+            "retrievedAt": "2026-12-20"
+          }
+        },
+        {
+          "label": "Shortlisting cut-off, EWS (2025-27)",
+          "value": "40.796 — FMS composite score for the interview shortlist, NOT a CAT percentile: CAT 2024 sectional scores weighted VARC 40%, DILR 30%, QA 30%, each divided by that section's maximum marks, so the scale is 0-100 (women get +5, so up to 105); rounded to 3 decimals",
+          "note": "A composite or index score, not a CAT percentile.",
+          "tentative": false,
+          "source": {
+            "kind": "official",
+            "title": "FMS Notice (17 Mar 2025): Shortlisting of Candidates for Interview Process for Admission to MBA Full Time Programme 2025-27 (listed under fms.edu Results and Notifications)",
+            "url": "https://firebasestorage.googleapis.com/v0/b/fms-website-5b8c4.appspot.com/o/results%2Fmba-full-time%2F2025%2FNotice%3A-Shortlisting-of-candidates-for-Interview-Process-for-admission-to-MBA-Full-Time-Programme-2025-27-1742296936992.pdf?alt=media&token=b42a7187-4d2e-43b2-a33a-829204240b30",
+            "year": 2024,
+            "retrievedAt": "2026-12-20"
+          }
+        },
+        {
+          "label": "Shortlisting cut-off, OBC (2025-27)",
+          "value": "39.154 — FMS composite score for the interview shortlist, NOT a CAT percentile: CAT 2024 sectional scores weighted VARC 40%, DILR 30%, QA 30%, each divided by that section's maximum marks, so the scale is 0-100 (women get +5, so up to 105); rounded to 3 decimals",
+          "note": "A composite or index score, not a CAT percentile.",
+          "tentative": false,
+          "source": {
+            "kind": "official",
+            "title": "FMS Notice (17 Mar 2025): Shortlisting of Candidates for Interview Process for Admission to MBA Full Time Programme 2025-27 (listed under fms.edu Results and Notifications)",
+            "url": "https://firebasestorage.googleapis.com/v0/b/fms-website-5b8c4.appspot.com/o/results%2Fmba-full-time%2F2025%2FNotice%3A-Shortlisting-of-candidates-for-Interview-Process-for-admission-to-MBA-Full-Time-Programme-2025-27-1742296936992.pdf?alt=media&token=b42a7187-4d2e-43b2-a33a-829204240b30",
+            "year": 2024,
+            "retrievedAt": "2026-12-20"
+          }
+        },
+        {
+          "label": "Shortlisting cut-off, SC (2025-27)",
+          "value": "31.887 — FMS composite score for the interview shortlist, NOT a CAT percentile: CAT 2024 sectional scores weighted VARC 40%, DILR 30%, QA 30%, each divided by that section's maximum marks, so the scale is 0-100 (women get +5, so up to 105); rounded to 3 decimals",
+          "note": "A composite or index score, not a CAT percentile.",
+          "tentative": false,
+          "source": {
+            "kind": "official",
+            "title": "FMS Notice (17 Mar 2025): Shortlisting of Candidates for Interview Process for Admission to MBA Full Time Programme 2025-27 (listed under fms.edu Results and Notifications)",
+            "url": "https://firebasestorage.googleapis.com/v0/b/fms-website-5b8c4.appspot.com/o/results%2Fmba-full-time%2F2025%2FNotice%3A-Shortlisting-of-candidates-for-Interview-Process-for-admission-to-MBA-Full-Time-Programme-2025-27-1742296936992.pdf?alt=media&token=b42a7187-4d2e-43b2-a33a-829204240b30",
+            "year": 2024,
+            "retrievedAt": "2026-12-20"
+          }
+        },
+        {
+          "label": "Shortlisting cut-off, ST (2025-27)",
+          "value": "23.424 — FMS composite score for the interview shortlist, NOT a CAT percentile: CAT 2024 sectional scores weighted VARC 40%, DILR 30%, QA 30%, each divided by that section's maximum marks, so the scale is 0-100 (women get +5, so up to 105); rounded to 3 decimals",
+          "note": "A composite or index score, not a CAT percentile.",
+          "tentative": false,
+          "source": {
+            "kind": "official",
+            "title": "FMS Notice (17 Mar 2025): Shortlisting of Candidates for Interview Process for Admission to MBA Full Time Programme 2025-27 (listed under fms.edu Results and Notifications)",
+            "url": "https://firebasestorage.googleapis.com/v0/b/fms-website-5b8c4.appspot.com/o/results%2Fmba-full-time%2F2025%2FNotice%3A-Shortlisting-of-candidates-for-Interview-Process-for-admission-to-MBA-Full-Time-Programme-2025-27-1742296936992.pdf?alt=media&token=b42a7187-4d2e-43b2-a33a-829204240b30",
+            "year": 2024,
+            "retrievedAt": "2026-12-20"
+          }
+        },
+        {
+          "label": "Shortlisting cut-off, PWD (2025-27)",
+          "value": "27.304 — FMS composite score for the interview shortlist, NOT a CAT percentile: CAT 2024 sectional scores weighted VARC 40%, DILR 30%, QA 30%, each divided by that section's maximum marks, so the scale is 0-100 (women get +5, so up to 105); rounded to 3 decimals",
+          "note": "A composite or index score, not a CAT percentile.",
+          "tentative": false,
+          "source": {
+            "kind": "official",
+            "title": "FMS Notice (17 Mar 2025): Shortlisting of Candidates for Interview Process for Admission to MBA Full Time Programme 2025-27 (listed under fms.edu Results and Notifications)",
+            "url": "https://firebasestorage.googleapis.com/v0/b/fms-website-5b8c4.appspot.com/o/results%2Fmba-full-time%2F2025%2FNotice%3A-Shortlisting-of-candidates-for-Interview-Process-for-admission-to-MBA-Full-Time-Programme-2025-27-1742296936992.pdf?alt=media&token=b42a7187-4d2e-43b2-a33a-829204240b30",
+            "year": 2024,
+            "retrievedAt": "2026-12-20"
+          }
+        },
         {
           "label": "Applications open",
           "value": "26 Oct 2026",
@@ -9787,10 +9957,10 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
         },
         {
           "kind": "official",
-          "title": "Great Lakes Chennai PGDM 2027-29 Admissions Process",
+          "title": "Great Lakes Chennai PGDM 2027-29 Admissions Process - Key Dates (re-checked)",
           "url": "https://www.greatlakes.edu.in/chennai/pgdm/admissions",
           "year": null,
-          "retrievedAt": "2026-11-11"
+          "retrievedAt": "2026-12-20"
         }
       ],
       "group": "Other",
@@ -9802,24 +9972,24 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       ],
       "acceptedExamsSource": {
         "kind": "official",
-        "title": "Great Lakes Chennai PGDM 2027-29 Admissions Process",
+        "title": "Great Lakes Chennai PGDM 2027-29 Admissions Process - Key Dates (re-checked)",
         "url": "https://www.greatlakes.edu.in/chennai/pgdm/admissions",
         "year": null,
-        "retrievedAt": "2026-11-11"
+        "retrievedAt": "2026-12-20"
       },
       "specialisations": [],
       "facts": [
         {
           "label": "Application deadline",
-          "value": "26 Nov 2026",
-          "note": "PGDM 2027-29: Cycle 1 application deadline 26 Nov 2026; Cycles 2-4 deadlines TBD; PIs online.",
+          "value": "2 Jan 2027",
+          "note": "PGDM 2027-29: Cycle 1 application deadline 2 Dec 2026 (closed); Cycle 2 deadline 2 Jan 2027 (the date shown above); Cycles 3-4 deadlines TBD; PIs online.",
           "tentative": false,
           "source": {
             "kind": "official",
-            "title": "Great Lakes Chennai PGDM 2027-29 Admissions Process",
+            "title": "Great Lakes Chennai PGDM 2027-29 Admissions Process - Key Dates (re-checked)",
             "url": "https://www.greatlakes.edu.in/chennai/pgdm/admissions",
             "year": null,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-20"
           }
         }
       ],
@@ -9852,24 +10022,24 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       ],
       "selectionSource": {
         "kind": "official",
-        "title": "Great Lakes Chennai PGDM 2027-29 Admissions Process",
+        "title": "Great Lakes Chennai PGDM 2027-29 Admissions Process - Key Dates (re-checked)",
         "url": "https://www.greatlakes.edu.in/chennai/pgdm/admissions",
         "year": null,
-        "retrievedAt": "2026-11-11"
+        "retrievedAt": "2026-12-20"
       },
       "nirfInstituteId": "IR-M-N-16",
       "keyDates": {
         "applicationOpens": null,
-        "applicationDeadline": "2026-11-26",
+        "applicationDeadline": "2027-01-02",
         "examDate": null,
-        "notes": "PGDM 2027-29: Cycle 1 application deadline 26 Nov 2026; Cycles 2-4 deadlines TBD; PIs online.",
+        "notes": "PGDM 2027-29: Cycle 1 application deadline 2 Dec 2026 (closed); Cycle 2 deadline 2 Jan 2027 (the date shown above); Cycles 3-4 deadlines TBD; PIs online.",
         "tentative": false,
         "source": {
           "kind": "official",
-          "title": "Great Lakes Chennai PGDM 2027-29 Admissions Process",
+          "title": "Great Lakes Chennai PGDM 2027-29 Admissions Process - Key Dates (re-checked)",
           "url": "https://www.greatlakes.edu.in/chennai/pgdm/admissions",
           "year": null,
-          "retrievedAt": "2026-11-11"
+          "retrievedAt": "2026-12-20"
         }
       },
       "examCutoffs": []
@@ -11488,17 +11658,17 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "code": "PGDM",
           "name": "Post Graduate Diploma in Management (PGDM)",
           "durationYears": 2,
-          "feeTotal": 2354000,
+          "feeTotal": 2403000,
           "intake": 300,
           "medianSalary": 1738000,
           "medianSalaryYear": 2026,
-          "feeNote": "Fee for the 2025-27 batch. Self-sponsored fee for the 2025-27 batch per IMI Delhi Mandatory Disclosure (company-sponsored: INR 36,97,160; 2024-26 batch self-sponsored: INR 20,95,230). The 2027 admissions page FAQ also states the programme fee as INR 23.54 lakh. Inclusions (hostel etc.) not itemised in these sources.",
+          "feeNote": "Fee for the 2027-29 (2027 intake) batch. INR 24.03 lakh as stated in the FAQ of IMI Delhi's 2027 admissions page (CAT 2026 / XAT 2027 intake, programme begins July 2027); the page does not print the batch years or itemise what the fee covers. Earlier figures from the Mandatory Disclosure: 2025-27 batch self-sponsored INR 23,54,000 (company-sponsored INR 36,97,160); 2024-26 batch self-sponsored INR 20,95,230. Hostel etc. not itemised.",
           "feeSource": {
             "kind": "official",
-            "title": "IMI Delhi Mandatory Disclosure",
-            "url": "https://imiedu.s3.ap-south-1.amazonaws.com/uploads/1793358009954_file.pdf",
-            "year": 2025,
-            "retrievedAt": "2026-11-11"
+            "title": "IMI Delhi PGDM Admissions page (2027 intake) - fee FAQ (re-checked)",
+            "url": "https://admission.imi.edu/delhi/",
+            "year": 2027,
+            "retrievedAt": "2026-12-20"
           },
           "intakeNote": "AICTE-approved batch strength for 2-year PGDM (includes the 18-month PGDM) per Mandatory Disclosure; admissions page FAQ also lists PGDM 300, PGDM (HRM) 60, PGDM (B&FS) 60. The 2024-26 graduating PGDM cohort was 283.",
           "intakeSource": {
@@ -11520,7 +11690,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       ],
       "hasCutoffs": false,
       "dataFreshness": {
-        "retrievedAt": "2026-11-11",
+        "retrievedAt": "2026-12-20",
         "cutoffPolicyBatches": [],
         "note": "Official data retrieved on the date shown. Thresholds are minimum shortlisting criteria from each IIM's admission policy for the batch shown."
       },
@@ -11529,9 +11699,16 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       "sources": [
         {
           "kind": "official",
+          "title": "IMI Delhi PGDM Admissions page (2027 intake) - fee FAQ (re-checked)",
+          "url": "https://admission.imi.edu/delhi/",
+          "year": 2027,
+          "retrievedAt": "2026-12-20"
+        },
+        {
+          "kind": "official",
           "title": "IMI Delhi Mandatory Disclosure",
           "url": "https://imiedu.s3.ap-south-1.amazonaws.com/uploads/1793358009954_file.pdf",
-          "year": 2025,
+          "year": null,
           "retrievedAt": "2026-11-11"
         },
         {
@@ -11539,13 +11716,6 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "title": "IMI Delhi Final Placement Report 2024-26 (linked from imi.edu/delhi/placement-report)",
           "url": "https://imiedu.s3.ap-south-1.amazonaws.com/uploads/1793604435602_file.pdf",
           "year": 2026,
-          "retrievedAt": "2026-11-11"
-        },
-        {
-          "kind": "official",
-          "title": "IMI Delhi PGDM Admissions page",
-          "url": "https://admission.imi.edu/delhi/",
-          "year": null,
           "retrievedAt": "2026-11-11"
         }
       ],
@@ -11558,10 +11728,10 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       ],
       "acceptedExamsSource": {
         "kind": "official",
-        "title": "IMI Delhi PGDM Admissions page",
+        "title": "IMI Delhi PGDM Admissions page (2027 intake) - fee FAQ (re-checked)",
         "url": "https://admission.imi.edu/delhi/",
         "year": null,
-        "retrievedAt": "2026-11-11"
+        "retrievedAt": "2026-12-20"
       },
       "specialisations": [],
       "facts": [
@@ -11572,10 +11742,10 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "tentative": false,
           "source": {
             "kind": "official",
-            "title": "IMI Delhi PGDM Admissions page",
+            "title": "IMI Delhi PGDM Admissions page (2027 intake) - fee FAQ (re-checked)",
             "url": "https://admission.imi.edu/delhi/",
             "year": null,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-20"
           }
         }
       ],
@@ -11602,10 +11772,10 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       ],
       "selectionSource": {
         "kind": "official",
-        "title": "IMI Delhi PGDM Admissions page",
+        "title": "IMI Delhi PGDM Admissions page (2027 intake) - fee FAQ (re-checked)",
         "url": "https://admission.imi.edu/delhi/",
         "year": null,
-        "retrievedAt": "2026-11-11"
+        "retrievedAt": "2026-12-20"
       },
       "nirfInstituteId": "IR-M-I-1064",
       "keyDates": {
@@ -11616,10 +11786,10 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
         "tentative": false,
         "source": {
           "kind": "official",
-          "title": "IMI Delhi PGDM Admissions page",
+          "title": "IMI Delhi PGDM Admissions page (2027 intake) - fee FAQ (re-checked)",
           "url": "https://admission.imi.edu/delhi/",
           "year": null,
-          "retrievedAt": "2026-11-11"
+          "retrievedAt": "2026-12-20"
         }
       },
       "examCutoffs": []
@@ -12030,10 +12200,10 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
         },
         {
           "kind": "official",
-          "title": "IMT Common Admissions 2027 - PGDM admissions page",
+          "title": "IMT Common Admissions 2027 - PGDM admissions page (deadline extension)",
           "url": "https://www.imt.edu/admissions/pgdm/",
           "year": null,
-          "retrievedAt": "2026-11-11"
+          "retrievedAt": "2026-12-20"
         }
       ],
       "group": "Other",
@@ -12045,10 +12215,10 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       ],
       "acceptedExamsSource": {
         "kind": "official",
-        "title": "IMT Common Admissions 2027 - PGDM admissions page",
+        "title": "IMT Common Admissions 2027 - PGDM admissions page (deadline extension)",
         "url": "https://www.imt.edu/admissions/pgdm/",
         "year": null,
-        "retrievedAt": "2026-11-11"
+        "retrievedAt": "2026-12-20"
       },
       "specialisations": [
         "Marketing",
@@ -12063,15 +12233,15 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       "facts": [
         {
           "label": "Application deadline",
-          "value": "27 Nov 2026",
-          "note": "IMT Common Admissions 2027: Profile Detail Form opens end of October 2026; application deadline 27 Nov 2026; CTPI slot booking first week of Jan 2027; CTPI from 8 Jan 2027. Application fee Rs 3,500 + charges. Accepts CAT 2026, XAT 2027, GMAT (from 1 Jul 2022).",
+          "value": "28 Nov 2026",
+          "note": "IMT Common Admissions 2027: Profile Detail Form opens end of October 2026; application deadline extended by one day to 28 Nov 2026, 11:59 PM IST (originally 27 Nov); CTPI slot booking first week of Jan 2027; CTPI from 8 Jan 2027. Application fee Rs 3,500 + charges. Accepts CAT 2026, XAT 2027, GMAT (from 1 Jul 2022).",
           "tentative": false,
           "source": {
             "kind": "official",
-            "title": "IMT Common Admissions 2027 - PGDM admissions page",
+            "title": "IMT Common Admissions 2027 - PGDM admissions page (deadline extension)",
             "url": "https://www.imt.edu/admissions/pgdm/",
             "year": null,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-20"
           }
         }
       ],
@@ -12098,24 +12268,24 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       ],
       "selectionSource": {
         "kind": "official",
-        "title": "IMT Common Admissions 2027 - PGDM admissions page",
+        "title": "IMT Common Admissions 2027 - PGDM admissions page (deadline extension)",
         "url": "https://www.imt.edu/admissions/pgdm/",
         "year": null,
-        "retrievedAt": "2026-11-11"
+        "retrievedAt": "2026-12-20"
       },
       "nirfInstituteId": "IR-M-S-394",
       "keyDates": {
         "applicationOpens": null,
-        "applicationDeadline": "2026-11-27",
+        "applicationDeadline": "2026-11-28",
         "examDate": null,
-        "notes": "IMT Common Admissions 2027: Profile Detail Form opens end of October 2026; application deadline 27 Nov 2026; CTPI slot booking first week of Jan 2027; CTPI from 8 Jan 2027. Application fee Rs 3,500 + charges. Accepts CAT 2026, XAT 2027, GMAT (from 1 Jul 2022).",
+        "notes": "IMT Common Admissions 2027: Profile Detail Form opens end of October 2026; application deadline extended by one day to 28 Nov 2026, 11:59 PM IST (originally 27 Nov); CTPI slot booking first week of Jan 2027; CTPI from 8 Jan 2027. Application fee Rs 3,500 + charges. Accepts CAT 2026, XAT 2027, GMAT (from 1 Jul 2022).",
         "tentative": false,
         "source": {
           "kind": "official",
-          "title": "IMT Common Admissions 2027 - PGDM admissions page",
+          "title": "IMT Common Admissions 2027 - PGDM admissions page (deadline extension)",
           "url": "https://www.imt.edu/admissions/pgdm/",
           "year": null,
-          "retrievedAt": "2026-11-11"
+          "retrievedAt": "2026-12-20"
         }
       },
       "examCutoffs": []
@@ -13790,18 +13960,18 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "feeNote": "Fee for the 2026-28 batch. Batch 2026-28 fee: Year 1 (2026-27) INR 11,52,000 + Year 2 (2027-28) INR 12,35,500; includes tuition, development, examination, convocation and alumni association fees. Hostel charged separately. 2027-29 batch fee not yet shown on the admission page.",
           "feeSource": {
             "kind": "official",
-            "title": "KJSIM MBA Admission 2027-29 page",
+            "title": "KJSIM MBA Admission 2027-29 page - Important Dates (re-checked)",
             "url": "https://kjsim.somaiya.edu/en/admission/mba/",
             "year": 2026,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-20"
           },
           "intakeNote": "MBA intake 600 seats + supernumerary seats per the MBA admission page (2027-29 cycle). Separate programmes: MBA-HCM 30, MBA-SM 30, MBA-MC 30.",
           "intakeSource": {
             "kind": "official",
-            "title": "KJSIM MBA Admission 2027-29 page",
+            "title": "KJSIM MBA Admission 2027-29 page - Important Dates (re-checked)",
             "url": "https://kjsim.somaiya.edu/en/admission/mba/",
             "year": null,
-            "retrievedAt": "2026-11-11"
+            "retrievedAt": "2026-12-20"
           },
           "salaryNote": "2024-26 batch final placements. MBA 2024-26 per KJSIM placement highlights page: median CTC INR 12 LPA, highest INR 29.30 LPA, 210 recruiters. Placement brochure 2026-27 gives top 10% avg 19.88 LPA, top 20% 17.85 LPA, top 30% 16.86 LPA and says the audited report is awaited. The overall average is not clearly stated for this batch, so it is not shown. Earlier batches audited by CRISIL.",
           "salarySource": {
@@ -13815,7 +13985,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       ],
       "hasCutoffs": false,
       "dataFreshness": {
-        "retrievedAt": "2026-11-11",
+        "retrievedAt": "2026-12-20",
         "cutoffPolicyBatches": [],
         "note": "Official data retrieved on the date shown. Thresholds are minimum shortlisting criteria from each IIM's admission policy for the batch shown."
       },
@@ -13824,10 +13994,10 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       "sources": [
         {
           "kind": "official",
-          "title": "KJSIM MBA Admission 2027-29 page",
+          "title": "KJSIM MBA Admission 2027-29 page - Important Dates (re-checked)",
           "url": "https://kjsim.somaiya.edu/en/admission/mba/",
           "year": 2026,
-          "retrievedAt": "2026-11-11"
+          "retrievedAt": "2026-12-20"
         },
         {
           "kind": "official",
@@ -13848,13 +14018,27 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       ],
       "acceptedExamsSource": {
         "kind": "official",
-        "title": "KJSIM MBA Admission 2027-29 page",
+        "title": "KJSIM MBA Admission 2027-29 page - Important Dates (re-checked)",
         "url": "https://kjsim.somaiya.edu/en/admission/mba/",
         "year": null,
-        "retrievedAt": "2026-11-11"
+        "retrievedAt": "2026-12-20"
       },
       "specialisations": [],
-      "facts": [],
+      "facts": [
+        {
+          "label": "Application deadline",
+          "value": "20 Jan 2027",
+          "note": "2027-29 admissions open; application deadline for MBA, MBA-HCM, MBA-SM and MBA-MC 20 Jan 2027 (11:59 PM); early-bird scholarship deadline 7 Dec 2026 (11:59 PM). Shortlisting/WAT/PSA-PI dates for 2027-29 not yet published (page still lists the 2026 cycle: WAT 16-18 Feb 2026, PSA-PI 20 Feb - 8 Mar 2026).",
+          "tentative": false,
+          "source": {
+            "kind": "official",
+            "title": "KJSIM MBA Admission 2027-29 page - Important Dates (re-checked)",
+            "url": "https://kjsim.somaiya.edu/en/admission/mba/",
+            "year": null,
+            "retrievedAt": "2026-12-20"
+          }
+        }
+      ],
       "establishedYear": null,
       "selectionProcess": [
         {
@@ -13890,13 +14074,26 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       ],
       "selectionSource": {
         "kind": "official",
-        "title": "KJSIM MBA Admission 2027-29 page",
+        "title": "KJSIM MBA Admission 2027-29 page - Important Dates (re-checked)",
         "url": "https://kjsim.somaiya.edu/en/admission/mba/",
         "year": null,
-        "retrievedAt": "2026-11-11"
+        "retrievedAt": "2026-12-20"
       },
       "nirfInstituteId": "IR-M-S-220",
-      "keyDates": null,
+      "keyDates": {
+        "applicationOpens": null,
+        "applicationDeadline": "2027-01-20",
+        "examDate": null,
+        "notes": "2027-29 admissions open; application deadline for MBA, MBA-HCM, MBA-SM and MBA-MC 20 Jan 2027 (11:59 PM); early-bird scholarship deadline 7 Dec 2026 (11:59 PM). Shortlisting/WAT/PSA-PI dates for 2027-29 not yet published (page still lists the 2026 cycle: WAT 16-18 Feb 2026, PSA-PI 20 Feb - 8 Mar 2026).",
+        "tentative": false,
+        "source": {
+          "kind": "official",
+          "title": "KJSIM MBA Admission 2027-29 page - Important Dates (re-checked)",
+          "url": "https://kjsim.somaiya.edu/en/admission/mba/",
+          "year": null,
+          "retrievedAt": "2026-12-20"
+        }
+      },
       "examCutoffs": []
     },
     {
@@ -16603,8 +16800,8 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
         {
           "stage": 1,
           "name": "PI shortlisting",
-          "weightage": "CAT 2025 overall scaled score 75%, academic profile 20%, work experience 5%",
-          "detail": "Composite-score shortlisting; women may be shortlisted for gender diversity without extra weightage. PIs held 5-8 March 2026 (2026-28 cycle)."
+          "weightage": "CAT 2026 overall scaled score 75%, academic profile 20% (Class 12 5%, UG 10%, PG/professional 5% for CA, CFA, CS, ICWA, CMA, FRM, MD, MDS or Master of Surgery, 3% for other PG degrees), work experience 5%",
+          "detail": "Composite-score shortlisting for the 2027-29 intake; women may be shortlisted for gender diversity without extra weightage. PIs 10-14 March 2027 (2026-28 cycle: 5-8 March 2026)."
         },
         {
           "stage": 2,
@@ -16924,7 +17121,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "varc": 75,
           "dilr": 75,
           "qa": 75,
-          "notes": "Published as a shortlisting minimum.",
+          "notes": "Published as a minimum_to_apply minimum.",
           "source": {
             "kind": "official",
             "title": "SPJIMR PGDM Batch 2027-29 eligibility (domestic)",
@@ -19894,7 +20091,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
         "SP Jain Institute of Management & Research (SPJIMR), Mumbai - Global Management Program (GMP)",
         "Indian School of Business",
         "K J Somaiya Institute of Management, Mumbai - MBA",
-        "T A Pai Management Institute (TAPMI), Manipal - MBA",
+        "T A Pai Management Institute (TAPMI), Manipal - specialised MBAs only (MBA-BKFS, Marketing, HRM, IB, Tech, AI&DS); the flagship MBA takes CAT, XAT and GMAT, not NMAT",
         "SDA Bocconi Asia Center, Mumbai - International Master's in Business",
         "Great Lakes Institute of Management (Gurgaon, Chennai) - PGPM",
         "SOIL Institute of Management, Gurgaon - PGPM, PGDM",
@@ -19910,7 +20107,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
         "Krea University IFMR Graduate School of Business, Sri City - MBA",
         "ICFAI Business School (IBS), Hyderabad - Two-year MBA",
         "Woxsen School of Business, Hyderabad - MBA",
-        "XIM University (XIMB), Bhubaneswar - MBA programmes"
+        "XIM University, Bhubaneswar - MBA-HRM, MBA-RM, MBA-SM, MBA-UMG, MBA-PPM and MMS-BF only; the flagship MBA-Business Management (Xavier Institute of Management, XIMB) does not take NMAT"
       ],
       "acceptedByUrl": "https://www.mba.com/exams/nmat/nmat-schools",
       "acceptedByNote": null,
@@ -21300,6 +21497,106 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       "city": "Kharagpur",
       "records": [
         {
+          "label": "2027-29",
+          "kind": "shortlisting",
+          "programme": "MBA",
+          "category": "General",
+          "pwd": false,
+          "gender": null,
+          "overall": 90,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "notes": "Minimum overall CAT 2026 percentile to be eligible for consideration for WAT-PI shortlisting (MBA 2027-29); candidates above it are then ranked on CAT 2026 scaled score (out of 20) + Application Rating, plus 2 marks for female applicants.",
+          "source": {
+            "kind": "official",
+            "title": "Selection Process 2027-2029 - MBA, VGSoM IIT Kharagpur",
+            "url": "https://som.iitkgp.ac.in/MBA/selectionprocess.php",
+            "year": null,
+            "retrievedAt": "2026-12-20"
+          }
+        },
+        {
+          "label": "2027-29",
+          "kind": "shortlisting",
+          "programme": "MBA",
+          "category": "EWS",
+          "pwd": false,
+          "gender": null,
+          "overall": 90,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "notes": "Minimum overall CAT 2026 percentile to be eligible for consideration for WAT-PI shortlisting (MBA 2027-29); candidates above it are then ranked on CAT 2026 scaled score (out of 20) + Application Rating, plus 2 marks for female applicants.",
+          "source": {
+            "kind": "official",
+            "title": "Selection Process 2027-2029 - MBA, VGSoM IIT Kharagpur",
+            "url": "https://som.iitkgp.ac.in/MBA/selectionprocess.php",
+            "year": null,
+            "retrievedAt": "2026-12-20"
+          }
+        },
+        {
+          "label": "2027-29",
+          "kind": "shortlisting",
+          "programme": "MBA",
+          "category": "NC-OBC",
+          "pwd": false,
+          "gender": null,
+          "overall": 81,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "notes": "Minimum overall CAT 2026 percentile to be eligible for consideration for WAT-PI shortlisting (MBA 2027-29); candidates above it are then ranked on CAT 2026 scaled score (out of 20) + Application Rating, plus 2 marks for female applicants.",
+          "source": {
+            "kind": "official",
+            "title": "Selection Process 2027-2029 - MBA, VGSoM IIT Kharagpur",
+            "url": "https://som.iitkgp.ac.in/MBA/selectionprocess.php",
+            "year": null,
+            "retrievedAt": "2026-12-20"
+          }
+        },
+        {
+          "label": "2027-29",
+          "kind": "shortlisting",
+          "programme": "MBA",
+          "category": "SC",
+          "pwd": false,
+          "gender": null,
+          "overall": 60,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "notes": "Minimum overall CAT 2026 percentile to be eligible for consideration for WAT-PI shortlisting (MBA 2027-29); candidates above it are then ranked on CAT 2026 scaled score (out of 20) + Application Rating, plus 2 marks for female applicants.",
+          "source": {
+            "kind": "official",
+            "title": "Selection Process 2027-2029 - MBA, VGSoM IIT Kharagpur",
+            "url": "https://som.iitkgp.ac.in/MBA/selectionprocess.php",
+            "year": null,
+            "retrievedAt": "2026-12-20"
+          }
+        },
+        {
+          "label": "2027-29",
+          "kind": "shortlisting",
+          "programme": "MBA",
+          "category": "ST",
+          "pwd": false,
+          "gender": null,
+          "overall": 60,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "notes": "Minimum overall CAT 2026 percentile to be eligible for consideration for WAT-PI shortlisting (MBA 2027-29); candidates above it are then ranked on CAT 2026 scaled score (out of 20) + Application Rating, plus 2 marks for female applicants.",
+          "source": {
+            "kind": "official",
+            "title": "Selection Process 2027-2029 - MBA, VGSoM IIT Kharagpur",
+            "url": "https://som.iitkgp.ac.in/MBA/selectionprocess.php",
+            "year": null,
+            "retrievedAt": "2026-12-20"
+          }
+        },
+        {
           "label": "2026-28",
           "kind": "shortlisting",
           "programme": "MBA",
@@ -21400,7 +21697,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           }
         }
       ],
-      "notes": "Official selection process page (references CAT 2025, i.e. 2026-28 batch); no 2027-29/CAT 2026 version found yet.",
+      "notes": "The official selection process page now describes the 2027-29 batch with CAT 2026 and the same minimum overall percentiles as 2026-28 (CAT 2025); the 2026-28 rows are kept as history. Eligibility (https://som.iitkgp.ac.in/MBA/eligibilitycriteria.php, retrieved 2026-12-20): 'A Bachelor's degree of minimum 4-year duration in engineering/technology/pharmacy' or 'A Master's degree in Science/Economics/Commerce (with Mathematics or Statistics at Bachelor's level)', with 'General/EWS/OBC: Minimum of 60% marks (or CGPA of 6.5 on a 10-point scale)' and 'SC/ST/PwD: Minimum of 55% marks (or CGPA of 6.0 on a 10-point scale)'. A 5-year dual degree counts as a 4-year bachelor's. A 3-year BA/BCom/BSc alone does not qualify.",
       "profileSlug": null
     },
     {
@@ -21606,11 +21903,6 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
   ],
   "catCutoffNotPublished": [
     {
-      "slug": "dms-iit-delhi",
-      "name": "Department of Management Studies (DMS), IIT Delhi",
-      "profileSlug": "dms-iit-delhi"
-    },
-    {
       "slug": "doms-iit-madras",
       "name": "Department of Management Studies (DoMS), IIT Madras",
       "profileSlug": null
@@ -21619,11 +21911,6 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       "slug": "doms-iit-roorkee",
       "name": "Department of Management Studies (DoMS), IIT Roorkee",
       "profileSlug": null
-    },
-    {
-      "slug": "fms-delhi",
-      "name": "Faculty of Management Studies, University of Delhi",
-      "profileSlug": "fms-delhi"
     },
     {
       "slug": "great-lakes-chennai-gurgaon",
@@ -21684,11 +21971,6 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       "slug": "mdi-gurgaon",
       "name": "Management Development Institute (MDI) Gurgaon",
       "profileSlug": "mdi-gurgaon"
-    },
-    {
-      "slug": "sjmsom-iit-bombay",
-      "name": "Shailesh J. Mehta School of Management (SJMSOM), IIT Bombay",
-      "profileSlug": "sjmsom-iit-bombay"
     },
     {
       "slug": "tapmi-manipal",
@@ -23174,7 +23456,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       "status": "published",
       "statusReason": null,
       "commonProcess": null,
-      "formulaSummary": "Pre-PI score (out of 100) = CAT 55 (VARC 19 + DILR 21 + QA 15) + Class 10 score 10 + Class 12 score 10 + bachelor's score 10 + work experience / professional course 10 + gender diversity 5; academic (and professional-course) scores are standardised against the applicant pool as max[0, min{wt, wt/2 + ((val - mean)/sd) x wt/6}]; work experience = 10x/36 for 0 < x < 36 months and 10 for 36+ months (higher of work experience and professional-course score). Only candidates who clear the sectional/overall CAT percentile minimums and have a positive raw score in every CAT 2026 section are scored.",
+      "formulaSummary": "Pre-PI score (out of 100) = CAT 55 (VARC 19 + DILR 21 + QA 15) + Class 10 score 10 + Class 12 score 10 + bachelor's score 10 + work experience / professional course 10 + gender diversity 5; academic (and professional-course) scores are standardised against the applicant pool as max[0, min{wt, wt/2 + ((val - mean)/sd) x wt/6}]; work experience = 10x/36 for 0 < x < 36 months and 10 for 36+ months (higher of work experience and professional-course score). Only candidates in the first shortlist are scored; for CAT 2026 the only stated floor is a positive raw score in every section (the percentile table in Annexure I is the cut-off applied to CAT 2025 for the 2026-28 batch, given for reference).",
       "parts": [
         {
           "id": "cat",
@@ -23326,14 +23608,14 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       ],
       "poolNormalisation": "Standardization against the applicant pool (see parts). In addition, the top ten candidates (within the first shortlist) by CAT total score, by adjusted bachelor's score in each of commerce, arts and science, and by professional (CA/ICWA/CS) score automatically qualify for PI. Shortlisting is category-wise on the pre-PI score.",
       "conflicts": [
-        "IIMB also hosts an earlier copy at https://www.iimb.ac.in/sites/default/files/inline-files/pgp-admissions-process-2027.pdf (PDF dated 3 Aug 2026) that says 'normalized' where the 27 Aug 2026 version used here says 'standardized'; weights and formulas are otherwise identical."
+        "IIMB hosts three copies of the 2027-29 procedure. The PGP admissions page now links the 27 Oct 2026 copy used here (PGP-admissions-process-2027.pdf). An unlinked 27 Aug 2026 copy (PGP-admissions-process_2027.pdf) differs only in saying 'PwD' where the 27 Oct copy says 'PwBD'. An earlier 3 Aug 2026 copy (pgp-admissions-process-2027.pdf) also says 'normalized' where the later copies say 'standardized'. Weights and formulas are identical in all three."
       ],
       "source": {
         "kind": "official",
         "title": "IIM Bangalore - Post Graduate Programme in Management (PGP) (MBA) 2027-29 Admission Procedure",
-        "url": "https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admissions-process_2027.pdf",
+        "url": "https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admissions-process-2027.pdf",
         "year": 2026,
-        "retrievedAt": "2026-12-19"
+        "retrievedAt": "2026-12-20"
       },
       "extraSources": []
     },
@@ -23345,7 +23627,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       "stage": "shortlisting",
       "stageLabel": "Shortlist for the common CAP Personal Interview (PI)",
       "status": "previous_policy",
-      "statusReason": "Re-checked 2026-12-19: still no 2027-29 (CAT 2026) policy on iimbg.ac.in/admissions/; the 2026-28 document cited below still loads and its quoted figures are unchanged. No IIM Bodh Gaya MBA Admission Policy 2027-29 found on 2026-12-01: the newest MBA policy among iimbg.ac.in uploads (WordPress media search for '2027', 'Admission-Policy' and 'CAP'; latest PDF uploads to 28 Oct 2026) is IIMBG_MBA_Admission-Policy_2026-28.pdf, and no CAP 2027 notice exists (cap2027.iimj.ac.in does not resolve). Under CAP 2026 the PI shortlist uses no multi-factor composite: sectional + total CAT percentile cut-offs, then CAT percentile against intake slots (see cap-2026). Academics (15%) and work experience (10%) enter only the final merit list (CAT 50%, PI 25%, profile 25%).",
+      "statusReason": "Re-checked 2026-12-20: still no 2027-29 (CAT 2026) policy on iimbg.ac.in/admissions/; the 2026-28 document cited below still loads and its quoted figures are unchanged. No IIM Bodh Gaya MBA Admission Policy 2027-29 found on 2026-12-01: the newest MBA policy among iimbg.ac.in uploads (WordPress media search for '2027', 'Admission-Policy' and 'CAP'; latest PDF uploads to 28 Oct 2026) is IIMBG_MBA_Admission-Policy_2026-28.pdf, and no CAP 2027 notice exists (cap2027.iimj.ac.in does not resolve). Under CAP 2026 the PI shortlist uses no multi-factor composite: sectional + total CAT percentile cut-offs, then CAT percentile against intake slots (see cap-2026). Academics (15%) and work experience (10%) enter only the final merit list (CAT 50%, PI 25%, profile 25%).",
       "commonProcess": "CAP 2026",
       "formulaSummary": "Shortlisting score = CAT 2025 percentile (100%) through CAP 2026: candidates must meet the category-wise VARC, DILR, QA and total percentile cut-offs (General 65/65/65/90 gender-neutral, 85 total for the supernumerary-girls list) and are then ranked on CAT percentile against intake slots; the final merit list (not this stage) is CAT scaled score 50%, PI 25%, profile 25% (academics 15%, work experience 10%).",
       "parts": [
@@ -23383,7 +23665,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
         "title": "IIM Bodh Gaya - MBA Admission Policy 2026-28 Batch",
         "url": "https://iimbg.ac.in/wp-content/uploads/2026/04/IIMBG_MBA_Admission-Policy_2026-28.pdf",
         "year": 2026,
-        "retrievedAt": "2026-12-19"
+        "retrievedAt": "2026-12-20"
       },
       "extraSources": [
         {
@@ -23391,7 +23673,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "title": "IIM Bodh Gaya - EOI Percentile Cut-offs for CAP 2026 (MBA, MBA (DBM), MBA (HHM) 2026-28), 21/01/2026",
           "url": "https://iimbg.ac.in/wp-content/uploads/2026/04/EOI-Percentile-Cut-offs-for-CAP-2026_IIM-Bodh-Gaya.pdf",
           "year": 2026,
-          "retrievedAt": "2026-12-19"
+          "retrievedAt": "2026-12-20"
         },
         {
           "kind": "official",
@@ -23722,7 +24004,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       "stage": "shortlisting",
       "stageLabel": "Shortlist for the common CAP Personal Interview (PI)",
       "status": "previous_policy",
-      "statusReason": "Re-checked 2026-12-19: still no 2027-29 (CAT 2026) policy on iimj.ac.in (PGP admission policy page); the 2026-28 document cited below still loads and its quoted figures are unchanged. No IIM Jammu MBA admission policy for 2027-29 found on 2026-12-01: https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php still describes the MBA Batch 2026-28 (CAT 2025), its sidebar links only 'CAP 2026 - PI shortlisting criteria', and cap2027.iimj.ac.in does not resolve. PI shortlisting uses no multi-factor composite: sectional + total CAT percentile cut-offs, then candidates are called 'strictly based on order of merit' (the CAP 2026 notice says on CAT 2025 percentile against intake slots). Academics, work experience and gender enter only the final merit list (CAT 42, PI 30, profile 28).",
+      "statusReason": "Re-checked 2026-12-20: still no 2027-29 (CAT 2026) policy on iimj.ac.in (PGP admission policy page); the 2026-28 document cited below still loads and its quoted figures are unchanged. No IIM Jammu MBA admission policy for 2027-29 found on 2026-12-01: https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php still describes the MBA Batch 2026-28 (CAT 2025), its sidebar links only 'CAP 2026 - PI shortlisting criteria', and cap2027.iimj.ac.in does not resolve. PI shortlisting uses no multi-factor composite: sectional + total CAT percentile cut-offs, then candidates are called 'strictly based on order of merit' (the CAP 2026 notice says on CAT 2025 percentile against intake slots). Academics, work experience and gender enter only the final merit list (CAT 42, PI 30, profile 28).",
       "commonProcess": "CAP 2026",
       "formulaSummary": "Shortlisting score = CAT 2025 percentile (100%) through CAP 2026: candidates must meet the category-wise VARC, DILR, QA and total percentile cut-offs (final CAP 2026 values: General 65/65/65/90, 85 total for female and transgender) and are then called in order of CAT percentile against intake slots; the final merit list (not this stage) is 0.42 x CAT percentile (42) + PI (30) + profile (28: academics 10, work experience 10, gender 8).",
       "parts": [
@@ -23759,7 +24041,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
         "title": "IIM Jammu - MBA Admission Policy (MBA Batch 2026-28)",
         "url": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
         "year": 2026,
-        "retrievedAt": "2026-12-19"
+        "retrievedAt": "2026-12-20"
       },
       "extraSources": [
         {
@@ -23779,7 +24061,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       "stage": "shortlisting",
       "stageLabel": "Stage 1: Shortlisting of candidates for Personal Interview (PI), via the common JAP 2026 process",
       "status": "previous_policy",
-      "statusReason": "Re-checked 2026-12-19: still no 2027-29 (CAT 2026) policy on iimkashipur.ac.in/academics/mba/mba-admission; the 2026-28 document cited below still loads and its quoted figures are unchanged. IIM Kashipur's MBA admission page (https://www.iimkashipur.ac.in/academics/mba/mba-admission, 'Page Last Updated on: 1 December 2026') still links only the MBA 2026-28 policy; the JAP 2027 portal (https://jap2027.iimtrichy.ac.in/) has no policy yet; no 2027-29 policy found on 2026-12-01. IIM Kashipur's own 2026-28 policy gives only CAT cut-offs for Stage 1; PI shortlisting follows the common JAP 2026 policy (CAT score only).",
+      "statusReason": "Re-checked 2026-12-20: still no 2027-29 (CAT 2026) policy on iimkashipur.ac.in/academics/mba/mba-admission; the 2026-28 document cited below still loads and its quoted figures are unchanged. IIM Kashipur's MBA admission page (https://www.iimkashipur.ac.in/academics/mba/mba-admission, 'Page Last Updated on: 20 December 2026', content unchanged) still links only the MBA 2026-28 policy; the JAP 2027 portal (https://jap2027.iimtrichy.ac.in/) has no policy yet; no 2027-29 policy found on 2026-12-01. IIM Kashipur's own 2026-28 policy gives only CAT cut-offs for Stage 1; PI shortlisting follows the common JAP 2026 policy (CAT score only).",
       "commonProcess": "JAP 2026",
       "formulaSummary": "PI shortlisting is on CAT 2025 score alone (100% CAT), category-wise, among candidates who meet the JAP 2026 registration minimums and IIM Kashipur's sectional/total CAT cut-offs; IIM Kashipur's own weighted table (CAT, Class 10/12, graduation, CA/CS/ICWA, work experience, diversity = 75, plus PI 25) is used only for the post-PI merit list.",
       "parts": [
@@ -23817,7 +24099,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
         "title": "IIM Kashipur - Admission Policy for Master of Business Administration (MBA) Batch 2026-28",
         "url": "https://www.iimkashipur.ac.in/admin/pdf/173372323875.pdf",
         "year": 2025,
-        "retrievedAt": "2026-12-19"
+        "retrievedAt": "2026-12-20"
       },
       "extraSources": [
         {
@@ -23825,21 +24107,21 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "title": "Joint Admission Process 2026 (JAP 2026) - JAP 2026 Policy (copy hosted by IIM Kashipur; identical to IIM Raipur's v25.12.2025)",
           "url": "https://www.iimkashipur.ac.in/admin/pdf/176694001586.pdf",
           "year": 2025,
-          "retrievedAt": "2026-12-19"
+          "retrievedAt": "2026-12-20"
         },
         {
           "kind": "official",
           "title": "Joint Admission Process (JAP) 2027 portal (IIM Tiruchirappalli) - welcome page, no policy yet",
           "url": "https://jap2027.iimtrichy.ac.in/",
           "year": 2026,
-          "retrievedAt": "2026-12-19"
+          "retrievedAt": "2026-12-20"
         },
         {
           "kind": "official",
           "title": "IIM Kashipur - MBA Admission page",
           "url": "https://www.iimkashipur.ac.in/academics/mba/mba-admission",
           "year": 2026,
-          "retrievedAt": "2026-12-19"
+          "retrievedAt": "2026-12-20"
         }
       ]
     },
@@ -24202,7 +24484,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       "stage": "shortlisting",
       "stageLabel": "Stage II: Shortlisting for Personal Interview (PI)",
       "status": "previous_policy",
-      "statusReason": "Re-checked 2026-12-19: still no 2027-29 (CAT 2026) policy on iimmumbai.ac.in/admissions/ ('Admission for MBA (Batch 2026-2028) has been closed'); the 2026-28 document cited below still loads and its quoted figures are unchanged. No 2027-29 (CAT 2026) MBA admission policy found on 2026-12-01: the iimmumbai.ac.in/admissions page still links only admission-policy-2026-MBA.pdf (and older 2024/2025 files); guessed URLs admission-policy-2027-MBA.pdf under /admissions/assets/ and /admission-2027/assets/ return 404. Using the 2026-28 (CAT 2025) policy.",
+      "statusReason": "Re-checked 2026-12-20: still no 2027-29 (CAT 2026) policy. The MBA tab of iimmumbai.ac.in/admissions/ now only says 'Admission for MBA (Batch 2026-2028) has been closed.' and links no MBA admission policy at all (the policy buttons are commented out of the page). The 2026-28 document cited below is no longer linked but still loads at its address, and its quoted text is unchanged. No 2027-29 (CAT 2026) MBA admission policy found on 2026-12-01: the iimmumbai.ac.in/admissions page then linked only admission-policy-2026-MBA.pdf (and older 2024/2025 files); guessed URLs admission-policy-2027-MBA.pdf under /admissions/assets/ and /admission-2027/assets/ return 404. Using the 2026-28 (CAT 2025) policy.",
       "commonProcess": null,
       "formulaSummary": "After the Stage I minimum sectional and overall CAT percentiles, PI calls are made on CAT score alone (100%), category-wise; academics and work experience (APWE) count only in final selection (CAT 60, PI 20, APWE 20).",
       "parts": [
@@ -24237,9 +24519,17 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
         "title": "IIM Mumbai - Admission Policy for the MBA Programme (Batch 2026-2028)",
         "url": "https://iimmumbai.ac.in/admissions/assets/admission-policy-2026-MBA.pdf",
         "year": 2025,
-        "retrievedAt": "2026-12-19"
+        "retrievedAt": "2026-12-20"
       },
-      "extraSources": []
+      "extraSources": [
+        {
+          "kind": "official",
+          "title": "IIM Mumbai - Admissions page (MBA tab)",
+          "url": "https://iimmumbai.ac.in/admissions/",
+          "year": 2026,
+          "retrievedAt": "2026-12-20"
+        }
+      ]
     },
     {
       "slug": "iim-nagpur",
@@ -24249,7 +24539,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       "stage": "shortlisting",
       "stageLabel": "Stage 2: Shortlisting Score (SS) for the Personal Interview (PI) process",
       "status": "not_published",
-      "statusReason": "Re-checked 2026-12-19: still no 2027-29 (CAT 2026) policy on iimnagpur.ac.in/admissions/mba/admissions-policy/; the 2026-28 document cited below still loads and its quoted figures are unchanged. No 2027-29 (CAT 2026) MBA policy found on 2026-12-01 (iimnagpur.ac.in/admissions/mba/admissions-policy/ still describes MBA 2026-28, last updated 8 Jun 2026; admission-updates and FAQ pages have nothing newer). The 2026-28 policy says Stage 2 computes a 'Shortlisting Score (SS)' based on 'CAT 2025 score and profile (profile includes 10th, 12th, graduation, work experience and gender diversity details)' but publishes no weights or scoring for SS. Weights are published only for the post-PI Final Score: 45% CAT score (total CAT score / max total CAT score among eligible candidates x 10) + 25% PI + 6% PAP + 9% work experience + 5% academic diversity + 10% gender diversity.",
+      "statusReason": "Re-checked 2026-12-20: still no 2027-29 (CAT 2026) policy on iimnagpur.ac.in/admissions/mba/admissions-policy/ (still MBA 2026-28, 'Last Updated on Jun 8, 2026'); the 2026-28 document cited below still loads and its quoted text is unchanged. Admission Updates has moved to https://www.iimnagpur.ac.in/admission-updates/ (last updated 17 Dec 2025; only a notice that offers come from one email address); the old /admissions/mba/admission-updates/ address returns 404. No 2027-29 (CAT 2026) MBA policy found on 2026-12-01 (iimnagpur.ac.in/admissions/mba/admissions-policy/ still describes MBA 2026-28, last updated 8 Jun 2026; admission-updates and FAQ pages have nothing newer). The 2026-28 policy says Stage 2 computes a 'Shortlisting Score (SS)' based on 'CAT 2025 score and profile (profile includes 10th, 12th, graduation, work experience and gender diversity details)' but publishes no weights or scoring for SS. Weights are published only for the post-PI Final Score: 45% CAT score (total CAT score / max total CAT score among eligible candidates x 10) + 25% PI + 6% PAP + 9% work experience + 5% academic diversity + 10% gender diversity.",
       "commonProcess": null,
       "formulaSummary": "Shortlisting weights not published: IIM Nagpur shortlists for PI on CAT score plus profile (Class 10, Class 12, graduation, work experience, gender diversity) without stating how they are combined.",
       "parts": [],
@@ -24260,9 +24550,17 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
         "title": "IIM Nagpur - MBA Admissions Policy (MBA 2026-28)",
         "url": "https://www.iimnagpur.ac.in/admissions/mba/admissions-policy/",
         "year": 2026,
-        "retrievedAt": "2026-12-19"
+        "retrievedAt": "2026-12-20"
       },
-      "extraSources": []
+      "extraSources": [
+        {
+          "kind": "official",
+          "title": "IIM Nagpur - Admission Updates",
+          "url": "https://www.iimnagpur.ac.in/admission-updates/",
+          "year": 2025,
+          "retrievedAt": "2026-12-20"
+        }
+      ]
     },
     {
       "slug": "iim-raipur",
@@ -24272,7 +24570,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       "stage": "shortlisting",
       "stageLabel": "Shortlisting of candidates for the Personal Interview (PI), common JAP 2026 process",
       "status": "previous_policy",
-      "statusReason": "Re-checked 2026-12-19: still no 2027-29 (CAT 2026) policy on iimraipur.ac.in/admission-policy-4/ (still 'Batch 2026-28', JAP 2026); the 2026-28 document cited below still loads and its quoted figures are unchanged. IIM Raipur's admission policy page (https://iimraipur.ac.in/admission-policy-4/) still shows the MBA 2026-28 policy; the JAP 2027 portal (https://jap2027.iimtrichy.ac.in/) has no policy yet; no 2027-29 policy found on 2026-12-01. IIM Raipur states PI shortlisting is the common JAP process, which uses CAT score only.",
+      "statusReason": "Re-checked 2026-12-20: still no 2027-29 (CAT 2026) policy on iimraipur.ac.in/admission-policy-4/ (still 'Batch 2026-28', JAP 2026); the 2026-28 document cited below still loads and its quoted figures are unchanged. IIM Raipur's admission policy page (https://iimraipur.ac.in/admission-policy-4/) still shows the MBA 2026-28 policy; the JAP 2027 portal (https://jap2027.iimtrichy.ac.in/) has no policy yet; no 2027-29 policy found on 2026-12-01. IIM Raipur states PI shortlisting is the common JAP process, which uses CAT score only.",
       "commonProcess": "JAP 2026",
       "formulaSummary": "PI shortlisting is common to all four JAP IIMs and is on CAT 2025 score alone (100% CAT), category-wise, among candidates who meet the JAP 2026 registration minimums; IIM Raipur's 150-mark Final Score (CAT index 50, PI 40, Class 10 15, Class 12 15, work experience 15, gender diversity 8, profile 5, academic diversity 2) is used only for the post-PI merit list.",
       "parts": [
@@ -24307,7 +24605,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
         "title": "IIM Raipur - MBA Admission Policy and Procedure (Batch 2026-28)",
         "url": "https://iimraipur.ac.in/admission-policy-4/",
         "year": 2025,
-        "retrievedAt": "2026-12-19"
+        "retrievedAt": "2026-12-20"
       },
       "extraSources": [
         {
@@ -24315,14 +24613,14 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "title": "Joint Admission Process 2026 (JAP 2026) - JAP 2026 Policy (common MBA admission policy, v25.12.2025)",
           "url": "https://iimraipur.ac.in/wp-content/uploads/2025/12/JAP-2026-MBA-Admission-Policy-Common-v25.12.2025.pdf",
           "year": 2025,
-          "retrievedAt": "2026-12-19"
+          "retrievedAt": "2026-12-20"
         },
         {
           "kind": "official",
           "title": "Joint Admission Process (JAP) 2027 portal (IIM Tiruchirappalli) - welcome page, no policy yet",
           "url": "https://jap2027.iimtrichy.ac.in/",
           "year": 2026,
-          "retrievedAt": "2026-12-19"
+          "retrievedAt": "2026-12-20"
         }
       ]
     },
@@ -24334,7 +24632,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       "stage": "shortlisting",
       "stageLabel": "Initial Shortlisting for PI Process (JAP 2026)",
       "status": "previous_policy",
-      "statusReason": "Re-checked 2026-12-19: still no 2027-29 (CAT 2026) policy on iimranchi.ac.in/admissions/; the 2026-28 document cited below still loads and its quoted figures are unchanged. IIM Ranchi's admissions page (https://iimranchi.ac.in/admissions/) still links 'Admission-Criteria-2026.pdf' (MBA/MBA-BA/MBA-HRM 2026-28 through JAP); the JAP 2027 portal (https://jap2027.iimtrichy.ac.in/) has no policy yet; no 2027-29 policy found on 2026-12-01. IIM Ranchi's initial shortlist ranks candidates within category on the CAT criteria of its Table 1, and the shortlists of all JAP IIMs are merged.",
+      "statusReason": "Re-checked 2026-12-20: still no 2027-29 (CAT 2026) policy on iimranchi.ac.in/admissions/; the 2026-28 document cited below still loads and its quoted figures are unchanged. IIM Ranchi's admissions page (https://iimranchi.ac.in/admissions/) still links 'Admission-Criteria-2026.pdf' (MBA/MBA-BA/MBA-HRM 2026-28 through JAP); the JAP 2027 portal (https://jap2027.iimtrichy.ac.in/) has no policy yet; no 2027-29 policy found on 2026-12-01. IIM Ranchi's initial shortlist ranks candidates within category on the CAT criteria of its Table 1, and the shortlists of all JAP IIMs are merged.",
       "commonProcess": "JAP 2026",
       "formulaSummary": "PI shortlisting ranks candidates within their category (General, EWS, NC-OBC, SC, ST, DAP) on CAT 2025 alone (100% CAT), subject to a positive scaled score and minimum sectional/total percentiles (Table 1); the 65% CAT / 20% profile / 15% PI Consolidated Merit List applies only after the PI.",
       "parts": [
@@ -24371,7 +24669,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
         "title": "IIM Ranchi - Common Admission Criteria for Two-Year PGP in Management (MBA, MBA-BA, MBA-HRM) 2026-28 for admission through JAP",
         "url": "https://iimranchi.ac.in/media/2026/04/Admission-Criteria-2026.pdf",
         "year": 2026,
-        "retrievedAt": "2026-12-19"
+        "retrievedAt": "2026-12-20"
       },
       "extraSources": [
         {
@@ -24379,14 +24677,14 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "title": "Joint Admission Process 2026 (JAP 2026) - JAP 2026 Policy (common MBA admission policy, v25.12.2025)",
           "url": "https://iimraipur.ac.in/wp-content/uploads/2025/12/JAP-2026-MBA-Admission-Policy-Common-v25.12.2025.pdf",
           "year": 2025,
-          "retrievedAt": "2026-12-19"
+          "retrievedAt": "2026-12-20"
         },
         {
           "kind": "official",
           "title": "Joint Admission Process (JAP) 2027 portal (IIM Tiruchirappalli) - welcome page, no policy yet",
           "url": "https://jap2027.iimtrichy.ac.in/",
           "year": 2026,
-          "retrievedAt": "2026-12-19"
+          "retrievedAt": "2026-12-20"
         }
       ]
     },
@@ -24398,7 +24696,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       "stage": "shortlisting",
       "stageLabel": "Shortlist for the Personal Interview (PI)",
       "status": "not_published",
-      "statusReason": "Re-checked 2026-12-19: still no 2027-29 (CAT 2026) policy on iimrohtak.ac.in (admission portal still labelled pgp-2026-28); the 2026-28 document cited below still loads and its quoted figures are unchanged. No 2027-29 (CAT 2026) PGP admission policy was found on 2026-12-01: iimrohtak.ac.in/pgp.php and the admission portal (admission.iimrohtak.ac.in/SignIn/pgp-2027-29, which still links only the 2025-27 and 2026-28 documents) list only pgpadmissionpolicy2026-28.pdf, and .../admission-policy/pgpadmissionpolicy2027-29.pdf returns 404. The latest (2026-28, CAT 2025) policy publishes no shortlisting composite: registration requires a minimum CAT 2025 aggregate percentile (General 97, EWS 93, NC-OBC 83, SC 60, ST 50, DAP-General 87, DAP-EWS 83, DAP-NC-OBC 73, DAP-SC 50, DAP-ST 40), meeting it 'does not ensure' a PI shortlist, and the 2026-28 timeline says only that shortlisted candidates are intimated 'on the basis of the CAT score'. The only weights published are for the final merit list after PI: CAT percentile 60%, PI 20%, academic and gender diversity 20% combined (no split or scoring given).",
+      "statusReason": "Re-checked 2026-12-20: still no 2027-29 (CAT 2026) policy. The admission portal (admission.iimrohtak.ac.in/SignIn) still offers only 'Click Here for PGP' to pgp-2026-28 ('Registration has been closed') and links the 2026-28 policy cited below plus the 2025-27 documents; the footer 'Admission Policy' link on iimrohtak.ac.in/pgp.php points to the older pgpadmissionpolicy2025-27.pdf. The 2026-28 document still loads and its quoted text is unchanged. No 2027-29 (CAT 2026) PGP admission policy was found on 2026-12-01 either; .../admission-policy/pgpadmissionpolicy2027-29.pdf returned 404. The latest (2026-28, CAT 2025) policy publishes no shortlisting composite: registration requires a minimum CAT 2025 aggregate percentile (General 97, EWS 93, NC-OBC 83, SC 60, ST 50, DAP-General 87, DAP-EWS 83, DAP-NC-OBC 73, DAP-SC 50, DAP-ST 40), meeting it 'does not ensure' a PI shortlist, and the 2026-28 timeline says only that shortlisted candidates are intimated 'on the basis of the CAT score'. The only weights published are for the final merit list after PI: CAT percentile 60%, PI 20%, academic and gender diversity 20% combined (no split or scoring given).",
       "commonProcess": null,
       "formulaSummary": "No PI-shortlisting formula is published: candidates above the CAT overall-percentile minimum (General 97) register and are shortlisted 'on the basis of the CAT score'; the final merit list (after PI) is 60% CAT percentile + 20% PI + 20% academic and gender diversity.",
       "parts": [],
@@ -24411,7 +24709,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
         "title": "IIM Rohtak - Admission Process for PGP Batch 17 (Session 2026-28)",
         "url": "https://www.iimrohtak.ac.in/panel/assets/images/admission-policy/pgpadmissionpolicy2026-28.pdf",
         "year": 2025,
-        "retrievedAt": "2026-12-19"
+        "retrievedAt": "2026-12-20"
       },
       "extraSources": [
         {
@@ -24427,6 +24725,13 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "url": "https://admission.iimrohtak.ac.in/public/FAQ_Admission_2026-28.pdf",
           "year": 2025,
           "retrievedAt": "2026-12-19"
+        },
+        {
+          "kind": "official",
+          "title": "IIM Rohtak - Admission portal sign-in page (links the PGP 2026-28 policy)",
+          "url": "https://admission.iimrohtak.ac.in/SignIn",
+          "year": 2026,
+          "retrievedAt": "2026-12-20"
         }
       ]
     },
@@ -24438,7 +24743,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       "stage": "shortlisting",
       "stageLabel": "Pre-PI score (Stage 2) for the Personal Interview shortlist",
       "status": "previous_policy",
-      "statusReason": "Re-checked 2026-12-19: still no 2027-29 (CAT 2026) policy on iimsambalpur.ac.in/admissions/mba-mba-ba; the 2026-28 document cited below still loads and its quoted figures are unchanged. No 2027-29 (CAT 2026) MBA admission policy was found on 2026-12-01: iimsambalpur.ac.in/programmes/mba/admission, /admissions/mba-mba-ba and the home-page notices link only the MBA 2026-28 policy (revised upload 2026/01/MBA-2026-28-Admission-Policy-1.pdf). This file encodes the 2026-28 (CAT 2025) policy.",
+      "statusReason": "Re-checked 2026-12-20: still no 2027-29 (CAT 2026) policy on iimsambalpur.ac.in/admissions/mba-mba-ba; the 2026-28 document cited below still loads and its quoted figures are unchanged. No 2027-29 (CAT 2026) MBA admission policy was found on 2026-12-01: iimsambalpur.ac.in/programmes/mba/admission, /admissions/mba-mba-ba and the home-page notices link only the MBA 2026-28 policy (revised upload 2026/01/MBA-2026-28-Admission-Policy-1.pdf). This file encodes the 2026-28 (CAT 2025) policy.",
       "commonProcess": null,
       "formulaSummary": "Pre-PI score out of 75 = CAT score (0.31 x overall percentile + 0.03 x each of VARC, DILR and QA percentiles; max 40) + Class X (up to 3) + Class XII (up to 3) + graduation (up to 4) + work experience (up to 20, peaking at 30 months) + gender diversity (5 for female and transgender candidates); only candidates above the Stage-1 CAT overall-percentile minimum (General 90, or 85 for women and men with 1+ year relevant work experience) with a positive scaled score in every section are scored.",
       "parts": [
@@ -24677,7 +24982,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
         "title": "IIM Sambalpur - Admission Policy for 12th Batch of MBA (2026-28)",
         "url": "https://iimsambalpur.ac.in/wp-content/uploads/2026/01/MBA-2026-28-Admission-Policy-1.pdf",
         "year": 2026,
-        "retrievedAt": "2026-12-19"
+        "retrievedAt": "2026-12-20"
       },
       "extraSources": []
     },
@@ -24689,7 +24994,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       "stage": "shortlisting",
       "stageLabel": "Phase 1: Shortlisting for Personal Interview (PI)",
       "status": "previous_policy",
-      "statusReason": "Re-checked 2026-12-19: still no 2027-29 (CAT 2026) policy on iimshillong.ac.in/admission-process/; the 2026-28 document cited below still loads and its quoted figures are unchanged. No PGP 2027-29 (CAT 2026) admission process found on 2026-12-01: the official PGP admission-process page (iimshillong.ac.in/pgp/admission-process) links only PGP-2026-28-Admission-Process.pdf (2025/12 and 2026/01 uploads) and the 2026-28 overseas document; guessed 2027-29 upload URLs return 404. Using the 2026-28 (CAT 2025) document (2026/01 upload).",
+      "statusReason": "Re-checked 2026-12-20: still no 2027-29 (CAT 2026) policy on iimshillong.ac.in/admission-process/; the 2026-28 document cited below still loads and its quoted figures are unchanged. No PGP 2027-29 (CAT 2026) admission process found on 2026-12-01: the official PGP admission-process page (iimshillong.ac.in/pgp/admission-process) links only PGP-2026-28-Admission-Process.pdf (2025/12 and 2026/01 uploads) and the 2026-28 overseas document; guessed 2027-29 upload URLs return 404. Using the 2026-28 (CAT 2025) document (2026/01 upload).",
       "commonProcess": null,
       "formulaSummary": "Composite Score = 65% x total CAT 2025 percentile + 35% x NARS, where NARS = ARS / average of the top 50 ARS among applicants and ARS = Class 10 (up to 10) + Class 12 (up to 10) + graduation (up to 10) + work experience (up to 14); candidates are then ranked within academic-discipline x category x gender quotas.",
       "parts": [
@@ -24886,7 +25191,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
         "title": "IIM Shillong - PGP (2026-28) Admissions Process",
         "url": "https://www.iimshillong.ac.in/wp-content/uploads/2026/01/PGP-2026-28-Admission-Process.pdf",
         "year": 2026,
-        "retrievedAt": "2026-12-19"
+        "retrievedAt": "2026-12-20"
       },
       "extraSources": []
     },
@@ -24898,7 +25203,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       "stage": "shortlisting",
       "stageLabel": "Phase 1: Shortlist for the common CAP Personal Interview (PI)",
       "status": "previous_policy",
-      "statusReason": "Re-checked 2026-12-19: still no 2027-29 (CAT 2026) policy on admissions.iimsirmaur.ac.in (only the 2026 policies are listed); the 2026-28 document cited below still loads and its quoted figures are unchanged. No IIM Sirmaur MBA admissions policy for 2027-29 found on 2026-12-01: the admissions portal (https://admissions.iimsirmaur.ac.in/) links only *-2026 policies, https://admissions.iimsirmaur.ac.in/mba-admissions-policy-2027 returns 404, and cap2027.iimj.ac.in does not resolve. Phase 1 (PI shortlist) uses no multi-factor composite: candidates meeting category-wise cut-offs are shortlisted, with the cut-off and number of PI calls decided at the CAP Directors' meeting (the CAP 2026 notice says on CAT 2025 percentile against intake slots). The Table 1 composite (scaled CAT 35, PI 20, academics 15, work experience 20, gender 5, Trailblazer 5) is for the Phase 2 final merit list only.",
+      "statusReason": "Re-checked 2026-12-20: still no 2027-29 (CAT 2026) policy on admissions.iimsirmaur.ac.in (only the 2026 policies are listed); the 2026-28 document cited below still loads and its quoted figures are unchanged. No IIM Sirmaur MBA admissions policy for 2027-29 found on 2026-12-01: the admissions portal (https://admissions.iimsirmaur.ac.in/) links only *-2026 policies, https://admissions.iimsirmaur.ac.in/mba-admissions-policy-2027 returns 404, and cap2027.iimj.ac.in does not resolve. Phase 1 (PI shortlist) uses no multi-factor composite: candidates meeting category-wise cut-offs are shortlisted, with the cut-off and number of PI calls decided at the CAP Directors' meeting (the CAP 2026 notice says on CAT 2025 percentile against intake slots). The Table 1 composite (scaled CAT 35, PI 20, academics 15, work experience 20, gender 5, Trailblazer 5) is for the Phase 2 final merit list only.",
       "commonProcess": "CAP 2026",
       "formulaSummary": "Shortlisting score = CAT 2025 percentile (100%) through CAP 2026: candidates must meet the category-wise VARC, DILR, QA and total percentile cut-offs (General 65/65/65/90 male, 85 total female) and are then shortlisted on CAT percentile against intake slots; the final merit list (not this stage) is scaled CAT 35 + PI 20 + academics 15 + work experience 20 + gender diversity 5 + Trailblazer (discipline) 5.",
       "parts": [
@@ -24935,7 +25240,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
         "title": "IIM Sirmaur - MBA Admission Policy (AY 2026-28)",
         "url": "https://admissions.iimsirmaur.ac.in/mba-admissions-policy-2026",
         "year": 2026,
-        "retrievedAt": "2026-12-19"
+        "retrievedAt": "2026-12-20"
       },
       "extraSources": [
         {
@@ -24955,7 +25260,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       "stage": "shortlisting",
       "stageLabel": "Criteria for Shortlisting for PI & WAT (JAP 2026)",
       "status": "previous_policy",
-      "statusReason": "Re-checked 2026-12-19: still no 2027-29 (CAT 2026) policy on iimtrichy.ac.in/en/pgpm-admin-criteria (JAP 2027 portal has General Instructions only, policy 'to be published'); the 2026-28 document cited below still loads and its quoted figures are unchanged. IIM Tiruchirappalli coordinates JAP 2027, but its portal (https://jap2027.iimtrichy.ac.in/) carries only a welcome note and the PGPM admission-criteria page (https://www.iimtrichy.ac.in/en/pgpm-admin-criteria) still shows 'MBA Admission Policy: PGPM 2026-28 Batch'; no 2027-29 policy found on 2026-12-01.",
+      "statusReason": "Re-checked 2026-12-20: still no 2027-29 (CAT 2026) policy on iimtrichy.ac.in/en/pgpm-admin-criteria (JAP 2027 portal has General Instructions only, policy 'to be published'); the 2026-28 document cited below still loads and its quoted figures are unchanged. IIM Tiruchirappalli coordinates JAP 2027, but its portal (https://jap2027.iimtrichy.ac.in/) carries only a welcome note and the PGPM admission-criteria page (https://www.iimtrichy.ac.in/en/pgpm-admin-criteria) still shows 'MBA Admission Policy: PGPM 2026-28 Batch'; no 2027-29 policy found on 2026-12-01.",
       "commonProcess": "JAP 2026",
       "formulaSummary": "IIM Tiruchirappalli shortlists for the PI on CAT percentile alone (100% CAT), subject to minimum sectional and overall percentiles by category; the 52% CAT / 20% PI / 10% work experience / 2% Class 10 / 3% Class 12 / 5% UG / 6% gender / 2% academic diversity composite is for final admission only.",
       "parts": [
@@ -24992,7 +25297,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
         "title": "IIM Tiruchirappalli - MBA Admission Policy: PGPM 2026-28 Batch",
         "url": "https://www.iimtrichy.ac.in/en/pgpm-admin-criteria",
         "year": 2026,
-        "retrievedAt": "2026-12-19"
+        "retrievedAt": "2026-12-20"
       },
       "extraSources": [
         {
@@ -25000,14 +25305,14 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "title": "Joint Admission Process 2026 (JAP 2026) - JAP 2026 Policy (common MBA admission policy, v25.12.2025)",
           "url": "https://iimraipur.ac.in/wp-content/uploads/2025/12/JAP-2026-MBA-Admission-Policy-Common-v25.12.2025.pdf",
           "year": 2025,
-          "retrievedAt": "2026-12-19"
+          "retrievedAt": "2026-12-20"
         },
         {
           "kind": "official",
           "title": "Joint Admission Process (JAP) 2027 portal (IIM Tiruchirappalli) - welcome page, no policy yet",
           "url": "https://jap2027.iimtrichy.ac.in/",
           "year": 2026,
-          "retrievedAt": "2026-12-19"
+          "retrievedAt": "2026-12-20"
         }
       ]
     },
@@ -25135,7 +25440,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       "stage": "shortlisting",
       "stageLabel": "Phase-2 pre-PI rank list (second shortlist for Personal Interview)",
       "status": "previous_policy",
-      "statusReason": "Re-checked 2026-12-19: still no 2027-29 (CAT 2026) policy on iimv.ac.in PGP admissions page; the 2026-28 document cited below still loads and its quoted figures are unchanged. No PGP 2027-29 (CAT 2026) admission process was found on 2026-12-01: the official Admission Process / Criteria page (iimv.ac.in/programs/pgp/admissions/pgp-adms-adm-prcs-crtra), Important Dates, Admission Phases and Admissions FAQ pages all still describe PGP 2026-28 / CAT 2025; the only 2027-29 material on iimv.ac.in is for the separate PGPMCI programme. This file encodes the 2026-28 policy.",
+      "statusReason": "Re-checked 2026-12-20: still no 2027-29 (CAT 2026) policy on iimv.ac.in PGP admissions page; the 2026-28 document cited below still loads and its quoted figures are unchanged. No PGP 2027-29 (CAT 2026) admission process was found on 2026-12-01: the official Admission Process / Criteria page (iimv.ac.in/programs/pgp/admissions/pgp-adms-adm-prcs-crtra), Important Dates, Admission Phases and Admissions FAQ pages all still describe PGP 2026-28 / CAT 2025; the only 2027-29 material on iimv.ac.in is for the separate PGPMCI programme. This file encodes the 2026-28 policy.",
       "commonProcess": null,
       "formulaSummary": "Phase-2 pre-PI score out of 100 = CAT 50 (VARC 18 + DILR 14 + QA 18) + Class 10 (10) + Class 12 (10) + bachelor's (10) + gender diversity (10, female and transgender) + work experience or professional course (10); each component is standardised against the Phase-1 shortlist as max[0, min{wt, wt/2 + ((val-mean)/sd) x wt/6}], so only the work-experience and gender points can be computed by a student; Phase 1 is a CAT 2025 sectional and overall percentile cut-off (General 70/70/70, overall 82).",
       "parts": [
@@ -25335,7 +25640,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
         "title": "IIM Visakhapatnam - Admission Process for PGP Batch 2026-28",
         "url": "https://www.iimv.ac.in/programs/pgp/admissions/pgp-adms-adm-prcs-crtra",
         "year": 2025,
-        "retrievedAt": "2026-12-19"
+        "retrievedAt": "2026-12-20"
       },
       "extraSources": []
     }
@@ -26261,6 +26566,11447 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       }
     ]
   },
+  "admissionCriteria": [
+    {
+      "slug": "bimtech-greater-noida",
+      "name": "Birla Institute of Management Technology (BIMTECH), Greater Noida",
+      "segment": "private",
+      "programme": "PGDM",
+      "admissionBatch": "2027-29",
+      "catYear": 2026,
+      "acceptsCat": true,
+      "acceptsCatSource": {
+        "title": "BIMTECH - Admissions (PGDM 2027-29)",
+        "url": "https://www.bimtech.ac.in/admissions",
+        "retrievedAt": "2026-12-20"
+      },
+      "otherExams": [
+        "XAT 2027",
+        "GMAT 2025/2026-27",
+        "CMAT 2027"
+      ],
+      "academicMinimums": {
+        "graduationPct": 50,
+        "reservedGraduationPct": null,
+        "otherRules": [
+          "10+2+3 pattern."
+        ],
+        "finalYearAllowed": true,
+        "source": {
+          "title": "BIMTECH - Admissions (PGDM 2027-29)",
+          "url": "https://www.bimtech.ac.in/admissions",
+          "retrievedAt": "2026-12-20"
+        },
+        "verified": false
+      },
+      "criteria": [
+        {
+          "kind": "past_closing_percentile",
+          "gate": "admission",
+          "batch": "2021-23",
+          "category": "General",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 72.5,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "BIMTECH Mandatory Disclosure (linked from bimtech.ac.in/mandatory-disclosure)",
+            "url": "https://www.bimtech.ac.in/public/uploads/page_section_attributes/wifRSwELH50oIyz4YEsFgZiejABOXZMEkuqcYXzC.pdf",
+            "retrievedAt": "2026-11-11"
+          },
+          "verified": true,
+          "note": "Stale: from the only mandatory disclosure linked on the official site (AY 2021-22). The 2027-29 admissions page publishes no admission cut-off (its 85 percentile is for scholarships)."
+        }
+      ],
+      "noCutoffReason": null,
+      "lastReviewedAt": "2026-12-21",
+      "staleAfterDays": 400,
+      "notes": [
+        "Selection weights: extempore + PI 25%, entrance percentile 35%, past academics 10%, engineering degree 10%, work experience 10%, regional (non-UP/NCR) 5%, female 5%.",
+        "Application deadline 31 Dec 2026."
+      ]
+    },
+    {
+      "slug": "dms-iit-delhi",
+      "name": "Department of Management Studies (DMS), IIT Delhi",
+      "segment": "government",
+      "programme": "MBA (Full-Time)",
+      "admissionBatch": "2027-29",
+      "catYear": 2026,
+      "acceptsCat": true,
+      "acceptsCatSource": {
+        "title": "DMS IIT Delhi - MBA Admission (Batch 2027-2029)",
+        "url": "https://dms.iitd.ac.in/admission-mba/",
+        "retrievedAt": "2026-12-20"
+      },
+      "otherExams": [],
+      "academicMinimums": {
+        "graduationPct": 60,
+        "reservedGraduationPct": 55,
+        "otherRules": [
+          "Or CGPA 6.00 on a 10-point scale (5.50 for SC/ST/PwD).",
+          "Reserved figure applies to SC, ST and PwD candidates."
+        ],
+        "finalYearAllowed": null,
+        "source": {
+          "title": "DMS IIT Delhi - MBA Admission (Batch 2027-2029)",
+          "url": "https://dms.iitd.ac.in/admission-mba/",
+          "retrievedAt": "2026-12-20"
+        },
+        "verified": true
+      },
+      "criteria": [
+        {
+          "kind": "composite_cutoff",
+          "gate": "shortlist",
+          "batch": "2026-28",
+          "category": "General",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": null,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "metric": "DMS IIT Delhi shortlisting index",
+          "scale": 100,
+          "value": 45,
+          "source": {
+            "title": "DMS IIT Delhi - Shortlisting and Admission Criteria for MBA & MBA (Telecom) 2026-2028",
+            "url": "https://dms.iitd.ac.in/wp-content/uploads/2017/08/Shortlisting-Criteria_2026_mba-Full-Time.pdf",
+            "retrievedAt": "2026-12-20"
+          },
+          "verified": true,
+          "note": "Scale 100: the same document's Weightages (Marks) table adds up to 100 (CAT 65, bachelor's 5, Class 12 5, Class 10 5, work experience 7, gender diversity 8, MoE/IoE/INI graduate 5)."
+        },
+        {
+          "kind": "composite_cutoff",
+          "gate": "shortlist",
+          "batch": "2026-28",
+          "category": "EWS",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": null,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "metric": "DMS IIT Delhi shortlisting index",
+          "scale": 100,
+          "value": 36,
+          "source": {
+            "title": "DMS IIT Delhi - Shortlisting and Admission Criteria for MBA & MBA (Telecom) 2026-2028",
+            "url": "https://dms.iitd.ac.in/wp-content/uploads/2017/08/Shortlisting-Criteria_2026_mba-Full-Time.pdf",
+            "retrievedAt": "2026-12-20"
+          },
+          "verified": true,
+          "note": "Scale 100: the same document's Weightages (Marks) table adds up to 100 (CAT 65, bachelor's 5, Class 12 5, Class 10 5, work experience 7, gender diversity 8, MoE/IoE/INI graduate 5)."
+        },
+        {
+          "kind": "composite_cutoff",
+          "gate": "shortlist",
+          "batch": "2026-28",
+          "category": "NC-OBC",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": null,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "metric": "DMS IIT Delhi shortlisting index",
+          "scale": 100,
+          "value": 35.5,
+          "source": {
+            "title": "DMS IIT Delhi - Shortlisting and Admission Criteria for MBA & MBA (Telecom) 2026-2028",
+            "url": "https://dms.iitd.ac.in/wp-content/uploads/2017/08/Shortlisting-Criteria_2026_mba-Full-Time.pdf",
+            "retrievedAt": "2026-12-20"
+          },
+          "verified": true,
+          "note": "Scale 100: the same document's Weightages (Marks) table adds up to 100 (CAT 65, bachelor's 5, Class 12 5, Class 10 5, work experience 7, gender diversity 8, MoE/IoE/INI graduate 5)."
+        },
+        {
+          "kind": "composite_cutoff",
+          "gate": "shortlist",
+          "batch": "2026-28",
+          "category": "SC",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": null,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "metric": "DMS IIT Delhi shortlisting index",
+          "scale": 100,
+          "value": 32.5,
+          "source": {
+            "title": "DMS IIT Delhi - Shortlisting and Admission Criteria for MBA & MBA (Telecom) 2026-2028",
+            "url": "https://dms.iitd.ac.in/wp-content/uploads/2017/08/Shortlisting-Criteria_2026_mba-Full-Time.pdf",
+            "retrievedAt": "2026-12-20"
+          },
+          "verified": true,
+          "note": "Scale 100: the same document's Weightages (Marks) table adds up to 100 (CAT 65, bachelor's 5, Class 12 5, Class 10 5, work experience 7, gender diversity 8, MoE/IoE/INI graduate 5)."
+        },
+        {
+          "kind": "composite_cutoff",
+          "gate": "shortlist",
+          "batch": "2026-28",
+          "category": "ST",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": null,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "metric": "DMS IIT Delhi shortlisting index",
+          "scale": 100,
+          "value": 22.5,
+          "source": {
+            "title": "DMS IIT Delhi - Shortlisting and Admission Criteria for MBA & MBA (Telecom) 2026-2028",
+            "url": "https://dms.iitd.ac.in/wp-content/uploads/2017/08/Shortlisting-Criteria_2026_mba-Full-Time.pdf",
+            "retrievedAt": "2026-12-20"
+          },
+          "verified": true,
+          "note": "Scale 100: the same document's Weightages (Marks) table adds up to 100 (CAT 65, bachelor's 5, Class 12 5, Class 10 5, work experience 7, gender diversity 8, MoE/IoE/INI graduate 5)."
+        },
+        {
+          "kind": "composite_cutoff",
+          "gate": "shortlist",
+          "batch": "2026-28",
+          "category": "All",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": null,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "metric": "DMS IIT Delhi shortlisting index",
+          "scale": 100,
+          "value": 20,
+          "source": {
+            "title": "DMS IIT Delhi - Shortlisting and Admission Criteria for MBA & MBA (Telecom) 2026-2028",
+            "url": "https://dms.iitd.ac.in/wp-content/uploads/2017/08/Shortlisting-Criteria_2026_mba-Full-Time.pdf",
+            "retrievedAt": "2026-12-20"
+          },
+          "verified": true,
+          "note": "Scale 100: the same document's Weightages (Marks) table adds up to 100 (CAT 65, bachelor's 5, Class 12 5, Class 10 5, work experience 7, gender diversity 8, MoE/IoE/INI graduate 5)."
+        }
+      ],
+      "noCutoffReason": null,
+      "lastReviewedAt": "2026-12-21",
+      "staleAfterDays": 400,
+      "notes": [
+        "Cut-offs are for 2026-28 (CAT 2025); the 2027-29 shortlisting criteria were not yet posted on 20 Dec 2026.",
+        "MBA (Telecom) 2026-28 index cut-offs: GEN 44.00, EWS 35.50, OBC 35.50, SC 30.00, ST 21.00, PwD 13.00."
+      ]
+    },
+    {
+      "slug": "doms-iit-madras",
+      "name": "Department of Management Studies (DoMS), IIT Madras",
+      "segment": "government",
+      "programme": "MBA",
+      "admissionBatch": "2027-29",
+      "catYear": 2026,
+      "acceptsCat": true,
+      "acceptsCatSource": {
+        "title": "DoMS IIT Madras - MBA Admissions",
+        "url": "https://doms.iitm.ac.in/index.php/admissions/mba-admissions/",
+        "retrievedAt": "2026-12-20"
+      },
+      "otherExams": [
+        "GMAT (NRI track; minimum 640 in the 2026 cycle)",
+        "IIT graduates with CGPA 8.0 or above are exempt from CAT"
+      ],
+      "academicMinimums": {
+        "graduationPct": 60,
+        "reservedGraduationPct": 55,
+        "otherRules": [
+          "Or 6.5 CPI (6.0 for SC/ST/PwD).",
+          "Reserved figure applies to SC, ST and PwD candidates."
+        ],
+        "finalYearAllowed": true,
+        "source": {
+          "title": "DoMS IIT Madras - MBA Admissions",
+          "url": "https://doms.iitm.ac.in/index.php/admissions/mba-admissions/",
+          "retrievedAt": "2026-12-20"
+        },
+        "verified": true
+      },
+      "criteria": [
+        {
+          "kind": "composite_cutoff",
+          "gate": "shortlist",
+          "batch": "2026-28",
+          "category": "General",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": null,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "metric": "DoMS IIT Madras composite score (CS)",
+          "scale": 100,
+          "value": 39.3456,
+          "source": {
+            "title": "DoMS IIT Madras - MBA Admission Report 2026-2028",
+            "url": "https://doms.iitm.ac.in/wp-content/uploads/2026/09/DoMS_IITM_MBA_Admission_Report_2026-2028.pdf",
+            "retrievedAt": "2026-12-20"
+          },
+          "verified": true,
+          "note": "Scale 100: Table 6 of the report gives the composite components (CAT 2025 75%, Class XII 4%, bachelor's 6%, work experience 10%, gender 3%, academic diversity 2%) with 'Total 100%'."
+        },
+        {
+          "kind": "composite_cutoff",
+          "gate": "shortlist",
+          "batch": "2026-28",
+          "category": "EWS",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": null,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "metric": "DoMS IIT Madras composite score (CS)",
+          "scale": 100,
+          "value": 31.4765,
+          "source": {
+            "title": "DoMS IIT Madras - MBA Admission Report 2026-2028",
+            "url": "https://doms.iitm.ac.in/wp-content/uploads/2026/09/DoMS_IITM_MBA_Admission_Report_2026-2028.pdf",
+            "retrievedAt": "2026-12-20"
+          },
+          "verified": true,
+          "note": "Scale 100: Table 6 of the report gives the composite components (CAT 2025 75%, Class XII 4%, bachelor's 6%, work experience 10%, gender 3%, academic diversity 2%) with 'Total 100%'."
+        },
+        {
+          "kind": "composite_cutoff",
+          "gate": "shortlist",
+          "batch": "2026-28",
+          "category": "NC-OBC",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": null,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "metric": "DoMS IIT Madras composite score (CS)",
+          "scale": 100,
+          "value": 31.4765,
+          "source": {
+            "title": "DoMS IIT Madras - MBA Admission Report 2026-2028",
+            "url": "https://doms.iitm.ac.in/wp-content/uploads/2026/09/DoMS_IITM_MBA_Admission_Report_2026-2028.pdf",
+            "retrievedAt": "2026-12-20"
+          },
+          "verified": true,
+          "note": "Scale 100: Table 6 of the report gives the composite components (CAT 2025 75%, Class XII 4%, bachelor's 6%, work experience 10%, gender 3%, academic diversity 2%) with 'Total 100%'."
+        },
+        {
+          "kind": "composite_cutoff",
+          "gate": "shortlist",
+          "batch": "2026-28",
+          "category": "SC",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": null,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "metric": "DoMS IIT Madras composite score (CS)",
+          "scale": 100,
+          "value": 23.6074,
+          "source": {
+            "title": "DoMS IIT Madras - MBA Admission Report 2026-2028",
+            "url": "https://doms.iitm.ac.in/wp-content/uploads/2026/09/DoMS_IITM_MBA_Admission_Report_2026-2028.pdf",
+            "retrievedAt": "2026-12-20"
+          },
+          "verified": true,
+          "note": "Scale 100: Table 6 of the report gives the composite components (CAT 2025 75%, Class XII 4%, bachelor's 6%, work experience 10%, gender 3%, academic diversity 2%) with 'Total 100%'."
+        },
+        {
+          "kind": "composite_cutoff",
+          "gate": "shortlist",
+          "batch": "2026-28",
+          "category": "ST",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": null,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "metric": "DoMS IIT Madras composite score (CS)",
+          "scale": 100,
+          "value": 23.6074,
+          "source": {
+            "title": "DoMS IIT Madras - MBA Admission Report 2026-2028",
+            "url": "https://doms.iitm.ac.in/wp-content/uploads/2026/09/DoMS_IITM_MBA_Admission_Report_2026-2028.pdf",
+            "retrievedAt": "2026-12-20"
+          },
+          "verified": true,
+          "note": "Scale 100: Table 6 of the report gives the composite components (CAT 2025 75%, Class XII 4%, bachelor's 6%, work experience 10%, gender 3%, academic diversity 2%) with 'Total 100%'."
+        },
+        {
+          "kind": "composite_cutoff",
+          "gate": "shortlist",
+          "batch": "2026-28",
+          "category": "All",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": null,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "metric": "DoMS IIT Madras composite score (CS)",
+          "scale": 100,
+          "value": 23.6074,
+          "source": {
+            "title": "DoMS IIT Madras - MBA Admission Report 2026-2028",
+            "url": "https://doms.iitm.ac.in/wp-content/uploads/2026/09/DoMS_IITM_MBA_Admission_Report_2026-2028.pdf",
+            "retrievedAt": "2026-12-20"
+          },
+          "verified": true,
+          "note": "Scale 100: Table 6 of the report gives the composite components (CAT 2025 75%, Class XII 4%, bachelor's 6%, work experience 10%, gender 3%, academic diversity 2%) with 'Total 100%'."
+        }
+      ],
+      "noCutoffReason": null,
+      "lastReviewedAt": "2026-12-21",
+      "staleAfterDays": 400,
+      "notes": [
+        "Cut-offs are the lowest composite score shortlisted for PI in 2026-28 (CAT 2025); the 2027-29 weights are not yet displayed on the admissions page.",
+        "2026-28 final overall-score cut-offs (after PI and WAT) for reference: General 42.9412, EWS and OBC 34.353, SC/ST/PwD 25.7647."
+      ]
+    },
+    {
+      "slug": "doms-iit-roorkee",
+      "name": "Department of Management Studies (DoMS), IIT Roorkee",
+      "segment": "government",
+      "programme": "MBA",
+      "admissionBatch": "2027-29",
+      "catYear": 2026,
+      "acceptsCat": true,
+      "acceptsCatSource": {
+        "title": "DoMS IIT Roorkee - MBA Admissions (2026-28 cycle, CAT 2025)",
+        "url": "https://iitr.ac.in/Departments/Management%20Studies%20Department/Academics/Admissions%202025.html",
+        "retrievedAt": "2026-12-20"
+      },
+      "otherExams": [
+        "IIT graduates (JEE) with CGPA 7.0 or above are exempt from CAT",
+        "International candidates via ir.iitr.ac.in"
+      ],
+      "academicMinimums": {
+        "graduationPct": 60,
+        "reservedGraduationPct": 55,
+        "otherRules": [
+          "Reserved figure applies to SC, ST and PD candidates."
+        ],
+        "finalYearAllowed": true,
+        "source": {
+          "title": "DoMS IIT Roorkee - MBA Admissions (2026-28 cycle, CAT 2025)",
+          "url": "https://iitr.ac.in/Departments/Management%20Studies%20Department/Academics/Admissions%202025.html",
+          "retrievedAt": "2026-12-20"
+        },
+        "verified": true
+      },
+      "criteria": [],
+      "noCutoffReason": "DoMS IIT Roorkee publishes no percentile, composite or sectional cut-off: \"Initial shortlisting of candidates, for sending the invitation letters for Interviews shall be done based on their performance in CAT 2025.\"",
+      "lastReviewedAt": "2026-12-21",
+      "staleAfterDays": 400,
+      "notes": [
+        "Latest published cycle is 2026-28 (CAT 2025); no 2027-29 brochure was posted on 20 Dec 2026.",
+        "95 seats through CAT for 2026-28 (https://ir.iitr.ac.in/pdf/MBA_IB_2026.pdf)."
+      ]
+    },
+    {
+      "slug": "dse-commerce-delhi",
+      "name": "Department of Commerce, Delhi School of Economics, University of Delhi",
+      "segment": "government",
+      "programme": "MBA (International Business), MBA (HRD) and MBA (Business Analytics)",
+      "admissionBatch": "2027-29",
+      "catYear": 2026,
+      "acceptsCat": true,
+      "acceptsCatSource": {
+        "title": "Department of Commerce, Delhi School of Economics - MBA Admission Brochure 2026-27 (linked from commerce.du.ac.in/admission)",
+        "url": "https://drive.google.com/file/d/14s5gosmCjlA1ZMes1HzSloks0ks-fJ20/view",
+        "retrievedAt": "2026-12-20"
+      },
+      "otherExams": [
+        "GMAT (foreign nationals only, via the Foreign Students Registry)"
+      ],
+      "academicMinimums": {
+        "graduationPct": 50,
+        "reservedGraduationPct": null,
+        "otherRules": [
+          "Relaxation for reserved categories as per University of Delhi rules."
+        ],
+        "finalYearAllowed": true,
+        "source": {
+          "title": "Department of Commerce, Delhi School of Economics - MBA Admission Brochure 2026-27 (linked from commerce.du.ac.in/admission)",
+          "url": "https://drive.google.com/file/d/14s5gosmCjlA1ZMes1HzSloks0ks-fJ20/view",
+          "retrievedAt": "2026-12-20"
+        },
+        "verified": true
+      },
+      "criteria": [],
+      "noCutoffReason": "The Department publishes no CAT cut-off: \"The Department will shortlist the candidates for GD and/or PI based on their CAT score. The cut-off shall be decided by the Admission Committee.\"",
+      "lastReviewedAt": "2026-12-21",
+      "staleAfterDays": 400,
+      "notes": [
+        "One CAT-based application covers MBA(IB), MBA(HRD) and MBA(BA) with programme preferences.",
+        "Latest brochure is for 2026-27 (CAT 2025); the 2027-29 entry on https://www.commerce.du.ac.in/admission reads 'To be announced soon' (20 Dec 2026).",
+        "The brochure adds: 'Overall negative CAT Scores will not be considered.'"
+      ]
+    },
+    {
+      "slug": "du-dfbe",
+      "name": "Department of Finance and Business Economics (DFBE), University of Delhi (formerly Department of Financial Studies)",
+      "segment": "government",
+      "programme": "MBA (Finance)",
+      "admissionBatch": "2027-29",
+      "catYear": 2026,
+      "acceptsCat": true,
+      "acceptsCatSource": {
+        "title": "Department of Finance and Business Economics (DFBE), University of Delhi - Information Bulletin: MBA (Finance) & MBA (Business Economics) Programmes (2027-28)",
+        "url": "https://www.dbe-du.org/admission-brochure.pdf",
+        "retrievedAt": "2026-12-20"
+      },
+      "otherExams": [
+        "GMAT (foreign nationals only, via the Foreign Students Registry)"
+      ],
+      "academicMinimums": {
+        "graduationPct": 50,
+        "reservedGraduationPct": 45,
+        "otherRules": [
+          "Reserved figure applies to SC, ST and PC candidates.",
+          "Mathematics or Business Mathematics at Class XII level is required."
+        ],
+        "finalYearAllowed": true,
+        "source": {
+          "title": "Department of Finance and Business Economics (DFBE), University of Delhi - Information Bulletin: MBA (Finance) & MBA (Business Economics) Programmes (2027-28)",
+          "url": "https://www.dbe-du.org/admission-brochure.pdf",
+          "retrievedAt": "2026-12-20"
+        },
+        "verified": true
+      },
+      "criteria": [],
+      "noCutoffReason": "DFBE publishes no CAT minimum or cut-off; the bulletin says only: \"The final merit list combines CAT, academic record, etc.\" (CAT percentile/score 70%, Class X 10%, Class XII 10%, Mathematics in XII 2.5%, preferred degree 5%, female candidates 2.5%).",
+      "lastReviewedAt": "2026-12-21",
+      "staleAfterDays": 400,
+      "notes": [
+        "DFBE was created in 2019 by merging the Departments of Business Economics and Financial Studies (https://www.du.ac.in/index.php?page=department-of-finance-and-business-economics).",
+        "The bulletin describes no interview stage. Applications for 2027-28: 27 Nov 2026 to 31 Jan 2027."
+      ]
+    },
+    {
+      "slug": "fms-delhi",
+      "name": "Faculty of Management Studies (FMS), University of Delhi",
+      "segment": "government",
+      "programme": "MBA (Full-Time)",
+      "admissionBatch": "2027-29",
+      "catYear": 2026,
+      "acceptsCat": true,
+      "acceptsCatSource": {
+        "title": "FMS Delhi - MBA Information Bulletin 2027 (MBA 2027-29)",
+        "url": "https://www.fms.edu/static/programmes/MBA_2027.pdf",
+        "retrievedAt": "2026-12-20"
+      },
+      "otherExams": [
+        "GMAT or GRE (foreign nationals only, via the Foreign Students Registry)"
+      ],
+      "academicMinimums": {
+        "graduationPct": 50,
+        "reservedGraduationPct": 45,
+        "otherRules": [
+          "SC/ST: pass marks; 45% applies to OBC-NC, EWS, PwD and CW."
+        ],
+        "finalYearAllowed": true,
+        "source": {
+          "title": "FMS Delhi - MBA Information Bulletin 2027 (MBA 2027-29)",
+          "url": "https://www.fms.edu/static/programmes/MBA_2027.pdf",
+          "retrievedAt": "2026-12-20"
+        },
+        "verified": true
+      },
+      "criteria": [
+        {
+          "kind": "composite_cutoff",
+          "gate": "shortlist",
+          "batch": "2026-28",
+          "category": "General",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": null,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "metric": "FMS composite score (weighted CAT sectional scores, VARC 40 / DILR 30 / QA 30, +5 for women)",
+          "scale": 105,
+          "value": 46.739,
+          "source": {
+            "title": "FMS Delhi - Notice (16 Mar 2026): Shortlisting of Candidates for Interview Process for Admission to MBA Full Time Programme 2026-28",
+            "url": "https://firebasestorage.googleapis.com/v0/b/fms-website-5b8c4.appspot.com/o/results%2Fmba-full-time%2F2026%2FNotice%3A-Shortlisting-of-candidates-for-Interview-Process-for-admission-to-MBA-Full-Time-Programme-2026-28-2026-1773674746888.pdf?alt=media&token=ba639f5b-bf5e-40a5-b0bc-fce38e221d3b",
+            "retrievedAt": "2026-12-20"
+          },
+          "verified": true,
+          "note": "Scale 105: FMS does not print a maximum, but its formula (section score x weightage / section maximum, weightages 40+30+30) gives at most 100, plus 5 marks for women."
+        },
+        {
+          "kind": "composite_cutoff",
+          "gate": "shortlist",
+          "batch": "2026-28",
+          "category": "EWS",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": null,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "metric": "FMS composite score (weighted CAT sectional scores, VARC 40 / DILR 30 / QA 30, +5 for women)",
+          "scale": 105,
+          "value": 37.031,
+          "source": {
+            "title": "FMS Delhi - Notice (16 Mar 2026): Shortlisting of Candidates for Interview Process for Admission to MBA Full Time Programme 2026-28",
+            "url": "https://firebasestorage.googleapis.com/v0/b/fms-website-5b8c4.appspot.com/o/results%2Fmba-full-time%2F2026%2FNotice%3A-Shortlisting-of-candidates-for-Interview-Process-for-admission-to-MBA-Full-Time-Programme-2026-28-2026-1773674746888.pdf?alt=media&token=ba639f5b-bf5e-40a5-b0bc-fce38e221d3b",
+            "retrievedAt": "2026-12-20"
+          },
+          "verified": true,
+          "note": "Scale 105: FMS does not print a maximum, but its formula (section score x weightage / section maximum, weightages 40+30+30) gives at most 100, plus 5 marks for women."
+        },
+        {
+          "kind": "composite_cutoff",
+          "gate": "shortlist",
+          "batch": "2026-28",
+          "category": "NC-OBC",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": null,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "metric": "FMS composite score (weighted CAT sectional scores, VARC 40 / DILR 30 / QA 30, +5 for women)",
+          "scale": 105,
+          "value": 35.189,
+          "source": {
+            "title": "FMS Delhi - Notice (16 Mar 2026): Shortlisting of Candidates for Interview Process for Admission to MBA Full Time Programme 2026-28",
+            "url": "https://firebasestorage.googleapis.com/v0/b/fms-website-5b8c4.appspot.com/o/results%2Fmba-full-time%2F2026%2FNotice%3A-Shortlisting-of-candidates-for-Interview-Process-for-admission-to-MBA-Full-Time-Programme-2026-28-2026-1773674746888.pdf?alt=media&token=ba639f5b-bf5e-40a5-b0bc-fce38e221d3b",
+            "retrievedAt": "2026-12-20"
+          },
+          "verified": true,
+          "note": "Scale 105: FMS does not print a maximum, but its formula (section score x weightage / section maximum, weightages 40+30+30) gives at most 100, plus 5 marks for women."
+        },
+        {
+          "kind": "composite_cutoff",
+          "gate": "shortlist",
+          "batch": "2026-28",
+          "category": "SC",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": null,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "metric": "FMS composite score (weighted CAT sectional scores, VARC 40 / DILR 30 / QA 30, +5 for women)",
+          "scale": 105,
+          "value": 29.37,
+          "source": {
+            "title": "FMS Delhi - Notice (16 Mar 2026): Shortlisting of Candidates for Interview Process for Admission to MBA Full Time Programme 2026-28",
+            "url": "https://firebasestorage.googleapis.com/v0/b/fms-website-5b8c4.appspot.com/o/results%2Fmba-full-time%2F2026%2FNotice%3A-Shortlisting-of-candidates-for-Interview-Process-for-admission-to-MBA-Full-Time-Programme-2026-28-2026-1773674746888.pdf?alt=media&token=ba639f5b-bf5e-40a5-b0bc-fce38e221d3b",
+            "retrievedAt": "2026-12-20"
+          },
+          "verified": true,
+          "note": "Scale 105: FMS does not print a maximum, but its formula (section score x weightage / section maximum, weightages 40+30+30) gives at most 100, plus 5 marks for women."
+        },
+        {
+          "kind": "composite_cutoff",
+          "gate": "shortlist",
+          "batch": "2026-28",
+          "category": "ST",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": null,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "metric": "FMS composite score (weighted CAT sectional scores, VARC 40 / DILR 30 / QA 30, +5 for women)",
+          "scale": 105,
+          "value": 23.14,
+          "source": {
+            "title": "FMS Delhi - Notice (16 Mar 2026): Shortlisting of Candidates for Interview Process for Admission to MBA Full Time Programme 2026-28",
+            "url": "https://firebasestorage.googleapis.com/v0/b/fms-website-5b8c4.appspot.com/o/results%2Fmba-full-time%2F2026%2FNotice%3A-Shortlisting-of-candidates-for-Interview-Process-for-admission-to-MBA-Full-Time-Programme-2026-28-2026-1773674746888.pdf?alt=media&token=ba639f5b-bf5e-40a5-b0bc-fce38e221d3b",
+            "retrievedAt": "2026-12-20"
+          },
+          "verified": true,
+          "note": "Scale 105: FMS does not print a maximum, but its formula (section score x weightage / section maximum, weightages 40+30+30) gives at most 100, plus 5 marks for women."
+        },
+        {
+          "kind": "composite_cutoff",
+          "gate": "shortlist",
+          "batch": "2026-28",
+          "category": "All",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": null,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "metric": "FMS composite score (weighted CAT sectional scores, VARC 40 / DILR 30 / QA 30, +5 for women)",
+          "scale": 105,
+          "value": 24.247,
+          "source": {
+            "title": "FMS Delhi - Notice (16 Mar 2026): Shortlisting of Candidates for Interview Process for Admission to MBA Full Time Programme 2026-28",
+            "url": "https://firebasestorage.googleapis.com/v0/b/fms-website-5b8c4.appspot.com/o/results%2Fmba-full-time%2F2026%2FNotice%3A-Shortlisting-of-candidates-for-Interview-Process-for-admission-to-MBA-Full-Time-Programme-2026-28-2026-1773674746888.pdf?alt=media&token=ba639f5b-bf5e-40a5-b0bc-fce38e221d3b",
+            "retrievedAt": "2026-12-20"
+          },
+          "verified": true,
+          "note": "Scale 105: FMS does not print a maximum, but its formula (section score x weightage / section maximum, weightages 40+30+30) gives at most 100, plus 5 marks for women."
+        }
+      ],
+      "noCutoffReason": null,
+      "lastReviewedAt": "2026-12-21",
+      "staleAfterDays": 400,
+      "notes": [
+        "Cut-offs are for the 2026-28 batch (CAT 2025); the 2027-29 (CAT 2026) shortlist cut-offs are expected around March 2027.",
+        "Supernumerary quotas also had 2026-28 cut-offs: CW5 23.419, WT1 22.481, WNT1 5.578, Orphan (male) 26.73, Orphan (female) 18.172; CW1-CW4 'All Candidates'.",
+        "2025-27 (CAT 2024) cut-offs for reference: General 51.103, EWS 40.796, OBC 39.154, SC 31.887, ST 23.424, PwD 27.304."
+      ]
+    },
+    {
+      "slug": "fore-delhi",
+      "name": "FORE School of Management, New Delhi",
+      "segment": "private",
+      "programme": "PGDM",
+      "admissionBatch": "2027-29",
+      "catYear": 2026,
+      "acceptsCat": true,
+      "acceptsCatSource": {
+        "title": "FORE School of Management - Admissions in PGDM",
+        "url": "https://www.fsm.ac.in/admissions-in-pgdm",
+        "retrievedAt": "2026-12-20"
+      },
+      "otherExams": [
+        "XAT 2027",
+        "GMAT (1 Jan 2025 - 31 Jan 2027)"
+      ],
+      "academicMinimums": {
+        "graduationPct": 50,
+        "reservedGraduationPct": null,
+        "otherRules": [
+          "3-year degree after 10+2."
+        ],
+        "finalYearAllowed": true,
+        "source": {
+          "title": "FORE School of Management - Admissions in PGDM",
+          "url": "https://www.fsm.ac.in/admissions-in-pgdm",
+          "retrievedAt": "2026-12-20"
+        },
+        "verified": false
+      },
+      "criteria": [
+        {
+          "kind": "past_closing_percentile",
+          "gate": "admission",
+          "batch": "2025-27",
+          "category": "General",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 80,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "FORE School of Management - Mandatory Disclosure (updated December 04, 2025)",
+            "url": "https://www.fsm.ac.in/pdf/mandatory.pdf",
+            "retrievedAt": "2026-11-11"
+          },
+          "verified": true,
+          "note": "'Cut-Off Marks/rank of admission during the last year (AY 2025-26)' for the flagship PGDM (CAT 80, XAT 80, GMAT 600); same 80 for 2023 and 2024. PGDM(IB)/PGDM(FM) 70 and PGDM(BDA) 60. Read on 2026-11-11; the disclosure URL returned 404 on 2026-12-20."
+        }
+      ],
+      "noCutoffReason": null,
+      "lastReviewedAt": "2026-12-21",
+      "staleAfterDays": 400,
+      "notes": [
+        "Application deadline 20 Dec 2026 (admissions.fsm.ac.in)."
+      ]
+    },
+    {
+      "slug": "gim-goa",
+      "name": "Goa Institute of Management (GIM)",
+      "segment": "private",
+      "programme": "PGDM",
+      "admissionBatch": "2027-29",
+      "catYear": 2026,
+      "acceptsCat": true,
+      "acceptsCatSource": {
+        "title": "Goa Institute of Management - PGDM admission process",
+        "url": "https://gim.ac.in/admission/admission-process/pgdm",
+        "retrievedAt": "2026-12-20"
+      },
+      "otherExams": [
+        "XAT 2027",
+        "GMAT (1 Jan 2025 - 15 Jan 2027, in-person only)"
+      ],
+      "academicMinimums": {
+        "graduationPct": 50,
+        "reservedGraduationPct": 45,
+        "otherRules": [
+          "Reserved figure applies to SC and ST candidates."
+        ],
+        "finalYearAllowed": null,
+        "source": {
+          "title": "Goa Institute of Management - PGDM admission process",
+          "url": "https://gim.ac.in/admission/admission-process/pgdm",
+          "retrievedAt": "2026-12-20"
+        },
+        "verified": false
+      },
+      "criteria": [
+        {
+          "kind": "past_closing_percentile",
+          "gate": "admission",
+          "batch": "2025-27",
+          "category": "General",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 90,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "Goa Institute of Management - Mandatory Disclosure 2025-26",
+            "url": "https://gim.ac.in/sites/default/files/inline-files/Mandatory%20Disclosure-2025-26.pdf",
+            "retrievedAt": "2026-12-20"
+          },
+          "verified": true,
+          "note": "Final cut-off level of the last admitted batch (AICTE mandatory disclosure), not a 2027-29 minimum. Goan domicile/origin candidates may get a cut-off up to 15 points lower for the interview."
+        }
+      ],
+      "noCutoffReason": null,
+      "lastReviewedAt": "2026-12-21",
+      "staleAfterDays": 400,
+      "notes": [
+        "Earlier batches (same disclosure): 2024-26 CAT 90; 2023-25 CAT 87.",
+        "Selection weights: exam score 40%, past academics 15%, work experience 10%, face-to-face evaluation 30%, profile/diversity 5%."
+      ]
+    },
+    {
+      "slug": "great-lakes-chennai",
+      "name": "Great Lakes Institute of Management, Chennai",
+      "segment": "private",
+      "programme": "PGDM (2-year)",
+      "admissionBatch": "2027-29",
+      "catYear": 2026,
+      "acceptsCat": true,
+      "acceptsCatSource": {
+        "title": "Great Lakes Institute of Management, Chennai - PGDM Admissions",
+        "url": "https://www.greatlakes.edu.in/chennai/pgdm/admissions",
+        "retrievedAt": "2026-12-20"
+      },
+      "otherExams": [
+        "GMAT (taken on or after 1 Jan 2024)",
+        "XAT 2026 or XAT 2027"
+      ],
+      "academicMinimums": {
+        "graduationPct": 50,
+        "reservedGraduationPct": null,
+        "otherRules": [
+          "At least 50% across Class X, XII and UG.",
+          "Freshers or strictly less than 36 months of work experience as on 30 May 2027."
+        ],
+        "finalYearAllowed": null,
+        "source": {
+          "title": "Great Lakes Institute of Management, Chennai - PGDM Admissions",
+          "url": "https://www.greatlakes.edu.in/chennai/pgdm/admissions",
+          "retrievedAt": "2026-12-20"
+        },
+        "verified": true
+      },
+      "criteria": [],
+      "noCutoffReason": "Great Lakes publishes no CAT cut-off or selection weights for the PGDM.",
+      "lastReviewedAt": "2026-12-21",
+      "staleAfterDays": 400,
+      "notes": [
+        "CAT 2025 and CAT 2026 scores are both accepted. Cycle deadlines: 2 Dec 2026, 2 Jan 2027, later cycles TBD."
+      ]
+    },
+    {
+      "slug": "iim-ahmedabad",
+      "name": "Indian Institute of Management Ahmedabad",
+      "segment": "iim",
+      "programme": "Two-Year Post Graduate Programme in Management (MBA-PGP)",
+      "admissionBatch": "2027-29",
+      "catYear": 2026,
+      "acceptsCat": true,
+      "acceptsCatSource": {
+        "title": "IIM Ahmedabad — Admission Policy for PGP 2027-29 Batch (Domestic), Table 4: Minimum Cut-offs of CAT-2026 Percentile",
+        "url": "https://www.iima.ac.in/sites/default/files/2026-09/AdmissionProcedure_PGP_1109_2026.pdf",
+        "retrievedAt": "2026-12-19"
+      },
+      "otherExams": [],
+      "academicMinimums": {
+        "graduationPct": 50,
+        "reservedGraduationPct": 45,
+        "otherRules": [
+          "Reserved figure applies to SC, ST and PwD candidates."
+        ],
+        "finalYearAllowed": null,
+        "source": {
+          "title": "IIM Ahmedabad — Admission Policy for PGP 2027-29 Batch (Domestic), Table 4: Minimum Cut-offs of CAT-2026 Percentile",
+          "url": "https://www.iima.ac.in/sites/default/files/2026-09/AdmissionProcedure_PGP_1109_2026.pdf",
+          "retrievedAt": "2026-12-19"
+        },
+        "verified": false
+      },
+      "criteria": [
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2027-29",
+          "category": "General",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 95,
+          "varc": 85,
+          "dilr": 85,
+          "qa": 85,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Ahmedabad — Admission Policy for PGP 2027-29 Batch (Domestic), Table 4: Minimum Cut-offs of CAT-2026 Percentile",
+            "url": "https://www.iima.ac.in/sites/default/files/2026-09/AdmissionProcedure_PGP_1109_2026.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Sectional minimum applies to each of VARC, DILR and QA. IIMA applies these cut-offs after computing a normalized composite score (CAT total percentile 65%, application rating 35%); bachelor's degree with at least 50% (45% for SC/ST/PwD) required."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2027-29",
+          "category": "EWS",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 95,
+          "varc": 85,
+          "dilr": 85,
+          "qa": 85,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Ahmedabad — Admission Policy for PGP 2027-29 Batch (Domestic), Table 4: Minimum Cut-offs of CAT-2026 Percentile",
+            "url": "https://www.iima.ac.in/sites/default/files/2026-09/AdmissionProcedure_PGP_1109_2026.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Sectional minimum applies to each of VARC, DILR and QA. IIMA applies these cut-offs after computing a normalized composite score (CAT total percentile 65%, application rating 35%); bachelor's degree with at least 50% (45% for SC/ST/PwD) required."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2027-29",
+          "category": "NC-OBC",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 90,
+          "varc": 80,
+          "dilr": 80,
+          "qa": 80,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Ahmedabad — Admission Policy for PGP 2027-29 Batch (Domestic), Table 4: Minimum Cut-offs of CAT-2026 Percentile",
+            "url": "https://www.iima.ac.in/sites/default/files/2026-09/AdmissionProcedure_PGP_1109_2026.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Sectional minimum applies to each of VARC, DILR and QA. IIMA applies these cut-offs after computing a normalized composite score (CAT total percentile 65%, application rating 35%); bachelor's degree with at least 50% (45% for SC/ST/PwD) required."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2027-29",
+          "category": "SC",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 85,
+          "varc": 75,
+          "dilr": 75,
+          "qa": 75,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Ahmedabad — Admission Policy for PGP 2027-29 Batch (Domestic), Table 4: Minimum Cut-offs of CAT-2026 Percentile",
+            "url": "https://www.iima.ac.in/sites/default/files/2026-09/AdmissionProcedure_PGP_1109_2026.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Sectional minimum applies to each of VARC, DILR and QA. IIMA applies these cut-offs after computing a normalized composite score (CAT total percentile 65%, application rating 35%); bachelor's degree with at least 50% (45% for SC/ST/PwD) required."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2027-29",
+          "category": "ST",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 75,
+          "varc": 65,
+          "dilr": 65,
+          "qa": 65,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Ahmedabad — Admission Policy for PGP 2027-29 Batch (Domestic), Table 4: Minimum Cut-offs of CAT-2026 Percentile",
+            "url": "https://www.iima.ac.in/sites/default/files/2026-09/AdmissionProcedure_PGP_1109_2026.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Sectional minimum applies to each of VARC, DILR and QA. IIMA applies these cut-offs after computing a normalized composite score (CAT total percentile 65%, application rating 35%); bachelor's degree with at least 50% (45% for SC/ST/PwD) required."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2027-29",
+          "category": "General",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 85,
+          "varc": 75,
+          "dilr": 75,
+          "qa": 75,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Ahmedabad — Admission Policy for PGP 2027-29 Batch (Domestic), Table 4: Minimum Cut-offs of CAT-2026 Percentile",
+            "url": "https://www.iima.ac.in/sites/default/files/2026-09/AdmissionProcedure_PGP_1109_2026.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Sectional minimum applies to each of VARC, DILR and QA. IIMA applies these cut-offs after computing a normalized composite score (CAT total percentile 65%, application rating 35%); bachelor's degree with at least 50% (45% for SC/ST/PwD) required."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2027-29",
+          "category": "EWS",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 85,
+          "varc": 75,
+          "dilr": 75,
+          "qa": 75,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Ahmedabad — Admission Policy for PGP 2027-29 Batch (Domestic), Table 4: Minimum Cut-offs of CAT-2026 Percentile",
+            "url": "https://www.iima.ac.in/sites/default/files/2026-09/AdmissionProcedure_PGP_1109_2026.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Sectional minimum applies to each of VARC, DILR and QA. IIMA applies these cut-offs after computing a normalized composite score (CAT total percentile 65%, application rating 35%); bachelor's degree with at least 50% (45% for SC/ST/PwD) required."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2027-29",
+          "category": "NC-OBC",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 80,
+          "varc": 70,
+          "dilr": 70,
+          "qa": 70,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Ahmedabad — Admission Policy for PGP 2027-29 Batch (Domestic), Table 4: Minimum Cut-offs of CAT-2026 Percentile",
+            "url": "https://www.iima.ac.in/sites/default/files/2026-09/AdmissionProcedure_PGP_1109_2026.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Sectional minimum applies to each of VARC, DILR and QA. IIMA applies these cut-offs after computing a normalized composite score (CAT total percentile 65%, application rating 35%); bachelor's degree with at least 50% (45% for SC/ST/PwD) required."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2027-29",
+          "category": "SC",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 75,
+          "varc": 65,
+          "dilr": 65,
+          "qa": 65,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Ahmedabad — Admission Policy for PGP 2027-29 Batch (Domestic), Table 4: Minimum Cut-offs of CAT-2026 Percentile",
+            "url": "https://www.iima.ac.in/sites/default/files/2026-09/AdmissionProcedure_PGP_1109_2026.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Sectional minimum applies to each of VARC, DILR and QA. IIMA applies these cut-offs after computing a normalized composite score (CAT total percentile 65%, application rating 35%); bachelor's degree with at least 50% (45% for SC/ST/PwD) required."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2027-29",
+          "category": "ST",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 65,
+          "varc": 55,
+          "dilr": 55,
+          "qa": 55,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Ahmedabad — Admission Policy for PGP 2027-29 Batch (Domestic), Table 4: Minimum Cut-offs of CAT-2026 Percentile",
+            "url": "https://www.iima.ac.in/sites/default/files/2026-09/AdmissionProcedure_PGP_1109_2026.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Sectional minimum applies to each of VARC, DILR and QA. IIMA applies these cut-offs after computing a normalized composite score (CAT total percentile 65%, application rating 35%); bachelor's degree with at least 50% (45% for SC/ST/PwD) required."
+        }
+      ],
+      "noCutoffReason": null,
+      "lastReviewedAt": "2026-12-21",
+      "staleAfterDays": 400,
+      "notes": []
+    },
+    {
+      "slug": "iim-amritsar",
+      "name": "Indian Institute of Management Amritsar",
+      "segment": "iim",
+      "programme": "Master of Business Administration (MBA)",
+      "admissionBatch": "2027-29",
+      "catYear": 2026,
+      "acceptsCat": true,
+      "acceptsCatSource": {
+        "title": "IIM Amritsar - Admission Process for IIM Amritsar MBA Batch of 2027-2029 (CAT 2026), Table 1",
+        "url": "https://iimamritsar.ac.in/academics/mba/admission",
+        "retrievedAt": "2026-12-19"
+      },
+      "otherExams": [],
+      "academicMinimums": null,
+      "criteria": [
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2027-29",
+          "category": "General",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 90,
+          "varc": 80,
+          "dilr": 75,
+          "qa": 80,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Amritsar - Admission Process for IIM Amritsar MBA Batch of 2027-2029 (CAT 2026), Table 1",
+            "url": "https://iimamritsar.ac.in/academics/mba/admission",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stage 1 first shortlist for PI (CAT 2026). Table column order is QA, DILR, VARC, Overall. Candidates must also have a positive (>0) raw score in all CAT sections. Non-CAT: graduation % per CAT 2026 eligibility; Class X/XII and graduation are scoring parameters (no separate minimum stated)."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2027-29",
+          "category": "EWS",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 90,
+          "varc": 77,
+          "dilr": 75,
+          "qa": 80,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Amritsar - Admission Process for IIM Amritsar MBA Batch of 2027-2029 (CAT 2026), Table 1",
+            "url": "https://iimamritsar.ac.in/academics/mba/admission",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stage 1 first shortlist for PI (CAT 2026). Table column order is QA, DILR, VARC, Overall. Candidates must also have a positive (>0) raw score in all CAT sections. Non-CAT: graduation % per CAT 2026 eligibility; Class X/XII and graduation are scoring parameters (no separate minimum stated)."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2027-29",
+          "category": "NC-OBC",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 80,
+          "varc": 65,
+          "dilr": 60,
+          "qa": 65,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Amritsar - Admission Process for IIM Amritsar MBA Batch of 2027-2029 (CAT 2026), Table 1",
+            "url": "https://iimamritsar.ac.in/academics/mba/admission",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stage 1 first shortlist for PI (CAT 2026). Table column order is QA, DILR, VARC, Overall. Candidates must also have a positive (>0) raw score in all CAT sections. Non-CAT: graduation % per CAT 2026 eligibility; Class X/XII and graduation are scoring parameters (no separate minimum stated)."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2027-29",
+          "category": "SC",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 55,
+          "varc": 52,
+          "dilr": 50,
+          "qa": 55,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Amritsar - Admission Process for IIM Amritsar MBA Batch of 2027-2029 (CAT 2026), Table 1",
+            "url": "https://iimamritsar.ac.in/academics/mba/admission",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stage 1 first shortlist for PI (CAT 2026). Table column order is QA, DILR, VARC, Overall. Candidates must also have a positive (>0) raw score in all CAT sections. Non-CAT: graduation % per CAT 2026 eligibility; Class X/XII and graduation are scoring parameters (no separate minimum stated)."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2027-29",
+          "category": "ST",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 40,
+          "varc": 37,
+          "dilr": 35,
+          "qa": 40,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Amritsar - Admission Process for IIM Amritsar MBA Batch of 2027-2029 (CAT 2026), Table 1",
+            "url": "https://iimamritsar.ac.in/academics/mba/admission",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stage 1 first shortlist for PI (CAT 2026). Table column order is QA, DILR, VARC, Overall. Candidates must also have a positive (>0) raw score in all CAT sections. Non-CAT: graduation % per CAT 2026 eligibility; Class X/XII and graduation are scoring parameters (no separate minimum stated)."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2027-29",
+          "category": "General",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 40,
+          "varc": 37,
+          "dilr": 35,
+          "qa": 40,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Amritsar - Admission Process for IIM Amritsar MBA Batch of 2027-2029 (CAT 2026), Table 1",
+            "url": "https://iimamritsar.ac.in/academics/mba/admission",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stage 1 first shortlist for PI (CAT 2026). Table column order is QA, DILR, VARC, Overall. Candidates must also have a positive (>0) raw score in all CAT sections. Non-CAT: graduation % per CAT 2026 eligibility; Class X/XII and graduation are scoring parameters (no separate minimum stated). PwD row is published as a single category-agnostic row; recorded under General with pwd=true."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2027-29",
+          "category": "EWS",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 40,
+          "varc": 37,
+          "dilr": 35,
+          "qa": 40,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Amritsar - Admission Process for IIM Amritsar MBA Batch of 2027-2029 (CAT 2026), Table 1",
+            "url": "https://iimamritsar.ac.in/academics/mba/admission",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stage 1 first shortlist for PI (CAT 2026). Table column order is QA, DILR, VARC, Overall. Candidates must also have a positive (>0) raw score in all CAT sections. Non-CAT: graduation % per CAT 2026 eligibility; Class X/XII and graduation are scoring parameters (no separate minimum stated). PwD row is published as a single category-agnostic row; recorded under General with pwd=true."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2027-29",
+          "category": "NC-OBC",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 40,
+          "varc": 37,
+          "dilr": 35,
+          "qa": 40,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Amritsar - Admission Process for IIM Amritsar MBA Batch of 2027-2029 (CAT 2026), Table 1",
+            "url": "https://iimamritsar.ac.in/academics/mba/admission",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stage 1 first shortlist for PI (CAT 2026). Table column order is QA, DILR, VARC, Overall. Candidates must also have a positive (>0) raw score in all CAT sections. Non-CAT: graduation % per CAT 2026 eligibility; Class X/XII and graduation are scoring parameters (no separate minimum stated). PwD row is published as a single category-agnostic row; recorded under General with pwd=true."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2027-29",
+          "category": "SC",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 40,
+          "varc": 37,
+          "dilr": 35,
+          "qa": 40,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Amritsar - Admission Process for IIM Amritsar MBA Batch of 2027-2029 (CAT 2026), Table 1",
+            "url": "https://iimamritsar.ac.in/academics/mba/admission",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stage 1 first shortlist for PI (CAT 2026). Table column order is QA, DILR, VARC, Overall. Candidates must also have a positive (>0) raw score in all CAT sections. Non-CAT: graduation % per CAT 2026 eligibility; Class X/XII and graduation are scoring parameters (no separate minimum stated). PwD row is published as a single category-agnostic row; recorded under General with pwd=true."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2027-29",
+          "category": "ST",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 40,
+          "varc": 37,
+          "dilr": 35,
+          "qa": 40,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Amritsar - Admission Process for IIM Amritsar MBA Batch of 2027-2029 (CAT 2026), Table 1",
+            "url": "https://iimamritsar.ac.in/academics/mba/admission",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stage 1 first shortlist for PI (CAT 2026). Table column order is QA, DILR, VARC, Overall. Candidates must also have a positive (>0) raw score in all CAT sections. Non-CAT: graduation % per CAT 2026 eligibility; Class X/XII and graduation are scoring parameters (no separate minimum stated). PwD row is published as a single category-agnostic row; recorded under General with pwd=true."
+        }
+      ],
+      "noCutoffReason": null,
+      "lastReviewedAt": "2026-12-21",
+      "staleAfterDays": 400,
+      "notes": []
+    },
+    {
+      "slug": "iim-bangalore",
+      "name": "Indian Institute of Management Bangalore",
+      "segment": "iim",
+      "programme": "Post Graduate Programme in Management (PGP) - MBA",
+      "admissionBatch": "2027-29",
+      "catYear": 2026,
+      "acceptsCat": true,
+      "acceptsCatSource": {
+        "title": "IIM Bangalore - Post Graduate Programme in Management (PGP) (MBA) 2027-29 Admission Procedure",
+        "url": "https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admissions-process-2027.pdf",
+        "retrievedAt": "2026-12-20"
+      },
+      "otherExams": [],
+      "academicMinimums": null,
+      "criteria": [
+        {
+          "kind": "none",
+          "gate": "minimum_eligibility",
+          "batch": "2027-29",
+          "category": "All",
+          "pwd": null,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": null,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Bangalore - Post Graduate Programme in Management (PGP) (MBA) 2027-29 Admission Procedure",
+            "url": "https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admissions-process-2027.pdf",
+            "retrievedAt": "2026-12-20"
+          },
+          "verified": true,
+          "note": "IIMB publishes no CAT 2026 percentile minimum: the only CAT 2026 floor is a positive raw score in every section."
+        }
+      ],
+      "noCutoffReason": null,
+      "lastReviewedAt": "2026-12-21",
+      "staleAfterDays": 400,
+      "notes": [
+        "The 2027-29 procedure prints last batch's cut-offs for reference only ('Cut-offs for the batch of 2026-28, based on CAT 2025'): General 85 overall (VARC 80, DILR 75, QA 75); EWS and NC-OBC 75 (70/65/65); SC 70 (65/60/60); ST 65 (55/55/55); PwD 60 (50/50/50). They are not CAT 2026 minimums."
+      ]
+    },
+    {
+      "slug": "iim-bodh-gaya",
+      "name": "Indian Institute of Management Bodh Gaya",
+      "segment": "iim",
+      "programme": "Master of Business Administration (MBA) - Post Graduate Program in Management",
+      "admissionBatch": "2027-29",
+      "catYear": 2026,
+      "acceptsCat": true,
+      "acceptsCatSource": {
+        "title": "EOI Percentile Cut-offs for CAP 2026 - IIM Bodh Gaya MBA, MBA (DBM), MBA (HHM) 2026-28 (dated 21/01/2026)",
+        "url": "https://iimbg.ac.in/wp-content/uploads/2026/04/EOI-Percentile-Cut-offs-for-CAP-2026_IIM-Bodh-Gaya.pdf",
+        "retrievedAt": "2026-12-19"
+      },
+      "otherExams": [],
+      "academicMinimums": {
+        "graduationPct": 50,
+        "reservedGraduationPct": 45,
+        "otherRules": [
+          "Reserved figure applies to SC, ST and PwD candidates."
+        ],
+        "finalYearAllowed": null,
+        "source": {
+          "title": "EOI Percentile Cut-offs for CAP 2026 - IIM Bodh Gaya MBA, MBA (DBM), MBA (HHM) 2026-28 (dated 21/01/2026)",
+          "url": "https://iimbg.ac.in/wp-content/uploads/2026/04/EOI-Percentile-Cut-offs-for-CAP-2026_IIM-Bodh-Gaya.pdf",
+          "retrievedAt": "2026-12-19"
+        },
+        "verified": true
+      },
+      "criteria": [
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "General",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 90,
+          "varc": 65,
+          "dilr": 65,
+          "qa": 65,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "EOI Percentile Cut-offs for CAP 2026 - IIM Bodh Gaya MBA, MBA (DBM), MBA (HHM) 2026-28 (dated 21/01/2026)",
+            "url": "https://iimbg.ac.in/wp-content/uploads/2026/04/EOI-Percentile-Cut-offs-for-CAP-2026_IIM-Bodh-Gaya.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stage: shortlisting (CAP 2026 invitation to submit EOI / PI, Gender-Neutral seats). CAT 2025, CAP 2026 (IIM Bodh Gaya, IIM Jammu, IIM Sirmaur; CAP portal cap2026.iimj.ac.in). Supernumerary Girls (SNG) cut-offs are lower: General 65/65/65, 85; EWS 50/50/50, 70; NC-OBC 45/45/45, 70; SC 40/40/40, 55; ST 25/30/30, 35; PwD 25/30/30, 35. The MBA Admission Policy 2026-28 PDF listed an earlier 'for reference only' table (GEN 75/75/75, 95; EWS 55/55/55, 81; NC-OBC 52/52/52, 81; SC 45/45/45, 66; ST/PwD 25/25/30, 42) to be 'finalized after the CAT 2025 result'; the EOI document is the finalized one. Academic eligibility: 'UG with 50% marks (45% for SC/ST/PwD), Indian Citizens.'"
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "EWS",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 75,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "EOI Percentile Cut-offs for CAP 2026 - IIM Bodh Gaya MBA, MBA (DBM), MBA (HHM) 2026-28 (dated 21/01/2026)",
+            "url": "https://iimbg.ac.in/wp-content/uploads/2026/04/EOI-Percentile-Cut-offs-for-CAP-2026_IIM-Bodh-Gaya.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stage: shortlisting (CAP 2026 invitation to submit EOI / PI, Gender-Neutral seats). CAT 2025, CAP 2026 (IIM Bodh Gaya, IIM Jammu, IIM Sirmaur; CAP portal cap2026.iimj.ac.in). Supernumerary Girls (SNG) cut-offs are lower: General 65/65/65, 85; EWS 50/50/50, 70; NC-OBC 45/45/45, 70; SC 40/40/40, 55; ST 25/30/30, 35; PwD 25/30/30, 35. The MBA Admission Policy 2026-28 PDF listed an earlier 'for reference only' table (GEN 75/75/75, 95; EWS 55/55/55, 81; NC-OBC 52/52/52, 81; SC 45/45/45, 66; ST/PwD 25/25/30, 42) to be 'finalized after the CAT 2025 result'; the EOI document is the finalized one. Academic eligibility: 'UG with 50% marks (45% for SC/ST/PwD), Indian Citizens.'"
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "NC-OBC",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 75,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "EOI Percentile Cut-offs for CAP 2026 - IIM Bodh Gaya MBA, MBA (DBM), MBA (HHM) 2026-28 (dated 21/01/2026)",
+            "url": "https://iimbg.ac.in/wp-content/uploads/2026/04/EOI-Percentile-Cut-offs-for-CAP-2026_IIM-Bodh-Gaya.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stage: shortlisting (CAP 2026 invitation to submit EOI / PI, Gender-Neutral seats). CAT 2025, CAP 2026 (IIM Bodh Gaya, IIM Jammu, IIM Sirmaur; CAP portal cap2026.iimj.ac.in). Supernumerary Girls (SNG) cut-offs are lower: General 65/65/65, 85; EWS 50/50/50, 70; NC-OBC 45/45/45, 70; SC 40/40/40, 55; ST 25/30/30, 35; PwD 25/30/30, 35. The MBA Admission Policy 2026-28 PDF listed an earlier 'for reference only' table (GEN 75/75/75, 95; EWS 55/55/55, 81; NC-OBC 52/52/52, 81; SC 45/45/45, 66; ST/PwD 25/25/30, 42) to be 'finalized after the CAT 2025 result'; the EOI document is the finalized one. Academic eligibility: 'UG with 50% marks (45% for SC/ST/PwD), Indian Citizens.'"
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "SC",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 60,
+          "varc": 40,
+          "dilr": 40,
+          "qa": 40,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "EOI Percentile Cut-offs for CAP 2026 - IIM Bodh Gaya MBA, MBA (DBM), MBA (HHM) 2026-28 (dated 21/01/2026)",
+            "url": "https://iimbg.ac.in/wp-content/uploads/2026/04/EOI-Percentile-Cut-offs-for-CAP-2026_IIM-Bodh-Gaya.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stage: shortlisting (CAP 2026 invitation to submit EOI / PI, Gender-Neutral seats). CAT 2025, CAP 2026 (IIM Bodh Gaya, IIM Jammu, IIM Sirmaur; CAP portal cap2026.iimj.ac.in). Supernumerary Girls (SNG) cut-offs are lower: General 65/65/65, 85; EWS 50/50/50, 70; NC-OBC 45/45/45, 70; SC 40/40/40, 55; ST 25/30/30, 35; PwD 25/30/30, 35. The MBA Admission Policy 2026-28 PDF listed an earlier 'for reference only' table (GEN 75/75/75, 95; EWS 55/55/55, 81; NC-OBC 52/52/52, 81; SC 45/45/45, 66; ST/PwD 25/25/30, 42) to be 'finalized after the CAT 2025 result'; the EOI document is the finalized one. Academic eligibility: 'UG with 50% marks (45% for SC/ST/PwD), Indian Citizens.'"
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "ST",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 38,
+          "varc": 25,
+          "dilr": 30,
+          "qa": 30,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "EOI Percentile Cut-offs for CAP 2026 - IIM Bodh Gaya MBA, MBA (DBM), MBA (HHM) 2026-28 (dated 21/01/2026)",
+            "url": "https://iimbg.ac.in/wp-content/uploads/2026/04/EOI-Percentile-Cut-offs-for-CAP-2026_IIM-Bodh-Gaya.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stage: shortlisting (CAP 2026 invitation to submit EOI / PI, Gender-Neutral seats). CAT 2025, CAP 2026 (IIM Bodh Gaya, IIM Jammu, IIM Sirmaur; CAP portal cap2026.iimj.ac.in). Supernumerary Girls (SNG) cut-offs are lower: General 65/65/65, 85; EWS 50/50/50, 70; NC-OBC 45/45/45, 70; SC 40/40/40, 55; ST 25/30/30, 35; PwD 25/30/30, 35. The MBA Admission Policy 2026-28 PDF listed an earlier 'for reference only' table (GEN 75/75/75, 95; EWS 55/55/55, 81; NC-OBC 52/52/52, 81; SC 45/45/45, 66; ST/PwD 25/25/30, 42) to be 'finalized after the CAT 2025 result'; the EOI document is the finalized one. Academic eligibility: 'UG with 50% marks (45% for SC/ST/PwD), Indian Citizens.'"
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "General",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 38,
+          "varc": 25,
+          "dilr": 30,
+          "qa": 30,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "EOI Percentile Cut-offs for CAP 2026 - IIM Bodh Gaya MBA, MBA (DBM), MBA (HHM) 2026-28 (dated 21/01/2026)",
+            "url": "https://iimbg.ac.in/wp-content/uploads/2026/04/EOI-Percentile-Cut-offs-for-CAP-2026_IIM-Bodh-Gaya.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stage: shortlisting (CAP 2026 invitation to submit EOI / PI, Gender-Neutral seats). CAT 2025, CAP 2026 (IIM Bodh Gaya, IIM Jammu, IIM Sirmaur; CAP portal cap2026.iimj.ac.in). Supernumerary Girls (SNG) cut-offs are lower: General 65/65/65, 85; EWS 50/50/50, 70; NC-OBC 45/45/45, 70; SC 40/40/40, 55; ST 25/30/30, 35; PwD 25/30/30, 35. The MBA Admission Policy 2026-28 PDF listed an earlier 'for reference only' table (GEN 75/75/75, 95; EWS 55/55/55, 81; NC-OBC 52/52/52, 81; SC 45/45/45, 66; ST/PwD 25/25/30, 42) to be 'finalized after the CAT 2025 result'; the EOI document is the finalized one. Academic eligibility: 'UG with 50% marks (45% for SC/ST/PwD), Indian Citizens.' PwD/DAP row: the document gives a single PwD row (not split by social category); recorded here with category 'General', pwd=true."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "EWS",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 38,
+          "varc": 25,
+          "dilr": 30,
+          "qa": 30,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "EOI Percentile Cut-offs for CAP 2026 - IIM Bodh Gaya MBA, MBA (DBM), MBA (HHM) 2026-28 (dated 21/01/2026)",
+            "url": "https://iimbg.ac.in/wp-content/uploads/2026/04/EOI-Percentile-Cut-offs-for-CAP-2026_IIM-Bodh-Gaya.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stage: shortlisting (CAP 2026 invitation to submit EOI / PI, Gender-Neutral seats). CAT 2025, CAP 2026 (IIM Bodh Gaya, IIM Jammu, IIM Sirmaur; CAP portal cap2026.iimj.ac.in). Supernumerary Girls (SNG) cut-offs are lower: General 65/65/65, 85; EWS 50/50/50, 70; NC-OBC 45/45/45, 70; SC 40/40/40, 55; ST 25/30/30, 35; PwD 25/30/30, 35. The MBA Admission Policy 2026-28 PDF listed an earlier 'for reference only' table (GEN 75/75/75, 95; EWS 55/55/55, 81; NC-OBC 52/52/52, 81; SC 45/45/45, 66; ST/PwD 25/25/30, 42) to be 'finalized after the CAT 2025 result'; the EOI document is the finalized one. Academic eligibility: 'UG with 50% marks (45% for SC/ST/PwD), Indian Citizens.' PwD/DAP row: the document gives a single PwD row (not split by social category); recorded here with category 'General', pwd=true."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "NC-OBC",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 38,
+          "varc": 25,
+          "dilr": 30,
+          "qa": 30,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "EOI Percentile Cut-offs for CAP 2026 - IIM Bodh Gaya MBA, MBA (DBM), MBA (HHM) 2026-28 (dated 21/01/2026)",
+            "url": "https://iimbg.ac.in/wp-content/uploads/2026/04/EOI-Percentile-Cut-offs-for-CAP-2026_IIM-Bodh-Gaya.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stage: shortlisting (CAP 2026 invitation to submit EOI / PI, Gender-Neutral seats). CAT 2025, CAP 2026 (IIM Bodh Gaya, IIM Jammu, IIM Sirmaur; CAP portal cap2026.iimj.ac.in). Supernumerary Girls (SNG) cut-offs are lower: General 65/65/65, 85; EWS 50/50/50, 70; NC-OBC 45/45/45, 70; SC 40/40/40, 55; ST 25/30/30, 35; PwD 25/30/30, 35. The MBA Admission Policy 2026-28 PDF listed an earlier 'for reference only' table (GEN 75/75/75, 95; EWS 55/55/55, 81; NC-OBC 52/52/52, 81; SC 45/45/45, 66; ST/PwD 25/25/30, 42) to be 'finalized after the CAT 2025 result'; the EOI document is the finalized one. Academic eligibility: 'UG with 50% marks (45% for SC/ST/PwD), Indian Citizens.' PwD/DAP row: the document gives a single PwD row (not split by social category); recorded here with category 'General', pwd=true."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "SC",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 38,
+          "varc": 25,
+          "dilr": 30,
+          "qa": 30,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "EOI Percentile Cut-offs for CAP 2026 - IIM Bodh Gaya MBA, MBA (DBM), MBA (HHM) 2026-28 (dated 21/01/2026)",
+            "url": "https://iimbg.ac.in/wp-content/uploads/2026/04/EOI-Percentile-Cut-offs-for-CAP-2026_IIM-Bodh-Gaya.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stage: shortlisting (CAP 2026 invitation to submit EOI / PI, Gender-Neutral seats). CAT 2025, CAP 2026 (IIM Bodh Gaya, IIM Jammu, IIM Sirmaur; CAP portal cap2026.iimj.ac.in). Supernumerary Girls (SNG) cut-offs are lower: General 65/65/65, 85; EWS 50/50/50, 70; NC-OBC 45/45/45, 70; SC 40/40/40, 55; ST 25/30/30, 35; PwD 25/30/30, 35. The MBA Admission Policy 2026-28 PDF listed an earlier 'for reference only' table (GEN 75/75/75, 95; EWS 55/55/55, 81; NC-OBC 52/52/52, 81; SC 45/45/45, 66; ST/PwD 25/25/30, 42) to be 'finalized after the CAT 2025 result'; the EOI document is the finalized one. Academic eligibility: 'UG with 50% marks (45% for SC/ST/PwD), Indian Citizens.' PwD/DAP row: the document gives a single PwD row (not split by social category); recorded here with category 'General', pwd=true."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "ST",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 38,
+          "varc": 25,
+          "dilr": 30,
+          "qa": 30,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "EOI Percentile Cut-offs for CAP 2026 - IIM Bodh Gaya MBA, MBA (DBM), MBA (HHM) 2026-28 (dated 21/01/2026)",
+            "url": "https://iimbg.ac.in/wp-content/uploads/2026/04/EOI-Percentile-Cut-offs-for-CAP-2026_IIM-Bodh-Gaya.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stage: shortlisting (CAP 2026 invitation to submit EOI / PI, Gender-Neutral seats). CAT 2025, CAP 2026 (IIM Bodh Gaya, IIM Jammu, IIM Sirmaur; CAP portal cap2026.iimj.ac.in). Supernumerary Girls (SNG) cut-offs are lower: General 65/65/65, 85; EWS 50/50/50, 70; NC-OBC 45/45/45, 70; SC 40/40/40, 55; ST 25/30/30, 35; PwD 25/30/30, 35. The MBA Admission Policy 2026-28 PDF listed an earlier 'for reference only' table (GEN 75/75/75, 95; EWS 55/55/55, 81; NC-OBC 52/52/52, 81; SC 45/45/45, 66; ST/PwD 25/25/30, 42) to be 'finalized after the CAT 2025 result'; the EOI document is the finalized one. Academic eligibility: 'UG with 50% marks (45% for SC/ST/PwD), Indian Citizens.' PwD/DAP row: the document gives a single PwD row (not split by social category); recorded here with category 'General', pwd=true."
+        }
+      ],
+      "noCutoffReason": null,
+      "lastReviewedAt": "2026-12-21",
+      "staleAfterDays": 400,
+      "notes": [
+        "2027-29 policy not yet published; the criteria are the 2026-28 (CAT 2025) minimums."
+      ]
+    },
+    {
+      "slug": "iim-calcutta",
+      "name": "Indian Institute of Management Calcutta",
+      "segment": "iim",
+      "programme": "Master of Business Administration (MBA) Programme (two-year, formerly PGP)",
+      "admissionBatch": "2027-29",
+      "catYear": 2026,
+      "acceptsCat": true,
+      "acceptsCatSource": {
+        "title": "IIM Calcutta — Admission Policy for the MBA Programme (Batch 2027-29), Table 1: Minimum requirements of CAT percentiles for Stage I",
+        "url": "https://www.iimcal.ac.in/programs/pgp/admission/admission-policy/admission-procedure-for-domestic-candidates",
+        "retrievedAt": "2026-12-19"
+      },
+      "otherExams": [],
+      "academicMinimums": null,
+      "criteria": [
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2027-29",
+          "category": "General",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 85,
+          "varc": 80,
+          "dilr": 80,
+          "qa": 75,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Calcutta — Admission Policy for the MBA Programme (Batch 2027-29), Table 1: Minimum requirements of CAT percentiles for Stage I",
+            "url": "https://www.iimcal.ac.in/programs/pgp/admission/admission-policy/admission-procedure-for-domestic-candidates",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "IIMC: 'the actual section-wise and overall percentile cut-offs may be much higher than the above-mentioned minimum percentiles'. Non-negative raw scores in all CAT 2026 sections are also required."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2027-29",
+          "category": "EWS",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 75,
+          "varc": 70,
+          "dilr": 65,
+          "qa": 65,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Calcutta — Admission Policy for the MBA Programme (Batch 2027-29), Table 1: Minimum requirements of CAT percentiles for Stage I",
+            "url": "https://www.iimcal.ac.in/programs/pgp/admission/admission-policy/admission-procedure-for-domestic-candidates",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "IIMC: 'the actual section-wise and overall percentile cut-offs may be much higher than the above-mentioned minimum percentiles'. Non-negative raw scores in all CAT 2026 sections are also required."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2027-29",
+          "category": "NC-OBC",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 75,
+          "varc": 70,
+          "dilr": 65,
+          "qa": 65,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Calcutta — Admission Policy for the MBA Programme (Batch 2027-29), Table 1: Minimum requirements of CAT percentiles for Stage I",
+            "url": "https://www.iimcal.ac.in/programs/pgp/admission/admission-policy/admission-procedure-for-domestic-candidates",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "IIMC: 'the actual section-wise and overall percentile cut-offs may be much higher than the above-mentioned minimum percentiles'. Non-negative raw scores in all CAT 2026 sections are also required."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2027-29",
+          "category": "SC",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 70,
+          "varc": 65,
+          "dilr": 60,
+          "qa": 60,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Calcutta — Admission Policy for the MBA Programme (Batch 2027-29), Table 1: Minimum requirements of CAT percentiles for Stage I",
+            "url": "https://www.iimcal.ac.in/programs/pgp/admission/admission-policy/admission-procedure-for-domestic-candidates",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "IIMC: 'the actual section-wise and overall percentile cut-offs may be much higher than the above-mentioned minimum percentiles'. Non-negative raw scores in all CAT 2026 sections are also required."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2027-29",
+          "category": "ST",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 65,
+          "varc": 55,
+          "dilr": 55,
+          "qa": 55,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Calcutta — Admission Policy for the MBA Programme (Batch 2027-29), Table 1: Minimum requirements of CAT percentiles for Stage I",
+            "url": "https://www.iimcal.ac.in/programs/pgp/admission/admission-policy/admission-procedure-for-domestic-candidates",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "IIMC: 'the actual section-wise and overall percentile cut-offs may be much higher than the above-mentioned minimum percentiles'. Non-negative raw scores in all CAT 2026 sections are also required."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2027-29",
+          "category": "General",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 55,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Calcutta — Admission Policy for the MBA Programme (Batch 2027-29), Table 1: Minimum requirements of CAT percentiles for Stage I",
+            "url": "https://www.iimcal.ac.in/programs/pgp/admission/admission-policy/admission-procedure-for-domestic-candidates",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "IIMC: 'the actual section-wise and overall percentile cut-offs may be much higher than the above-mentioned minimum percentiles'. Non-negative raw scores in all CAT 2026 sections are also required."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2027-29",
+          "category": "EWS",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 55,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Calcutta — Admission Policy for the MBA Programme (Batch 2027-29), Table 1: Minimum requirements of CAT percentiles for Stage I",
+            "url": "https://www.iimcal.ac.in/programs/pgp/admission/admission-policy/admission-procedure-for-domestic-candidates",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "IIMC: 'the actual section-wise and overall percentile cut-offs may be much higher than the above-mentioned minimum percentiles'. Non-negative raw scores in all CAT 2026 sections are also required."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2027-29",
+          "category": "NC-OBC",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 55,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Calcutta — Admission Policy for the MBA Programme (Batch 2027-29), Table 1: Minimum requirements of CAT percentiles for Stage I",
+            "url": "https://www.iimcal.ac.in/programs/pgp/admission/admission-policy/admission-procedure-for-domestic-candidates",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "IIMC: 'the actual section-wise and overall percentile cut-offs may be much higher than the above-mentioned minimum percentiles'. Non-negative raw scores in all CAT 2026 sections are also required."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2027-29",
+          "category": "SC",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 55,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Calcutta — Admission Policy for the MBA Programme (Batch 2027-29), Table 1: Minimum requirements of CAT percentiles for Stage I",
+            "url": "https://www.iimcal.ac.in/programs/pgp/admission/admission-policy/admission-procedure-for-domestic-candidates",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "IIMC: 'the actual section-wise and overall percentile cut-offs may be much higher than the above-mentioned minimum percentiles'. Non-negative raw scores in all CAT 2026 sections are also required."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2027-29",
+          "category": "ST",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 55,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Calcutta — Admission Policy for the MBA Programme (Batch 2027-29), Table 1: Minimum requirements of CAT percentiles for Stage I",
+            "url": "https://www.iimcal.ac.in/programs/pgp/admission/admission-policy/admission-procedure-for-domestic-candidates",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "IIMC: 'the actual section-wise and overall percentile cut-offs may be much higher than the above-mentioned minimum percentiles'. Non-negative raw scores in all CAT 2026 sections are also required."
+        }
+      ],
+      "noCutoffReason": null,
+      "lastReviewedAt": "2026-12-21",
+      "staleAfterDays": 400,
+      "notes": []
+    },
+    {
+      "slug": "iim-indore",
+      "name": "Indian Institute of Management Indore",
+      "segment": "iim",
+      "programme": "Post Graduate Programme in Management (PGP) leading to award of MBA",
+      "admissionBatch": "2027-29",
+      "catYear": 2026,
+      "acceptsCat": true,
+      "acceptsCatSource": {
+        "title": "IIM Indore — Two-Year PGP 2027-29 Batch Admission Procedure for CAT 2026 Applicants, Table 1: CAT 2026 Sectional and Overall Percentile Cut-offs",
+        "url": "https://iimidr.ac.in/wp-content/uploads/2026/11/Admissions-Procedure-PGP-2027-29-Batch.pdf",
+        "retrievedAt": "2026-12-19"
+      },
+      "otherExams": [],
+      "academicMinimums": null,
+      "criteria": [
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2027-29",
+          "category": "General",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 90,
+          "varc": 80,
+          "dilr": 80,
+          "qa": 80,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Indore — Two-Year PGP 2027-29 Batch Admission Procedure for CAT 2026 Applicants, Table 1: CAT 2026 Sectional and Overall Percentile Cut-offs",
+            "url": "https://iimidr.ac.in/wp-content/uploads/2026/11/Admissions-Procedure-PGP-2027-29-Batch.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "From the 2027-29 policy (CAT 2026); the minimums are unchanged from the 2026-28 policy."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2027-29",
+          "category": "EWS",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 90,
+          "varc": 80,
+          "dilr": 80,
+          "qa": 80,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Indore — Two-Year PGP 2027-29 Batch Admission Procedure for CAT 2026 Applicants, Table 1: CAT 2026 Sectional and Overall Percentile Cut-offs",
+            "url": "https://iimidr.ac.in/wp-content/uploads/2026/11/Admissions-Procedure-PGP-2027-29-Batch.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "From the 2027-29 policy (CAT 2026); the minimums are unchanged from the 2026-28 policy."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2027-29",
+          "category": "NC-OBC",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 80,
+          "varc": 70,
+          "dilr": 70,
+          "qa": 70,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Indore — Two-Year PGP 2027-29 Batch Admission Procedure for CAT 2026 Applicants, Table 1: CAT 2026 Sectional and Overall Percentile Cut-offs",
+            "url": "https://iimidr.ac.in/wp-content/uploads/2026/11/Admissions-Procedure-PGP-2027-29-Batch.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "From the 2027-29 policy (CAT 2026); the minimums are unchanged from the 2026-28 policy."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2027-29",
+          "category": "SC",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 60,
+          "varc": 55,
+          "dilr": 55,
+          "qa": 55,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Indore — Two-Year PGP 2027-29 Batch Admission Procedure for CAT 2026 Applicants, Table 1: CAT 2026 Sectional and Overall Percentile Cut-offs",
+            "url": "https://iimidr.ac.in/wp-content/uploads/2026/11/Admissions-Procedure-PGP-2027-29-Batch.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "From the 2027-29 policy (CAT 2026); the minimums are unchanged from the 2026-28 policy."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2027-29",
+          "category": "ST",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 45,
+          "varc": 40,
+          "dilr": 40,
+          "qa": 40,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Indore — Two-Year PGP 2027-29 Batch Admission Procedure for CAT 2026 Applicants, Table 1: CAT 2026 Sectional and Overall Percentile Cut-offs",
+            "url": "https://iimidr.ac.in/wp-content/uploads/2026/11/Admissions-Procedure-PGP-2027-29-Batch.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "From the 2027-29 policy (CAT 2026); the minimums are unchanged from the 2026-28 policy."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2027-29",
+          "category": "General",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 45,
+          "varc": 40,
+          "dilr": 40,
+          "qa": 40,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Indore — Two-Year PGP 2027-29 Batch Admission Procedure for CAT 2026 Applicants, Table 1: CAT 2026 Sectional and Overall Percentile Cut-offs",
+            "url": "https://iimidr.ac.in/wp-content/uploads/2026/11/Admissions-Procedure-PGP-2027-29-Batch.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "From the 2027-29 policy (CAT 2026); the minimums are unchanged from the 2026-28 policy."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2027-29",
+          "category": "EWS",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 45,
+          "varc": 40,
+          "dilr": 40,
+          "qa": 40,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Indore — Two-Year PGP 2027-29 Batch Admission Procedure for CAT 2026 Applicants, Table 1: CAT 2026 Sectional and Overall Percentile Cut-offs",
+            "url": "https://iimidr.ac.in/wp-content/uploads/2026/11/Admissions-Procedure-PGP-2027-29-Batch.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "From the 2027-29 policy (CAT 2026); the minimums are unchanged from the 2026-28 policy."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2027-29",
+          "category": "NC-OBC",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 45,
+          "varc": 40,
+          "dilr": 40,
+          "qa": 40,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Indore — Two-Year PGP 2027-29 Batch Admission Procedure for CAT 2026 Applicants, Table 1: CAT 2026 Sectional and Overall Percentile Cut-offs",
+            "url": "https://iimidr.ac.in/wp-content/uploads/2026/11/Admissions-Procedure-PGP-2027-29-Batch.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "From the 2027-29 policy (CAT 2026); the minimums are unchanged from the 2026-28 policy."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2027-29",
+          "category": "SC",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 45,
+          "varc": 40,
+          "dilr": 40,
+          "qa": 40,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Indore — Two-Year PGP 2027-29 Batch Admission Procedure for CAT 2026 Applicants, Table 1: CAT 2026 Sectional and Overall Percentile Cut-offs",
+            "url": "https://iimidr.ac.in/wp-content/uploads/2026/11/Admissions-Procedure-PGP-2027-29-Batch.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "From the 2027-29 policy (CAT 2026); the minimums are unchanged from the 2026-28 policy."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2027-29",
+          "category": "ST",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 45,
+          "varc": 40,
+          "dilr": 40,
+          "qa": 40,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Indore — Two-Year PGP 2027-29 Batch Admission Procedure for CAT 2026 Applicants, Table 1: CAT 2026 Sectional and Overall Percentile Cut-offs",
+            "url": "https://iimidr.ac.in/wp-content/uploads/2026/11/Admissions-Procedure-PGP-2027-29-Batch.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "From the 2027-29 policy (CAT 2026); the minimums are unchanged from the 2026-28 policy."
+        }
+      ],
+      "noCutoffReason": null,
+      "lastReviewedAt": "2026-12-21",
+      "staleAfterDays": 400,
+      "notes": []
+    },
+    {
+      "slug": "iim-jammu",
+      "name": "Indian Institute of Management Jammu",
+      "segment": "iim",
+      "programme": "Master of Business Administration (MBA)",
+      "admissionBatch": "2027-29",
+      "catYear": 2026,
+      "acceptsCat": true,
+      "acceptsCatSource": {
+        "title": "IIM Jammu - MBA Admission Policy, MBA Batch 2026-28",
+        "url": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
+        "retrievedAt": "2026-12-19"
+      },
+      "otherExams": [],
+      "academicMinimums": null,
+      "criteria": [
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "General",
+          "pwd": false,
+          "gender": "Male",
+          "minWorkExMonths": null,
+          "overall": 91,
+          "varc": 72,
+          "dilr": 72,
+          "qa": 72,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Jammu - MBA Admission Policy, MBA Batch 2026-28",
+            "url": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "CAP 2026 PI shortlisting cut-offs for CAT 2025 (IIM Jammu MBA 2026-28). Policy: '*The cut-off can be higher/lower than the tabulated numbers after the declaration of CAT 2025 result.' Transgender rows equal Female rows. (A female 85/75 note exists only inside an HTML comment on the page - not in force, ignored.) Male row."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "General",
+          "pwd": false,
+          "gender": "Female",
+          "minWorkExMonths": null,
+          "overall": 89,
+          "varc": 71,
+          "dilr": 71,
+          "qa": 71,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Jammu - MBA Admission Policy, MBA Batch 2026-28",
+            "url": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "CAP 2026 PI shortlisting cut-offs for CAT 2025 (IIM Jammu MBA 2026-28). Policy: '*The cut-off can be higher/lower than the tabulated numbers after the declaration of CAT 2025 result.' Transgender rows equal Female rows. (A female 85/75 note exists only inside an HTML comment on the page - not in force, ignored.) Female/Transgender row."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "General",
+          "pwd": false,
+          "gender": "Transgender",
+          "minWorkExMonths": null,
+          "overall": 89,
+          "varc": 71,
+          "dilr": 71,
+          "qa": 71,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Jammu - MBA Admission Policy, MBA Batch 2026-28",
+            "url": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "CAP 2026 PI shortlisting cut-offs for CAT 2025 (IIM Jammu MBA 2026-28). Policy: '*The cut-off can be higher/lower than the tabulated numbers after the declaration of CAT 2025 result.' Transgender rows equal Female rows. (A female 85/75 note exists only inside an HTML comment on the page - not in force, ignored.) Female/Transgender row."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "EWS",
+          "pwd": false,
+          "gender": "Male",
+          "minWorkExMonths": null,
+          "overall": 74,
+          "varc": 48,
+          "dilr": 48,
+          "qa": 48,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Jammu - MBA Admission Policy, MBA Batch 2026-28",
+            "url": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "CAP 2026 PI shortlisting cut-offs for CAT 2025 (IIM Jammu MBA 2026-28). Policy: '*The cut-off can be higher/lower than the tabulated numbers after the declaration of CAT 2025 result.' Transgender rows equal Female rows. (A female 85/75 note exists only inside an HTML comment on the page - not in force, ignored.) Male row."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "EWS",
+          "pwd": false,
+          "gender": "Female",
+          "minWorkExMonths": null,
+          "overall": 72,
+          "varc": 47,
+          "dilr": 47,
+          "qa": 47,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Jammu - MBA Admission Policy, MBA Batch 2026-28",
+            "url": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "CAP 2026 PI shortlisting cut-offs for CAT 2025 (IIM Jammu MBA 2026-28). Policy: '*The cut-off can be higher/lower than the tabulated numbers after the declaration of CAT 2025 result.' Transgender rows equal Female rows. (A female 85/75 note exists only inside an HTML comment on the page - not in force, ignored.) Female/Transgender row."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "EWS",
+          "pwd": false,
+          "gender": "Transgender",
+          "minWorkExMonths": null,
+          "overall": 72,
+          "varc": 47,
+          "dilr": 47,
+          "qa": 47,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Jammu - MBA Admission Policy, MBA Batch 2026-28",
+            "url": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "CAP 2026 PI shortlisting cut-offs for CAT 2025 (IIM Jammu MBA 2026-28). Policy: '*The cut-off can be higher/lower than the tabulated numbers after the declaration of CAT 2025 result.' Transgender rows equal Female rows. (A female 85/75 note exists only inside an HTML comment on the page - not in force, ignored.) Female/Transgender row."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "NC-OBC",
+          "pwd": false,
+          "gender": "Male",
+          "minWorkExMonths": null,
+          "overall": 74,
+          "varc": 48,
+          "dilr": 48,
+          "qa": 48,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Jammu - MBA Admission Policy, MBA Batch 2026-28",
+            "url": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "CAP 2026 PI shortlisting cut-offs for CAT 2025 (IIM Jammu MBA 2026-28). Policy: '*The cut-off can be higher/lower than the tabulated numbers after the declaration of CAT 2025 result.' Transgender rows equal Female rows. (A female 85/75 note exists only inside an HTML comment on the page - not in force, ignored.) Male row."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "NC-OBC",
+          "pwd": false,
+          "gender": "Female",
+          "minWorkExMonths": null,
+          "overall": 72,
+          "varc": 47,
+          "dilr": 47,
+          "qa": 47,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Jammu - MBA Admission Policy, MBA Batch 2026-28",
+            "url": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "CAP 2026 PI shortlisting cut-offs for CAT 2025 (IIM Jammu MBA 2026-28). Policy: '*The cut-off can be higher/lower than the tabulated numbers after the declaration of CAT 2025 result.' Transgender rows equal Female rows. (A female 85/75 note exists only inside an HTML comment on the page - not in force, ignored.) Female/Transgender row."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "NC-OBC",
+          "pwd": false,
+          "gender": "Transgender",
+          "minWorkExMonths": null,
+          "overall": 72,
+          "varc": 47,
+          "dilr": 47,
+          "qa": 47,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Jammu - MBA Admission Policy, MBA Batch 2026-28",
+            "url": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "CAP 2026 PI shortlisting cut-offs for CAT 2025 (IIM Jammu MBA 2026-28). Policy: '*The cut-off can be higher/lower than the tabulated numbers after the declaration of CAT 2025 result.' Transgender rows equal Female rows. (A female 85/75 note exists only inside an HTML comment on the page - not in force, ignored.) Female/Transgender row."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "SC",
+          "pwd": false,
+          "gender": "Male",
+          "minWorkExMonths": null,
+          "overall": 54,
+          "varc": 42,
+          "dilr": 42,
+          "qa": 42,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Jammu - MBA Admission Policy, MBA Batch 2026-28",
+            "url": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "CAP 2026 PI shortlisting cut-offs for CAT 2025 (IIM Jammu MBA 2026-28). Policy: '*The cut-off can be higher/lower than the tabulated numbers after the declaration of CAT 2025 result.' Transgender rows equal Female rows. (A female 85/75 note exists only inside an HTML comment on the page - not in force, ignored.) Male row."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "SC",
+          "pwd": false,
+          "gender": "Female",
+          "minWorkExMonths": null,
+          "overall": 52,
+          "varc": 41,
+          "dilr": 41,
+          "qa": 41,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Jammu - MBA Admission Policy, MBA Batch 2026-28",
+            "url": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "CAP 2026 PI shortlisting cut-offs for CAT 2025 (IIM Jammu MBA 2026-28). Policy: '*The cut-off can be higher/lower than the tabulated numbers after the declaration of CAT 2025 result.' Transgender rows equal Female rows. (A female 85/75 note exists only inside an HTML comment on the page - not in force, ignored.) Female/Transgender row."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "SC",
+          "pwd": false,
+          "gender": "Transgender",
+          "minWorkExMonths": null,
+          "overall": 52,
+          "varc": 41,
+          "dilr": 41,
+          "qa": 41,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Jammu - MBA Admission Policy, MBA Batch 2026-28",
+            "url": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "CAP 2026 PI shortlisting cut-offs for CAT 2025 (IIM Jammu MBA 2026-28). Policy: '*The cut-off can be higher/lower than the tabulated numbers after the declaration of CAT 2025 result.' Transgender rows equal Female rows. (A female 85/75 note exists only inside an HTML comment on the page - not in force, ignored.) Female/Transgender row."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "ST",
+          "pwd": false,
+          "gender": "Male",
+          "minWorkExMonths": null,
+          "overall": 32,
+          "varc": 24,
+          "dilr": 24,
+          "qa": 29,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Jammu - MBA Admission Policy, MBA Batch 2026-28",
+            "url": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "CAP 2026 PI shortlisting cut-offs for CAT 2025 (IIM Jammu MBA 2026-28). Policy: '*The cut-off can be higher/lower than the tabulated numbers after the declaration of CAT 2025 result.' Transgender rows equal Female rows. (A female 85/75 note exists only inside an HTML comment on the page - not in force, ignored.) Male row."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "ST",
+          "pwd": false,
+          "gender": "Female",
+          "minWorkExMonths": null,
+          "overall": 30,
+          "varc": 23,
+          "dilr": 23,
+          "qa": 28,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Jammu - MBA Admission Policy, MBA Batch 2026-28",
+            "url": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "CAP 2026 PI shortlisting cut-offs for CAT 2025 (IIM Jammu MBA 2026-28). Policy: '*The cut-off can be higher/lower than the tabulated numbers after the declaration of CAT 2025 result.' Transgender rows equal Female rows. (A female 85/75 note exists only inside an HTML comment on the page - not in force, ignored.) Female/Transgender row."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "ST",
+          "pwd": false,
+          "gender": "Transgender",
+          "minWorkExMonths": null,
+          "overall": 30,
+          "varc": 23,
+          "dilr": 23,
+          "qa": 28,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Jammu - MBA Admission Policy, MBA Batch 2026-28",
+            "url": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "CAP 2026 PI shortlisting cut-offs for CAT 2025 (IIM Jammu MBA 2026-28). Policy: '*The cut-off can be higher/lower than the tabulated numbers after the declaration of CAT 2025 result.' Transgender rows equal Female rows. (A female 85/75 note exists only inside an HTML comment on the page - not in force, ignored.) Female/Transgender row."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "General",
+          "pwd": true,
+          "gender": "Male",
+          "minWorkExMonths": null,
+          "overall": 32,
+          "varc": 24,
+          "dilr": 24,
+          "qa": 29,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Jammu - MBA Admission Policy, MBA Batch 2026-28",
+            "url": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "CAP 2026 PI shortlisting cut-offs for CAT 2025 (IIM Jammu MBA 2026-28). Policy: '*The cut-off can be higher/lower than the tabulated numbers after the declaration of CAT 2025 result.' Transgender rows equal Female rows. (A female 85/75 note exists only inside an HTML comment on the page - not in force, ignored.) Male row. PwD row published as single row; recorded under General with pwd=true."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "EWS",
+          "pwd": true,
+          "gender": "Male",
+          "minWorkExMonths": null,
+          "overall": 32,
+          "varc": 24,
+          "dilr": 24,
+          "qa": 29,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Jammu - MBA Admission Policy, MBA Batch 2026-28",
+            "url": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "CAP 2026 PI shortlisting cut-offs for CAT 2025 (IIM Jammu MBA 2026-28). Policy: '*The cut-off can be higher/lower than the tabulated numbers after the declaration of CAT 2025 result.' Transgender rows equal Female rows. (A female 85/75 note exists only inside an HTML comment on the page - not in force, ignored.) Male row. PwD row published as single row; recorded under General with pwd=true."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "NC-OBC",
+          "pwd": true,
+          "gender": "Male",
+          "minWorkExMonths": null,
+          "overall": 32,
+          "varc": 24,
+          "dilr": 24,
+          "qa": 29,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Jammu - MBA Admission Policy, MBA Batch 2026-28",
+            "url": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "CAP 2026 PI shortlisting cut-offs for CAT 2025 (IIM Jammu MBA 2026-28). Policy: '*The cut-off can be higher/lower than the tabulated numbers after the declaration of CAT 2025 result.' Transgender rows equal Female rows. (A female 85/75 note exists only inside an HTML comment on the page - not in force, ignored.) Male row. PwD row published as single row; recorded under General with pwd=true."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "SC",
+          "pwd": true,
+          "gender": "Male",
+          "minWorkExMonths": null,
+          "overall": 32,
+          "varc": 24,
+          "dilr": 24,
+          "qa": 29,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Jammu - MBA Admission Policy, MBA Batch 2026-28",
+            "url": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "CAP 2026 PI shortlisting cut-offs for CAT 2025 (IIM Jammu MBA 2026-28). Policy: '*The cut-off can be higher/lower than the tabulated numbers after the declaration of CAT 2025 result.' Transgender rows equal Female rows. (A female 85/75 note exists only inside an HTML comment on the page - not in force, ignored.) Male row. PwD row published as single row; recorded under General with pwd=true."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "ST",
+          "pwd": true,
+          "gender": "Male",
+          "minWorkExMonths": null,
+          "overall": 32,
+          "varc": 24,
+          "dilr": 24,
+          "qa": 29,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Jammu - MBA Admission Policy, MBA Batch 2026-28",
+            "url": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "CAP 2026 PI shortlisting cut-offs for CAT 2025 (IIM Jammu MBA 2026-28). Policy: '*The cut-off can be higher/lower than the tabulated numbers after the declaration of CAT 2025 result.' Transgender rows equal Female rows. (A female 85/75 note exists only inside an HTML comment on the page - not in force, ignored.) Male row. PwD row published as single row; recorded under General with pwd=true."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "General",
+          "pwd": true,
+          "gender": "Female",
+          "minWorkExMonths": null,
+          "overall": 30,
+          "varc": 23,
+          "dilr": 23,
+          "qa": 28,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Jammu - MBA Admission Policy, MBA Batch 2026-28",
+            "url": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "CAP 2026 PI shortlisting cut-offs for CAT 2025 (IIM Jammu MBA 2026-28). Policy: '*The cut-off can be higher/lower than the tabulated numbers after the declaration of CAT 2025 result.' Transgender rows equal Female rows. (A female 85/75 note exists only inside an HTML comment on the page - not in force, ignored.) Female/Transgender row. PwD row published as single row; recorded under General with pwd=true."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "General",
+          "pwd": true,
+          "gender": "Transgender",
+          "minWorkExMonths": null,
+          "overall": 30,
+          "varc": 23,
+          "dilr": 23,
+          "qa": 28,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Jammu - MBA Admission Policy, MBA Batch 2026-28",
+            "url": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "CAP 2026 PI shortlisting cut-offs for CAT 2025 (IIM Jammu MBA 2026-28). Policy: '*The cut-off can be higher/lower than the tabulated numbers after the declaration of CAT 2025 result.' Transgender rows equal Female rows. (A female 85/75 note exists only inside an HTML comment on the page - not in force, ignored.) Female/Transgender row. PwD row published as single row; recorded under General with pwd=true."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "EWS",
+          "pwd": true,
+          "gender": "Female",
+          "minWorkExMonths": null,
+          "overall": 30,
+          "varc": 23,
+          "dilr": 23,
+          "qa": 28,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Jammu - MBA Admission Policy, MBA Batch 2026-28",
+            "url": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "CAP 2026 PI shortlisting cut-offs for CAT 2025 (IIM Jammu MBA 2026-28). Policy: '*The cut-off can be higher/lower than the tabulated numbers after the declaration of CAT 2025 result.' Transgender rows equal Female rows. (A female 85/75 note exists only inside an HTML comment on the page - not in force, ignored.) Female/Transgender row. PwD row published as single row; recorded under General with pwd=true."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "EWS",
+          "pwd": true,
+          "gender": "Transgender",
+          "minWorkExMonths": null,
+          "overall": 30,
+          "varc": 23,
+          "dilr": 23,
+          "qa": 28,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Jammu - MBA Admission Policy, MBA Batch 2026-28",
+            "url": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "CAP 2026 PI shortlisting cut-offs for CAT 2025 (IIM Jammu MBA 2026-28). Policy: '*The cut-off can be higher/lower than the tabulated numbers after the declaration of CAT 2025 result.' Transgender rows equal Female rows. (A female 85/75 note exists only inside an HTML comment on the page - not in force, ignored.) Female/Transgender row. PwD row published as single row; recorded under General with pwd=true."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "NC-OBC",
+          "pwd": true,
+          "gender": "Female",
+          "minWorkExMonths": null,
+          "overall": 30,
+          "varc": 23,
+          "dilr": 23,
+          "qa": 28,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Jammu - MBA Admission Policy, MBA Batch 2026-28",
+            "url": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "CAP 2026 PI shortlisting cut-offs for CAT 2025 (IIM Jammu MBA 2026-28). Policy: '*The cut-off can be higher/lower than the tabulated numbers after the declaration of CAT 2025 result.' Transgender rows equal Female rows. (A female 85/75 note exists only inside an HTML comment on the page - not in force, ignored.) Female/Transgender row. PwD row published as single row; recorded under General with pwd=true."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "NC-OBC",
+          "pwd": true,
+          "gender": "Transgender",
+          "minWorkExMonths": null,
+          "overall": 30,
+          "varc": 23,
+          "dilr": 23,
+          "qa": 28,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Jammu - MBA Admission Policy, MBA Batch 2026-28",
+            "url": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "CAP 2026 PI shortlisting cut-offs for CAT 2025 (IIM Jammu MBA 2026-28). Policy: '*The cut-off can be higher/lower than the tabulated numbers after the declaration of CAT 2025 result.' Transgender rows equal Female rows. (A female 85/75 note exists only inside an HTML comment on the page - not in force, ignored.) Female/Transgender row. PwD row published as single row; recorded under General with pwd=true."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "SC",
+          "pwd": true,
+          "gender": "Female",
+          "minWorkExMonths": null,
+          "overall": 30,
+          "varc": 23,
+          "dilr": 23,
+          "qa": 28,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Jammu - MBA Admission Policy, MBA Batch 2026-28",
+            "url": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "CAP 2026 PI shortlisting cut-offs for CAT 2025 (IIM Jammu MBA 2026-28). Policy: '*The cut-off can be higher/lower than the tabulated numbers after the declaration of CAT 2025 result.' Transgender rows equal Female rows. (A female 85/75 note exists only inside an HTML comment on the page - not in force, ignored.) Female/Transgender row. PwD row published as single row; recorded under General with pwd=true."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "SC",
+          "pwd": true,
+          "gender": "Transgender",
+          "minWorkExMonths": null,
+          "overall": 30,
+          "varc": 23,
+          "dilr": 23,
+          "qa": 28,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Jammu - MBA Admission Policy, MBA Batch 2026-28",
+            "url": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "CAP 2026 PI shortlisting cut-offs for CAT 2025 (IIM Jammu MBA 2026-28). Policy: '*The cut-off can be higher/lower than the tabulated numbers after the declaration of CAT 2025 result.' Transgender rows equal Female rows. (A female 85/75 note exists only inside an HTML comment on the page - not in force, ignored.) Female/Transgender row. PwD row published as single row; recorded under General with pwd=true."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "ST",
+          "pwd": true,
+          "gender": "Female",
+          "minWorkExMonths": null,
+          "overall": 30,
+          "varc": 23,
+          "dilr": 23,
+          "qa": 28,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Jammu - MBA Admission Policy, MBA Batch 2026-28",
+            "url": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "CAP 2026 PI shortlisting cut-offs for CAT 2025 (IIM Jammu MBA 2026-28). Policy: '*The cut-off can be higher/lower than the tabulated numbers after the declaration of CAT 2025 result.' Transgender rows equal Female rows. (A female 85/75 note exists only inside an HTML comment on the page - not in force, ignored.) Female/Transgender row. PwD row published as single row; recorded under General with pwd=true."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "ST",
+          "pwd": true,
+          "gender": "Transgender",
+          "minWorkExMonths": null,
+          "overall": 30,
+          "varc": 23,
+          "dilr": 23,
+          "qa": 28,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Jammu - MBA Admission Policy, MBA Batch 2026-28",
+            "url": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "CAP 2026 PI shortlisting cut-offs for CAT 2025 (IIM Jammu MBA 2026-28). Policy: '*The cut-off can be higher/lower than the tabulated numbers after the declaration of CAT 2025 result.' Transgender rows equal Female rows. (A female 85/75 note exists only inside an HTML comment on the page - not in force, ignored.) Female/Transgender row. PwD row published as single row; recorded under General with pwd=true."
+        }
+      ],
+      "noCutoffReason": null,
+      "lastReviewedAt": "2026-12-21",
+      "staleAfterDays": 400,
+      "notes": [
+        "2027-29 policy not yet published; the criteria are the 2026-28 (CAT 2025) minimums."
+      ]
+    },
+    {
+      "slug": "iim-kashipur",
+      "name": "Indian Institute of Management Kashipur",
+      "segment": "iim",
+      "programme": "Master of Business Administration (MBA)",
+      "admissionBatch": "2027-29",
+      "catYear": 2026,
+      "acceptsCat": true,
+      "acceptsCatSource": {
+        "title": "JAP 2026 Policy (Joint Admission Process 2026: IIM Kashipur, Raipur, Ranchi, Tiruchirappalli) - hosted on IIM Kashipur website",
+        "url": "https://www.iimkashipur.ac.in/admin/pdf/176694001586.pdf",
+        "retrievedAt": "2026-12-19"
+      },
+      "otherExams": [],
+      "academicMinimums": {
+        "graduationPct": 50,
+        "reservedGraduationPct": 45,
+        "otherRules": [
+          "Class X and XII: 60% (General, EWS, NC-OBC), 55% (SC, ST), 45% (PwD); PwD graduation 45% (JAP 2026 table)."
+        ],
+        "finalYearAllowed": null,
+        "source": {
+          "title": "JAP 2026 Policy (Joint Admission Process 2026: IIM Kashipur, Raipur, Ranchi, Tiruchirappalli) - hosted on IIM Kashipur website",
+          "url": "https://www.iimkashipur.ac.in/admin/pdf/176694001586.pdf",
+          "retrievedAt": "2026-12-19"
+        },
+        "verified": false
+      },
+      "criteria": [
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "General",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 90,
+          "varc": 75,
+          "dilr": 75,
+          "qa": 75,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "JAP 2026 Policy (Joint Admission Process 2026: IIM Kashipur, Raipur, Ranchi, Tiruchirappalli) - hosted on IIM Kashipur website",
+            "url": "https://www.iimkashipur.ac.in/admin/pdf/176694001586.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stage: shortlisting (JAP 2026 registration eligibility, pre-PI). CAT 2025, JAP 2026 (coordinated by IIM Raipur). Academic minimums from same table: GEN/EWS/NC-OBC Class X 60, XII 60, Graduation 50; SC/ST X 55, XII 55, Grad 45; PwD 45/45/45. Positive scaled score required in all sections. 'actual ... cut-offs may be much higher'. CONFLICT: IIM Kashipur's own MBA 2026-28 Admission Policy PDF (https://www.iimkashipur.ac.in/admin/pdf/173372323875.pdf) and MBA admission page still show the CAT-2024 table (General QA/DILR/VRC 75/75/75, total 95; EWS 55/55/55, 81; NC-OBC 52/52/52, 81; SC 45/45/45, 66; ST 30/25/25, 42; PwD 30/25/25, 42) with note '* The cut-offs for the 2026-28 batch will be updated soon in accordance with JAP 2026 guidelines.' The JAP 2026 table is used here as the 2026-28 minimum."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "EWS",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 75,
+          "varc": 60,
+          "dilr": 60,
+          "qa": 60,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "JAP 2026 Policy (Joint Admission Process 2026: IIM Kashipur, Raipur, Ranchi, Tiruchirappalli) - hosted on IIM Kashipur website",
+            "url": "https://www.iimkashipur.ac.in/admin/pdf/176694001586.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stage: shortlisting (JAP 2026 registration eligibility, pre-PI). CAT 2025, JAP 2026 (coordinated by IIM Raipur). Academic minimums from same table: GEN/EWS/NC-OBC Class X 60, XII 60, Graduation 50; SC/ST X 55, XII 55, Grad 45; PwD 45/45/45. Positive scaled score required in all sections. 'actual ... cut-offs may be much higher'. CONFLICT: IIM Kashipur's own MBA 2026-28 Admission Policy PDF (https://www.iimkashipur.ac.in/admin/pdf/173372323875.pdf) and MBA admission page still show the CAT-2024 table (General QA/DILR/VRC 75/75/75, total 95; EWS 55/55/55, 81; NC-OBC 52/52/52, 81; SC 45/45/45, 66; ST 30/25/25, 42; PwD 30/25/25, 42) with note '* The cut-offs for the 2026-28 batch will be updated soon in accordance with JAP 2026 guidelines.' The JAP 2026 table is used here as the 2026-28 minimum."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "NC-OBC",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 75,
+          "varc": 60,
+          "dilr": 60,
+          "qa": 60,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "JAP 2026 Policy (Joint Admission Process 2026: IIM Kashipur, Raipur, Ranchi, Tiruchirappalli) - hosted on IIM Kashipur website",
+            "url": "https://www.iimkashipur.ac.in/admin/pdf/176694001586.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stage: shortlisting (JAP 2026 registration eligibility, pre-PI). CAT 2025, JAP 2026 (coordinated by IIM Raipur). Academic minimums from same table: GEN/EWS/NC-OBC Class X 60, XII 60, Graduation 50; SC/ST X 55, XII 55, Grad 45; PwD 45/45/45. Positive scaled score required in all sections. 'actual ... cut-offs may be much higher'. CONFLICT: IIM Kashipur's own MBA 2026-28 Admission Policy PDF (https://www.iimkashipur.ac.in/admin/pdf/173372323875.pdf) and MBA admission page still show the CAT-2024 table (General QA/DILR/VRC 75/75/75, total 95; EWS 55/55/55, 81; NC-OBC 52/52/52, 81; SC 45/45/45, 66; ST 30/25/25, 42; PwD 30/25/25, 42) with note '* The cut-offs for the 2026-28 batch will be updated soon in accordance with JAP 2026 guidelines.' The JAP 2026 table is used here as the 2026-28 minimum."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "SC",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 50,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "JAP 2026 Policy (Joint Admission Process 2026: IIM Kashipur, Raipur, Ranchi, Tiruchirappalli) - hosted on IIM Kashipur website",
+            "url": "https://www.iimkashipur.ac.in/admin/pdf/176694001586.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stage: shortlisting (JAP 2026 registration eligibility, pre-PI). CAT 2025, JAP 2026 (coordinated by IIM Raipur). Academic minimums from same table: GEN/EWS/NC-OBC Class X 60, XII 60, Graduation 50; SC/ST X 55, XII 55, Grad 45; PwD 45/45/45. Positive scaled score required in all sections. 'actual ... cut-offs may be much higher'. CONFLICT: IIM Kashipur's own MBA 2026-28 Admission Policy PDF (https://www.iimkashipur.ac.in/admin/pdf/173372323875.pdf) and MBA admission page still show the CAT-2024 table (General QA/DILR/VRC 75/75/75, total 95; EWS 55/55/55, 81; NC-OBC 52/52/52, 81; SC 45/45/45, 66; ST 30/25/25, 42; PwD 30/25/25, 42) with note '* The cut-offs for the 2026-28 batch will be updated soon in accordance with JAP 2026 guidelines.' The JAP 2026 table is used here as the 2026-28 minimum."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "ST",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 30,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 25,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "JAP 2026 Policy (Joint Admission Process 2026: IIM Kashipur, Raipur, Ranchi, Tiruchirappalli) - hosted on IIM Kashipur website",
+            "url": "https://www.iimkashipur.ac.in/admin/pdf/176694001586.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stage: shortlisting (JAP 2026 registration eligibility, pre-PI). CAT 2025, JAP 2026 (coordinated by IIM Raipur). Academic minimums from same table: GEN/EWS/NC-OBC Class X 60, XII 60, Graduation 50; SC/ST X 55, XII 55, Grad 45; PwD 45/45/45. Positive scaled score required in all sections. 'actual ... cut-offs may be much higher'. CONFLICT: IIM Kashipur's own MBA 2026-28 Admission Policy PDF (https://www.iimkashipur.ac.in/admin/pdf/173372323875.pdf) and MBA admission page still show the CAT-2024 table (General QA/DILR/VRC 75/75/75, total 95; EWS 55/55/55, 81; NC-OBC 52/52/52, 81; SC 45/45/45, 66; ST 30/25/25, 42; PwD 30/25/25, 42) with note '* The cut-offs for the 2026-28 batch will be updated soon in accordance with JAP 2026 guidelines.' The JAP 2026 table is used here as the 2026-28 minimum."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "General",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 30,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 25,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "JAP 2026 Policy (Joint Admission Process 2026: IIM Kashipur, Raipur, Ranchi, Tiruchirappalli) - hosted on IIM Kashipur website",
+            "url": "https://www.iimkashipur.ac.in/admin/pdf/176694001586.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stage: shortlisting (JAP 2026 registration eligibility, pre-PI). CAT 2025, JAP 2026 (coordinated by IIM Raipur). Academic minimums from same table: GEN/EWS/NC-OBC Class X 60, XII 60, Graduation 50; SC/ST X 55, XII 55, Grad 45; PwD 45/45/45. Positive scaled score required in all sections. 'actual ... cut-offs may be much higher'. CONFLICT: IIM Kashipur's own MBA 2026-28 Admission Policy PDF (https://www.iimkashipur.ac.in/admin/pdf/173372323875.pdf) and MBA admission page still show the CAT-2024 table (General QA/DILR/VRC 75/75/75, total 95; EWS 55/55/55, 81; NC-OBC 52/52/52, 81; SC 45/45/45, 66; ST 30/25/25, 42; PwD 30/25/25, 42) with note '* The cut-offs for the 2026-28 batch will be updated soon in accordance with JAP 2026 guidelines.' The JAP 2026 table is used here as the 2026-28 minimum. PwD/DAP row: the document gives a single PwD row (not split by social category); recorded here with category 'General', pwd=true."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "EWS",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 30,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 25,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "JAP 2026 Policy (Joint Admission Process 2026: IIM Kashipur, Raipur, Ranchi, Tiruchirappalli) - hosted on IIM Kashipur website",
+            "url": "https://www.iimkashipur.ac.in/admin/pdf/176694001586.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stage: shortlisting (JAP 2026 registration eligibility, pre-PI). CAT 2025, JAP 2026 (coordinated by IIM Raipur). Academic minimums from same table: GEN/EWS/NC-OBC Class X 60, XII 60, Graduation 50; SC/ST X 55, XII 55, Grad 45; PwD 45/45/45. Positive scaled score required in all sections. 'actual ... cut-offs may be much higher'. CONFLICT: IIM Kashipur's own MBA 2026-28 Admission Policy PDF (https://www.iimkashipur.ac.in/admin/pdf/173372323875.pdf) and MBA admission page still show the CAT-2024 table (General QA/DILR/VRC 75/75/75, total 95; EWS 55/55/55, 81; NC-OBC 52/52/52, 81; SC 45/45/45, 66; ST 30/25/25, 42; PwD 30/25/25, 42) with note '* The cut-offs for the 2026-28 batch will be updated soon in accordance with JAP 2026 guidelines.' The JAP 2026 table is used here as the 2026-28 minimum. PwD/DAP row: the document gives a single PwD row (not split by social category); recorded here with category 'General', pwd=true."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "NC-OBC",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 30,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 25,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "JAP 2026 Policy (Joint Admission Process 2026: IIM Kashipur, Raipur, Ranchi, Tiruchirappalli) - hosted on IIM Kashipur website",
+            "url": "https://www.iimkashipur.ac.in/admin/pdf/176694001586.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stage: shortlisting (JAP 2026 registration eligibility, pre-PI). CAT 2025, JAP 2026 (coordinated by IIM Raipur). Academic minimums from same table: GEN/EWS/NC-OBC Class X 60, XII 60, Graduation 50; SC/ST X 55, XII 55, Grad 45; PwD 45/45/45. Positive scaled score required in all sections. 'actual ... cut-offs may be much higher'. CONFLICT: IIM Kashipur's own MBA 2026-28 Admission Policy PDF (https://www.iimkashipur.ac.in/admin/pdf/173372323875.pdf) and MBA admission page still show the CAT-2024 table (General QA/DILR/VRC 75/75/75, total 95; EWS 55/55/55, 81; NC-OBC 52/52/52, 81; SC 45/45/45, 66; ST 30/25/25, 42; PwD 30/25/25, 42) with note '* The cut-offs for the 2026-28 batch will be updated soon in accordance with JAP 2026 guidelines.' The JAP 2026 table is used here as the 2026-28 minimum. PwD/DAP row: the document gives a single PwD row (not split by social category); recorded here with category 'General', pwd=true."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "SC",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 30,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 25,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "JAP 2026 Policy (Joint Admission Process 2026: IIM Kashipur, Raipur, Ranchi, Tiruchirappalli) - hosted on IIM Kashipur website",
+            "url": "https://www.iimkashipur.ac.in/admin/pdf/176694001586.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stage: shortlisting (JAP 2026 registration eligibility, pre-PI). CAT 2025, JAP 2026 (coordinated by IIM Raipur). Academic minimums from same table: GEN/EWS/NC-OBC Class X 60, XII 60, Graduation 50; SC/ST X 55, XII 55, Grad 45; PwD 45/45/45. Positive scaled score required in all sections. 'actual ... cut-offs may be much higher'. CONFLICT: IIM Kashipur's own MBA 2026-28 Admission Policy PDF (https://www.iimkashipur.ac.in/admin/pdf/173372323875.pdf) and MBA admission page still show the CAT-2024 table (General QA/DILR/VRC 75/75/75, total 95; EWS 55/55/55, 81; NC-OBC 52/52/52, 81; SC 45/45/45, 66; ST 30/25/25, 42; PwD 30/25/25, 42) with note '* The cut-offs for the 2026-28 batch will be updated soon in accordance with JAP 2026 guidelines.' The JAP 2026 table is used here as the 2026-28 minimum. PwD/DAP row: the document gives a single PwD row (not split by social category); recorded here with category 'General', pwd=true."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "ST",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 30,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 25,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "JAP 2026 Policy (Joint Admission Process 2026: IIM Kashipur, Raipur, Ranchi, Tiruchirappalli) - hosted on IIM Kashipur website",
+            "url": "https://www.iimkashipur.ac.in/admin/pdf/176694001586.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stage: shortlisting (JAP 2026 registration eligibility, pre-PI). CAT 2025, JAP 2026 (coordinated by IIM Raipur). Academic minimums from same table: GEN/EWS/NC-OBC Class X 60, XII 60, Graduation 50; SC/ST X 55, XII 55, Grad 45; PwD 45/45/45. Positive scaled score required in all sections. 'actual ... cut-offs may be much higher'. CONFLICT: IIM Kashipur's own MBA 2026-28 Admission Policy PDF (https://www.iimkashipur.ac.in/admin/pdf/173372323875.pdf) and MBA admission page still show the CAT-2024 table (General QA/DILR/VRC 75/75/75, total 95; EWS 55/55/55, 81; NC-OBC 52/52/52, 81; SC 45/45/45, 66; ST 30/25/25, 42; PwD 30/25/25, 42) with note '* The cut-offs for the 2026-28 batch will be updated soon in accordance with JAP 2026 guidelines.' The JAP 2026 table is used here as the 2026-28 minimum. PwD/DAP row: the document gives a single PwD row (not split by social category); recorded here with category 'General', pwd=true."
+        }
+      ],
+      "noCutoffReason": null,
+      "lastReviewedAt": "2026-12-21",
+      "staleAfterDays": 400,
+      "notes": [
+        "2027-29 policy not yet published; the criteria are the 2026-28 (CAT 2025) minimums."
+      ]
+    },
+    {
+      "slug": "iim-kozhikode",
+      "name": "Indian Institute of Management Kozhikode",
+      "segment": "iim",
+      "programme": "Post Graduate Programme in Management - PGP (MBA)",
+      "admissionBatch": "2027-29",
+      "catYear": 2026,
+      "acceptsCat": true,
+      "acceptsCatSource": {
+        "title": "IIM Kozhikode — PGP Admissions Policy and Procedure for 2027-2029 Batch, Table 1: Minimum Eligibility Criteria",
+        "url": "https://www.iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%2027-29%20(1)_20261208042925.pdf",
+        "retrievedAt": "2026-12-19"
+      },
+      "otherExams": [],
+      "academicMinimums": {
+        "graduationPct": 60,
+        "reservedGraduationPct": null,
+        "otherRules": [
+          "CA/CMA/CS: at least 50%.",
+          "Class X and XII: at least 60% (General, NC-OBC, EWS) or 55% (SC, ST, PwD)."
+        ],
+        "finalYearAllowed": null,
+        "source": {
+          "title": "IIM Kozhikode — PGP Admissions Policy and Procedure for 2027-2029 Batch, Table 1: Minimum Eligibility Criteria",
+          "url": "https://www.iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%2027-29%20(1)_20261208042925.pdf",
+          "retrievedAt": "2026-12-19"
+        },
+        "verified": false
+      },
+      "criteria": [
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2027-29",
+          "category": "General",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 85,
+          "varc": 75,
+          "dilr": 75,
+          "qa": 75,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Kozhikode — PGP Admissions Policy and Procedure for 2027-2029 Batch, Table 1: Minimum Eligibility Criteria",
+            "url": "https://www.iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%2027-29%20(1)_20261208042925.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Also requires Class X and XII at least 60% and graduation at least 60% (CA/CMA/CS 50%), and a positive scaled score in every CAT section. From the 2027-29 policy (CAT 2026)."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2027-29",
+          "category": "EWS",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 75,
+          "varc": 65,
+          "dilr": 65,
+          "qa": 65,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Kozhikode — PGP Admissions Policy and Procedure for 2027-2029 Batch, Table 1: Minimum Eligibility Criteria",
+            "url": "https://www.iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%2027-29%20(1)_20261208042925.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Also requires Class X and XII at least 60% and graduation at least 60% (CA/CMA/CS 50%), and a positive scaled score in every CAT section. From the 2027-29 policy (CAT 2026)."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2027-29",
+          "category": "NC-OBC",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 75,
+          "varc": 65,
+          "dilr": 65,
+          "qa": 65,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Kozhikode — PGP Admissions Policy and Procedure for 2027-2029 Batch, Table 1: Minimum Eligibility Criteria",
+            "url": "https://www.iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%2027-29%20(1)_20261208042925.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Also requires Class X and XII at least 60% and graduation at least 60% (CA/CMA/CS 50%), and a positive scaled score in every CAT section. From the 2027-29 policy (CAT 2026)."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2027-29",
+          "category": "SC",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 65,
+          "varc": 55,
+          "dilr": 55,
+          "qa": 55,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Kozhikode — PGP Admissions Policy and Procedure for 2027-2029 Batch, Table 1: Minimum Eligibility Criteria",
+            "url": "https://www.iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%2027-29%20(1)_20261208042925.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Also requires Class X and XII at least 55% and graduation at least 60% (CA/CMA/CS 50%), and a positive scaled score in every CAT section. From the 2027-29 policy (CAT 2026)."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2027-29",
+          "category": "ST",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 55,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Kozhikode — PGP Admissions Policy and Procedure for 2027-2029 Batch, Table 1: Minimum Eligibility Criteria",
+            "url": "https://www.iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%2027-29%20(1)_20261208042925.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Also requires Class X and XII at least 55% and graduation at least 60% (CA/CMA/CS 50%), and a positive scaled score in every CAT section. From the 2027-29 policy (CAT 2026)."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2027-29",
+          "category": "General",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 55,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Kozhikode — PGP Admissions Policy and Procedure for 2027-2029 Batch, Table 1: Minimum Eligibility Criteria",
+            "url": "https://www.iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%2027-29%20(1)_20261208042925.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Also requires Class X and XII at least 55% and graduation at least 60% (CA/CMA/CS 50%), and a positive scaled score in every CAT section. From the 2027-29 policy (CAT 2026)."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2027-29",
+          "category": "EWS",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 55,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Kozhikode — PGP Admissions Policy and Procedure for 2027-2029 Batch, Table 1: Minimum Eligibility Criteria",
+            "url": "https://www.iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%2027-29%20(1)_20261208042925.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Also requires Class X and XII at least 55% and graduation at least 60% (CA/CMA/CS 50%), and a positive scaled score in every CAT section. From the 2027-29 policy (CAT 2026)."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2027-29",
+          "category": "NC-OBC",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 55,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Kozhikode — PGP Admissions Policy and Procedure for 2027-2029 Batch, Table 1: Minimum Eligibility Criteria",
+            "url": "https://www.iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%2027-29%20(1)_20261208042925.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Also requires Class X and XII at least 55% and graduation at least 60% (CA/CMA/CS 50%), and a positive scaled score in every CAT section. From the 2027-29 policy (CAT 2026)."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2027-29",
+          "category": "SC",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 55,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Kozhikode — PGP Admissions Policy and Procedure for 2027-2029 Batch, Table 1: Minimum Eligibility Criteria",
+            "url": "https://www.iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%2027-29%20(1)_20261208042925.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Also requires Class X and XII at least 55% and graduation at least 60% (CA/CMA/CS 50%), and a positive scaled score in every CAT section. From the 2027-29 policy (CAT 2026)."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2027-29",
+          "category": "ST",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 55,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Kozhikode — PGP Admissions Policy and Procedure for 2027-2029 Batch, Table 1: Minimum Eligibility Criteria",
+            "url": "https://www.iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%2027-29%20(1)_20261208042925.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Also requires Class X and XII at least 55% and graduation at least 60% (CA/CMA/CS 50%), and a positive scaled score in every CAT section. From the 2027-29 policy (CAT 2026)."
+        }
+      ],
+      "noCutoffReason": null,
+      "lastReviewedAt": "2026-12-21",
+      "staleAfterDays": 400,
+      "notes": []
+    },
+    {
+      "slug": "iim-lucknow",
+      "name": "Indian Institute of Management Lucknow",
+      "segment": "iim",
+      "programme": "Master of Business Administration (MBA) / Post Graduate Programme in Management (PGP)",
+      "admissionBatch": "2027-29",
+      "catYear": 2026,
+      "acceptsCat": true,
+      "acceptsCatSource": {
+        "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
+        "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
+        "retrievedAt": "2026-12-19"
+      },
+      "otherExams": [],
+      "academicMinimums": null,
+      "criteria": [
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2027-29",
+          "category": "General",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 90,
+          "varc": 85,
+          "dilr": 85,
+          "qa": 85,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
+            "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "From the 2027-29 policy (CAT 2026); the minimums are unchanged from the 2026-28 policy."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2027-29",
+          "category": "EWS",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 82,
+          "varc": 77,
+          "dilr": 77,
+          "qa": 77,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
+            "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "From the 2027-29 policy (CAT 2026); the minimums are unchanged from the 2026-28 policy."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2027-29",
+          "category": "NC-OBC",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 82,
+          "varc": 77,
+          "dilr": 77,
+          "qa": 77,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
+            "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "From the 2027-29 policy (CAT 2026); the minimums are unchanged from the 2026-28 policy."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2027-29",
+          "category": "SC",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 65,
+          "varc": 55,
+          "dilr": 55,
+          "qa": 55,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
+            "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "From the 2027-29 policy (CAT 2026); the minimums are unchanged from the 2026-28 policy."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2027-29",
+          "category": "ST",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
+            "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "From the 2027-29 policy (CAT 2026); the minimums are unchanged from the 2026-28 policy."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2027-29",
+          "category": "General",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
+            "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "From the 2027-29 policy (CAT 2026); the minimums are unchanged from the 2026-28 policy."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2027-29",
+          "category": "EWS",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
+            "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "From the 2027-29 policy (CAT 2026); the minimums are unchanged from the 2026-28 policy."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2027-29",
+          "category": "NC-OBC",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
+            "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "From the 2027-29 policy (CAT 2026); the minimums are unchanged from the 2026-28 policy."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2027-29",
+          "category": "SC",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
+            "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "From the 2027-29 policy (CAT 2026); the minimums are unchanged from the 2026-28 policy."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2027-29",
+          "category": "ST",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 60,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Lucknow — Admission Policy for the MBA, MBA-ABM and MBA-SM, Academic Year 2027-29 (CAT-2026), Table 1: Minimum Sectional and Total Cut-off Percentile for Shortlisting for WAT-PI Stage",
+            "url": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "From the 2027-29 policy (CAT 2026); the minimums are unchanged from the 2026-28 policy."
+        }
+      ],
+      "noCutoffReason": null,
+      "lastReviewedAt": "2026-12-21",
+      "staleAfterDays": 400,
+      "notes": []
+    },
+    {
+      "slug": "iim-mumbai",
+      "name": "Indian Institute of Management Mumbai",
+      "segment": "iim",
+      "programme": "Master of Business Administration (MBA)",
+      "admissionBatch": "2027-29",
+      "catYear": 2026,
+      "acceptsCat": true,
+      "acceptsCatSource": {
+        "title": "IIM Mumbai - Admission Policy for the MBA Programme (Batch 2026-2028)",
+        "url": "https://iimmumbai.ac.in/admissions/assets/admission-policy-2026-MBA.pdf",
+        "retrievedAt": "2026-12-19"
+      },
+      "otherExams": [],
+      "academicMinimums": null,
+      "criteria": [
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "General",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 85,
+          "varc": 80,
+          "dilr": 80,
+          "qa": 75,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Mumbai - Admission Policy for the MBA Programme (Batch 2026-2028)",
+            "url": "https://iimmumbai.ac.in/admissions/assets/admission-policy-2026-MBA.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stage I minimum CAT 2025 percentiles to be considered for PI; 'the actual section-wise and overall percentile cut-offs may be much higher than the above-mentioned minimum percentiles'. Non-CAT: bachelor's with at least 50% (45% SC/ST/PwD). 'OPEN' recorded as General."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "NC-OBC",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 75,
+          "varc": 70,
+          "dilr": 65,
+          "qa": 65,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Mumbai - Admission Policy for the MBA Programme (Batch 2026-2028)",
+            "url": "https://iimmumbai.ac.in/admissions/assets/admission-policy-2026-MBA.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stage I minimum CAT 2025 percentiles to be considered for PI; 'the actual section-wise and overall percentile cut-offs may be much higher than the above-mentioned minimum percentiles'. Non-CAT: bachelor's with at least 50% (45% SC/ST/PwD)."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "EWS",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 75,
+          "varc": 70,
+          "dilr": 65,
+          "qa": 65,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Mumbai - Admission Policy for the MBA Programme (Batch 2026-2028)",
+            "url": "https://iimmumbai.ac.in/admissions/assets/admission-policy-2026-MBA.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stage I minimum CAT 2025 percentiles to be considered for PI; 'the actual section-wise and overall percentile cut-offs may be much higher than the above-mentioned minimum percentiles'. Non-CAT: bachelor's with at least 50% (45% SC/ST/PwD)."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "SC",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 70,
+          "varc": 65,
+          "dilr": 60,
+          "qa": 60,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Mumbai - Admission Policy for the MBA Programme (Batch 2026-2028)",
+            "url": "https://iimmumbai.ac.in/admissions/assets/admission-policy-2026-MBA.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stage I minimum CAT 2025 percentiles to be considered for PI; 'the actual section-wise and overall percentile cut-offs may be much higher than the above-mentioned minimum percentiles'. Non-CAT: bachelor's with at least 50% (45% SC/ST/PwD)."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "ST",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 65,
+          "varc": 55,
+          "dilr": 55,
+          "qa": 55,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Mumbai - Admission Policy for the MBA Programme (Batch 2026-2028)",
+            "url": "https://iimmumbai.ac.in/admissions/assets/admission-policy-2026-MBA.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stage I minimum CAT 2025 percentiles to be considered for PI; 'the actual section-wise and overall percentile cut-offs may be much higher than the above-mentioned minimum percentiles'. Non-CAT: bachelor's with at least 50% (45% SC/ST/PwD)."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "General",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 55,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Mumbai - Admission Policy for the MBA Programme (Batch 2026-2028)",
+            "url": "https://iimmumbai.ac.in/admissions/assets/admission-policy-2026-MBA.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stage I minimum CAT 2025 percentiles to be considered for PI; 'the actual section-wise and overall percentile cut-offs may be much higher than the above-mentioned minimum percentiles'. Non-CAT: bachelor's with at least 50% (45% SC/ST/PwD). PwD row published as single row; recorded under General with pwd=true."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "EWS",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 55,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Mumbai - Admission Policy for the MBA Programme (Batch 2026-2028)",
+            "url": "https://iimmumbai.ac.in/admissions/assets/admission-policy-2026-MBA.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stage I minimum CAT 2025 percentiles to be considered for PI; 'the actual section-wise and overall percentile cut-offs may be much higher than the above-mentioned minimum percentiles'. Non-CAT: bachelor's with at least 50% (45% SC/ST/PwD). PwD row published as single row; recorded under General with pwd=true."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "NC-OBC",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 55,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Mumbai - Admission Policy for the MBA Programme (Batch 2026-2028)",
+            "url": "https://iimmumbai.ac.in/admissions/assets/admission-policy-2026-MBA.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stage I minimum CAT 2025 percentiles to be considered for PI; 'the actual section-wise and overall percentile cut-offs may be much higher than the above-mentioned minimum percentiles'. Non-CAT: bachelor's with at least 50% (45% SC/ST/PwD). PwD row published as single row; recorded under General with pwd=true."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "SC",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 55,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Mumbai - Admission Policy for the MBA Programme (Batch 2026-2028)",
+            "url": "https://iimmumbai.ac.in/admissions/assets/admission-policy-2026-MBA.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stage I minimum CAT 2025 percentiles to be considered for PI; 'the actual section-wise and overall percentile cut-offs may be much higher than the above-mentioned minimum percentiles'. Non-CAT: bachelor's with at least 50% (45% SC/ST/PwD). PwD row published as single row; recorded under General with pwd=true."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "ST",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 55,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Mumbai - Admission Policy for the MBA Programme (Batch 2026-2028)",
+            "url": "https://iimmumbai.ac.in/admissions/assets/admission-policy-2026-MBA.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stage I minimum CAT 2025 percentiles to be considered for PI; 'the actual section-wise and overall percentile cut-offs may be much higher than the above-mentioned minimum percentiles'. Non-CAT: bachelor's with at least 50% (45% SC/ST/PwD). PwD row published as single row; recorded under General with pwd=true."
+        }
+      ],
+      "noCutoffReason": null,
+      "lastReviewedAt": "2026-12-21",
+      "staleAfterDays": 400,
+      "notes": [
+        "2027-29 policy not yet published; the criteria are the 2026-28 (CAT 2025) minimums."
+      ]
+    },
+    {
+      "slug": "iim-nagpur",
+      "name": "Indian Institute of Management Nagpur",
+      "segment": "iim",
+      "programme": "Master of Business Administration (MBA) / Post Graduate Programme in Management (PGP)",
+      "admissionBatch": "2027-29",
+      "catYear": 2026,
+      "acceptsCat": true,
+      "acceptsCatSource": {
+        "title": "IIM Nagpur MBA Admissions Policy 2026-28",
+        "url": "https://www.iimnagpur.ac.in/admissions/mba/admissions-policy/",
+        "retrievedAt": "2026-12-19"
+      },
+      "otherExams": [],
+      "academicMinimums": null,
+      "criteria": [
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "General",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 95,
+          "varc": 70,
+          "dilr": 70,
+          "qa": 70,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Nagpur MBA Admissions Policy 2026-28",
+            "url": "https://www.iimnagpur.ac.in/admissions/mba/admissions-policy/",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stage: shortlisting (Stage 1 eligibility for application / PI shortlist). CAT 2025. 'Only candidates with positive scores (>0) in all sections of the CAT will be considered'. No separate Class X/XII % minimum stated in the policy; PAP used in scoring."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "EWS",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 85,
+          "varc": 55,
+          "dilr": 55,
+          "qa": 55,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Nagpur MBA Admissions Policy 2026-28",
+            "url": "https://www.iimnagpur.ac.in/admissions/mba/admissions-policy/",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stage: shortlisting (Stage 1 eligibility for application / PI shortlist). CAT 2025. 'Only candidates with positive scores (>0) in all sections of the CAT will be considered'. No separate Class X/XII % minimum stated in the policy; PAP used in scoring."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "NC-OBC",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 85,
+          "varc": 55,
+          "dilr": 55,
+          "qa": 55,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Nagpur MBA Admissions Policy 2026-28",
+            "url": "https://www.iimnagpur.ac.in/admissions/mba/admissions-policy/",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stage: shortlisting (Stage 1 eligibility for application / PI shortlist). CAT 2025. 'Only candidates with positive scores (>0) in all sections of the CAT will be considered'. No separate Class X/XII % minimum stated in the policy; PAP used in scoring."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "SC",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 65,
+          "varc": 40,
+          "dilr": 40,
+          "qa": 40,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Nagpur MBA Admissions Policy 2026-28",
+            "url": "https://www.iimnagpur.ac.in/admissions/mba/admissions-policy/",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stage: shortlisting (Stage 1 eligibility for application / PI shortlist). CAT 2025. 'Only candidates with positive scores (>0) in all sections of the CAT will be considered'. No separate Class X/XII % minimum stated in the policy; PAP used in scoring."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "ST",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 40,
+          "varc": 30,
+          "dilr": 30,
+          "qa": 30,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Nagpur MBA Admissions Policy 2026-28",
+            "url": "https://www.iimnagpur.ac.in/admissions/mba/admissions-policy/",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stage: shortlisting (Stage 1 eligibility for application / PI shortlist). CAT 2025. 'Only candidates with positive scores (>0) in all sections of the CAT will be considered'. No separate Class X/XII % minimum stated in the policy; PAP used in scoring."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "General",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 25,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Nagpur MBA Admissions Policy 2026-28",
+            "url": "https://www.iimnagpur.ac.in/admissions/mba/admissions-policy/",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stage: shortlisting (Stage 1 eligibility for application / PI shortlist). CAT 2025. 'Only candidates with positive scores (>0) in all sections of the CAT will be considered'. No separate Class X/XII % minimum stated in the policy; PAP used in scoring. PwD/DAP row: the document gives a single PwD row (not split by social category); recorded here with category 'General', pwd=true."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "EWS",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 25,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Nagpur MBA Admissions Policy 2026-28",
+            "url": "https://www.iimnagpur.ac.in/admissions/mba/admissions-policy/",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stage: shortlisting (Stage 1 eligibility for application / PI shortlist). CAT 2025. 'Only candidates with positive scores (>0) in all sections of the CAT will be considered'. No separate Class X/XII % minimum stated in the policy; PAP used in scoring. PwD/DAP row: the document gives a single PwD row (not split by social category); recorded here with category 'General', pwd=true."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "NC-OBC",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 25,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Nagpur MBA Admissions Policy 2026-28",
+            "url": "https://www.iimnagpur.ac.in/admissions/mba/admissions-policy/",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stage: shortlisting (Stage 1 eligibility for application / PI shortlist). CAT 2025. 'Only candidates with positive scores (>0) in all sections of the CAT will be considered'. No separate Class X/XII % minimum stated in the policy; PAP used in scoring. PwD/DAP row: the document gives a single PwD row (not split by social category); recorded here with category 'General', pwd=true."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "SC",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 25,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Nagpur MBA Admissions Policy 2026-28",
+            "url": "https://www.iimnagpur.ac.in/admissions/mba/admissions-policy/",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stage: shortlisting (Stage 1 eligibility for application / PI shortlist). CAT 2025. 'Only candidates with positive scores (>0) in all sections of the CAT will be considered'. No separate Class X/XII % minimum stated in the policy; PAP used in scoring. PwD/DAP row: the document gives a single PwD row (not split by social category); recorded here with category 'General', pwd=true."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "ST",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 40,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 25,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Nagpur MBA Admissions Policy 2026-28",
+            "url": "https://www.iimnagpur.ac.in/admissions/mba/admissions-policy/",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stage: shortlisting (Stage 1 eligibility for application / PI shortlist). CAT 2025. 'Only candidates with positive scores (>0) in all sections of the CAT will be considered'. No separate Class X/XII % minimum stated in the policy; PAP used in scoring. PwD/DAP row: the document gives a single PwD row (not split by social category); recorded here with category 'General', pwd=true."
+        }
+      ],
+      "noCutoffReason": null,
+      "lastReviewedAt": "2026-12-21",
+      "staleAfterDays": 400,
+      "notes": [
+        "2027-29 policy not yet published; the criteria are the 2026-28 (CAT 2025) minimums."
+      ]
+    },
+    {
+      "slug": "iim-raipur",
+      "name": "Indian Institute of Management Raipur",
+      "segment": "iim",
+      "programme": "Master of Business Administration (MBA)",
+      "admissionBatch": "2027-29",
+      "catYear": 2026,
+      "acceptsCat": true,
+      "acceptsCatSource": {
+        "title": "JAP 2026 Policy (Joint Admission Process 2026 - IIM Kashipur, Raipur, Ranchi, Tiruchirappalli; coordinator IIM Raipur), v25.12.2025",
+        "url": "https://iimraipur.ac.in/wp-content/uploads/2025/12/JAP-2026-MBA-Admission-Policy-Common-v25.12.2025.pdf",
+        "retrievedAt": "2026-12-19"
+      },
+      "otherExams": [],
+      "academicMinimums": null,
+      "criteria": [
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "General",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 90,
+          "varc": 75,
+          "dilr": 75,
+          "qa": 75,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "JAP 2026 Policy (Joint Admission Process 2026 - IIM Kashipur, Raipur, Ranchi, Tiruchirappalli; coordinator IIM Raipur), v25.12.2025",
+            "url": "https://iimraipur.ac.in/wp-content/uploads/2025/12/JAP-2026-MBA-Admission-Policy-Common-v25.12.2025.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stage: JAP registration (minimum eligibility for PI-shortlisting pool). Minimums from the common JAP 2026 policy (hosted by IIM Raipur as coordinator), referenced by IIM Raipur's own MBA 2026-28 admission policy page. Academic minimums: X 60 / XII 60 / Grad 50 %. Positive scaled score required in all sections. Actual PI shortlist cut-offs (decided later and published on the JAP portal) were higher - IIM Ranchi/Trichy pages list GEN 95.25, EWS 89, NC-OBC 88.5, SC 75, ST 44, PwD 30 overall. IIM Raipur additionally requires graduation % for its merit list: GEN/EWS/NC-OBC 60, SC 50, ST 45, PwD 45."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "EWS",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 75,
+          "varc": 60,
+          "dilr": 60,
+          "qa": 60,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "JAP 2026 Policy (Joint Admission Process 2026 - IIM Kashipur, Raipur, Ranchi, Tiruchirappalli; coordinator IIM Raipur), v25.12.2025",
+            "url": "https://iimraipur.ac.in/wp-content/uploads/2025/12/JAP-2026-MBA-Admission-Policy-Common-v25.12.2025.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stage: JAP registration (minimum eligibility for PI-shortlisting pool). Minimums from the common JAP 2026 policy (hosted by IIM Raipur as coordinator), referenced by IIM Raipur's own MBA 2026-28 admission policy page. Academic minimums: X 60 / XII 60 / Grad 50 %. Positive scaled score required in all sections. Actual PI shortlist cut-offs (decided later and published on the JAP portal) were higher - IIM Ranchi/Trichy pages list GEN 95.25, EWS 89, NC-OBC 88.5, SC 75, ST 44, PwD 30 overall. IIM Raipur additionally requires graduation % for its merit list: GEN/EWS/NC-OBC 60, SC 50, ST 45, PwD 45."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "NC-OBC",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 75,
+          "varc": 60,
+          "dilr": 60,
+          "qa": 60,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "JAP 2026 Policy (Joint Admission Process 2026 - IIM Kashipur, Raipur, Ranchi, Tiruchirappalli; coordinator IIM Raipur), v25.12.2025",
+            "url": "https://iimraipur.ac.in/wp-content/uploads/2025/12/JAP-2026-MBA-Admission-Policy-Common-v25.12.2025.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stage: JAP registration (minimum eligibility for PI-shortlisting pool). Minimums from the common JAP 2026 policy (hosted by IIM Raipur as coordinator), referenced by IIM Raipur's own MBA 2026-28 admission policy page. Academic minimums: X 60 / XII 60 / Grad 50 %. Positive scaled score required in all sections. Actual PI shortlist cut-offs (decided later and published on the JAP portal) were higher - IIM Ranchi/Trichy pages list GEN 95.25, EWS 89, NC-OBC 88.5, SC 75, ST 44, PwD 30 overall. IIM Raipur additionally requires graduation % for its merit list: GEN/EWS/NC-OBC 60, SC 50, ST 45, PwD 45."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "SC",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 50,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "JAP 2026 Policy (Joint Admission Process 2026 - IIM Kashipur, Raipur, Ranchi, Tiruchirappalli; coordinator IIM Raipur), v25.12.2025",
+            "url": "https://iimraipur.ac.in/wp-content/uploads/2025/12/JAP-2026-MBA-Admission-Policy-Common-v25.12.2025.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stage: JAP registration (minimum eligibility for PI-shortlisting pool). Minimums from the common JAP 2026 policy (hosted by IIM Raipur as coordinator), referenced by IIM Raipur's own MBA 2026-28 admission policy page. Academic minimums: X 55 / XII 55 / Grad 45 %. Positive scaled score required in all sections. Actual PI shortlist cut-offs (decided later and published on the JAP portal) were higher - IIM Ranchi/Trichy pages list GEN 95.25, EWS 89, NC-OBC 88.5, SC 75, ST 44, PwD 30 overall. IIM Raipur additionally requires graduation % for its merit list: GEN/EWS/NC-OBC 60, SC 50, ST 45, PwD 45."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "ST",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 30,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 25,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "JAP 2026 Policy (Joint Admission Process 2026 - IIM Kashipur, Raipur, Ranchi, Tiruchirappalli; coordinator IIM Raipur), v25.12.2025",
+            "url": "https://iimraipur.ac.in/wp-content/uploads/2025/12/JAP-2026-MBA-Admission-Policy-Common-v25.12.2025.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stage: JAP registration (minimum eligibility for PI-shortlisting pool). Minimums from the common JAP 2026 policy (hosted by IIM Raipur as coordinator), referenced by IIM Raipur's own MBA 2026-28 admission policy page. Academic minimums: X 55 / XII 55 / Grad 45 %. Positive scaled score required in all sections. Actual PI shortlist cut-offs (decided later and published on the JAP portal) were higher - IIM Ranchi/Trichy pages list GEN 95.25, EWS 89, NC-OBC 88.5, SC 75, ST 44, PwD 30 overall. IIM Raipur additionally requires graduation % for its merit list: GEN/EWS/NC-OBC 60, SC 50, ST 45, PwD 45."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "General",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 30,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 25,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "JAP 2026 Policy (Joint Admission Process 2026 - IIM Kashipur, Raipur, Ranchi, Tiruchirappalli; coordinator IIM Raipur), v25.12.2025",
+            "url": "https://iimraipur.ac.in/wp-content/uploads/2025/12/JAP-2026-MBA-Admission-Policy-Common-v25.12.2025.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stage: JAP registration (minimum eligibility for PI-shortlisting pool). Policy has a single 'PwD' row (X 45 / XII 45 / Grad 45 %; 25/25/25 sectional; 30 total), applied here to PwD candidates of every category."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "EWS",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 30,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 25,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "JAP 2026 Policy (Joint Admission Process 2026 - IIM Kashipur, Raipur, Ranchi, Tiruchirappalli; coordinator IIM Raipur), v25.12.2025",
+            "url": "https://iimraipur.ac.in/wp-content/uploads/2025/12/JAP-2026-MBA-Admission-Policy-Common-v25.12.2025.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stage: JAP registration (minimum eligibility for PI-shortlisting pool). Policy has a single 'PwD' row (X 45 / XII 45 / Grad 45 %; 25/25/25 sectional; 30 total), applied here to PwD candidates of every category."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "NC-OBC",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 30,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 25,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "JAP 2026 Policy (Joint Admission Process 2026 - IIM Kashipur, Raipur, Ranchi, Tiruchirappalli; coordinator IIM Raipur), v25.12.2025",
+            "url": "https://iimraipur.ac.in/wp-content/uploads/2025/12/JAP-2026-MBA-Admission-Policy-Common-v25.12.2025.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stage: JAP registration (minimum eligibility for PI-shortlisting pool). Policy has a single 'PwD' row (X 45 / XII 45 / Grad 45 %; 25/25/25 sectional; 30 total), applied here to PwD candidates of every category."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "SC",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 30,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 25,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "JAP 2026 Policy (Joint Admission Process 2026 - IIM Kashipur, Raipur, Ranchi, Tiruchirappalli; coordinator IIM Raipur), v25.12.2025",
+            "url": "https://iimraipur.ac.in/wp-content/uploads/2025/12/JAP-2026-MBA-Admission-Policy-Common-v25.12.2025.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stage: JAP registration (minimum eligibility for PI-shortlisting pool). Policy has a single 'PwD' row (X 45 / XII 45 / Grad 45 %; 25/25/25 sectional; 30 total), applied here to PwD candidates of every category."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "ST",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 30,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 25,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "JAP 2026 Policy (Joint Admission Process 2026 - IIM Kashipur, Raipur, Ranchi, Tiruchirappalli; coordinator IIM Raipur), v25.12.2025",
+            "url": "https://iimraipur.ac.in/wp-content/uploads/2025/12/JAP-2026-MBA-Admission-Policy-Common-v25.12.2025.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stage: JAP registration (minimum eligibility for PI-shortlisting pool). Policy has a single 'PwD' row (X 45 / XII 45 / Grad 45 %; 25/25/25 sectional; 30 total), applied here to PwD candidates of every category."
+        }
+      ],
+      "noCutoffReason": null,
+      "lastReviewedAt": "2026-12-21",
+      "staleAfterDays": 400,
+      "notes": [
+        "2027-29 policy not yet published; the criteria are the 2026-28 (CAT 2025) minimums."
+      ]
+    },
+    {
+      "slug": "iim-ranchi",
+      "name": "Indian Institute of Management Ranchi",
+      "segment": "iim",
+      "programme": "Master of Business Administration (MBA) - Two-Year Post Graduate Programme in Management",
+      "admissionBatch": "2027-29",
+      "catYear": 2026,
+      "acceptsCat": true,
+      "acceptsCatSource": {
+        "title": "IIM Ranchi - Common Admission Criteria for Two-Year PGP in Management (MBA, MBA-BA, MBA-HRM) 2026-28 for admission through JAP",
+        "url": "https://iimranchi.ac.in/media/2026/04/Admission-Criteria-2026.pdf",
+        "retrievedAt": "2026-12-19"
+      },
+      "otherExams": [],
+      "academicMinimums": null,
+      "criteria": [
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "General",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 95.25,
+          "varc": 75,
+          "dilr": 75,
+          "qa": 75,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Ranchi - Common Admission Criteria for Two-Year PGP in Management (MBA, MBA-BA, MBA-HRM) 2026-28 for admission through JAP",
+            "url": "https://iimranchi.ac.in/media/2026/04/Admission-Criteria-2026.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "'The CAT cut-off percentile scores for consideration for admission to IIM Ranchi' (initial shortlisting for PI via JAP 2026); positive scaled score required in each section; 'every eligible candidate as per Table1 may not find a place in the shortlist'. Lower JAP 2026 registration minimums also apply (GEN 90/75s, EWS & NC-OBC 75/60s, SC 50/45s, ST 30/25s, PwD 30/25s) with academic minimums Class X/XII 60% and graduation 50% (SC/ST: 55/55/45; PwD 45/45/45)."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "EWS",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 89,
+          "varc": 60,
+          "dilr": 60,
+          "qa": 60,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Ranchi - Common Admission Criteria for Two-Year PGP in Management (MBA, MBA-BA, MBA-HRM) 2026-28 for admission through JAP",
+            "url": "https://iimranchi.ac.in/media/2026/04/Admission-Criteria-2026.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "'The CAT cut-off percentile scores for consideration for admission to IIM Ranchi' (initial shortlisting for PI via JAP 2026); positive scaled score required in each section; 'every eligible candidate as per Table1 may not find a place in the shortlist'. Lower JAP 2026 registration minimums also apply (GEN 90/75s, EWS & NC-OBC 75/60s, SC 50/45s, ST 30/25s, PwD 30/25s) with academic minimums Class X/XII 60% and graduation 50% (SC/ST: 55/55/45; PwD 45/45/45)."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "NC-OBC",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 88.5,
+          "varc": 60,
+          "dilr": 60,
+          "qa": 60,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Ranchi - Common Admission Criteria for Two-Year PGP in Management (MBA, MBA-BA, MBA-HRM) 2026-28 for admission through JAP",
+            "url": "https://iimranchi.ac.in/media/2026/04/Admission-Criteria-2026.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "'The CAT cut-off percentile scores for consideration for admission to IIM Ranchi' (initial shortlisting for PI via JAP 2026); positive scaled score required in each section; 'every eligible candidate as per Table1 may not find a place in the shortlist'. Lower JAP 2026 registration minimums also apply (GEN 90/75s, EWS & NC-OBC 75/60s, SC 50/45s, ST 30/25s, PwD 30/25s) with academic minimums Class X/XII 60% and graduation 50% (SC/ST: 55/55/45; PwD 45/45/45)."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "SC",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 75,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Ranchi - Common Admission Criteria for Two-Year PGP in Management (MBA, MBA-BA, MBA-HRM) 2026-28 for admission through JAP",
+            "url": "https://iimranchi.ac.in/media/2026/04/Admission-Criteria-2026.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "'The CAT cut-off percentile scores for consideration for admission to IIM Ranchi' (initial shortlisting for PI via JAP 2026); positive scaled score required in each section; 'every eligible candidate as per Table1 may not find a place in the shortlist'. Lower JAP 2026 registration minimums also apply (GEN 90/75s, EWS & NC-OBC 75/60s, SC 50/45s, ST 30/25s, PwD 30/25s) with academic minimums Class X/XII 60% and graduation 50% (SC/ST: 55/55/45; PwD 45/45/45)."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "ST",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 44,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 25,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Ranchi - Common Admission Criteria for Two-Year PGP in Management (MBA, MBA-BA, MBA-HRM) 2026-28 for admission through JAP",
+            "url": "https://iimranchi.ac.in/media/2026/04/Admission-Criteria-2026.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "'The CAT cut-off percentile scores for consideration for admission to IIM Ranchi' (initial shortlisting for PI via JAP 2026); positive scaled score required in each section; 'every eligible candidate as per Table1 may not find a place in the shortlist'. Lower JAP 2026 registration minimums also apply (GEN 90/75s, EWS & NC-OBC 75/60s, SC 50/45s, ST 30/25s, PwD 30/25s) with academic minimums Class X/XII 60% and graduation 50% (SC/ST: 55/55/45; PwD 45/45/45)."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "General",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 30,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 25,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Ranchi - Common Admission Criteria for Two-Year PGP in Management (MBA, MBA-BA, MBA-HRM) 2026-28 for admission through JAP",
+            "url": "https://iimranchi.ac.in/media/2026/04/Admission-Criteria-2026.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Single 'PwD' row applied to PwD candidates of every category. 'The CAT cut-off percentile scores for consideration for admission to IIM Ranchi' (initial shortlisting for PI via JAP 2026); positive scaled score required in each section; 'every eligible candidate as per Table1 may not find a place in the shortlist'. Lower JAP 2026 registration minimums also apply (GEN 90/75s, EWS & NC-OBC 75/60s, SC 50/45s, ST 30/25s, PwD 30/25s) with academic minimums Class X/XII 60% and graduation 50% (SC/ST: 55/55/45; PwD 45/45/45)."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "EWS",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 30,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 25,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Ranchi - Common Admission Criteria for Two-Year PGP in Management (MBA, MBA-BA, MBA-HRM) 2026-28 for admission through JAP",
+            "url": "https://iimranchi.ac.in/media/2026/04/Admission-Criteria-2026.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Single 'PwD' row applied to PwD candidates of every category. 'The CAT cut-off percentile scores for consideration for admission to IIM Ranchi' (initial shortlisting for PI via JAP 2026); positive scaled score required in each section; 'every eligible candidate as per Table1 may not find a place in the shortlist'. Lower JAP 2026 registration minimums also apply (GEN 90/75s, EWS & NC-OBC 75/60s, SC 50/45s, ST 30/25s, PwD 30/25s) with academic minimums Class X/XII 60% and graduation 50% (SC/ST: 55/55/45; PwD 45/45/45)."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "NC-OBC",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 30,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 25,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Ranchi - Common Admission Criteria for Two-Year PGP in Management (MBA, MBA-BA, MBA-HRM) 2026-28 for admission through JAP",
+            "url": "https://iimranchi.ac.in/media/2026/04/Admission-Criteria-2026.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Single 'PwD' row applied to PwD candidates of every category. 'The CAT cut-off percentile scores for consideration for admission to IIM Ranchi' (initial shortlisting for PI via JAP 2026); positive scaled score required in each section; 'every eligible candidate as per Table1 may not find a place in the shortlist'. Lower JAP 2026 registration minimums also apply (GEN 90/75s, EWS & NC-OBC 75/60s, SC 50/45s, ST 30/25s, PwD 30/25s) with academic minimums Class X/XII 60% and graduation 50% (SC/ST: 55/55/45; PwD 45/45/45)."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "SC",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 30,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 25,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Ranchi - Common Admission Criteria for Two-Year PGP in Management (MBA, MBA-BA, MBA-HRM) 2026-28 for admission through JAP",
+            "url": "https://iimranchi.ac.in/media/2026/04/Admission-Criteria-2026.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Single 'PwD' row applied to PwD candidates of every category. 'The CAT cut-off percentile scores for consideration for admission to IIM Ranchi' (initial shortlisting for PI via JAP 2026); positive scaled score required in each section; 'every eligible candidate as per Table1 may not find a place in the shortlist'. Lower JAP 2026 registration minimums also apply (GEN 90/75s, EWS & NC-OBC 75/60s, SC 50/45s, ST 30/25s, PwD 30/25s) with academic minimums Class X/XII 60% and graduation 50% (SC/ST: 55/55/45; PwD 45/45/45)."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "ST",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 30,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 25,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Ranchi - Common Admission Criteria for Two-Year PGP in Management (MBA, MBA-BA, MBA-HRM) 2026-28 for admission through JAP",
+            "url": "https://iimranchi.ac.in/media/2026/04/Admission-Criteria-2026.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Single 'PwD' row applied to PwD candidates of every category. 'The CAT cut-off percentile scores for consideration for admission to IIM Ranchi' (initial shortlisting for PI via JAP 2026); positive scaled score required in each section; 'every eligible candidate as per Table1 may not find a place in the shortlist'. Lower JAP 2026 registration minimums also apply (GEN 90/75s, EWS & NC-OBC 75/60s, SC 50/45s, ST 30/25s, PwD 30/25s) with academic minimums Class X/XII 60% and graduation 50% (SC/ST: 55/55/45; PwD 45/45/45)."
+        }
+      ],
+      "noCutoffReason": null,
+      "lastReviewedAt": "2026-12-21",
+      "staleAfterDays": 400,
+      "notes": [
+        "2027-29 policy not yet published; the criteria are the 2026-28 (CAT 2025) minimums."
+      ]
+    },
+    {
+      "slug": "iim-rohtak",
+      "name": "Indian Institute of Management Rohtak",
+      "segment": "iim",
+      "programme": "Post Graduate Programme in Management (PGP) - Master of Business Administration",
+      "admissionBatch": "2027-29",
+      "catYear": 2026,
+      "acceptsCat": true,
+      "acceptsCatSource": {
+        "title": "IIM Rohtak - Master of Business Administration, Post Graduate Programme in Management (PGP) Prospectus 2026-28 (PGP-17), incl. Admission Process for PGP Batch 17",
+        "url": "https://www.iimrohtak.ac.in/panel/assets/images/prospectus/17038426332257.pdf",
+        "retrievedAt": "2026-12-19"
+      },
+      "otherExams": [],
+      "academicMinimums": null,
+      "criteria": [
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "General",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 97,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Rohtak - Master of Business Administration, Post Graduate Programme in Management (PGP) Prospectus 2026-28 (PGP-17), incl. Admission Process for PGP Batch 17",
+            "url": "https://www.iimrohtak.ac.in/panel/assets/images/prospectus/17038426332257.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stage: registration/PI-eligibility. Minimum aggregate CAT 2025 percentile for registration (Stage I); policy note: 'Meeting minimum eligibility criteria does not ensure that the candidate is shortlisted for the Personal Interview (PI) Process.' No sectional minimums stated. Non-CAT: the prospectus does not state Class X/XII/graduation minimums (CAT's own bachelor's-degree eligibility applies)."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "EWS",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 93,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Rohtak - Master of Business Administration, Post Graduate Programme in Management (PGP) Prospectus 2026-28 (PGP-17), incl. Admission Process for PGP Batch 17",
+            "url": "https://www.iimrohtak.ac.in/panel/assets/images/prospectus/17038426332257.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stage: registration/PI-eligibility. Minimum aggregate CAT 2025 percentile for registration (Stage I); policy note: 'Meeting minimum eligibility criteria does not ensure that the candidate is shortlisted for the Personal Interview (PI) Process.' No sectional minimums stated. Non-CAT: the prospectus does not state Class X/XII/graduation minimums (CAT's own bachelor's-degree eligibility applies)."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "NC-OBC",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 83,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Rohtak - Master of Business Administration, Post Graduate Programme in Management (PGP) Prospectus 2026-28 (PGP-17), incl. Admission Process for PGP Batch 17",
+            "url": "https://www.iimrohtak.ac.in/panel/assets/images/prospectus/17038426332257.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stage: registration/PI-eligibility. Minimum aggregate CAT 2025 percentile for registration (Stage I); policy note: 'Meeting minimum eligibility criteria does not ensure that the candidate is shortlisted for the Personal Interview (PI) Process.' No sectional minimums stated. Non-CAT: the prospectus does not state Class X/XII/graduation minimums (CAT's own bachelor's-degree eligibility applies)."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "SC",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 60,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Rohtak - Master of Business Administration, Post Graduate Programme in Management (PGP) Prospectus 2026-28 (PGP-17), incl. Admission Process for PGP Batch 17",
+            "url": "https://www.iimrohtak.ac.in/panel/assets/images/prospectus/17038426332257.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stage: registration/PI-eligibility. Minimum aggregate CAT 2025 percentile for registration (Stage I); policy note: 'Meeting minimum eligibility criteria does not ensure that the candidate is shortlisted for the Personal Interview (PI) Process.' No sectional minimums stated. Non-CAT: the prospectus does not state Class X/XII/graduation minimums (CAT's own bachelor's-degree eligibility applies)."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "ST",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 50,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Rohtak - Master of Business Administration, Post Graduate Programme in Management (PGP) Prospectus 2026-28 (PGP-17), incl. Admission Process for PGP Batch 17",
+            "url": "https://www.iimrohtak.ac.in/panel/assets/images/prospectus/17038426332257.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stage: registration/PI-eligibility. Minimum aggregate CAT 2025 percentile for registration (Stage I); policy note: 'Meeting minimum eligibility criteria does not ensure that the candidate is shortlisted for the Personal Interview (PI) Process.' No sectional minimums stated. Non-CAT: the prospectus does not state Class X/XII/graduation minimums (CAT's own bachelor's-degree eligibility applies)."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "General",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 87,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Rohtak - Master of Business Administration, Post Graduate Programme in Management (PGP) Prospectus 2026-28 (PGP-17), incl. Admission Process for PGP Batch 17",
+            "url": "https://www.iimrohtak.ac.in/panel/assets/images/prospectus/17038426332257.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stage: registration/PI-eligibility. DAP-General row. Minimum aggregate CAT 2025 percentile for registration (Stage I); policy note: 'Meeting minimum eligibility criteria does not ensure that the candidate is shortlisted for the Personal Interview (PI) Process.' No sectional minimums stated. Non-CAT: the prospectus does not state Class X/XII/graduation minimums (CAT's own bachelor's-degree eligibility applies)."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "EWS",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 83,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Rohtak - Master of Business Administration, Post Graduate Programme in Management (PGP) Prospectus 2026-28 (PGP-17), incl. Admission Process for PGP Batch 17",
+            "url": "https://www.iimrohtak.ac.in/panel/assets/images/prospectus/17038426332257.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stage: registration/PI-eligibility. DAP-EWS row. Minimum aggregate CAT 2025 percentile for registration (Stage I); policy note: 'Meeting minimum eligibility criteria does not ensure that the candidate is shortlisted for the Personal Interview (PI) Process.' No sectional minimums stated. Non-CAT: the prospectus does not state Class X/XII/graduation minimums (CAT's own bachelor's-degree eligibility applies)."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "NC-OBC",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 73,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Rohtak - Master of Business Administration, Post Graduate Programme in Management (PGP) Prospectus 2026-28 (PGP-17), incl. Admission Process for PGP Batch 17",
+            "url": "https://www.iimrohtak.ac.in/panel/assets/images/prospectus/17038426332257.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stage: registration/PI-eligibility. DAP-NC-OBC row. Minimum aggregate CAT 2025 percentile for registration (Stage I); policy note: 'Meeting minimum eligibility criteria does not ensure that the candidate is shortlisted for the Personal Interview (PI) Process.' No sectional minimums stated. Non-CAT: the prospectus does not state Class X/XII/graduation minimums (CAT's own bachelor's-degree eligibility applies)."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "SC",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 50,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Rohtak - Master of Business Administration, Post Graduate Programme in Management (PGP) Prospectus 2026-28 (PGP-17), incl. Admission Process for PGP Batch 17",
+            "url": "https://www.iimrohtak.ac.in/panel/assets/images/prospectus/17038426332257.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stage: registration/PI-eligibility. DAP-SC row. Minimum aggregate CAT 2025 percentile for registration (Stage I); policy note: 'Meeting minimum eligibility criteria does not ensure that the candidate is shortlisted for the Personal Interview (PI) Process.' No sectional minimums stated. Non-CAT: the prospectus does not state Class X/XII/graduation minimums (CAT's own bachelor's-degree eligibility applies)."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "ST",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 40,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Rohtak - Master of Business Administration, Post Graduate Programme in Management (PGP) Prospectus 2026-28 (PGP-17), incl. Admission Process for PGP Batch 17",
+            "url": "https://www.iimrohtak.ac.in/panel/assets/images/prospectus/17038426332257.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stage: registration/PI-eligibility. DAP-ST row. Minimum aggregate CAT 2025 percentile for registration (Stage I); policy note: 'Meeting minimum eligibility criteria does not ensure that the candidate is shortlisted for the Personal Interview (PI) Process.' No sectional minimums stated. Non-CAT: the prospectus does not state Class X/XII/graduation minimums (CAT's own bachelor's-degree eligibility applies)."
+        }
+      ],
+      "noCutoffReason": null,
+      "lastReviewedAt": "2026-12-21",
+      "staleAfterDays": 400,
+      "notes": [
+        "2027-29 policy not yet published; the criteria are the 2026-28 (CAT 2025) minimums."
+      ]
+    },
+    {
+      "slug": "iim-sambalpur",
+      "name": "Indian Institute of Management Sambalpur",
+      "segment": "iim",
+      "programme": "Master of Business Administration (MBA)",
+      "admissionBatch": "2027-29",
+      "catYear": 2026,
+      "acceptsCat": true,
+      "acceptsCatSource": {
+        "title": "IIM Sambalpur - Admission Policy for 12th Batch of MBA (2026-28) (revised Jan 2026 upload)",
+        "url": "https://iimsambalpur.ac.in/wp-content/uploads/2026/01/MBA-2026-28-Admission-Policy-1.pdf",
+        "retrievedAt": "2026-12-19"
+      },
+      "otherExams": [],
+      "academicMinimums": null,
+      "criteria": [
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "EWS",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 80,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Sambalpur - Admission Policy for 12th Batch of MBA (2026-28) (revised Jan 2026 upload)",
+            "url": "https://iimsambalpur.ac.in/wp-content/uploads/2026/01/MBA-2026-28-Admission-Policy-1.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stage 1 CAT 2025 shortlist (overall percentile only): 'there will be no specific sectional percentile cut-off, only candidates obtaining a positive (greater than zero) scaled score in all the sections of CAT 2025 will be considered'. Policy says minimums may be changed later. Non-CAT: Class X/XII/graduation are Pre-PI scoring components (no minimum % beyond CAT eligibility)."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "NC-OBC",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 75,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Sambalpur - Admission Policy for 12th Batch of MBA (2026-28) (revised Jan 2026 upload)",
+            "url": "https://iimsambalpur.ac.in/wp-content/uploads/2026/01/MBA-2026-28-Admission-Policy-1.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stage 1 CAT 2025 shortlist (overall percentile only): 'there will be no specific sectional percentile cut-off, only candidates obtaining a positive (greater than zero) scaled score in all the sections of CAT 2025 will be considered'. Policy says minimums may be changed later. Non-CAT: Class X/XII/graduation are Pre-PI scoring components (no minimum % beyond CAT eligibility)."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "SC",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 55,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Sambalpur - Admission Policy for 12th Batch of MBA (2026-28) (revised Jan 2026 upload)",
+            "url": "https://iimsambalpur.ac.in/wp-content/uploads/2026/01/MBA-2026-28-Admission-Policy-1.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stage 1 CAT 2025 shortlist (overall percentile only): 'there will be no specific sectional percentile cut-off, only candidates obtaining a positive (greater than zero) scaled score in all the sections of CAT 2025 will be considered'. Policy says minimums may be changed later. Non-CAT: Class X/XII/graduation are Pre-PI scoring components (no minimum % beyond CAT eligibility)."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "ST",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 40,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Sambalpur - Admission Policy for 12th Batch of MBA (2026-28) (revised Jan 2026 upload)",
+            "url": "https://iimsambalpur.ac.in/wp-content/uploads/2026/01/MBA-2026-28-Admission-Policy-1.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stage 1 CAT 2025 shortlist (overall percentile only): 'there will be no specific sectional percentile cut-off, only candidates obtaining a positive (greater than zero) scaled score in all the sections of CAT 2025 will be considered'. Policy says minimums may be changed later. Non-CAT: Class X/XII/graduation are Pre-PI scoring components (no minimum % beyond CAT eligibility)."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "General",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 40,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Sambalpur - Admission Policy for 12th Batch of MBA (2026-28) (revised Jan 2026 upload)",
+            "url": "https://iimsambalpur.ac.in/wp-content/uploads/2026/01/MBA-2026-28-Admission-Policy-1.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stage 1 CAT 2025 shortlist (overall percentile only): 'there will be no specific sectional percentile cut-off, only candidates obtaining a positive (greater than zero) scaled score in all the sections of CAT 2025 will be considered'. Policy says minimums may be changed later. Non-CAT: Class X/XII/graduation are Pre-PI scoring components (no minimum % beyond CAT eligibility). DAP (Differently Abled Persons) row published as a single row; recorded under General with pwd=true."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "EWS",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 40,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Sambalpur - Admission Policy for 12th Batch of MBA (2026-28) (revised Jan 2026 upload)",
+            "url": "https://iimsambalpur.ac.in/wp-content/uploads/2026/01/MBA-2026-28-Admission-Policy-1.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stage 1 CAT 2025 shortlist (overall percentile only): 'there will be no specific sectional percentile cut-off, only candidates obtaining a positive (greater than zero) scaled score in all the sections of CAT 2025 will be considered'. Policy says minimums may be changed later. Non-CAT: Class X/XII/graduation are Pre-PI scoring components (no minimum % beyond CAT eligibility). DAP (Differently Abled Persons) row published as a single row; recorded under General with pwd=true."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "NC-OBC",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 40,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Sambalpur - Admission Policy for 12th Batch of MBA (2026-28) (revised Jan 2026 upload)",
+            "url": "https://iimsambalpur.ac.in/wp-content/uploads/2026/01/MBA-2026-28-Admission-Policy-1.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stage 1 CAT 2025 shortlist (overall percentile only): 'there will be no specific sectional percentile cut-off, only candidates obtaining a positive (greater than zero) scaled score in all the sections of CAT 2025 will be considered'. Policy says minimums may be changed later. Non-CAT: Class X/XII/graduation are Pre-PI scoring components (no minimum % beyond CAT eligibility). DAP (Differently Abled Persons) row published as a single row; recorded under General with pwd=true."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "SC",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 40,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Sambalpur - Admission Policy for 12th Batch of MBA (2026-28) (revised Jan 2026 upload)",
+            "url": "https://iimsambalpur.ac.in/wp-content/uploads/2026/01/MBA-2026-28-Admission-Policy-1.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stage 1 CAT 2025 shortlist (overall percentile only): 'there will be no specific sectional percentile cut-off, only candidates obtaining a positive (greater than zero) scaled score in all the sections of CAT 2025 will be considered'. Policy says minimums may be changed later. Non-CAT: Class X/XII/graduation are Pre-PI scoring components (no minimum % beyond CAT eligibility). DAP (Differently Abled Persons) row published as a single row; recorded under General with pwd=true."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "ST",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 40,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Sambalpur - Admission Policy for 12th Batch of MBA (2026-28) (revised Jan 2026 upload)",
+            "url": "https://iimsambalpur.ac.in/wp-content/uploads/2026/01/MBA-2026-28-Admission-Policy-1.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stage 1 CAT 2025 shortlist (overall percentile only): 'there will be no specific sectional percentile cut-off, only candidates obtaining a positive (greater than zero) scaled score in all the sections of CAT 2025 will be considered'. Policy says minimums may be changed later. Non-CAT: Class X/XII/graduation are Pre-PI scoring components (no minimum % beyond CAT eligibility). DAP (Differently Abled Persons) row published as a single row; recorded under General with pwd=true."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "General",
+          "pwd": false,
+          "gender": "Male",
+          "minWorkExMonths": null,
+          "overall": 90,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Sambalpur - Admission Policy for 12th Batch of MBA (2026-28) (revised Jan 2026 upload)",
+            "url": "https://iimsambalpur.ac.in/wp-content/uploads/2026/01/MBA-2026-28-Admission-Policy-1.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stage 1 CAT 2025 shortlist (overall percentile only): 'there will be no specific sectional percentile cut-off, only candidates obtaining a positive (greater than zero) scaled score in all the sections of CAT 2025 will be considered'. Policy says minimums may be changed later. Non-CAT: Class X/XII/graduation are Pre-PI scoring components (no minimum % beyond CAT eligibility). General minimum is 85 for female candidates and for male candidates with >=1 year relevant work experience. Female row (85)."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "General",
+          "pwd": false,
+          "gender": "Male",
+          "minWorkExMonths": 12,
+          "overall": 85,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Sambalpur - Admission Policy for 12th Batch of MBA (2026-28) (revised Jan 2026 upload)",
+            "url": "https://iimsambalpur.ac.in/wp-content/uploads/2026/01/MBA-2026-28-Admission-Policy-1.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stage 1 CAT 2025 shortlist (overall percentile only): 'there will be no specific sectional percentile cut-off, only candidates obtaining a positive (greater than zero) scaled score in all the sections of CAT 2025 will be considered'. Policy says minimums may be changed later. Non-CAT: Class X/XII/graduation are Pre-PI scoring components (no minimum % beyond CAT eligibility). General minimum is 85 for female candidates and for male candidates with >=1 year relevant work experience. Female row (85)."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "General",
+          "pwd": false,
+          "gender": "Female",
+          "minWorkExMonths": null,
+          "overall": 85,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Sambalpur - Admission Policy for 12th Batch of MBA (2026-28) (revised Jan 2026 upload)",
+            "url": "https://iimsambalpur.ac.in/wp-content/uploads/2026/01/MBA-2026-28-Admission-Policy-1.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stage 1 CAT 2025 shortlist (overall percentile only): 'there will be no specific sectional percentile cut-off, only candidates obtaining a positive (greater than zero) scaled score in all the sections of CAT 2025 will be considered'. Policy says minimums may be changed later. Non-CAT: Class X/XII/graduation are Pre-PI scoring components (no minimum % beyond CAT eligibility). General minimum is 85 for female candidates and for male candidates with >=1 year relevant work experience. Female row (85)."
+        }
+      ],
+      "noCutoffReason": null,
+      "lastReviewedAt": "2026-12-21",
+      "staleAfterDays": 400,
+      "notes": [
+        "2027-29 policy not yet published; the criteria are the 2026-28 (CAT 2025) minimums.",
+        "IIM Sambalpur's General minimum is 90 overall for men, lowered to 85 for men with at least one year (12 months) of relevant work experience (paid, full-time, after graduation; internships and articleship do not count) and for all women. The policy does not mention transgender candidates, so no General minimum is shown for them."
+      ]
+    },
+    {
+      "slug": "iim-shillong",
+      "name": "Indian Institute of Management Shillong",
+      "segment": "iim",
+      "programme": "Post Graduate Program (PGP) - two-year full-time MBA",
+      "admissionBatch": "2027-29",
+      "catYear": 2026,
+      "acceptsCat": true,
+      "acceptsCatSource": {
+        "title": "IIM Shillong - PGP (2026-28) Admissions Process",
+        "url": "https://www.iimshillong.ac.in/wp-content/uploads/2026/01/PGP-2026-28-Admission-Process.pdf",
+        "retrievedAt": "2026-12-19"
+      },
+      "otherExams": [],
+      "academicMinimums": null,
+      "criteria": [
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "General",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": null,
+          "varc": 75,
+          "dilr": 75,
+          "qa": 75,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Shillong - PGP (2026-28) Admissions Process",
+            "url": "https://www.iimshillong.ac.in/wp-content/uploads/2026/01/PGP-2026-28-Admission-Process.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Policy category is 'OTHERS (OT)'. Sectional minimums only; the policy states no minimum overall CAT percentile (shortlisting is then by Composite Score = 65% overall CAT percentile + 35% NARS, by academic discipline/category/gender). Non-CAT: Class X/XII/graduation % feed the application rating score, not a hard cutoff in this document."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "EWS",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": null,
+          "varc": 75,
+          "dilr": 75,
+          "qa": 75,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Shillong - PGP (2026-28) Admissions Process",
+            "url": "https://www.iimshillong.ac.in/wp-content/uploads/2026/01/PGP-2026-28-Admission-Process.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Sectional minimums only; the policy states no minimum overall CAT percentile (shortlisting is then by Composite Score = 65% overall CAT percentile + 35% NARS, by academic discipline/category/gender). Non-CAT: Class X/XII/graduation % feed the application rating score, not a hard cutoff in this document."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "SC",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": null,
+          "varc": 60,
+          "dilr": 60,
+          "qa": 60,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Shillong - PGP (2026-28) Admissions Process",
+            "url": "https://www.iimshillong.ac.in/wp-content/uploads/2026/01/PGP-2026-28-Admission-Process.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Sectional minimums only; the policy states no minimum overall CAT percentile (shortlisting is then by Composite Score = 65% overall CAT percentile + 35% NARS, by academic discipline/category/gender). Non-CAT: Class X/XII/graduation % feed the application rating score, not a hard cutoff in this document."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "ST",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": null,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Shillong - PGP (2026-28) Admissions Process",
+            "url": "https://www.iimshillong.ac.in/wp-content/uploads/2026/01/PGP-2026-28-Admission-Process.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Sectional minimums only; the policy states no minimum overall CAT percentile (shortlisting is then by Composite Score = 65% overall CAT percentile + 35% NARS, by academic discipline/category/gender). Non-CAT: Class X/XII/graduation % feed the application rating score, not a hard cutoff in this document."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "General",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": null,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Shillong - PGP (2026-28) Admissions Process",
+            "url": "https://www.iimshillong.ac.in/wp-content/uploads/2026/01/PGP-2026-28-Admission-Process.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Policy has a single 'DA (D)' (Differently Abled) row, applied here to DA candidates of every category. Sectional minimums only; the policy states no minimum overall CAT percentile (shortlisting is then by Composite Score = 65% overall CAT percentile + 35% NARS, by academic discipline/category/gender). Non-CAT: Class X/XII/graduation % feed the application rating score, not a hard cutoff in this document."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "EWS",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": null,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Shillong - PGP (2026-28) Admissions Process",
+            "url": "https://www.iimshillong.ac.in/wp-content/uploads/2026/01/PGP-2026-28-Admission-Process.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Policy has a single 'DA (D)' (Differently Abled) row, applied here to DA candidates of every category. Sectional minimums only; the policy states no minimum overall CAT percentile (shortlisting is then by Composite Score = 65% overall CAT percentile + 35% NARS, by academic discipline/category/gender). Non-CAT: Class X/XII/graduation % feed the application rating score, not a hard cutoff in this document."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "NC-OBC",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": null,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Shillong - PGP (2026-28) Admissions Process",
+            "url": "https://www.iimshillong.ac.in/wp-content/uploads/2026/01/PGP-2026-28-Admission-Process.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Policy has a single 'DA (D)' (Differently Abled) row, applied here to DA candidates of every category. Sectional minimums only; the policy states no minimum overall CAT percentile (shortlisting is then by Composite Score = 65% overall CAT percentile + 35% NARS, by academic discipline/category/gender). Non-CAT: Class X/XII/graduation % feed the application rating score, not a hard cutoff in this document."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "SC",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": null,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Shillong - PGP (2026-28) Admissions Process",
+            "url": "https://www.iimshillong.ac.in/wp-content/uploads/2026/01/PGP-2026-28-Admission-Process.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Policy has a single 'DA (D)' (Differently Abled) row, applied here to DA candidates of every category. Sectional minimums only; the policy states no minimum overall CAT percentile (shortlisting is then by Composite Score = 65% overall CAT percentile + 35% NARS, by academic discipline/category/gender). Non-CAT: Class X/XII/graduation % feed the application rating score, not a hard cutoff in this document."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "ST",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": null,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Shillong - PGP (2026-28) Admissions Process",
+            "url": "https://www.iimshillong.ac.in/wp-content/uploads/2026/01/PGP-2026-28-Admission-Process.pdf",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Policy has a single 'DA (D)' (Differently Abled) row, applied here to DA candidates of every category. Sectional minimums only; the policy states no minimum overall CAT percentile (shortlisting is then by Composite Score = 65% overall CAT percentile + 35% NARS, by academic discipline/category/gender). Non-CAT: Class X/XII/graduation % feed the application rating score, not a hard cutoff in this document."
+        }
+      ],
+      "noCutoffReason": null,
+      "lastReviewedAt": "2026-12-21",
+      "staleAfterDays": 400,
+      "notes": [
+        "2027-29 policy not yet published; the criteria are the 2026-28 (CAT 2025) minimums.",
+        "IIM Shillong's 2026-28 policy sets sectional minimums only (no overall minimum) and has no NC-OBC row."
+      ]
+    },
+    {
+      "slug": "iim-sirmaur",
+      "name": "Indian Institute of Management Sirmaur",
+      "segment": "iim",
+      "programme": "Master of Business Administration (MBA)",
+      "admissionBatch": "2027-29",
+      "catYear": 2026,
+      "acceptsCat": true,
+      "acceptsCatSource": {
+        "title": "IIM Sirmaur - MBA Admission Policy 2026 (AY 2026-28), incl. 'MBA (CAP 2026) Cut Off' table",
+        "url": "https://admissions.iimsirmaur.ac.in/mba-admissions-policy-2026",
+        "retrievedAt": "2026-12-19"
+      },
+      "otherExams": [],
+      "academicMinimums": null,
+      "criteria": [
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "General",
+          "pwd": false,
+          "gender": "Male",
+          "minWorkExMonths": null,
+          "overall": 90,
+          "varc": 65,
+          "dilr": 65,
+          "qa": 65,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Sirmaur - MBA Admission Policy 2026 (AY 2026-28), incl. 'MBA (CAP 2026) Cut Off' table",
+            "url": "https://admissions.iimsirmaur.ac.in/mba-admissions-policy-2026",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "CAP 2026 PI shortlisting cut-offs (CAT 2025), decided at CAP Directors' meeting and notified on institute website. Column order VARC, DILR, QA, Overall. Male row."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "General",
+          "pwd": false,
+          "gender": "Female",
+          "minWorkExMonths": null,
+          "overall": 85,
+          "varc": 65,
+          "dilr": 65,
+          "qa": 65,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Sirmaur - MBA Admission Policy 2026 (AY 2026-28), incl. 'MBA (CAP 2026) Cut Off' table",
+            "url": "https://admissions.iimsirmaur.ac.in/mba-admissions-policy-2026",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "CAP 2026 PI shortlisting cut-offs (CAT 2025), decided at CAP Directors' meeting and notified on institute website. Column order VARC, DILR, QA, Overall. Female row."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "EWS",
+          "pwd": false,
+          "gender": "Male",
+          "minWorkExMonths": null,
+          "overall": 75,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Sirmaur - MBA Admission Policy 2026 (AY 2026-28), incl. 'MBA (CAP 2026) Cut Off' table",
+            "url": "https://admissions.iimsirmaur.ac.in/mba-admissions-policy-2026",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "CAP 2026 PI shortlisting cut-offs (CAT 2025), decided at CAP Directors' meeting and notified on institute website. Column order VARC, DILR, QA, Overall. Male row."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "EWS",
+          "pwd": false,
+          "gender": "Female",
+          "minWorkExMonths": null,
+          "overall": 70,
+          "varc": 50,
+          "dilr": 50,
+          "qa": 50,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Sirmaur - MBA Admission Policy 2026 (AY 2026-28), incl. 'MBA (CAP 2026) Cut Off' table",
+            "url": "https://admissions.iimsirmaur.ac.in/mba-admissions-policy-2026",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "CAP 2026 PI shortlisting cut-offs (CAT 2025), decided at CAP Directors' meeting and notified on institute website. Column order VARC, DILR, QA, Overall. Female row."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "NC-OBC",
+          "pwd": false,
+          "gender": "Male",
+          "minWorkExMonths": null,
+          "overall": 75,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Sirmaur - MBA Admission Policy 2026 (AY 2026-28), incl. 'MBA (CAP 2026) Cut Off' table",
+            "url": "https://admissions.iimsirmaur.ac.in/mba-admissions-policy-2026",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "CAP 2026 PI shortlisting cut-offs (CAT 2025), decided at CAP Directors' meeting and notified on institute website. Column order VARC, DILR, QA, Overall. Male row."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "NC-OBC",
+          "pwd": false,
+          "gender": "Female",
+          "minWorkExMonths": null,
+          "overall": 70,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Sirmaur - MBA Admission Policy 2026 (AY 2026-28), incl. 'MBA (CAP 2026) Cut Off' table",
+            "url": "https://admissions.iimsirmaur.ac.in/mba-admissions-policy-2026",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "CAP 2026 PI shortlisting cut-offs (CAT 2025), decided at CAP Directors' meeting and notified on institute website. Column order VARC, DILR, QA, Overall. Female row."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "SC",
+          "pwd": false,
+          "gender": "Male",
+          "minWorkExMonths": null,
+          "overall": 60,
+          "varc": 40,
+          "dilr": 40,
+          "qa": 40,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Sirmaur - MBA Admission Policy 2026 (AY 2026-28), incl. 'MBA (CAP 2026) Cut Off' table",
+            "url": "https://admissions.iimsirmaur.ac.in/mba-admissions-policy-2026",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "CAP 2026 PI shortlisting cut-offs (CAT 2025), decided at CAP Directors' meeting and notified on institute website. Column order VARC, DILR, QA, Overall. Male row."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "SC",
+          "pwd": false,
+          "gender": "Female",
+          "minWorkExMonths": null,
+          "overall": 55,
+          "varc": 40,
+          "dilr": 40,
+          "qa": 40,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Sirmaur - MBA Admission Policy 2026 (AY 2026-28), incl. 'MBA (CAP 2026) Cut Off' table",
+            "url": "https://admissions.iimsirmaur.ac.in/mba-admissions-policy-2026",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "CAP 2026 PI shortlisting cut-offs (CAT 2025), decided at CAP Directors' meeting and notified on institute website. Column order VARC, DILR, QA, Overall. Female row."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "ST",
+          "pwd": false,
+          "gender": "Male",
+          "minWorkExMonths": null,
+          "overall": 38,
+          "varc": 25,
+          "dilr": 30,
+          "qa": 30,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Sirmaur - MBA Admission Policy 2026 (AY 2026-28), incl. 'MBA (CAP 2026) Cut Off' table",
+            "url": "https://admissions.iimsirmaur.ac.in/mba-admissions-policy-2026",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "CAP 2026 PI shortlisting cut-offs (CAT 2025), decided at CAP Directors' meeting and notified on institute website. Column order VARC, DILR, QA, Overall. Male row."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "ST",
+          "pwd": false,
+          "gender": "Female",
+          "minWorkExMonths": null,
+          "overall": 35,
+          "varc": 25,
+          "dilr": 30,
+          "qa": 30,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Sirmaur - MBA Admission Policy 2026 (AY 2026-28), incl. 'MBA (CAP 2026) Cut Off' table",
+            "url": "https://admissions.iimsirmaur.ac.in/mba-admissions-policy-2026",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "CAP 2026 PI shortlisting cut-offs (CAT 2025), decided at CAP Directors' meeting and notified on institute website. Column order VARC, DILR, QA, Overall. Female row."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "General",
+          "pwd": true,
+          "gender": "Male",
+          "minWorkExMonths": null,
+          "overall": 38,
+          "varc": 25,
+          "dilr": 30,
+          "qa": 30,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Sirmaur - MBA Admission Policy 2026 (AY 2026-28), incl. 'MBA (CAP 2026) Cut Off' table",
+            "url": "https://admissions.iimsirmaur.ac.in/mba-admissions-policy-2026",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "CAP 2026 PI shortlisting cut-offs (CAT 2025), decided at CAP Directors' meeting and notified on institute website. Column order VARC, DILR, QA, Overall. Male row. PwD row published as single row; recorded under General with pwd=true."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "EWS",
+          "pwd": true,
+          "gender": "Male",
+          "minWorkExMonths": null,
+          "overall": 38,
+          "varc": 25,
+          "dilr": 30,
+          "qa": 30,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Sirmaur - MBA Admission Policy 2026 (AY 2026-28), incl. 'MBA (CAP 2026) Cut Off' table",
+            "url": "https://admissions.iimsirmaur.ac.in/mba-admissions-policy-2026",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "CAP 2026 PI shortlisting cut-offs (CAT 2025), decided at CAP Directors' meeting and notified on institute website. Column order VARC, DILR, QA, Overall. Male row. PwD row published as single row; recorded under General with pwd=true."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "NC-OBC",
+          "pwd": true,
+          "gender": "Male",
+          "minWorkExMonths": null,
+          "overall": 38,
+          "varc": 25,
+          "dilr": 30,
+          "qa": 30,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Sirmaur - MBA Admission Policy 2026 (AY 2026-28), incl. 'MBA (CAP 2026) Cut Off' table",
+            "url": "https://admissions.iimsirmaur.ac.in/mba-admissions-policy-2026",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "CAP 2026 PI shortlisting cut-offs (CAT 2025), decided at CAP Directors' meeting and notified on institute website. Column order VARC, DILR, QA, Overall. Male row. PwD row published as single row; recorded under General with pwd=true."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "SC",
+          "pwd": true,
+          "gender": "Male",
+          "minWorkExMonths": null,
+          "overall": 38,
+          "varc": 25,
+          "dilr": 30,
+          "qa": 30,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Sirmaur - MBA Admission Policy 2026 (AY 2026-28), incl. 'MBA (CAP 2026) Cut Off' table",
+            "url": "https://admissions.iimsirmaur.ac.in/mba-admissions-policy-2026",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "CAP 2026 PI shortlisting cut-offs (CAT 2025), decided at CAP Directors' meeting and notified on institute website. Column order VARC, DILR, QA, Overall. Male row. PwD row published as single row; recorded under General with pwd=true."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "ST",
+          "pwd": true,
+          "gender": "Male",
+          "minWorkExMonths": null,
+          "overall": 38,
+          "varc": 25,
+          "dilr": 30,
+          "qa": 30,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Sirmaur - MBA Admission Policy 2026 (AY 2026-28), incl. 'MBA (CAP 2026) Cut Off' table",
+            "url": "https://admissions.iimsirmaur.ac.in/mba-admissions-policy-2026",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "CAP 2026 PI shortlisting cut-offs (CAT 2025), decided at CAP Directors' meeting and notified on institute website. Column order VARC, DILR, QA, Overall. Male row. PwD row published as single row; recorded under General with pwd=true."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "General",
+          "pwd": true,
+          "gender": "Female",
+          "minWorkExMonths": null,
+          "overall": 35,
+          "varc": 25,
+          "dilr": 30,
+          "qa": 30,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Sirmaur - MBA Admission Policy 2026 (AY 2026-28), incl. 'MBA (CAP 2026) Cut Off' table",
+            "url": "https://admissions.iimsirmaur.ac.in/mba-admissions-policy-2026",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "CAP 2026 PI shortlisting cut-offs (CAT 2025), decided at CAP Directors' meeting and notified on institute website. Column order VARC, DILR, QA, Overall. Female row. PwD row published as single row; recorded under General with pwd=true."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "EWS",
+          "pwd": true,
+          "gender": "Female",
+          "minWorkExMonths": null,
+          "overall": 35,
+          "varc": 25,
+          "dilr": 30,
+          "qa": 30,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Sirmaur - MBA Admission Policy 2026 (AY 2026-28), incl. 'MBA (CAP 2026) Cut Off' table",
+            "url": "https://admissions.iimsirmaur.ac.in/mba-admissions-policy-2026",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "CAP 2026 PI shortlisting cut-offs (CAT 2025), decided at CAP Directors' meeting and notified on institute website. Column order VARC, DILR, QA, Overall. Female row. PwD row published as single row; recorded under General with pwd=true."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "NC-OBC",
+          "pwd": true,
+          "gender": "Female",
+          "minWorkExMonths": null,
+          "overall": 35,
+          "varc": 25,
+          "dilr": 30,
+          "qa": 30,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Sirmaur - MBA Admission Policy 2026 (AY 2026-28), incl. 'MBA (CAP 2026) Cut Off' table",
+            "url": "https://admissions.iimsirmaur.ac.in/mba-admissions-policy-2026",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "CAP 2026 PI shortlisting cut-offs (CAT 2025), decided at CAP Directors' meeting and notified on institute website. Column order VARC, DILR, QA, Overall. Female row. PwD row published as single row; recorded under General with pwd=true."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "SC",
+          "pwd": true,
+          "gender": "Female",
+          "minWorkExMonths": null,
+          "overall": 35,
+          "varc": 25,
+          "dilr": 30,
+          "qa": 30,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Sirmaur - MBA Admission Policy 2026 (AY 2026-28), incl. 'MBA (CAP 2026) Cut Off' table",
+            "url": "https://admissions.iimsirmaur.ac.in/mba-admissions-policy-2026",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "CAP 2026 PI shortlisting cut-offs (CAT 2025), decided at CAP Directors' meeting and notified on institute website. Column order VARC, DILR, QA, Overall. Female row. PwD row published as single row; recorded under General with pwd=true."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "ST",
+          "pwd": true,
+          "gender": "Female",
+          "minWorkExMonths": null,
+          "overall": 35,
+          "varc": 25,
+          "dilr": 30,
+          "qa": 30,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Sirmaur - MBA Admission Policy 2026 (AY 2026-28), incl. 'MBA (CAP 2026) Cut Off' table",
+            "url": "https://admissions.iimsirmaur.ac.in/mba-admissions-policy-2026",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "CAP 2026 PI shortlisting cut-offs (CAT 2025), decided at CAP Directors' meeting and notified on institute website. Column order VARC, DILR, QA, Overall. Female row. PwD row published as single row; recorded under General with pwd=true."
+        }
+      ],
+      "noCutoffReason": null,
+      "lastReviewedAt": "2026-12-21",
+      "staleAfterDays": 400,
+      "notes": [
+        "2027-29 policy not yet published; the criteria are the 2026-28 (CAT 2025) minimums."
+      ]
+    },
+    {
+      "slug": "iim-tiruchirappalli",
+      "name": "Indian Institute of Management Tiruchirappalli",
+      "segment": "iim",
+      "programme": "Post Graduate Programme in Management (PGPM / MBA)",
+      "admissionBatch": "2027-29",
+      "catYear": 2026,
+      "acceptsCat": true,
+      "acceptsCatSource": {
+        "title": "IIM Tiruchirappalli - PGPM (MBA) Admissions: MBA Admission Policy PGPM 2026-28 Batch",
+        "url": "https://www.iimtrichy.ac.in/en/pgpm-admin-criteria",
+        "retrievedAt": "2026-12-19"
+      },
+      "otherExams": [],
+      "academicMinimums": null,
+      "criteria": [
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "General",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 95.25,
+          "varc": 75,
+          "dilr": 75,
+          "qa": 75,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Tiruchirappalli - PGPM (MBA) Admissions: MBA Admission Policy PGPM 2026-28 Batch",
+            "url": "https://www.iimtrichy.ac.in/en/pgpm-admin-criteria",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stated by IIM Tiruchirappalli as the minimum CAT 2025 performance for PI shortlisting (JAP 2026); 'achieving the cut-off percentile in CAT is a necessary but not sufficient condition'. (The table's sub-header lists sections in QA/DILR/VARC order, but all three sectional values are equal per category, so no ambiguity.) Lower JAP 2026 registration minimums also apply, with academic minimums Class X/XII 60% and graduation 50% (SC/ST: 55/55/45; PwD 45/45/45)."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "EWS",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 89,
+          "varc": 60,
+          "dilr": 60,
+          "qa": 60,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Tiruchirappalli - PGPM (MBA) Admissions: MBA Admission Policy PGPM 2026-28 Batch",
+            "url": "https://www.iimtrichy.ac.in/en/pgpm-admin-criteria",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stated by IIM Tiruchirappalli as the minimum CAT 2025 performance for PI shortlisting (JAP 2026); 'achieving the cut-off percentile in CAT is a necessary but not sufficient condition'. (The table's sub-header lists sections in QA/DILR/VARC order, but all three sectional values are equal per category, so no ambiguity.) Lower JAP 2026 registration minimums also apply, with academic minimums Class X/XII 60% and graduation 50% (SC/ST: 55/55/45; PwD 45/45/45)."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "NC-OBC",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 88.5,
+          "varc": 60,
+          "dilr": 60,
+          "qa": 60,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Tiruchirappalli - PGPM (MBA) Admissions: MBA Admission Policy PGPM 2026-28 Batch",
+            "url": "https://www.iimtrichy.ac.in/en/pgpm-admin-criteria",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stated by IIM Tiruchirappalli as the minimum CAT 2025 performance for PI shortlisting (JAP 2026); 'achieving the cut-off percentile in CAT is a necessary but not sufficient condition'. (The table's sub-header lists sections in QA/DILR/VARC order, but all three sectional values are equal per category, so no ambiguity.) Lower JAP 2026 registration minimums also apply, with academic minimums Class X/XII 60% and graduation 50% (SC/ST: 55/55/45; PwD 45/45/45)."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "SC",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 75,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Tiruchirappalli - PGPM (MBA) Admissions: MBA Admission Policy PGPM 2026-28 Batch",
+            "url": "https://www.iimtrichy.ac.in/en/pgpm-admin-criteria",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stated by IIM Tiruchirappalli as the minimum CAT 2025 performance for PI shortlisting (JAP 2026); 'achieving the cut-off percentile in CAT is a necessary but not sufficient condition'. (The table's sub-header lists sections in QA/DILR/VARC order, but all three sectional values are equal per category, so no ambiguity.) Lower JAP 2026 registration minimums also apply, with academic minimums Class X/XII 60% and graduation 50% (SC/ST: 55/55/45; PwD 45/45/45)."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "ST",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 44,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 25,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Tiruchirappalli - PGPM (MBA) Admissions: MBA Admission Policy PGPM 2026-28 Batch",
+            "url": "https://www.iimtrichy.ac.in/en/pgpm-admin-criteria",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stated by IIM Tiruchirappalli as the minimum CAT 2025 performance for PI shortlisting (JAP 2026); 'achieving the cut-off percentile in CAT is a necessary but not sufficient condition'. (The table's sub-header lists sections in QA/DILR/VARC order, but all three sectional values are equal per category, so no ambiguity.) Lower JAP 2026 registration minimums also apply, with academic minimums Class X/XII 60% and graduation 50% (SC/ST: 55/55/45; PwD 45/45/45)."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "General",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 30,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 25,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Tiruchirappalli - PGPM (MBA) Admissions: MBA Admission Policy PGPM 2026-28 Batch",
+            "url": "https://www.iimtrichy.ac.in/en/pgpm-admin-criteria",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Single 'DAP (PwD)' row applied to PwD candidates of every category. Stated by IIM Tiruchirappalli as the minimum CAT 2025 performance for PI shortlisting (JAP 2026); 'achieving the cut-off percentile in CAT is a necessary but not sufficient condition'. (The table's sub-header lists sections in QA/DILR/VARC order, but all three sectional values are equal per category, so no ambiguity.) Lower JAP 2026 registration minimums also apply, with academic minimums Class X/XII 60% and graduation 50% (SC/ST: 55/55/45; PwD 45/45/45)."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "EWS",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 30,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 25,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Tiruchirappalli - PGPM (MBA) Admissions: MBA Admission Policy PGPM 2026-28 Batch",
+            "url": "https://www.iimtrichy.ac.in/en/pgpm-admin-criteria",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Single 'DAP (PwD)' row applied to PwD candidates of every category. Stated by IIM Tiruchirappalli as the minimum CAT 2025 performance for PI shortlisting (JAP 2026); 'achieving the cut-off percentile in CAT is a necessary but not sufficient condition'. (The table's sub-header lists sections in QA/DILR/VARC order, but all three sectional values are equal per category, so no ambiguity.) Lower JAP 2026 registration minimums also apply, with academic minimums Class X/XII 60% and graduation 50% (SC/ST: 55/55/45; PwD 45/45/45)."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "NC-OBC",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 30,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 25,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Tiruchirappalli - PGPM (MBA) Admissions: MBA Admission Policy PGPM 2026-28 Batch",
+            "url": "https://www.iimtrichy.ac.in/en/pgpm-admin-criteria",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Single 'DAP (PwD)' row applied to PwD candidates of every category. Stated by IIM Tiruchirappalli as the minimum CAT 2025 performance for PI shortlisting (JAP 2026); 'achieving the cut-off percentile in CAT is a necessary but not sufficient condition'. (The table's sub-header lists sections in QA/DILR/VARC order, but all three sectional values are equal per category, so no ambiguity.) Lower JAP 2026 registration minimums also apply, with academic minimums Class X/XII 60% and graduation 50% (SC/ST: 55/55/45; PwD 45/45/45)."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "SC",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 30,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 25,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Tiruchirappalli - PGPM (MBA) Admissions: MBA Admission Policy PGPM 2026-28 Batch",
+            "url": "https://www.iimtrichy.ac.in/en/pgpm-admin-criteria",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Single 'DAP (PwD)' row applied to PwD candidates of every category. Stated by IIM Tiruchirappalli as the minimum CAT 2025 performance for PI shortlisting (JAP 2026); 'achieving the cut-off percentile in CAT is a necessary but not sufficient condition'. (The table's sub-header lists sections in QA/DILR/VARC order, but all three sectional values are equal per category, so no ambiguity.) Lower JAP 2026 registration minimums also apply, with academic minimums Class X/XII 60% and graduation 50% (SC/ST: 55/55/45; PwD 45/45/45)."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "ST",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 30,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 25,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Tiruchirappalli - PGPM (MBA) Admissions: MBA Admission Policy PGPM 2026-28 Batch",
+            "url": "https://www.iimtrichy.ac.in/en/pgpm-admin-criteria",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Single 'DAP (PwD)' row applied to PwD candidates of every category. Stated by IIM Tiruchirappalli as the minimum CAT 2025 performance for PI shortlisting (JAP 2026); 'achieving the cut-off percentile in CAT is a necessary but not sufficient condition'. (The table's sub-header lists sections in QA/DILR/VARC order, but all three sectional values are equal per category, so no ambiguity.) Lower JAP 2026 registration minimums also apply, with academic minimums Class X/XII 60% and graduation 50% (SC/ST: 55/55/45; PwD 45/45/45)."
+        }
+      ],
+      "noCutoffReason": null,
+      "lastReviewedAt": "2026-12-21",
+      "staleAfterDays": 400,
+      "notes": [
+        "2027-29 policy not yet published; the criteria are the 2026-28 (CAT 2025) minimums."
+      ]
+    },
+    {
+      "slug": "iim-udaipur",
+      "name": "Indian Institute of Management Udaipur",
+      "segment": "iim",
+      "programme": "Two-Year Master of Business Administration (MBA)",
+      "admissionBatch": "2027-29",
+      "catYear": 2026,
+      "acceptsCat": true,
+      "acceptsCatSource": {
+        "title": "IIM Udaipur MBA Admission Policy, MBA Batch 2026-28 - as shown on the official admissions page when checked; the page has since been replaced by the 2027-29 policy (CAT 2026 minimums TBA)",
+        "url": "https://mba.iimu.ac.in/admissions/",
+        "retrievedAt": "2026-11-11"
+      },
+      "otherExams": [],
+      "academicMinimums": null,
+      "criteria": [
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "General",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 94,
+          "varc": 75,
+          "dilr": 75,
+          "qa": 75,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Udaipur MBA Admission Policy, MBA Batch 2026-28 - as shown on the official admissions page when checked; the page has since been replaced by the 2027-29 policy (CAT 2026 minimums TBA)",
+            "url": "https://mba.iimu.ac.in/admissions/",
+            "retrievedAt": "2026-11-11"
+          },
+          "verified": true,
+          "note": "Stage: shortlisting (eligibility for online registration / PI process). CAT 2025. Minimum eligibility; committee may raise/lower to get required PI numbers. No separate Class X/XII/graduation % minimum stated on this page beyond CAT eligibility; profile (10th/12th/grad/work-ex/gender) used for PI shortlist. No 2027-29 (CAT 2026) admission policy found on the official site as of 2026-11-11 (page last modified 2026-01-08)."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "EWS",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 81,
+          "varc": 55,
+          "dilr": 55,
+          "qa": 55,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Udaipur MBA Admission Policy, MBA Batch 2026-28 - as shown on the official admissions page when checked; the page has since been replaced by the 2027-29 policy (CAT 2026 minimums TBA)",
+            "url": "https://mba.iimu.ac.in/admissions/",
+            "retrievedAt": "2026-11-11"
+          },
+          "verified": true,
+          "note": "Stage: shortlisting (eligibility for online registration / PI process). CAT 2025. Minimum eligibility; committee may raise/lower to get required PI numbers. No separate Class X/XII/graduation % minimum stated on this page beyond CAT eligibility; profile (10th/12th/grad/work-ex/gender) used for PI shortlist. No 2027-29 (CAT 2026) admission policy found on the official site as of 2026-11-11 (page last modified 2026-01-08)."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "NC-OBC",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 81,
+          "varc": 52,
+          "dilr": 52,
+          "qa": 52,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Udaipur MBA Admission Policy, MBA Batch 2026-28 - as shown on the official admissions page when checked; the page has since been replaced by the 2027-29 policy (CAT 2026 minimums TBA)",
+            "url": "https://mba.iimu.ac.in/admissions/",
+            "retrievedAt": "2026-11-11"
+          },
+          "verified": true,
+          "note": "Stage: shortlisting (eligibility for online registration / PI process). CAT 2025. Minimum eligibility; committee may raise/lower to get required PI numbers. No separate Class X/XII/graduation % minimum stated on this page beyond CAT eligibility; profile (10th/12th/grad/work-ex/gender) used for PI shortlist. No 2027-29 (CAT 2026) admission policy found on the official site as of 2026-11-11 (page last modified 2026-01-08)."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "SC",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 66,
+          "varc": 45,
+          "dilr": 45,
+          "qa": 45,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Udaipur MBA Admission Policy, MBA Batch 2026-28 - as shown on the official admissions page when checked; the page has since been replaced by the 2027-29 policy (CAT 2026 minimums TBA)",
+            "url": "https://mba.iimu.ac.in/admissions/",
+            "retrievedAt": "2026-11-11"
+          },
+          "verified": true,
+          "note": "Stage: shortlisting (eligibility for online registration / PI process). CAT 2025. Minimum eligibility; committee may raise/lower to get required PI numbers. No separate Class X/XII/graduation % minimum stated on this page beyond CAT eligibility; profile (10th/12th/grad/work-ex/gender) used for PI shortlist. No 2027-29 (CAT 2026) admission policy found on the official site as of 2026-11-11 (page last modified 2026-01-08)."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "ST",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 42,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 30,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Udaipur MBA Admission Policy, MBA Batch 2026-28 - as shown on the official admissions page when checked; the page has since been replaced by the 2027-29 policy (CAT 2026 minimums TBA)",
+            "url": "https://mba.iimu.ac.in/admissions/",
+            "retrievedAt": "2026-11-11"
+          },
+          "verified": true,
+          "note": "Stage: shortlisting (eligibility for online registration / PI process). CAT 2025. Minimum eligibility; committee may raise/lower to get required PI numbers. No separate Class X/XII/graduation % minimum stated on this page beyond CAT eligibility; profile (10th/12th/grad/work-ex/gender) used for PI shortlist. No 2027-29 (CAT 2026) admission policy found on the official site as of 2026-11-11 (page last modified 2026-01-08)."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "General",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 42,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 30,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Udaipur MBA Admission Policy, MBA Batch 2026-28 - as shown on the official admissions page when checked; the page has since been replaced by the 2027-29 policy (CAT 2026 minimums TBA)",
+            "url": "https://mba.iimu.ac.in/admissions/",
+            "retrievedAt": "2026-11-11"
+          },
+          "verified": true,
+          "note": "Stage: shortlisting (eligibility for online registration / PI process). CAT 2025. Minimum eligibility; committee may raise/lower to get required PI numbers. No separate Class X/XII/graduation % minimum stated on this page beyond CAT eligibility; profile (10th/12th/grad/work-ex/gender) used for PI shortlist. No 2027-29 (CAT 2026) admission policy found on the official site as of 2026-11-11 (page last modified 2026-01-08). PwD/DAP row: the document gives a single PwD row (not split by social category); recorded here with category 'General', pwd=true."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "EWS",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 42,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 30,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Udaipur MBA Admission Policy, MBA Batch 2026-28 - as shown on the official admissions page when checked; the page has since been replaced by the 2027-29 policy (CAT 2026 minimums TBA)",
+            "url": "https://mba.iimu.ac.in/admissions/",
+            "retrievedAt": "2026-11-11"
+          },
+          "verified": true,
+          "note": "Stage: shortlisting (eligibility for online registration / PI process). CAT 2025. Minimum eligibility; committee may raise/lower to get required PI numbers. No separate Class X/XII/graduation % minimum stated on this page beyond CAT eligibility; profile (10th/12th/grad/work-ex/gender) used for PI shortlist. No 2027-29 (CAT 2026) admission policy found on the official site as of 2026-11-11 (page last modified 2026-01-08). PwD/DAP row: the document gives a single PwD row (not split by social category); recorded here with category 'General', pwd=true."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "NC-OBC",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 42,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 30,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Udaipur MBA Admission Policy, MBA Batch 2026-28 - as shown on the official admissions page when checked; the page has since been replaced by the 2027-29 policy (CAT 2026 minimums TBA)",
+            "url": "https://mba.iimu.ac.in/admissions/",
+            "retrievedAt": "2026-11-11"
+          },
+          "verified": true,
+          "note": "Stage: shortlisting (eligibility for online registration / PI process). CAT 2025. Minimum eligibility; committee may raise/lower to get required PI numbers. No separate Class X/XII/graduation % minimum stated on this page beyond CAT eligibility; profile (10th/12th/grad/work-ex/gender) used for PI shortlist. No 2027-29 (CAT 2026) admission policy found on the official site as of 2026-11-11 (page last modified 2026-01-08). PwD/DAP row: the document gives a single PwD row (not split by social category); recorded here with category 'General', pwd=true."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "SC",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 42,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 30,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Udaipur MBA Admission Policy, MBA Batch 2026-28 - as shown on the official admissions page when checked; the page has since been replaced by the 2027-29 policy (CAT 2026 minimums TBA)",
+            "url": "https://mba.iimu.ac.in/admissions/",
+            "retrievedAt": "2026-11-11"
+          },
+          "verified": true,
+          "note": "Stage: shortlisting (eligibility for online registration / PI process). CAT 2025. Minimum eligibility; committee may raise/lower to get required PI numbers. No separate Class X/XII/graduation % minimum stated on this page beyond CAT eligibility; profile (10th/12th/grad/work-ex/gender) used for PI shortlist. No 2027-29 (CAT 2026) admission policy found on the official site as of 2026-11-11 (page last modified 2026-01-08). PwD/DAP row: the document gives a single PwD row (not split by social category); recorded here with category 'General', pwd=true."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "ST",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 42,
+          "varc": 25,
+          "dilr": 25,
+          "qa": 30,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Udaipur MBA Admission Policy, MBA Batch 2026-28 - as shown on the official admissions page when checked; the page has since been replaced by the 2027-29 policy (CAT 2026 minimums TBA)",
+            "url": "https://mba.iimu.ac.in/admissions/",
+            "retrievedAt": "2026-11-11"
+          },
+          "verified": true,
+          "note": "Stage: shortlisting (eligibility for online registration / PI process). CAT 2025. Minimum eligibility; committee may raise/lower to get required PI numbers. No separate Class X/XII/graduation % minimum stated on this page beyond CAT eligibility; profile (10th/12th/grad/work-ex/gender) used for PI shortlist. No 2027-29 (CAT 2026) admission policy found on the official site as of 2026-11-11 (page last modified 2026-01-08). PwD/DAP row: the document gives a single PwD row (not split by social category); recorded here with category 'General', pwd=true."
+        }
+      ],
+      "noCutoffReason": null,
+      "lastReviewedAt": "2026-12-21",
+      "staleAfterDays": 400,
+      "notes": [
+        "IIM Udaipur's 2027-29 policy is published but lists every CAT 2026 cut-off as 'TBA'; the criteria are the 2026-28 (CAT 2025) minimums."
+      ]
+    },
+    {
+      "slug": "iim-visakhapatnam",
+      "name": "Indian Institute of Management Visakhapatnam",
+      "segment": "iim",
+      "programme": "Post Graduate Program in Management (PGP) - MBA",
+      "admissionBatch": "2027-29",
+      "catYear": 2026,
+      "acceptsCat": true,
+      "acceptsCatSource": {
+        "title": "IIM Visakhapatnam - Admission Process for PGP Batch 2026-28",
+        "url": "https://www.iimv.ac.in/programs/pgp/admissions/pgp-adms-adm-prcs-crtra",
+        "retrievedAt": "2026-12-19"
+      },
+      "otherExams": [],
+      "academicMinimums": null,
+      "criteria": [
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "General",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 82,
+          "varc": 70,
+          "dilr": 70,
+          "qa": 70,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Visakhapatnam - Admission Process for PGP Batch 2026-28",
+            "url": "https://www.iimv.ac.in/programs/pgp/admissions/pgp-adms-adm-prcs-crtra",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stage: shortlisting (Phase-1 first shortlist). CAT 2025. '*These cut-offs are not for admission offers, but only for Phase 1 shortlist.' Positive raw score in all sections required. Academic eligibility: 'bachelor's degree in any discipline with a minimum of 50% marks ... SC, ST, and PwD categories ... 45%'."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "EWS",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 72,
+          "varc": 63,
+          "dilr": 63,
+          "qa": 63,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Visakhapatnam - Admission Process for PGP Batch 2026-28",
+            "url": "https://www.iimv.ac.in/programs/pgp/admissions/pgp-adms-adm-prcs-crtra",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stage: shortlisting (Phase-1 first shortlist). CAT 2025. '*These cut-offs are not for admission offers, but only for Phase 1 shortlist.' Positive raw score in all sections required. Academic eligibility: 'bachelor's degree in any discipline with a minimum of 50% marks ... SC, ST, and PwD categories ... 45%'."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "NC-OBC",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 72,
+          "varc": 63,
+          "dilr": 63,
+          "qa": 63,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Visakhapatnam - Admission Process for PGP Batch 2026-28",
+            "url": "https://www.iimv.ac.in/programs/pgp/admissions/pgp-adms-adm-prcs-crtra",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stage: shortlisting (Phase-1 first shortlist). CAT 2025. '*These cut-offs are not for admission offers, but only for Phase 1 shortlist.' Positive raw score in all sections required. Academic eligibility: 'bachelor's degree in any discipline with a minimum of 50% marks ... SC, ST, and PwD categories ... 45%'."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "SC",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 50,
+          "varc": 40,
+          "dilr": 40,
+          "qa": 40,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Visakhapatnam - Admission Process for PGP Batch 2026-28",
+            "url": "https://www.iimv.ac.in/programs/pgp/admissions/pgp-adms-adm-prcs-crtra",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stage: shortlisting (Phase-1 first shortlist). CAT 2025. '*These cut-offs are not for admission offers, but only for Phase 1 shortlist.' Positive raw score in all sections required. Academic eligibility: 'bachelor's degree in any discipline with a minimum of 50% marks ... SC, ST, and PwD categories ... 45%'."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "ST",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 40,
+          "varc": 30,
+          "dilr": 30,
+          "qa": 30,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Visakhapatnam - Admission Process for PGP Batch 2026-28",
+            "url": "https://www.iimv.ac.in/programs/pgp/admissions/pgp-adms-adm-prcs-crtra",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stage: shortlisting (Phase-1 first shortlist). CAT 2025. '*These cut-offs are not for admission offers, but only for Phase 1 shortlist.' Positive raw score in all sections required. Academic eligibility: 'bachelor's degree in any discipline with a minimum of 50% marks ... SC, ST, and PwD categories ... 45%'."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "General",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 40,
+          "varc": 30,
+          "dilr": 30,
+          "qa": 30,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Visakhapatnam - Admission Process for PGP Batch 2026-28",
+            "url": "https://www.iimv.ac.in/programs/pgp/admissions/pgp-adms-adm-prcs-crtra",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stage: shortlisting (Phase-1 first shortlist). CAT 2025. '*These cut-offs are not for admission offers, but only for Phase 1 shortlist.' Positive raw score in all sections required. Academic eligibility: 'bachelor's degree in any discipline with a minimum of 50% marks ... SC, ST, and PwD categories ... 45%'. PwD/DAP row: the document gives a single PwD row (not split by social category); recorded here with category 'General', pwd=true."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "EWS",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 40,
+          "varc": 30,
+          "dilr": 30,
+          "qa": 30,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Visakhapatnam - Admission Process for PGP Batch 2026-28",
+            "url": "https://www.iimv.ac.in/programs/pgp/admissions/pgp-adms-adm-prcs-crtra",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stage: shortlisting (Phase-1 first shortlist). CAT 2025. '*These cut-offs are not for admission offers, but only for Phase 1 shortlist.' Positive raw score in all sections required. Academic eligibility: 'bachelor's degree in any discipline with a minimum of 50% marks ... SC, ST, and PwD categories ... 45%'. PwD/DAP row: the document gives a single PwD row (not split by social category); recorded here with category 'General', pwd=true."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "NC-OBC",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 40,
+          "varc": 30,
+          "dilr": 30,
+          "qa": 30,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Visakhapatnam - Admission Process for PGP Batch 2026-28",
+            "url": "https://www.iimv.ac.in/programs/pgp/admissions/pgp-adms-adm-prcs-crtra",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stage: shortlisting (Phase-1 first shortlist). CAT 2025. '*These cut-offs are not for admission offers, but only for Phase 1 shortlist.' Positive raw score in all sections required. Academic eligibility: 'bachelor's degree in any discipline with a minimum of 50% marks ... SC, ST, and PwD categories ... 45%'. PwD/DAP row: the document gives a single PwD row (not split by social category); recorded here with category 'General', pwd=true."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "SC",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 40,
+          "varc": 30,
+          "dilr": 30,
+          "qa": 30,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Visakhapatnam - Admission Process for PGP Batch 2026-28",
+            "url": "https://www.iimv.ac.in/programs/pgp/admissions/pgp-adms-adm-prcs-crtra",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stage: shortlisting (Phase-1 first shortlist). CAT 2025. '*These cut-offs are not for admission offers, but only for Phase 1 shortlist.' Positive raw score in all sections required. Academic eligibility: 'bachelor's degree in any discipline with a minimum of 50% marks ... SC, ST, and PwD categories ... 45%'. PwD/DAP row: the document gives a single PwD row (not split by social category); recorded here with category 'General', pwd=true."
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2026-28",
+          "category": "ST",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 40,
+          "varc": 30,
+          "dilr": 30,
+          "qa": 30,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "IIM Visakhapatnam - Admission Process for PGP Batch 2026-28",
+            "url": "https://www.iimv.ac.in/programs/pgp/admissions/pgp-adms-adm-prcs-crtra",
+            "retrievedAt": "2026-12-19"
+          },
+          "verified": true,
+          "note": "Stage: shortlisting (Phase-1 first shortlist). CAT 2025. '*These cut-offs are not for admission offers, but only for Phase 1 shortlist.' Positive raw score in all sections required. Academic eligibility: 'bachelor's degree in any discipline with a minimum of 50% marks ... SC, ST, and PwD categories ... 45%'. PwD/DAP row: the document gives a single PwD row (not split by social category); recorded here with category 'General', pwd=true."
+        }
+      ],
+      "noCutoffReason": null,
+      "lastReviewedAt": "2026-12-21",
+      "staleAfterDays": 400,
+      "notes": [
+        "2027-29 policy not yet published; the criteria are the 2026-28 (CAT 2025) minimums."
+      ]
+    },
+    {
+      "slug": "imi-delhi",
+      "name": "International Management Institute (IMI), New Delhi",
+      "segment": "private",
+      "programme": "PGDM",
+      "admissionBatch": "2027-29",
+      "catYear": 2026,
+      "acceptsCat": true,
+      "acceptsCatSource": {
+        "title": "IMI New Delhi - PGDM Admissions 2027",
+        "url": "https://admission.imi.edu/delhi/",
+        "retrievedAt": "2026-12-20"
+      },
+      "otherExams": [
+        "XAT 2027",
+        "GMAT (Jan 2022 - Jan 2027)"
+      ],
+      "academicMinimums": {
+        "graduationPct": 50,
+        "reservedGraduationPct": null,
+        "otherRules": [
+          "Minimum 3-year Bachelor's degree."
+        ],
+        "finalYearAllowed": null,
+        "source": {
+          "title": "IMI New Delhi - PGDM Admissions 2027",
+          "url": "https://admission.imi.edu/delhi/",
+          "retrievedAt": "2026-12-20"
+        },
+        "verified": false
+      },
+      "criteria": [],
+      "noCutoffReason": "IMI publishes no cut-off: \"Our selection process is based on a holistic evaluation process that considers past academic background, quality of work experience (if any), test scores and other factors. There is no fixed cut-off.\"",
+      "lastReviewedAt": "2026-12-21",
+      "staleAfterDays": 400,
+      "notes": [
+        "Application deadline 19 Dec 2026 (passed)."
+      ]
+    },
+    {
+      "slug": "imt-ghaziabad",
+      "name": "Institute of Management Technology (IMT), Ghaziabad",
+      "segment": "private",
+      "programme": "PGDM (Full Time)",
+      "admissionBatch": "2027-29",
+      "catYear": 2026,
+      "acceptsCat": true,
+      "acceptsCatSource": {
+        "title": "IMT Ghaziabad - Admissions: PGDM",
+        "url": "https://www.imt.edu/admissions/pgdm/",
+        "retrievedAt": "2026-12-20"
+      },
+      "otherExams": [
+        "XAT 2027",
+        "GMAT (conducted from 1 July 2022)"
+      ],
+      "academicMinimums": {
+        "graduationPct": 50,
+        "reservedGraduationPct": null,
+        "otherRules": [],
+        "finalYearAllowed": null,
+        "source": {
+          "title": "IMT Ghaziabad - Admissions: PGDM",
+          "url": "https://www.imt.edu/admissions/pgdm/",
+          "retrievedAt": "2026-12-20"
+        },
+        "verified": true
+      },
+      "criteria": [],
+      "noCutoffReason": "IMT publishes no cut-off or selection weights; it shortlists on \"academic performance, competitive exam scores, work experience (if any), professional qualifications and overall profile\".",
+      "lastReviewedAt": "2026-12-21",
+      "staleAfterDays": 400,
+      "notes": [
+        "Accepted tests: CAT 2026 / XAT 2027 / GMAT conducted from July 1, 2022. Deadline 28 Nov 2026 (closed)."
+      ]
+    },
+    {
+      "slug": "kjsim-mumbai",
+      "name": "K J Somaiya Institute of Management (KJSIM), Mumbai",
+      "segment": "private",
+      "programme": "MBA",
+      "admissionBatch": "2027-29",
+      "catYear": 2026,
+      "acceptsCat": true,
+      "acceptsCatSource": {
+        "title": "K J Somaiya Institute of Management - MBA Admission",
+        "url": "https://kjsim.somaiya.edu/en/admission/mba/",
+        "retrievedAt": "2026-12-20"
+      },
+      "otherExams": [
+        "XAT 2027",
+        "GMAT (1 Jan 2024 - 20 Jan 2027)",
+        "NMAT (best of two attempts)",
+        "CMAT 2027"
+      ],
+      "academicMinimums": {
+        "graduationPct": 50,
+        "reservedGraduationPct": null,
+        "otherRules": [
+          "Minimum three-year graduate programme.",
+          "Profile-based track needs 12-42 months of full-time work experience."
+        ],
+        "finalYearAllowed": true,
+        "source": {
+          "title": "K J Somaiya Institute of Management - MBA Admission",
+          "url": "https://kjsim.somaiya.edu/en/admission/mba/",
+          "retrievedAt": "2026-12-20"
+        },
+        "verified": true
+      },
+      "criteria": [],
+      "noCutoffReason": "KJSIM does not publish its cut-off: \"Candidates are shortlisted based on meeting or exceeding the national-level entrance exam (CAT / XAT / GMAT / NMAT / CMAT) cutoffs set by KJSIM.\"",
+      "lastReviewedAt": "2026-12-21",
+      "staleAfterDays": 400,
+      "notes": [
+        "Candidates below the merit cut-off are automatically considered for the profile-based shortlist.",
+        "Application deadline 20 Jan 2027."
+      ]
+    },
+    {
+      "slug": "liba-chennai",
+      "name": "Loyola Institute of Business Administration (LIBA), Chennai",
+      "segment": "private",
+      "programme": "PGDM (Full-Time)",
+      "admissionBatch": "2027-29",
+      "catYear": 2026,
+      "acceptsCat": true,
+      "acceptsCatSource": {
+        "title": "LIBA - Full-Time PGDM 2027-29",
+        "url": "https://fulltime-pgdm.liba.edu/",
+        "retrievedAt": "2026-12-20"
+      },
+      "otherExams": [
+        "XAT 2027"
+      ],
+      "academicMinimums": {
+        "graduationPct": 60,
+        "reservedGraduationPct": null,
+        "otherRules": [
+          "Class X and XII: at least 60%.",
+          "Regular-mode degree only."
+        ],
+        "finalYearAllowed": null,
+        "source": {
+          "title": "LIBA - Full-Time PGDM 2027-29",
+          "url": "https://fulltime-pgdm.liba.edu/",
+          "retrievedAt": "2026-12-20"
+        },
+        "verified": true
+      },
+      "criteria": [
+        {
+          "kind": "min_percentile",
+          "gate": "shortlist",
+          "batch": "2025-27",
+          "category": "General",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 80,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "LIBA - Mandatory Disclosure 2025-26 (signed)",
+            "url": "https://liba.edu/wp-content/uploads/2025/12/Mandatory-Disclosure-2025-26_signed.pdf",
+            "retrievedAt": "2026-12-20"
+          },
+          "verified": false,
+          "note": "Not verified: the disclosure's year columns do not line up with its three values, so the batch (taken as 2025-27) is uncertain, and the same disclosure reports the lowest admitted CAT percentile as 51.09 (General), so 80 is not a strict floor. Christian-community figure 60 not encoded."
+        }
+      ],
+      "noCutoffReason": null,
+      "lastReviewedAt": "2026-12-21",
+      "staleAfterDays": 400,
+      "notes": [
+        "'A CAT 2026 or XAT 2027 score is a prerequisite. Candidates are shortlisted on these scores only, then called for a group discussion and personal interview.' A landing-page step also lists MAT/CMAT/GMAT/ATMA (inconsistent).",
+        "www.liba.edu/admissions/ returned HTTP 403 on 20 Dec 2026 and was not retried."
+      ]
+    },
+    {
+      "slug": "mdi-gurgaon",
+      "name": "Management Development Institute (MDI), Gurgaon",
+      "segment": "private",
+      "programme": "PGDM",
+      "admissionBatch": "2027-29",
+      "catYear": 2026,
+      "acceptsCat": true,
+      "acceptsCatSource": {
+        "title": "MDI Gurgaon - Admissions: Post Graduate Diploma in Management (PGDM)",
+        "url": "https://mdi.ac.in/admissions/post-graduate-diploma-in-management-pgdm",
+        "retrievedAt": "2026-12-20"
+      },
+      "otherExams": [
+        "GMAT (PGDM-IB only)"
+      ],
+      "academicMinimums": {
+        "graduationPct": 50,
+        "reservedGraduationPct": null,
+        "otherRules": [
+          "Class X and XII: at least 50%.",
+          "Minimum 3-year degree (4-year for PGDM-IB)."
+        ],
+        "finalYearAllowed": null,
+        "source": {
+          "title": "MDI Gurgaon - Admissions: Post Graduate Diploma in Management (PGDM)",
+          "url": "https://mdi.ac.in/admissions/post-graduate-diploma-in-management-pgdm",
+          "retrievedAt": "2026-12-20"
+        },
+        "verified": false
+      },
+      "criteria": [],
+      "noCutoffReason": "MDI publishes no CAT percentile cut-off. Stage I shortlisting uses a weighted score: CAT 65%, Class X 5%, Class XII 5%, graduation 5%, academic diversity 5%, gender diversity 5%, work experience 10%.",
+      "lastReviewedAt": "2026-12-21",
+      "staleAfterDays": 400,
+      "notes": [
+        "'Applicants must have a COMMON ADMISSION TEST (CAT 2026) to be eligible for admission to the PGDM' (admissions page). Registration closed 28 Nov 2026."
+      ]
+    },
+    {
+      "slug": "siu-dubai",
+      "name": "Symbiosis International University, Dubai",
+      "segment": "international",
+      "programme": "MBA (powered by SIBM Pune)",
+      "admissionBatch": "2027-29",
+      "catYear": 2026,
+      "acceptsCat": null,
+      "acceptsCatSource": null,
+      "otherExams": [],
+      "academicMinimums": {
+        "graduationPct": 50,
+        "reservedGraduationPct": null,
+        "otherRules": [
+          "Or 2.0 CGPA on a 4.0 scale (5.0 on a 10.0 scale).",
+          "TOEFL/IELTS 6.0 or equivalent for a non-English-medium degree.",
+          "Personal interview."
+        ],
+        "finalYearAllowed": null,
+        "source": {
+          "title": "Symbiosis International University, Dubai - MBA (powered by SIBM Pune)",
+          "url": "https://siu-dubai.ac.ae/mba-program",
+          "retrievedAt": "2026-12-21"
+        },
+        "verified": true
+      },
+      "criteria": [],
+      "noCutoffReason": "SIU Dubai's MBA names no entrance exam: admission is on a bachelor's degree with at least 50%, English proficiency and a personal interview, so there is no CAT cut-off.",
+      "lastReviewedAt": "2026-12-21",
+      "staleAfterDays": 400,
+      "notes": [
+        "acceptsCat is null: the MBA page (read 21 Dec 2026) does not mention CAT or any other entrance test, and the ProCounsel Dubai profile records that SET and SNAP scores are not needed for the Dubai campus."
+      ]
+    },
+    {
+      "slug": "sjmsom-iit-bombay",
+      "name": "Shailesh J. Mehta School of Management (SJMSOM), IIT Bombay",
+      "segment": "government",
+      "programme": "Master of Business Administration (MBA)",
+      "admissionBatch": "2027-29",
+      "catYear": 2026,
+      "acceptsCat": true,
+      "acceptsCatSource": {
+        "title": "SJMSOM IIT Bombay - MBA Admission Criteria",
+        "url": "https://www.som.iitb.ac.in/mba-admission-criteria/",
+        "retrievedAt": "2026-12-20"
+      },
+      "otherExams": [
+        "GMAT (international candidates only)"
+      ],
+      "academicMinimums": {
+        "graduationPct": 60,
+        "reservedGraduationPct": 55,
+        "otherRules": [
+          "Or CPI 6.5 out of 10 (6.0 for SC/ST/PwD).",
+          "Reserved figure applies to SC, ST and PwD candidates."
+        ],
+        "finalYearAllowed": null,
+        "source": {
+          "title": "SJMSOM IIT Bombay - MBA Admission Criteria",
+          "url": "https://www.som.iitb.ac.in/mba-admission-criteria/",
+          "retrievedAt": "2026-12-20"
+        },
+        "verified": true
+      },
+      "criteria": [
+        {
+          "kind": "composite_cutoff",
+          "gate": "shortlist",
+          "batch": "2026-28",
+          "category": "General",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": null,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "metric": "SJMSOM composite score (CS) for PI shortlisting",
+          "scale": 100,
+          "value": 42.28,
+          "source": {
+            "title": "SJMSOM IIT Bombay - Composite Score (CS) cut off for PI Shortlisting 2026-28",
+            "url": "https://www.som.iitb.ac.in/composite-score-cut-off/",
+            "retrievedAt": "2026-12-20"
+          },
+          "verified": false,
+          "note": "Not verified: the cut-off page does not state the 2026-28 composite weights or maximum. Scale 100 is assumed from the 2027 PI-shortlisting weights (CAT 75%, academics 20%, work experience 5%), which may differ from 2026-28."
+        },
+        {
+          "kind": "composite_cutoff",
+          "gate": "shortlist",
+          "batch": "2026-28",
+          "category": "EWS",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": null,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "metric": "SJMSOM composite score (CS) for PI shortlisting",
+          "scale": 100,
+          "value": 42.28,
+          "source": {
+            "title": "SJMSOM IIT Bombay - Composite Score (CS) cut off for PI Shortlisting 2026-28",
+            "url": "https://www.som.iitb.ac.in/composite-score-cut-off/",
+            "retrievedAt": "2026-12-20"
+          },
+          "verified": false,
+          "note": "Not verified: the cut-off page does not state the 2026-28 composite weights or maximum. Scale 100 is assumed from the 2027 PI-shortlisting weights (CAT 75%, academics 20%, work experience 5%), which may differ from 2026-28."
+        },
+        {
+          "kind": "composite_cutoff",
+          "gate": "shortlist",
+          "batch": "2026-28",
+          "category": "NC-OBC",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": null,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "metric": "SJMSOM composite score (CS) for PI shortlisting",
+          "scale": 100,
+          "value": 38.05,
+          "source": {
+            "title": "SJMSOM IIT Bombay - Composite Score (CS) cut off for PI Shortlisting 2026-28",
+            "url": "https://www.som.iitb.ac.in/composite-score-cut-off/",
+            "retrievedAt": "2026-12-20"
+          },
+          "verified": false,
+          "note": "Not verified: the cut-off page does not state the 2026-28 composite weights or maximum. Scale 100 is assumed from the 2027 PI-shortlisting weights (CAT 75%, academics 20%, work experience 5%), which may differ from 2026-28."
+        },
+        {
+          "kind": "composite_cutoff",
+          "gate": "shortlist",
+          "batch": "2026-28",
+          "category": "SC",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": null,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "metric": "SJMSOM composite score (CS) for PI shortlisting",
+          "scale": 100,
+          "value": 28.19,
+          "source": {
+            "title": "SJMSOM IIT Bombay - Composite Score (CS) cut off for PI Shortlisting 2026-28",
+            "url": "https://www.som.iitb.ac.in/composite-score-cut-off/",
+            "retrievedAt": "2026-12-20"
+          },
+          "verified": false,
+          "note": "Not verified: the cut-off page does not state the 2026-28 composite weights or maximum. Scale 100 is assumed from the 2027 PI-shortlisting weights (CAT 75%, academics 20%, work experience 5%), which may differ from 2026-28."
+        },
+        {
+          "kind": "composite_cutoff",
+          "gate": "shortlist",
+          "batch": "2026-28",
+          "category": "ST",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": null,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "metric": "SJMSOM composite score (CS) for PI shortlisting",
+          "scale": 100,
+          "value": 28.19,
+          "source": {
+            "title": "SJMSOM IIT Bombay - Composite Score (CS) cut off for PI Shortlisting 2026-28",
+            "url": "https://www.som.iitb.ac.in/composite-score-cut-off/",
+            "retrievedAt": "2026-12-20"
+          },
+          "verified": false,
+          "note": "Not verified: the cut-off page does not state the 2026-28 composite weights or maximum. Scale 100 is assumed from the 2027 PI-shortlisting weights (CAT 75%, academics 20%, work experience 5%), which may differ from 2026-28."
+        },
+        {
+          "kind": "composite_cutoff",
+          "gate": "shortlist",
+          "batch": "2026-28",
+          "category": "All",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": null,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "metric": "SJMSOM composite score (CS) for PI shortlisting",
+          "scale": 100,
+          "value": 28.19,
+          "source": {
+            "title": "SJMSOM IIT Bombay - Composite Score (CS) cut off for PI Shortlisting 2026-28",
+            "url": "https://www.som.iitb.ac.in/composite-score-cut-off/",
+            "retrievedAt": "2026-12-20"
+          },
+          "verified": false,
+          "note": "Not verified: the cut-off page does not state the 2026-28 composite weights or maximum. Scale 100 is assumed from the 2027 PI-shortlisting weights (CAT 75%, academics 20%, work experience 5%), which may differ from 2026-28."
+        },
+        {
+          "kind": "composite_cutoff",
+          "gate": "shortlist",
+          "batch": "2026-28",
+          "category": "General",
+          "pwd": false,
+          "gender": "Female",
+          "minWorkExMonths": null,
+          "overall": null,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "metric": "SJMSOM composite score (CS) for PI shortlisting",
+          "scale": 100,
+          "value": 41.28,
+          "source": {
+            "title": "SJMSOM IIT Bombay - Composite Score (CS) cut off for PI Shortlisting 2026-28",
+            "url": "https://www.som.iitb.ac.in/composite-score-cut-off/",
+            "retrievedAt": "2026-12-20"
+          },
+          "verified": false,
+          "note": "Not verified: the cut-off page does not state the 2026-28 composite weights or maximum. Scale 100 is assumed from the 2027 PI-shortlisting weights (CAT 75%, academics 20%, work experience 5%), which may differ from 2026-28. Additional women list."
+        },
+        {
+          "kind": "composite_cutoff",
+          "gate": "shortlist",
+          "batch": "2026-28",
+          "category": "EWS",
+          "pwd": false,
+          "gender": "Female",
+          "minWorkExMonths": null,
+          "overall": null,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "metric": "SJMSOM composite score (CS) for PI shortlisting",
+          "scale": 100,
+          "value": 41.28,
+          "source": {
+            "title": "SJMSOM IIT Bombay - Composite Score (CS) cut off for PI Shortlisting 2026-28",
+            "url": "https://www.som.iitb.ac.in/composite-score-cut-off/",
+            "retrievedAt": "2026-12-20"
+          },
+          "verified": false,
+          "note": "Not verified: the cut-off page does not state the 2026-28 composite weights or maximum. Scale 100 is assumed from the 2027 PI-shortlisting weights (CAT 75%, academics 20%, work experience 5%), which may differ from 2026-28. Additional women list."
+        },
+        {
+          "kind": "composite_cutoff",
+          "gate": "shortlist",
+          "batch": "2026-28",
+          "category": "NC-OBC",
+          "pwd": false,
+          "gender": "Female",
+          "minWorkExMonths": null,
+          "overall": null,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "metric": "SJMSOM composite score (CS) for PI shortlisting",
+          "scale": 100,
+          "value": 37.15,
+          "source": {
+            "title": "SJMSOM IIT Bombay - Composite Score (CS) cut off for PI Shortlisting 2026-28",
+            "url": "https://www.som.iitb.ac.in/composite-score-cut-off/",
+            "retrievedAt": "2026-12-20"
+          },
+          "verified": false,
+          "note": "Not verified: the cut-off page does not state the 2026-28 composite weights or maximum. Scale 100 is assumed from the 2027 PI-shortlisting weights (CAT 75%, academics 20%, work experience 5%), which may differ from 2026-28. Additional women list."
+        },
+        {
+          "kind": "composite_cutoff",
+          "gate": "shortlist",
+          "batch": "2026-28",
+          "category": "SC",
+          "pwd": false,
+          "gender": "Female",
+          "minWorkExMonths": null,
+          "overall": null,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "metric": "SJMSOM composite score (CS) for PI shortlisting",
+          "scale": 100,
+          "value": 27.52,
+          "source": {
+            "title": "SJMSOM IIT Bombay - Composite Score (CS) cut off for PI Shortlisting 2026-28",
+            "url": "https://www.som.iitb.ac.in/composite-score-cut-off/",
+            "retrievedAt": "2026-12-20"
+          },
+          "verified": false,
+          "note": "Not verified: the cut-off page does not state the 2026-28 composite weights or maximum. Scale 100 is assumed from the 2027 PI-shortlisting weights (CAT 75%, academics 20%, work experience 5%), which may differ from 2026-28. Additional women list."
+        },
+        {
+          "kind": "composite_cutoff",
+          "gate": "shortlist",
+          "batch": "2026-28",
+          "category": "ST",
+          "pwd": false,
+          "gender": "Female",
+          "minWorkExMonths": null,
+          "overall": null,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "metric": "SJMSOM composite score (CS) for PI shortlisting",
+          "scale": 100,
+          "value": 27.52,
+          "source": {
+            "title": "SJMSOM IIT Bombay - Composite Score (CS) cut off for PI Shortlisting 2026-28",
+            "url": "https://www.som.iitb.ac.in/composite-score-cut-off/",
+            "retrievedAt": "2026-12-20"
+          },
+          "verified": false,
+          "note": "Not verified: the cut-off page does not state the 2026-28 composite weights or maximum. Scale 100 is assumed from the 2027 PI-shortlisting weights (CAT 75%, academics 20%, work experience 5%), which may differ from 2026-28. Additional women list."
+        },
+        {
+          "kind": "composite_cutoff",
+          "gate": "shortlist",
+          "batch": "2026-28",
+          "category": "All",
+          "pwd": true,
+          "gender": "Female",
+          "minWorkExMonths": null,
+          "overall": null,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "metric": "SJMSOM composite score (CS) for PI shortlisting",
+          "scale": 100,
+          "value": 27.52,
+          "source": {
+            "title": "SJMSOM IIT Bombay - Composite Score (CS) cut off for PI Shortlisting 2026-28",
+            "url": "https://www.som.iitb.ac.in/composite-score-cut-off/",
+            "retrievedAt": "2026-12-20"
+          },
+          "verified": false,
+          "note": "Not verified: the cut-off page does not state the 2026-28 composite weights or maximum. Scale 100 is assumed from the 2027 PI-shortlisting weights (CAT 75%, academics 20%, work experience 5%), which may differ from 2026-28. Additional women list."
+        }
+      ],
+      "noCutoffReason": null,
+      "lastReviewedAt": "2026-12-21",
+      "staleAfterDays": 400,
+      "notes": [
+        "Cut-offs are for 2026-28 (CAT 2025). For 2027-29 SJMSOM shortlists for PI (10-14 March 2027) on: CAT 2026 overall scaled score 75%, Class 12 5%, UG 10%, PG/professional 5% (3% other PG), work experience 5% (https://www.som.iitb.ac.in/pi-shortlisting-criteria/).",
+        "Women applicants 'may be shortlisted to improve gender diversity without giving any additional weightage' (2027 criteria page)."
+      ]
+    },
+    {
+      "slug": "sp-jain-dubai",
+      "name": "S P Jain School of Global Management, Dubai",
+      "segment": "international",
+      "programme": "Global MBA (Singapore and Dubai)",
+      "admissionBatch": "2027-29",
+      "catYear": 2026,
+      "acceptsCat": true,
+      "acceptsCatSource": {
+        "title": "S P Jain School of Global Management, Dubai - Global MBA admissions (February 2027 intake)",
+        "url": "https://www.spjain.ae/programs/postgraduate/gmba/admissions",
+        "retrievedAt": "2026-12-21"
+      },
+      "otherExams": [
+        "GMAT (within 5 years)",
+        "GRE (within 5 years)",
+        "SPJAT (SP Jain's own aptitude test)"
+      ],
+      "academicMinimums": {
+        "graduationPct": null,
+        "reservedGraduationPct": null,
+        "otherRules": [
+          "An undergraduate degree from a recognised university.",
+          "At least 2 years of relevant full-time work after graduation."
+        ],
+        "finalYearAllowed": null,
+        "source": {
+          "title": "S P Jain School of Global Management, Dubai - Global MBA admissions (February 2027 intake)",
+          "url": "https://www.spjain.ae/programs/postgraduate/gmba/admissions",
+          "retrievedAt": "2026-12-21"
+        },
+        "verified": false
+      },
+      "criteria": [],
+      "noCutoffReason": "SP Jain publishes no CAT cut-off: one of GMAT, GRE, CAT (within 2 years) or SPJAT is required, with the minimum score set in its Postgraduate Admission and Selection Policy, which is not published on the admissions page. Shortlisting weighs academics, work experience, English and test results, then essays, a case analysis, a Business Creativity Test and a personal interview.",
+      "lastReviewedAt": "2026-12-21",
+      "staleAfterDays": 400,
+      "notes": [
+        "Separate from SPJIMR Mumbai (roster entry spjimr-mumbai).",
+        "One-year programme starting 22 Feb 2027; admissionBatch is the predictor's CAT 2026 cycle label.",
+        "Scholarship bands (not admission cut-offs): up to USD 5,000 for CAT 90-94 percentile, up to USD 10,000 for CAT 95+ (https://www.spjain.ae/programs/postgraduate/scholarships)."
+      ]
+    },
+    {
+      "slug": "spjimr-mumbai",
+      "name": "Bharatiya Vidya Bhavan's S. P. Jain Institute of Management & Research (SPJIMR), Mumbai",
+      "segment": "private",
+      "programme": "PGDM",
+      "admissionBatch": "2027-29",
+      "catYear": 2026,
+      "acceptsCat": true,
+      "acceptsCatSource": {
+        "title": "SPJIMR - PGDM Batch 2027-29 Eligibility (Domestic)",
+        "url": "https://www.spjimr.org/wp-content/uploads/2026/09/eligibility-domestic-pgdm-27-29.pdf",
+        "retrievedAt": "2026-12-20"
+      },
+      "otherExams": [
+        "GMAT (1 Jan 2024 - 10 Dec 2026, test-centre only; 85 overall, 75 sectional percentile)"
+      ],
+      "academicMinimums": {
+        "graduationPct": 50,
+        "reservedGraduationPct": null,
+        "otherRules": [
+          "Work experience not mandatory; under 5 years."
+        ],
+        "finalYearAllowed": true,
+        "source": {
+          "title": "SPJIMR - PGDM Batch 2027-29 Eligibility (Domestic)",
+          "url": "https://www.spjimr.org/wp-content/uploads/2026/09/eligibility-domestic-pgdm-27-29.pdf",
+          "retrievedAt": "2026-12-20"
+        },
+        "verified": true
+      },
+      "criteria": [
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2027-29",
+          "category": "All",
+          "pwd": null,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 85,
+          "varc": 75,
+          "dilr": 75,
+          "qa": 75,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "SPJIMR - PGDM Batch 2027-29 Eligibility (Domestic)",
+            "url": "https://www.spjimr.org/wp-content/uploads/2026/09/eligibility-domestic-pgdm-27-29.pdf",
+            "retrievedAt": "2026-12-20"
+          },
+          "verified": true,
+          "note": "Same for every category. Columns: VARC, DILR, QA, overall."
+        }
+      ],
+      "noCutoffReason": null,
+      "lastReviewedAt": "2026-12-21",
+      "staleAfterDays": 400,
+      "notes": [
+        "Not the same institution as S P Jain School of Global Management (Dubai/Singapore/Sydney), which is the separate roster entry sp-jain-dubai.",
+        "Meeting the minimum does not guarantee an interview: shortlists are profile-based (Phase 1) and profile-cum-score based (Phase 2)."
+      ]
+    },
+    {
+      "slug": "tapmi-manipal",
+      "name": "T. A. Pai Management Institute (TAPMI), Manipal",
+      "segment": "private",
+      "programme": "MBA",
+      "admissionBatch": "2027-29",
+      "catYear": 2026,
+      "acceptsCat": true,
+      "acceptsCatSource": {
+        "title": "TAPMI Manipal - Admissions 2027-29",
+        "url": "https://www.tapmi.edu.in/admissions/",
+        "retrievedAt": "2026-12-20"
+      },
+      "otherExams": [
+        "XAT 2027",
+        "GMAT (1 Jan 2022 - 31 Jan 2027)"
+      ],
+      "academicMinimums": {
+        "graduationPct": 50,
+        "reservedGraduationPct": null,
+        "otherRules": [
+          "Class X and XII: at least 50% aggregate."
+        ],
+        "finalYearAllowed": true,
+        "source": {
+          "title": "TAPMI Manipal - Admissions 2027-29",
+          "url": "https://www.tapmi.edu.in/admissions/",
+          "retrievedAt": "2026-12-20"
+        },
+        "verified": true
+      },
+      "criteria": [],
+      "noCutoffReason": "TAPMI publishes no cut-off or selection weights: Stage I shortlists on the best valid score and profile, then GD and PI.",
+      "lastReviewedAt": "2026-12-21",
+      "staleAfterDays": 400,
+      "notes": [
+        "'The MBA program accepts CAT, XAT and GMAT scores. All other programs accept CAT, XAT, GMAT and NMAT by GMAC scores.' NMAT is not accepted for the flagship MBA.",
+        "Applications close 31 Dec 2026."
+      ]
+    },
+    {
+      "slug": "vgsom-iit-kharagpur",
+      "name": "Vinod Gupta School of Management (VGSoM), IIT Kharagpur",
+      "segment": "government",
+      "programme": "MBA",
+      "admissionBatch": "2027-29",
+      "catYear": 2026,
+      "acceptsCat": true,
+      "acceptsCatSource": {
+        "title": "Selection Process 2027-2029 - MBA, VGSoM IIT Kharagpur",
+        "url": "https://som.iitkgp.ac.in/MBA/selectionprocess.php",
+        "retrievedAt": "2026-12-20"
+      },
+      "otherExams": [
+        "GMAT (overseas applicants, via International Relations)"
+      ],
+      "academicMinimums": {
+        "graduationPct": 60,
+        "reservedGraduationPct": 55,
+        "otherRules": [
+          "Degree must be a Bachelor's of at least 4 years in engineering/technology/pharmacy (a 5-year dual degree counts), or a Master's in Science/Economics/Commerce with Mathematics or Statistics at Bachelor's level; a 3-year BA/BCom/BSc alone is not eligible.",
+          "Or CGPA 6.5 on a 10-point scale (6.0 for SC/ST/PwD).",
+          "Reserved figure applies to SC, ST and PwD candidates."
+        ],
+        "finalYearAllowed": true,
+        "source": {
+          "title": "Eligibility Criteria - MBA, VGSoM IIT Kharagpur",
+          "url": "https://som.iitkgp.ac.in/MBA/eligibilitycriteria.php",
+          "retrievedAt": "2026-12-20"
+        },
+        "verified": true
+      },
+      "criteria": [
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2027-29",
+          "category": "General",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 90,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "Selection Process 2027-2029 - MBA, VGSoM IIT Kharagpur",
+            "url": "https://som.iitkgp.ac.in/MBA/selectionprocess.php",
+            "retrievedAt": "2026-12-20"
+          },
+          "verified": true,
+          "note": null
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2027-29",
+          "category": "EWS",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 90,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "Selection Process 2027-2029 - MBA, VGSoM IIT Kharagpur",
+            "url": "https://som.iitkgp.ac.in/MBA/selectionprocess.php",
+            "retrievedAt": "2026-12-20"
+          },
+          "verified": true,
+          "note": null
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2027-29",
+          "category": "NC-OBC",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 81,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "Selection Process 2027-2029 - MBA, VGSoM IIT Kharagpur",
+            "url": "https://som.iitkgp.ac.in/MBA/selectionprocess.php",
+            "retrievedAt": "2026-12-20"
+          },
+          "verified": true,
+          "note": null
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2027-29",
+          "category": "SC",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 60,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "Selection Process 2027-2029 - MBA, VGSoM IIT Kharagpur",
+            "url": "https://som.iitkgp.ac.in/MBA/selectionprocess.php",
+            "retrievedAt": "2026-12-20"
+          },
+          "verified": true,
+          "note": null
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2027-29",
+          "category": "ST",
+          "pwd": false,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 60,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "Selection Process 2027-2029 - MBA, VGSoM IIT Kharagpur",
+            "url": "https://som.iitkgp.ac.in/MBA/selectionprocess.php",
+            "retrievedAt": "2026-12-20"
+          },
+          "verified": true,
+          "note": null
+        },
+        {
+          "kind": "min_percentile",
+          "gate": "minimum_eligibility",
+          "batch": "2027-29",
+          "category": "All",
+          "pwd": true,
+          "gender": null,
+          "minWorkExMonths": null,
+          "overall": 60,
+          "varc": null,
+          "dilr": null,
+          "qa": null,
+          "metric": null,
+          "scale": null,
+          "value": null,
+          "source": {
+            "title": "Selection Process 2027-2029 - MBA, VGSoM IIT Kharagpur",
+            "url": "https://som.iitkgp.ac.in/MBA/selectionprocess.php",
+            "retrievedAt": "2026-12-20"
+          },
+          "verified": true,
+          "note": null
+        }
+      ],
+      "noCutoffReason": null,
+      "lastReviewedAt": "2026-12-21",
+      "staleAfterDays": 400,
+      "notes": [
+        "The minimum is an eligibility floor, not the shortlist cut-off: eligible applicants are then ranked on CAT 2026 overall scaled score (out of 20) + Application Rating, with 2 marks added for women. The actual shortlist cut-off is not published.",
+        "No sectional minimum."
+      ]
+    },
+    {
+      "slug": "xim-bhubaneswar",
+      "name": "Xavier Institute of Management, XIM University, Bhubaneswar (XIMB)",
+      "segment": "private",
+      "programme": "MBA-Business Management (MBA-BM)",
+      "admissionBatch": "2027-29",
+      "catYear": 2026,
+      "acceptsCat": true,
+      "acceptsCatSource": {
+        "title": "XIM University - PG FAQ, Master's Program 2027",
+        "url": "https://xim.edu.in/admission/pg-faq/",
+        "retrievedAt": "2026-12-20"
+      },
+      "otherExams": [
+        "XAT 2027",
+        "GMAT 2025/26",
+        "XGMT 2027 (XIM University's own test)"
+      ],
+      "academicMinimums": {
+        "graduationPct": 55,
+        "reservedGraduationPct": null,
+        "otherRules": [
+          "Degree requirements must be completed by 15 June 2027."
+        ],
+        "finalYearAllowed": true,
+        "source": {
+          "title": "XIM University - PG FAQ, Master's Program 2027",
+          "url": "https://xim.edu.in/admission/pg-faq/",
+          "retrievedAt": "2026-12-20"
+        },
+        "verified": true
+      },
+      "criteria": [],
+      "noCutoffReason": "XIM publishes no CAT cut-off before its interview shortlist (\"The shortlist will be published on the XIM website (first week of February, tentative)\"); \"Separate cut-off marks may apply for candidates who are permanent residents of Odisha.\"",
+      "lastReviewedAt": "2026-12-21",
+      "staleAfterDays": 400,
+      "notes": [
+        "Not XLRI Jamshedpur, which does not accept CAT.",
+        "Application deadline 31 Dec 2026."
+      ]
+    }
+  ],
+  "predictorRoster": [
+    {
+      "slug": "iim-ahmedabad",
+      "segment": "iim",
+      "profileSlug": null,
+      "dubaiSlug": null,
+      "displayOrder": 1
+    },
+    {
+      "slug": "iim-bangalore",
+      "segment": "iim",
+      "profileSlug": null,
+      "dubaiSlug": null,
+      "displayOrder": 2
+    },
+    {
+      "slug": "iim-calcutta",
+      "segment": "iim",
+      "profileSlug": null,
+      "dubaiSlug": null,
+      "displayOrder": 3
+    },
+    {
+      "slug": "iim-lucknow",
+      "segment": "iim",
+      "profileSlug": null,
+      "dubaiSlug": null,
+      "displayOrder": 4
+    },
+    {
+      "slug": "iim-kozhikode",
+      "segment": "iim",
+      "profileSlug": null,
+      "dubaiSlug": null,
+      "displayOrder": 5
+    },
+    {
+      "slug": "iim-indore",
+      "segment": "iim",
+      "profileSlug": null,
+      "dubaiSlug": null,
+      "displayOrder": 6
+    },
+    {
+      "slug": "iim-mumbai",
+      "segment": "iim",
+      "profileSlug": null,
+      "dubaiSlug": null,
+      "displayOrder": 7
+    },
+    {
+      "slug": "iim-shillong",
+      "segment": "iim",
+      "profileSlug": null,
+      "dubaiSlug": null,
+      "displayOrder": 8
+    },
+    {
+      "slug": "iim-rohtak",
+      "segment": "iim",
+      "profileSlug": null,
+      "dubaiSlug": null,
+      "displayOrder": 9
+    },
+    {
+      "slug": "iim-ranchi",
+      "segment": "iim",
+      "profileSlug": null,
+      "dubaiSlug": null,
+      "displayOrder": 10
+    },
+    {
+      "slug": "iim-raipur",
+      "segment": "iim",
+      "profileSlug": null,
+      "dubaiSlug": null,
+      "displayOrder": 11
+    },
+    {
+      "slug": "iim-tiruchirappalli",
+      "segment": "iim",
+      "profileSlug": null,
+      "dubaiSlug": null,
+      "displayOrder": 12
+    },
+    {
+      "slug": "iim-udaipur",
+      "segment": "iim",
+      "profileSlug": null,
+      "dubaiSlug": null,
+      "displayOrder": 13
+    },
+    {
+      "slug": "iim-kashipur",
+      "segment": "iim",
+      "profileSlug": null,
+      "dubaiSlug": null,
+      "displayOrder": 14
+    },
+    {
+      "slug": "iim-nagpur",
+      "segment": "iim",
+      "profileSlug": null,
+      "dubaiSlug": null,
+      "displayOrder": 15
+    },
+    {
+      "slug": "iim-visakhapatnam",
+      "segment": "iim",
+      "profileSlug": null,
+      "dubaiSlug": null,
+      "displayOrder": 16
+    },
+    {
+      "slug": "iim-bodh-gaya",
+      "segment": "iim",
+      "profileSlug": null,
+      "dubaiSlug": null,
+      "displayOrder": 17
+    },
+    {
+      "slug": "iim-amritsar",
+      "segment": "iim",
+      "profileSlug": null,
+      "dubaiSlug": null,
+      "displayOrder": 18
+    },
+    {
+      "slug": "iim-sambalpur",
+      "segment": "iim",
+      "profileSlug": null,
+      "dubaiSlug": null,
+      "displayOrder": 19
+    },
+    {
+      "slug": "iim-sirmaur",
+      "segment": "iim",
+      "profileSlug": null,
+      "dubaiSlug": null,
+      "displayOrder": 20
+    },
+    {
+      "slug": "iim-jammu",
+      "segment": "iim",
+      "profileSlug": null,
+      "dubaiSlug": null,
+      "displayOrder": 21
+    },
+    {
+      "slug": "fms-delhi",
+      "segment": "government",
+      "profileSlug": "fms-delhi",
+      "dubaiSlug": null,
+      "displayOrder": 22
+    },
+    {
+      "slug": "dse-commerce-delhi",
+      "segment": "government",
+      "profileSlug": null,
+      "dubaiSlug": null,
+      "displayOrder": 23
+    },
+    {
+      "slug": "du-dfbe",
+      "segment": "government",
+      "profileSlug": null,
+      "dubaiSlug": null,
+      "displayOrder": 24
+    },
+    {
+      "slug": "sjmsom-iit-bombay",
+      "segment": "government",
+      "profileSlug": "sjmsom-iit-bombay",
+      "dubaiSlug": null,
+      "displayOrder": 25
+    },
+    {
+      "slug": "dms-iit-delhi",
+      "segment": "government",
+      "profileSlug": "dms-iit-delhi",
+      "dubaiSlug": null,
+      "displayOrder": 26
+    },
+    {
+      "slug": "doms-iit-madras",
+      "segment": "government",
+      "profileSlug": null,
+      "dubaiSlug": null,
+      "displayOrder": 27
+    },
+    {
+      "slug": "vgsom-iit-kharagpur",
+      "segment": "government",
+      "profileSlug": null,
+      "dubaiSlug": null,
+      "displayOrder": 28
+    },
+    {
+      "slug": "doms-iit-roorkee",
+      "segment": "government",
+      "profileSlug": null,
+      "dubaiSlug": null,
+      "displayOrder": 29
+    },
+    {
+      "slug": "spjimr-mumbai",
+      "segment": "private",
+      "profileSlug": "spjimr-mumbai",
+      "dubaiSlug": null,
+      "displayOrder": 30
+    },
+    {
+      "slug": "mdi-gurgaon",
+      "segment": "private",
+      "profileSlug": "mdi-gurgaon",
+      "dubaiSlug": null,
+      "displayOrder": 31
+    },
+    {
+      "slug": "imt-ghaziabad",
+      "segment": "private",
+      "profileSlug": "imt-ghaziabad",
+      "dubaiSlug": null,
+      "displayOrder": 32
+    },
+    {
+      "slug": "imi-delhi",
+      "segment": "private",
+      "profileSlug": "imi-delhi",
+      "dubaiSlug": null,
+      "displayOrder": 33
+    },
+    {
+      "slug": "xim-bhubaneswar",
+      "segment": "private",
+      "profileSlug": null,
+      "dubaiSlug": null,
+      "displayOrder": 34
+    },
+    {
+      "slug": "great-lakes-chennai",
+      "segment": "private",
+      "profileSlug": "great-lakes-chennai",
+      "dubaiSlug": null,
+      "displayOrder": 35
+    },
+    {
+      "slug": "tapmi-manipal",
+      "segment": "private",
+      "profileSlug": null,
+      "dubaiSlug": null,
+      "displayOrder": 36
+    },
+    {
+      "slug": "gim-goa",
+      "segment": "private",
+      "profileSlug": null,
+      "dubaiSlug": null,
+      "displayOrder": 37
+    },
+    {
+      "slug": "fore-delhi",
+      "segment": "private",
+      "profileSlug": null,
+      "dubaiSlug": null,
+      "displayOrder": 38
+    },
+    {
+      "slug": "kjsim-mumbai",
+      "segment": "private",
+      "profileSlug": "kjsim-mumbai",
+      "dubaiSlug": null,
+      "displayOrder": 39
+    },
+    {
+      "slug": "bimtech-greater-noida",
+      "segment": "private",
+      "profileSlug": null,
+      "dubaiSlug": null,
+      "displayOrder": 40
+    },
+    {
+      "slug": "liba-chennai",
+      "segment": "private",
+      "profileSlug": null,
+      "dubaiSlug": null,
+      "displayOrder": 41
+    },
+    {
+      "slug": "sp-jain-dubai",
+      "segment": "international",
+      "profileSlug": null,
+      "dubaiSlug": "sp-jain-dubai",
+      "displayOrder": 42
+    },
+    {
+      "slug": "siu-dubai",
+      "segment": "international",
+      "profileSlug": null,
+      "dubaiSlug": "siu-dubai",
+      "displayOrder": 43
+    }
+  ],
+  "verification": [
+    {
+      "slug": "iim-ahmedabad",
+      "name": "Indian Institute of Management Ahmedabad",
+      "segment": "iim",
+      "hasCriteria": true,
+      "fields": [
+        {
+          "field": "acceptsCat",
+          "label": "Accepts CAT",
+          "verified": true,
+          "sourceUrl": "https://www.iima.ac.in/sites/default/files/2026-09/AdmissionProcedure_PGP_1109_2026.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": null
+        },
+        {
+          "field": "academicMinimums",
+          "label": "Academic minimums",
+          "verified": false,
+          "sourceUrl": "https://www.iima.ac.in/sites/default/files/2026-09/AdmissionProcedure_PGP_1109_2026.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": null
+        },
+        {
+          "field": "criteria[0]",
+          "label": "minimum eligibility (min percentile), General",
+          "verified": true,
+          "sourceUrl": "https://www.iima.ac.in/sites/default/files/2026-09/AdmissionProcedure_PGP_1109_2026.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2027-29"
+        },
+        {
+          "field": "criteria[1]",
+          "label": "minimum eligibility (min percentile), EWS",
+          "verified": true,
+          "sourceUrl": "https://www.iima.ac.in/sites/default/files/2026-09/AdmissionProcedure_PGP_1109_2026.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2027-29"
+        },
+        {
+          "field": "criteria[2]",
+          "label": "minimum eligibility (min percentile), NC-OBC",
+          "verified": true,
+          "sourceUrl": "https://www.iima.ac.in/sites/default/files/2026-09/AdmissionProcedure_PGP_1109_2026.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2027-29"
+        },
+        {
+          "field": "criteria[3]",
+          "label": "minimum eligibility (min percentile), SC",
+          "verified": true,
+          "sourceUrl": "https://www.iima.ac.in/sites/default/files/2026-09/AdmissionProcedure_PGP_1109_2026.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2027-29"
+        },
+        {
+          "field": "criteria[4]",
+          "label": "minimum eligibility (min percentile), ST",
+          "verified": true,
+          "sourceUrl": "https://www.iima.ac.in/sites/default/files/2026-09/AdmissionProcedure_PGP_1109_2026.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2027-29"
+        },
+        {
+          "field": "criteria[5]",
+          "label": "minimum eligibility (min percentile), General, PwD",
+          "verified": true,
+          "sourceUrl": "https://www.iima.ac.in/sites/default/files/2026-09/AdmissionProcedure_PGP_1109_2026.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2027-29"
+        },
+        {
+          "field": "criteria[6]",
+          "label": "minimum eligibility (min percentile), EWS, PwD",
+          "verified": true,
+          "sourceUrl": "https://www.iima.ac.in/sites/default/files/2026-09/AdmissionProcedure_PGP_1109_2026.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2027-29"
+        },
+        {
+          "field": "criteria[7]",
+          "label": "minimum eligibility (min percentile), NC-OBC, PwD",
+          "verified": true,
+          "sourceUrl": "https://www.iima.ac.in/sites/default/files/2026-09/AdmissionProcedure_PGP_1109_2026.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2027-29"
+        },
+        {
+          "field": "criteria[8]",
+          "label": "minimum eligibility (min percentile), SC, PwD",
+          "verified": true,
+          "sourceUrl": "https://www.iima.ac.in/sites/default/files/2026-09/AdmissionProcedure_PGP_1109_2026.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2027-29"
+        },
+        {
+          "field": "criteria[9]",
+          "label": "minimum eligibility (min percentile), ST, PwD",
+          "verified": true,
+          "sourceUrl": "https://www.iima.ac.in/sites/default/files/2026-09/AdmissionProcedure_PGP_1109_2026.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2027-29"
+        }
+      ]
+    },
+    {
+      "slug": "iim-bangalore",
+      "name": "Indian Institute of Management Bangalore",
+      "segment": "iim",
+      "hasCriteria": true,
+      "fields": [
+        {
+          "field": "acceptsCat",
+          "label": "Accepts CAT",
+          "verified": true,
+          "sourceUrl": "https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admissions-process-2027.pdf",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "batch": null
+        },
+        {
+          "field": "criteria[0]",
+          "label": "minimum eligibility (none), All",
+          "verified": true,
+          "sourceUrl": "https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admissions-process-2027.pdf",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "batch": "2027-29"
+        }
+      ]
+    },
+    {
+      "slug": "iim-calcutta",
+      "name": "Indian Institute of Management Calcutta",
+      "segment": "iim",
+      "hasCriteria": true,
+      "fields": [
+        {
+          "field": "acceptsCat",
+          "label": "Accepts CAT",
+          "verified": true,
+          "sourceUrl": "https://www.iimcal.ac.in/programs/pgp/admission/admission-policy/admission-procedure-for-domestic-candidates",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": null
+        },
+        {
+          "field": "criteria[0]",
+          "label": "minimum eligibility (min percentile), General",
+          "verified": true,
+          "sourceUrl": "https://www.iimcal.ac.in/programs/pgp/admission/admission-policy/admission-procedure-for-domestic-candidates",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2027-29"
+        },
+        {
+          "field": "criteria[1]",
+          "label": "minimum eligibility (min percentile), EWS",
+          "verified": true,
+          "sourceUrl": "https://www.iimcal.ac.in/programs/pgp/admission/admission-policy/admission-procedure-for-domestic-candidates",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2027-29"
+        },
+        {
+          "field": "criteria[2]",
+          "label": "minimum eligibility (min percentile), NC-OBC",
+          "verified": true,
+          "sourceUrl": "https://www.iimcal.ac.in/programs/pgp/admission/admission-policy/admission-procedure-for-domestic-candidates",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2027-29"
+        },
+        {
+          "field": "criteria[3]",
+          "label": "minimum eligibility (min percentile), SC",
+          "verified": true,
+          "sourceUrl": "https://www.iimcal.ac.in/programs/pgp/admission/admission-policy/admission-procedure-for-domestic-candidates",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2027-29"
+        },
+        {
+          "field": "criteria[4]",
+          "label": "minimum eligibility (min percentile), ST",
+          "verified": true,
+          "sourceUrl": "https://www.iimcal.ac.in/programs/pgp/admission/admission-policy/admission-procedure-for-domestic-candidates",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2027-29"
+        },
+        {
+          "field": "criteria[5]",
+          "label": "minimum eligibility (min percentile), General, PwD",
+          "verified": true,
+          "sourceUrl": "https://www.iimcal.ac.in/programs/pgp/admission/admission-policy/admission-procedure-for-domestic-candidates",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2027-29"
+        },
+        {
+          "field": "criteria[6]",
+          "label": "minimum eligibility (min percentile), EWS, PwD",
+          "verified": true,
+          "sourceUrl": "https://www.iimcal.ac.in/programs/pgp/admission/admission-policy/admission-procedure-for-domestic-candidates",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2027-29"
+        },
+        {
+          "field": "criteria[7]",
+          "label": "minimum eligibility (min percentile), NC-OBC, PwD",
+          "verified": true,
+          "sourceUrl": "https://www.iimcal.ac.in/programs/pgp/admission/admission-policy/admission-procedure-for-domestic-candidates",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2027-29"
+        },
+        {
+          "field": "criteria[8]",
+          "label": "minimum eligibility (min percentile), SC, PwD",
+          "verified": true,
+          "sourceUrl": "https://www.iimcal.ac.in/programs/pgp/admission/admission-policy/admission-procedure-for-domestic-candidates",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2027-29"
+        },
+        {
+          "field": "criteria[9]",
+          "label": "minimum eligibility (min percentile), ST, PwD",
+          "verified": true,
+          "sourceUrl": "https://www.iimcal.ac.in/programs/pgp/admission/admission-policy/admission-procedure-for-domestic-candidates",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2027-29"
+        }
+      ]
+    },
+    {
+      "slug": "iim-lucknow",
+      "name": "Indian Institute of Management Lucknow",
+      "segment": "iim",
+      "hasCriteria": true,
+      "fields": [
+        {
+          "field": "acceptsCat",
+          "label": "Accepts CAT",
+          "verified": true,
+          "sourceUrl": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": null
+        },
+        {
+          "field": "criteria[0]",
+          "label": "minimum eligibility (min percentile), General",
+          "verified": true,
+          "sourceUrl": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2027-29"
+        },
+        {
+          "field": "criteria[1]",
+          "label": "minimum eligibility (min percentile), EWS",
+          "verified": true,
+          "sourceUrl": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2027-29"
+        },
+        {
+          "field": "criteria[2]",
+          "label": "minimum eligibility (min percentile), NC-OBC",
+          "verified": true,
+          "sourceUrl": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2027-29"
+        },
+        {
+          "field": "criteria[3]",
+          "label": "minimum eligibility (min percentile), SC",
+          "verified": true,
+          "sourceUrl": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2027-29"
+        },
+        {
+          "field": "criteria[4]",
+          "label": "minimum eligibility (min percentile), ST",
+          "verified": true,
+          "sourceUrl": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2027-29"
+        },
+        {
+          "field": "criteria[5]",
+          "label": "minimum eligibility (min percentile), General, PwD",
+          "verified": true,
+          "sourceUrl": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2027-29"
+        },
+        {
+          "field": "criteria[6]",
+          "label": "minimum eligibility (min percentile), EWS, PwD",
+          "verified": true,
+          "sourceUrl": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2027-29"
+        },
+        {
+          "field": "criteria[7]",
+          "label": "minimum eligibility (min percentile), NC-OBC, PwD",
+          "verified": true,
+          "sourceUrl": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2027-29"
+        },
+        {
+          "field": "criteria[8]",
+          "label": "minimum eligibility (min percentile), SC, PwD",
+          "verified": true,
+          "sourceUrl": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2027-29"
+        },
+        {
+          "field": "criteria[9]",
+          "label": "minimum eligibility (min percentile), ST, PwD",
+          "verified": true,
+          "sourceUrl": "https://www.iiml.ac.in/sites/default/files/2026-12/IIML%20Admission%20Policy%20Batch%202027-2029.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2027-29"
+        }
+      ]
+    },
+    {
+      "slug": "iim-kozhikode",
+      "name": "Indian Institute of Management Kozhikode",
+      "segment": "iim",
+      "hasCriteria": true,
+      "fields": [
+        {
+          "field": "acceptsCat",
+          "label": "Accepts CAT",
+          "verified": true,
+          "sourceUrl": "https://www.iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%2027-29%20(1)_20261208042925.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": null
+        },
+        {
+          "field": "academicMinimums",
+          "label": "Academic minimums",
+          "verified": false,
+          "sourceUrl": "https://www.iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%2027-29%20(1)_20261208042925.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": null
+        },
+        {
+          "field": "criteria[0]",
+          "label": "minimum eligibility (min percentile), General",
+          "verified": true,
+          "sourceUrl": "https://www.iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%2027-29%20(1)_20261208042925.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2027-29"
+        },
+        {
+          "field": "criteria[1]",
+          "label": "minimum eligibility (min percentile), EWS",
+          "verified": true,
+          "sourceUrl": "https://www.iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%2027-29%20(1)_20261208042925.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2027-29"
+        },
+        {
+          "field": "criteria[2]",
+          "label": "minimum eligibility (min percentile), NC-OBC",
+          "verified": true,
+          "sourceUrl": "https://www.iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%2027-29%20(1)_20261208042925.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2027-29"
+        },
+        {
+          "field": "criteria[3]",
+          "label": "minimum eligibility (min percentile), SC",
+          "verified": true,
+          "sourceUrl": "https://www.iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%2027-29%20(1)_20261208042925.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2027-29"
+        },
+        {
+          "field": "criteria[4]",
+          "label": "minimum eligibility (min percentile), ST",
+          "verified": true,
+          "sourceUrl": "https://www.iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%2027-29%20(1)_20261208042925.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2027-29"
+        },
+        {
+          "field": "criteria[5]",
+          "label": "minimum eligibility (min percentile), General, PwD",
+          "verified": true,
+          "sourceUrl": "https://www.iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%2027-29%20(1)_20261208042925.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2027-29"
+        },
+        {
+          "field": "criteria[6]",
+          "label": "minimum eligibility (min percentile), EWS, PwD",
+          "verified": true,
+          "sourceUrl": "https://www.iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%2027-29%20(1)_20261208042925.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2027-29"
+        },
+        {
+          "field": "criteria[7]",
+          "label": "minimum eligibility (min percentile), NC-OBC, PwD",
+          "verified": true,
+          "sourceUrl": "https://www.iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%2027-29%20(1)_20261208042925.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2027-29"
+        },
+        {
+          "field": "criteria[8]",
+          "label": "minimum eligibility (min percentile), SC, PwD",
+          "verified": true,
+          "sourceUrl": "https://www.iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%2027-29%20(1)_20261208042925.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2027-29"
+        },
+        {
+          "field": "criteria[9]",
+          "label": "minimum eligibility (min percentile), ST, PwD",
+          "verified": true,
+          "sourceUrl": "https://www.iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%2027-29%20(1)_20261208042925.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2027-29"
+        }
+      ]
+    },
+    {
+      "slug": "iim-indore",
+      "name": "Indian Institute of Management Indore",
+      "segment": "iim",
+      "hasCriteria": true,
+      "fields": [
+        {
+          "field": "acceptsCat",
+          "label": "Accepts CAT",
+          "verified": true,
+          "sourceUrl": "https://iimidr.ac.in/wp-content/uploads/2026/11/Admissions-Procedure-PGP-2027-29-Batch.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": null
+        },
+        {
+          "field": "criteria[0]",
+          "label": "minimum eligibility (min percentile), General",
+          "verified": true,
+          "sourceUrl": "https://iimidr.ac.in/wp-content/uploads/2026/11/Admissions-Procedure-PGP-2027-29-Batch.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2027-29"
+        },
+        {
+          "field": "criteria[1]",
+          "label": "minimum eligibility (min percentile), EWS",
+          "verified": true,
+          "sourceUrl": "https://iimidr.ac.in/wp-content/uploads/2026/11/Admissions-Procedure-PGP-2027-29-Batch.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2027-29"
+        },
+        {
+          "field": "criteria[2]",
+          "label": "minimum eligibility (min percentile), NC-OBC",
+          "verified": true,
+          "sourceUrl": "https://iimidr.ac.in/wp-content/uploads/2026/11/Admissions-Procedure-PGP-2027-29-Batch.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2027-29"
+        },
+        {
+          "field": "criteria[3]",
+          "label": "minimum eligibility (min percentile), SC",
+          "verified": true,
+          "sourceUrl": "https://iimidr.ac.in/wp-content/uploads/2026/11/Admissions-Procedure-PGP-2027-29-Batch.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2027-29"
+        },
+        {
+          "field": "criteria[4]",
+          "label": "minimum eligibility (min percentile), ST",
+          "verified": true,
+          "sourceUrl": "https://iimidr.ac.in/wp-content/uploads/2026/11/Admissions-Procedure-PGP-2027-29-Batch.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2027-29"
+        },
+        {
+          "field": "criteria[5]",
+          "label": "minimum eligibility (min percentile), General, PwD",
+          "verified": true,
+          "sourceUrl": "https://iimidr.ac.in/wp-content/uploads/2026/11/Admissions-Procedure-PGP-2027-29-Batch.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2027-29"
+        },
+        {
+          "field": "criteria[6]",
+          "label": "minimum eligibility (min percentile), EWS, PwD",
+          "verified": true,
+          "sourceUrl": "https://iimidr.ac.in/wp-content/uploads/2026/11/Admissions-Procedure-PGP-2027-29-Batch.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2027-29"
+        },
+        {
+          "field": "criteria[7]",
+          "label": "minimum eligibility (min percentile), NC-OBC, PwD",
+          "verified": true,
+          "sourceUrl": "https://iimidr.ac.in/wp-content/uploads/2026/11/Admissions-Procedure-PGP-2027-29-Batch.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2027-29"
+        },
+        {
+          "field": "criteria[8]",
+          "label": "minimum eligibility (min percentile), SC, PwD",
+          "verified": true,
+          "sourceUrl": "https://iimidr.ac.in/wp-content/uploads/2026/11/Admissions-Procedure-PGP-2027-29-Batch.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2027-29"
+        },
+        {
+          "field": "criteria[9]",
+          "label": "minimum eligibility (min percentile), ST, PwD",
+          "verified": true,
+          "sourceUrl": "https://iimidr.ac.in/wp-content/uploads/2026/11/Admissions-Procedure-PGP-2027-29-Batch.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2027-29"
+        }
+      ]
+    },
+    {
+      "slug": "iim-mumbai",
+      "name": "Indian Institute of Management Mumbai",
+      "segment": "iim",
+      "hasCriteria": true,
+      "fields": [
+        {
+          "field": "acceptsCat",
+          "label": "Accepts CAT",
+          "verified": true,
+          "sourceUrl": "https://iimmumbai.ac.in/admissions/assets/admission-policy-2026-MBA.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": null
+        },
+        {
+          "field": "criteria[0]",
+          "label": "minimum eligibility (min percentile), General",
+          "verified": true,
+          "sourceUrl": "https://iimmumbai.ac.in/admissions/assets/admission-policy-2026-MBA.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[1]",
+          "label": "minimum eligibility (min percentile), NC-OBC",
+          "verified": true,
+          "sourceUrl": "https://iimmumbai.ac.in/admissions/assets/admission-policy-2026-MBA.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[2]",
+          "label": "minimum eligibility (min percentile), EWS",
+          "verified": true,
+          "sourceUrl": "https://iimmumbai.ac.in/admissions/assets/admission-policy-2026-MBA.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[3]",
+          "label": "minimum eligibility (min percentile), SC",
+          "verified": true,
+          "sourceUrl": "https://iimmumbai.ac.in/admissions/assets/admission-policy-2026-MBA.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[4]",
+          "label": "minimum eligibility (min percentile), ST",
+          "verified": true,
+          "sourceUrl": "https://iimmumbai.ac.in/admissions/assets/admission-policy-2026-MBA.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[5]",
+          "label": "minimum eligibility (min percentile), General, PwD",
+          "verified": true,
+          "sourceUrl": "https://iimmumbai.ac.in/admissions/assets/admission-policy-2026-MBA.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[6]",
+          "label": "minimum eligibility (min percentile), EWS, PwD",
+          "verified": true,
+          "sourceUrl": "https://iimmumbai.ac.in/admissions/assets/admission-policy-2026-MBA.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[7]",
+          "label": "minimum eligibility (min percentile), NC-OBC, PwD",
+          "verified": true,
+          "sourceUrl": "https://iimmumbai.ac.in/admissions/assets/admission-policy-2026-MBA.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[8]",
+          "label": "minimum eligibility (min percentile), SC, PwD",
+          "verified": true,
+          "sourceUrl": "https://iimmumbai.ac.in/admissions/assets/admission-policy-2026-MBA.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[9]",
+          "label": "minimum eligibility (min percentile), ST, PwD",
+          "verified": true,
+          "sourceUrl": "https://iimmumbai.ac.in/admissions/assets/admission-policy-2026-MBA.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        }
+      ]
+    },
+    {
+      "slug": "iim-shillong",
+      "name": "Indian Institute of Management Shillong",
+      "segment": "iim",
+      "hasCriteria": true,
+      "fields": [
+        {
+          "field": "acceptsCat",
+          "label": "Accepts CAT",
+          "verified": true,
+          "sourceUrl": "https://www.iimshillong.ac.in/wp-content/uploads/2026/01/PGP-2026-28-Admission-Process.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": null
+        },
+        {
+          "field": "criteria[0]",
+          "label": "minimum eligibility (min percentile), General",
+          "verified": true,
+          "sourceUrl": "https://www.iimshillong.ac.in/wp-content/uploads/2026/01/PGP-2026-28-Admission-Process.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[1]",
+          "label": "minimum eligibility (min percentile), EWS",
+          "verified": true,
+          "sourceUrl": "https://www.iimshillong.ac.in/wp-content/uploads/2026/01/PGP-2026-28-Admission-Process.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[2]",
+          "label": "minimum eligibility (min percentile), SC",
+          "verified": true,
+          "sourceUrl": "https://www.iimshillong.ac.in/wp-content/uploads/2026/01/PGP-2026-28-Admission-Process.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[3]",
+          "label": "minimum eligibility (min percentile), ST",
+          "verified": true,
+          "sourceUrl": "https://www.iimshillong.ac.in/wp-content/uploads/2026/01/PGP-2026-28-Admission-Process.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[4]",
+          "label": "minimum eligibility (min percentile), General, PwD",
+          "verified": true,
+          "sourceUrl": "https://www.iimshillong.ac.in/wp-content/uploads/2026/01/PGP-2026-28-Admission-Process.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[5]",
+          "label": "minimum eligibility (min percentile), EWS, PwD",
+          "verified": true,
+          "sourceUrl": "https://www.iimshillong.ac.in/wp-content/uploads/2026/01/PGP-2026-28-Admission-Process.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[6]",
+          "label": "minimum eligibility (min percentile), NC-OBC, PwD",
+          "verified": true,
+          "sourceUrl": "https://www.iimshillong.ac.in/wp-content/uploads/2026/01/PGP-2026-28-Admission-Process.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[7]",
+          "label": "minimum eligibility (min percentile), SC, PwD",
+          "verified": true,
+          "sourceUrl": "https://www.iimshillong.ac.in/wp-content/uploads/2026/01/PGP-2026-28-Admission-Process.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[8]",
+          "label": "minimum eligibility (min percentile), ST, PwD",
+          "verified": true,
+          "sourceUrl": "https://www.iimshillong.ac.in/wp-content/uploads/2026/01/PGP-2026-28-Admission-Process.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        }
+      ]
+    },
+    {
+      "slug": "iim-rohtak",
+      "name": "Indian Institute of Management Rohtak",
+      "segment": "iim",
+      "hasCriteria": true,
+      "fields": [
+        {
+          "field": "acceptsCat",
+          "label": "Accepts CAT",
+          "verified": true,
+          "sourceUrl": "https://www.iimrohtak.ac.in/panel/assets/images/prospectus/17038426332257.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": null
+        },
+        {
+          "field": "criteria[0]",
+          "label": "minimum eligibility (min percentile), General",
+          "verified": true,
+          "sourceUrl": "https://www.iimrohtak.ac.in/panel/assets/images/prospectus/17038426332257.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[1]",
+          "label": "minimum eligibility (min percentile), EWS",
+          "verified": true,
+          "sourceUrl": "https://www.iimrohtak.ac.in/panel/assets/images/prospectus/17038426332257.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[2]",
+          "label": "minimum eligibility (min percentile), NC-OBC",
+          "verified": true,
+          "sourceUrl": "https://www.iimrohtak.ac.in/panel/assets/images/prospectus/17038426332257.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[3]",
+          "label": "minimum eligibility (min percentile), SC",
+          "verified": true,
+          "sourceUrl": "https://www.iimrohtak.ac.in/panel/assets/images/prospectus/17038426332257.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[4]",
+          "label": "minimum eligibility (min percentile), ST",
+          "verified": true,
+          "sourceUrl": "https://www.iimrohtak.ac.in/panel/assets/images/prospectus/17038426332257.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[5]",
+          "label": "minimum eligibility (min percentile), General, PwD",
+          "verified": true,
+          "sourceUrl": "https://www.iimrohtak.ac.in/panel/assets/images/prospectus/17038426332257.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[6]",
+          "label": "minimum eligibility (min percentile), EWS, PwD",
+          "verified": true,
+          "sourceUrl": "https://www.iimrohtak.ac.in/panel/assets/images/prospectus/17038426332257.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[7]",
+          "label": "minimum eligibility (min percentile), NC-OBC, PwD",
+          "verified": true,
+          "sourceUrl": "https://www.iimrohtak.ac.in/panel/assets/images/prospectus/17038426332257.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[8]",
+          "label": "minimum eligibility (min percentile), SC, PwD",
+          "verified": true,
+          "sourceUrl": "https://www.iimrohtak.ac.in/panel/assets/images/prospectus/17038426332257.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[9]",
+          "label": "minimum eligibility (min percentile), ST, PwD",
+          "verified": true,
+          "sourceUrl": "https://www.iimrohtak.ac.in/panel/assets/images/prospectus/17038426332257.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        }
+      ]
+    },
+    {
+      "slug": "iim-ranchi",
+      "name": "Indian Institute of Management Ranchi",
+      "segment": "iim",
+      "hasCriteria": true,
+      "fields": [
+        {
+          "field": "acceptsCat",
+          "label": "Accepts CAT",
+          "verified": true,
+          "sourceUrl": "https://iimranchi.ac.in/media/2026/04/Admission-Criteria-2026.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": null
+        },
+        {
+          "field": "criteria[0]",
+          "label": "minimum eligibility (min percentile), General",
+          "verified": true,
+          "sourceUrl": "https://iimranchi.ac.in/media/2026/04/Admission-Criteria-2026.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[1]",
+          "label": "minimum eligibility (min percentile), EWS",
+          "verified": true,
+          "sourceUrl": "https://iimranchi.ac.in/media/2026/04/Admission-Criteria-2026.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[2]",
+          "label": "minimum eligibility (min percentile), NC-OBC",
+          "verified": true,
+          "sourceUrl": "https://iimranchi.ac.in/media/2026/04/Admission-Criteria-2026.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[3]",
+          "label": "minimum eligibility (min percentile), SC",
+          "verified": true,
+          "sourceUrl": "https://iimranchi.ac.in/media/2026/04/Admission-Criteria-2026.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[4]",
+          "label": "minimum eligibility (min percentile), ST",
+          "verified": true,
+          "sourceUrl": "https://iimranchi.ac.in/media/2026/04/Admission-Criteria-2026.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[5]",
+          "label": "minimum eligibility (min percentile), General, PwD",
+          "verified": true,
+          "sourceUrl": "https://iimranchi.ac.in/media/2026/04/Admission-Criteria-2026.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[6]",
+          "label": "minimum eligibility (min percentile), EWS, PwD",
+          "verified": true,
+          "sourceUrl": "https://iimranchi.ac.in/media/2026/04/Admission-Criteria-2026.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[7]",
+          "label": "minimum eligibility (min percentile), NC-OBC, PwD",
+          "verified": true,
+          "sourceUrl": "https://iimranchi.ac.in/media/2026/04/Admission-Criteria-2026.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[8]",
+          "label": "minimum eligibility (min percentile), SC, PwD",
+          "verified": true,
+          "sourceUrl": "https://iimranchi.ac.in/media/2026/04/Admission-Criteria-2026.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[9]",
+          "label": "minimum eligibility (min percentile), ST, PwD",
+          "verified": true,
+          "sourceUrl": "https://iimranchi.ac.in/media/2026/04/Admission-Criteria-2026.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        }
+      ]
+    },
+    {
+      "slug": "iim-raipur",
+      "name": "Indian Institute of Management Raipur",
+      "segment": "iim",
+      "hasCriteria": true,
+      "fields": [
+        {
+          "field": "acceptsCat",
+          "label": "Accepts CAT",
+          "verified": true,
+          "sourceUrl": "https://iimraipur.ac.in/wp-content/uploads/2025/12/JAP-2026-MBA-Admission-Policy-Common-v25.12.2025.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": null
+        },
+        {
+          "field": "criteria[0]",
+          "label": "minimum eligibility (min percentile), General",
+          "verified": true,
+          "sourceUrl": "https://iimraipur.ac.in/wp-content/uploads/2025/12/JAP-2026-MBA-Admission-Policy-Common-v25.12.2025.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[1]",
+          "label": "minimum eligibility (min percentile), EWS",
+          "verified": true,
+          "sourceUrl": "https://iimraipur.ac.in/wp-content/uploads/2025/12/JAP-2026-MBA-Admission-Policy-Common-v25.12.2025.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[2]",
+          "label": "minimum eligibility (min percentile), NC-OBC",
+          "verified": true,
+          "sourceUrl": "https://iimraipur.ac.in/wp-content/uploads/2025/12/JAP-2026-MBA-Admission-Policy-Common-v25.12.2025.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[3]",
+          "label": "minimum eligibility (min percentile), SC",
+          "verified": true,
+          "sourceUrl": "https://iimraipur.ac.in/wp-content/uploads/2025/12/JAP-2026-MBA-Admission-Policy-Common-v25.12.2025.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[4]",
+          "label": "minimum eligibility (min percentile), ST",
+          "verified": true,
+          "sourceUrl": "https://iimraipur.ac.in/wp-content/uploads/2025/12/JAP-2026-MBA-Admission-Policy-Common-v25.12.2025.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[5]",
+          "label": "minimum eligibility (min percentile), General, PwD",
+          "verified": true,
+          "sourceUrl": "https://iimraipur.ac.in/wp-content/uploads/2025/12/JAP-2026-MBA-Admission-Policy-Common-v25.12.2025.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[6]",
+          "label": "minimum eligibility (min percentile), EWS, PwD",
+          "verified": true,
+          "sourceUrl": "https://iimraipur.ac.in/wp-content/uploads/2025/12/JAP-2026-MBA-Admission-Policy-Common-v25.12.2025.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[7]",
+          "label": "minimum eligibility (min percentile), NC-OBC, PwD",
+          "verified": true,
+          "sourceUrl": "https://iimraipur.ac.in/wp-content/uploads/2025/12/JAP-2026-MBA-Admission-Policy-Common-v25.12.2025.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[8]",
+          "label": "minimum eligibility (min percentile), SC, PwD",
+          "verified": true,
+          "sourceUrl": "https://iimraipur.ac.in/wp-content/uploads/2025/12/JAP-2026-MBA-Admission-Policy-Common-v25.12.2025.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[9]",
+          "label": "minimum eligibility (min percentile), ST, PwD",
+          "verified": true,
+          "sourceUrl": "https://iimraipur.ac.in/wp-content/uploads/2025/12/JAP-2026-MBA-Admission-Policy-Common-v25.12.2025.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        }
+      ]
+    },
+    {
+      "slug": "iim-tiruchirappalli",
+      "name": "Indian Institute of Management Tiruchirappalli",
+      "segment": "iim",
+      "hasCriteria": true,
+      "fields": [
+        {
+          "field": "acceptsCat",
+          "label": "Accepts CAT",
+          "verified": true,
+          "sourceUrl": "https://www.iimtrichy.ac.in/en/pgpm-admin-criteria",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": null
+        },
+        {
+          "field": "criteria[0]",
+          "label": "minimum eligibility (min percentile), General",
+          "verified": true,
+          "sourceUrl": "https://www.iimtrichy.ac.in/en/pgpm-admin-criteria",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[1]",
+          "label": "minimum eligibility (min percentile), EWS",
+          "verified": true,
+          "sourceUrl": "https://www.iimtrichy.ac.in/en/pgpm-admin-criteria",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[2]",
+          "label": "minimum eligibility (min percentile), NC-OBC",
+          "verified": true,
+          "sourceUrl": "https://www.iimtrichy.ac.in/en/pgpm-admin-criteria",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[3]",
+          "label": "minimum eligibility (min percentile), SC",
+          "verified": true,
+          "sourceUrl": "https://www.iimtrichy.ac.in/en/pgpm-admin-criteria",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[4]",
+          "label": "minimum eligibility (min percentile), ST",
+          "verified": true,
+          "sourceUrl": "https://www.iimtrichy.ac.in/en/pgpm-admin-criteria",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[5]",
+          "label": "minimum eligibility (min percentile), General, PwD",
+          "verified": true,
+          "sourceUrl": "https://www.iimtrichy.ac.in/en/pgpm-admin-criteria",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[6]",
+          "label": "minimum eligibility (min percentile), EWS, PwD",
+          "verified": true,
+          "sourceUrl": "https://www.iimtrichy.ac.in/en/pgpm-admin-criteria",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[7]",
+          "label": "minimum eligibility (min percentile), NC-OBC, PwD",
+          "verified": true,
+          "sourceUrl": "https://www.iimtrichy.ac.in/en/pgpm-admin-criteria",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[8]",
+          "label": "minimum eligibility (min percentile), SC, PwD",
+          "verified": true,
+          "sourceUrl": "https://www.iimtrichy.ac.in/en/pgpm-admin-criteria",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[9]",
+          "label": "minimum eligibility (min percentile), ST, PwD",
+          "verified": true,
+          "sourceUrl": "https://www.iimtrichy.ac.in/en/pgpm-admin-criteria",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        }
+      ]
+    },
+    {
+      "slug": "iim-udaipur",
+      "name": "Indian Institute of Management Udaipur",
+      "segment": "iim",
+      "hasCriteria": true,
+      "fields": [
+        {
+          "field": "acceptsCat",
+          "label": "Accepts CAT",
+          "verified": true,
+          "sourceUrl": "https://mba.iimu.ac.in/admissions/",
+          "retrievedAt": "2026-11-11",
+          "stale": false,
+          "batch": null
+        },
+        {
+          "field": "criteria[0]",
+          "label": "minimum eligibility (min percentile), General",
+          "verified": true,
+          "sourceUrl": "https://mba.iimu.ac.in/admissions/",
+          "retrievedAt": "2026-11-11",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[1]",
+          "label": "minimum eligibility (min percentile), EWS",
+          "verified": true,
+          "sourceUrl": "https://mba.iimu.ac.in/admissions/",
+          "retrievedAt": "2026-11-11",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[2]",
+          "label": "minimum eligibility (min percentile), NC-OBC",
+          "verified": true,
+          "sourceUrl": "https://mba.iimu.ac.in/admissions/",
+          "retrievedAt": "2026-11-11",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[3]",
+          "label": "minimum eligibility (min percentile), SC",
+          "verified": true,
+          "sourceUrl": "https://mba.iimu.ac.in/admissions/",
+          "retrievedAt": "2026-11-11",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[4]",
+          "label": "minimum eligibility (min percentile), ST",
+          "verified": true,
+          "sourceUrl": "https://mba.iimu.ac.in/admissions/",
+          "retrievedAt": "2026-11-11",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[5]",
+          "label": "minimum eligibility (min percentile), General, PwD",
+          "verified": true,
+          "sourceUrl": "https://mba.iimu.ac.in/admissions/",
+          "retrievedAt": "2026-11-11",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[6]",
+          "label": "minimum eligibility (min percentile), EWS, PwD",
+          "verified": true,
+          "sourceUrl": "https://mba.iimu.ac.in/admissions/",
+          "retrievedAt": "2026-11-11",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[7]",
+          "label": "minimum eligibility (min percentile), NC-OBC, PwD",
+          "verified": true,
+          "sourceUrl": "https://mba.iimu.ac.in/admissions/",
+          "retrievedAt": "2026-11-11",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[8]",
+          "label": "minimum eligibility (min percentile), SC, PwD",
+          "verified": true,
+          "sourceUrl": "https://mba.iimu.ac.in/admissions/",
+          "retrievedAt": "2026-11-11",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[9]",
+          "label": "minimum eligibility (min percentile), ST, PwD",
+          "verified": true,
+          "sourceUrl": "https://mba.iimu.ac.in/admissions/",
+          "retrievedAt": "2026-11-11",
+          "stale": false,
+          "batch": "2026-28"
+        }
+      ]
+    },
+    {
+      "slug": "iim-kashipur",
+      "name": "Indian Institute of Management Kashipur",
+      "segment": "iim",
+      "hasCriteria": true,
+      "fields": [
+        {
+          "field": "acceptsCat",
+          "label": "Accepts CAT",
+          "verified": true,
+          "sourceUrl": "https://www.iimkashipur.ac.in/admin/pdf/176694001586.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": null
+        },
+        {
+          "field": "academicMinimums",
+          "label": "Academic minimums",
+          "verified": false,
+          "sourceUrl": "https://www.iimkashipur.ac.in/admin/pdf/176694001586.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": null
+        },
+        {
+          "field": "criteria[0]",
+          "label": "minimum eligibility (min percentile), General",
+          "verified": true,
+          "sourceUrl": "https://www.iimkashipur.ac.in/admin/pdf/176694001586.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[1]",
+          "label": "minimum eligibility (min percentile), EWS",
+          "verified": true,
+          "sourceUrl": "https://www.iimkashipur.ac.in/admin/pdf/176694001586.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[2]",
+          "label": "minimum eligibility (min percentile), NC-OBC",
+          "verified": true,
+          "sourceUrl": "https://www.iimkashipur.ac.in/admin/pdf/176694001586.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[3]",
+          "label": "minimum eligibility (min percentile), SC",
+          "verified": true,
+          "sourceUrl": "https://www.iimkashipur.ac.in/admin/pdf/176694001586.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[4]",
+          "label": "minimum eligibility (min percentile), ST",
+          "verified": true,
+          "sourceUrl": "https://www.iimkashipur.ac.in/admin/pdf/176694001586.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[5]",
+          "label": "minimum eligibility (min percentile), General, PwD",
+          "verified": true,
+          "sourceUrl": "https://www.iimkashipur.ac.in/admin/pdf/176694001586.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[6]",
+          "label": "minimum eligibility (min percentile), EWS, PwD",
+          "verified": true,
+          "sourceUrl": "https://www.iimkashipur.ac.in/admin/pdf/176694001586.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[7]",
+          "label": "minimum eligibility (min percentile), NC-OBC, PwD",
+          "verified": true,
+          "sourceUrl": "https://www.iimkashipur.ac.in/admin/pdf/176694001586.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[8]",
+          "label": "minimum eligibility (min percentile), SC, PwD",
+          "verified": true,
+          "sourceUrl": "https://www.iimkashipur.ac.in/admin/pdf/176694001586.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[9]",
+          "label": "minimum eligibility (min percentile), ST, PwD",
+          "verified": true,
+          "sourceUrl": "https://www.iimkashipur.ac.in/admin/pdf/176694001586.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        }
+      ]
+    },
+    {
+      "slug": "iim-nagpur",
+      "name": "Indian Institute of Management Nagpur",
+      "segment": "iim",
+      "hasCriteria": true,
+      "fields": [
+        {
+          "field": "acceptsCat",
+          "label": "Accepts CAT",
+          "verified": true,
+          "sourceUrl": "https://www.iimnagpur.ac.in/admissions/mba/admissions-policy/",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": null
+        },
+        {
+          "field": "criteria[0]",
+          "label": "minimum eligibility (min percentile), General",
+          "verified": true,
+          "sourceUrl": "https://www.iimnagpur.ac.in/admissions/mba/admissions-policy/",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[1]",
+          "label": "minimum eligibility (min percentile), EWS",
+          "verified": true,
+          "sourceUrl": "https://www.iimnagpur.ac.in/admissions/mba/admissions-policy/",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[2]",
+          "label": "minimum eligibility (min percentile), NC-OBC",
+          "verified": true,
+          "sourceUrl": "https://www.iimnagpur.ac.in/admissions/mba/admissions-policy/",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[3]",
+          "label": "minimum eligibility (min percentile), SC",
+          "verified": true,
+          "sourceUrl": "https://www.iimnagpur.ac.in/admissions/mba/admissions-policy/",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[4]",
+          "label": "minimum eligibility (min percentile), ST",
+          "verified": true,
+          "sourceUrl": "https://www.iimnagpur.ac.in/admissions/mba/admissions-policy/",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[5]",
+          "label": "minimum eligibility (min percentile), General, PwD",
+          "verified": true,
+          "sourceUrl": "https://www.iimnagpur.ac.in/admissions/mba/admissions-policy/",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[6]",
+          "label": "minimum eligibility (min percentile), EWS, PwD",
+          "verified": true,
+          "sourceUrl": "https://www.iimnagpur.ac.in/admissions/mba/admissions-policy/",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[7]",
+          "label": "minimum eligibility (min percentile), NC-OBC, PwD",
+          "verified": true,
+          "sourceUrl": "https://www.iimnagpur.ac.in/admissions/mba/admissions-policy/",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[8]",
+          "label": "minimum eligibility (min percentile), SC, PwD",
+          "verified": true,
+          "sourceUrl": "https://www.iimnagpur.ac.in/admissions/mba/admissions-policy/",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[9]",
+          "label": "minimum eligibility (min percentile), ST, PwD",
+          "verified": true,
+          "sourceUrl": "https://www.iimnagpur.ac.in/admissions/mba/admissions-policy/",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        }
+      ]
+    },
+    {
+      "slug": "iim-visakhapatnam",
+      "name": "Indian Institute of Management Visakhapatnam",
+      "segment": "iim",
+      "hasCriteria": true,
+      "fields": [
+        {
+          "field": "acceptsCat",
+          "label": "Accepts CAT",
+          "verified": true,
+          "sourceUrl": "https://www.iimv.ac.in/programs/pgp/admissions/pgp-adms-adm-prcs-crtra",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": null
+        },
+        {
+          "field": "criteria[0]",
+          "label": "minimum eligibility (min percentile), General",
+          "verified": true,
+          "sourceUrl": "https://www.iimv.ac.in/programs/pgp/admissions/pgp-adms-adm-prcs-crtra",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[1]",
+          "label": "minimum eligibility (min percentile), EWS",
+          "verified": true,
+          "sourceUrl": "https://www.iimv.ac.in/programs/pgp/admissions/pgp-adms-adm-prcs-crtra",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[2]",
+          "label": "minimum eligibility (min percentile), NC-OBC",
+          "verified": true,
+          "sourceUrl": "https://www.iimv.ac.in/programs/pgp/admissions/pgp-adms-adm-prcs-crtra",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[3]",
+          "label": "minimum eligibility (min percentile), SC",
+          "verified": true,
+          "sourceUrl": "https://www.iimv.ac.in/programs/pgp/admissions/pgp-adms-adm-prcs-crtra",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[4]",
+          "label": "minimum eligibility (min percentile), ST",
+          "verified": true,
+          "sourceUrl": "https://www.iimv.ac.in/programs/pgp/admissions/pgp-adms-adm-prcs-crtra",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[5]",
+          "label": "minimum eligibility (min percentile), General, PwD",
+          "verified": true,
+          "sourceUrl": "https://www.iimv.ac.in/programs/pgp/admissions/pgp-adms-adm-prcs-crtra",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[6]",
+          "label": "minimum eligibility (min percentile), EWS, PwD",
+          "verified": true,
+          "sourceUrl": "https://www.iimv.ac.in/programs/pgp/admissions/pgp-adms-adm-prcs-crtra",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[7]",
+          "label": "minimum eligibility (min percentile), NC-OBC, PwD",
+          "verified": true,
+          "sourceUrl": "https://www.iimv.ac.in/programs/pgp/admissions/pgp-adms-adm-prcs-crtra",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[8]",
+          "label": "minimum eligibility (min percentile), SC, PwD",
+          "verified": true,
+          "sourceUrl": "https://www.iimv.ac.in/programs/pgp/admissions/pgp-adms-adm-prcs-crtra",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[9]",
+          "label": "minimum eligibility (min percentile), ST, PwD",
+          "verified": true,
+          "sourceUrl": "https://www.iimv.ac.in/programs/pgp/admissions/pgp-adms-adm-prcs-crtra",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        }
+      ]
+    },
+    {
+      "slug": "iim-bodh-gaya",
+      "name": "Indian Institute of Management Bodh Gaya",
+      "segment": "iim",
+      "hasCriteria": true,
+      "fields": [
+        {
+          "field": "acceptsCat",
+          "label": "Accepts CAT",
+          "verified": true,
+          "sourceUrl": "https://iimbg.ac.in/wp-content/uploads/2026/04/EOI-Percentile-Cut-offs-for-CAP-2026_IIM-Bodh-Gaya.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": null
+        },
+        {
+          "field": "academicMinimums",
+          "label": "Academic minimums",
+          "verified": true,
+          "sourceUrl": "https://iimbg.ac.in/wp-content/uploads/2026/04/EOI-Percentile-Cut-offs-for-CAP-2026_IIM-Bodh-Gaya.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": null
+        },
+        {
+          "field": "criteria[0]",
+          "label": "minimum eligibility (min percentile), General",
+          "verified": true,
+          "sourceUrl": "https://iimbg.ac.in/wp-content/uploads/2026/04/EOI-Percentile-Cut-offs-for-CAP-2026_IIM-Bodh-Gaya.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[1]",
+          "label": "minimum eligibility (min percentile), EWS",
+          "verified": true,
+          "sourceUrl": "https://iimbg.ac.in/wp-content/uploads/2026/04/EOI-Percentile-Cut-offs-for-CAP-2026_IIM-Bodh-Gaya.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[2]",
+          "label": "minimum eligibility (min percentile), NC-OBC",
+          "verified": true,
+          "sourceUrl": "https://iimbg.ac.in/wp-content/uploads/2026/04/EOI-Percentile-Cut-offs-for-CAP-2026_IIM-Bodh-Gaya.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[3]",
+          "label": "minimum eligibility (min percentile), SC",
+          "verified": true,
+          "sourceUrl": "https://iimbg.ac.in/wp-content/uploads/2026/04/EOI-Percentile-Cut-offs-for-CAP-2026_IIM-Bodh-Gaya.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[4]",
+          "label": "minimum eligibility (min percentile), ST",
+          "verified": true,
+          "sourceUrl": "https://iimbg.ac.in/wp-content/uploads/2026/04/EOI-Percentile-Cut-offs-for-CAP-2026_IIM-Bodh-Gaya.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[5]",
+          "label": "minimum eligibility (min percentile), General, PwD",
+          "verified": true,
+          "sourceUrl": "https://iimbg.ac.in/wp-content/uploads/2026/04/EOI-Percentile-Cut-offs-for-CAP-2026_IIM-Bodh-Gaya.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[6]",
+          "label": "minimum eligibility (min percentile), EWS, PwD",
+          "verified": true,
+          "sourceUrl": "https://iimbg.ac.in/wp-content/uploads/2026/04/EOI-Percentile-Cut-offs-for-CAP-2026_IIM-Bodh-Gaya.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[7]",
+          "label": "minimum eligibility (min percentile), NC-OBC, PwD",
+          "verified": true,
+          "sourceUrl": "https://iimbg.ac.in/wp-content/uploads/2026/04/EOI-Percentile-Cut-offs-for-CAP-2026_IIM-Bodh-Gaya.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[8]",
+          "label": "minimum eligibility (min percentile), SC, PwD",
+          "verified": true,
+          "sourceUrl": "https://iimbg.ac.in/wp-content/uploads/2026/04/EOI-Percentile-Cut-offs-for-CAP-2026_IIM-Bodh-Gaya.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[9]",
+          "label": "minimum eligibility (min percentile), ST, PwD",
+          "verified": true,
+          "sourceUrl": "https://iimbg.ac.in/wp-content/uploads/2026/04/EOI-Percentile-Cut-offs-for-CAP-2026_IIM-Bodh-Gaya.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        }
+      ]
+    },
+    {
+      "slug": "iim-amritsar",
+      "name": "Indian Institute of Management Amritsar",
+      "segment": "iim",
+      "hasCriteria": true,
+      "fields": [
+        {
+          "field": "acceptsCat",
+          "label": "Accepts CAT",
+          "verified": true,
+          "sourceUrl": "https://iimamritsar.ac.in/academics/mba/admission",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": null
+        },
+        {
+          "field": "criteria[0]",
+          "label": "minimum eligibility (min percentile), General",
+          "verified": true,
+          "sourceUrl": "https://iimamritsar.ac.in/academics/mba/admission",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2027-29"
+        },
+        {
+          "field": "criteria[1]",
+          "label": "minimum eligibility (min percentile), EWS",
+          "verified": true,
+          "sourceUrl": "https://iimamritsar.ac.in/academics/mba/admission",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2027-29"
+        },
+        {
+          "field": "criteria[2]",
+          "label": "minimum eligibility (min percentile), NC-OBC",
+          "verified": true,
+          "sourceUrl": "https://iimamritsar.ac.in/academics/mba/admission",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2027-29"
+        },
+        {
+          "field": "criteria[3]",
+          "label": "minimum eligibility (min percentile), SC",
+          "verified": true,
+          "sourceUrl": "https://iimamritsar.ac.in/academics/mba/admission",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2027-29"
+        },
+        {
+          "field": "criteria[4]",
+          "label": "minimum eligibility (min percentile), ST",
+          "verified": true,
+          "sourceUrl": "https://iimamritsar.ac.in/academics/mba/admission",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2027-29"
+        },
+        {
+          "field": "criteria[5]",
+          "label": "minimum eligibility (min percentile), General, PwD",
+          "verified": true,
+          "sourceUrl": "https://iimamritsar.ac.in/academics/mba/admission",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2027-29"
+        },
+        {
+          "field": "criteria[6]",
+          "label": "minimum eligibility (min percentile), EWS, PwD",
+          "verified": true,
+          "sourceUrl": "https://iimamritsar.ac.in/academics/mba/admission",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2027-29"
+        },
+        {
+          "field": "criteria[7]",
+          "label": "minimum eligibility (min percentile), NC-OBC, PwD",
+          "verified": true,
+          "sourceUrl": "https://iimamritsar.ac.in/academics/mba/admission",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2027-29"
+        },
+        {
+          "field": "criteria[8]",
+          "label": "minimum eligibility (min percentile), SC, PwD",
+          "verified": true,
+          "sourceUrl": "https://iimamritsar.ac.in/academics/mba/admission",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2027-29"
+        },
+        {
+          "field": "criteria[9]",
+          "label": "minimum eligibility (min percentile), ST, PwD",
+          "verified": true,
+          "sourceUrl": "https://iimamritsar.ac.in/academics/mba/admission",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2027-29"
+        }
+      ]
+    },
+    {
+      "slug": "iim-sambalpur",
+      "name": "Indian Institute of Management Sambalpur",
+      "segment": "iim",
+      "hasCriteria": true,
+      "fields": [
+        {
+          "field": "acceptsCat",
+          "label": "Accepts CAT",
+          "verified": true,
+          "sourceUrl": "https://iimsambalpur.ac.in/wp-content/uploads/2026/01/MBA-2026-28-Admission-Policy-1.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": null
+        },
+        {
+          "field": "criteria[0]",
+          "label": "minimum eligibility (min percentile), EWS",
+          "verified": true,
+          "sourceUrl": "https://iimsambalpur.ac.in/wp-content/uploads/2026/01/MBA-2026-28-Admission-Policy-1.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[1]",
+          "label": "minimum eligibility (min percentile), NC-OBC",
+          "verified": true,
+          "sourceUrl": "https://iimsambalpur.ac.in/wp-content/uploads/2026/01/MBA-2026-28-Admission-Policy-1.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[2]",
+          "label": "minimum eligibility (min percentile), SC",
+          "verified": true,
+          "sourceUrl": "https://iimsambalpur.ac.in/wp-content/uploads/2026/01/MBA-2026-28-Admission-Policy-1.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[3]",
+          "label": "minimum eligibility (min percentile), ST",
+          "verified": true,
+          "sourceUrl": "https://iimsambalpur.ac.in/wp-content/uploads/2026/01/MBA-2026-28-Admission-Policy-1.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[4]",
+          "label": "minimum eligibility (min percentile), General, PwD",
+          "verified": true,
+          "sourceUrl": "https://iimsambalpur.ac.in/wp-content/uploads/2026/01/MBA-2026-28-Admission-Policy-1.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[5]",
+          "label": "minimum eligibility (min percentile), EWS, PwD",
+          "verified": true,
+          "sourceUrl": "https://iimsambalpur.ac.in/wp-content/uploads/2026/01/MBA-2026-28-Admission-Policy-1.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[6]",
+          "label": "minimum eligibility (min percentile), NC-OBC, PwD",
+          "verified": true,
+          "sourceUrl": "https://iimsambalpur.ac.in/wp-content/uploads/2026/01/MBA-2026-28-Admission-Policy-1.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[7]",
+          "label": "minimum eligibility (min percentile), SC, PwD",
+          "verified": true,
+          "sourceUrl": "https://iimsambalpur.ac.in/wp-content/uploads/2026/01/MBA-2026-28-Admission-Policy-1.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[8]",
+          "label": "minimum eligibility (min percentile), ST, PwD",
+          "verified": true,
+          "sourceUrl": "https://iimsambalpur.ac.in/wp-content/uploads/2026/01/MBA-2026-28-Admission-Policy-1.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[9]",
+          "label": "minimum eligibility (min percentile), General, Male",
+          "verified": true,
+          "sourceUrl": "https://iimsambalpur.ac.in/wp-content/uploads/2026/01/MBA-2026-28-Admission-Policy-1.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[10]",
+          "label": "minimum eligibility (min percentile), General, Male, 12+ months",
+          "verified": true,
+          "sourceUrl": "https://iimsambalpur.ac.in/wp-content/uploads/2026/01/MBA-2026-28-Admission-Policy-1.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[11]",
+          "label": "minimum eligibility (min percentile), General, Female",
+          "verified": true,
+          "sourceUrl": "https://iimsambalpur.ac.in/wp-content/uploads/2026/01/MBA-2026-28-Admission-Policy-1.pdf",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        }
+      ]
+    },
+    {
+      "slug": "iim-sirmaur",
+      "name": "Indian Institute of Management Sirmaur",
+      "segment": "iim",
+      "hasCriteria": true,
+      "fields": [
+        {
+          "field": "acceptsCat",
+          "label": "Accepts CAT",
+          "verified": true,
+          "sourceUrl": "https://admissions.iimsirmaur.ac.in/mba-admissions-policy-2026",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": null
+        },
+        {
+          "field": "criteria[0]",
+          "label": "minimum eligibility (min percentile), General, Male",
+          "verified": true,
+          "sourceUrl": "https://admissions.iimsirmaur.ac.in/mba-admissions-policy-2026",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[1]",
+          "label": "minimum eligibility (min percentile), General, Female",
+          "verified": true,
+          "sourceUrl": "https://admissions.iimsirmaur.ac.in/mba-admissions-policy-2026",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[2]",
+          "label": "minimum eligibility (min percentile), EWS, Male",
+          "verified": true,
+          "sourceUrl": "https://admissions.iimsirmaur.ac.in/mba-admissions-policy-2026",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[3]",
+          "label": "minimum eligibility (min percentile), EWS, Female",
+          "verified": true,
+          "sourceUrl": "https://admissions.iimsirmaur.ac.in/mba-admissions-policy-2026",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[4]",
+          "label": "minimum eligibility (min percentile), NC-OBC, Male",
+          "verified": true,
+          "sourceUrl": "https://admissions.iimsirmaur.ac.in/mba-admissions-policy-2026",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[5]",
+          "label": "minimum eligibility (min percentile), NC-OBC, Female",
+          "verified": true,
+          "sourceUrl": "https://admissions.iimsirmaur.ac.in/mba-admissions-policy-2026",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[6]",
+          "label": "minimum eligibility (min percentile), SC, Male",
+          "verified": true,
+          "sourceUrl": "https://admissions.iimsirmaur.ac.in/mba-admissions-policy-2026",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[7]",
+          "label": "minimum eligibility (min percentile), SC, Female",
+          "verified": true,
+          "sourceUrl": "https://admissions.iimsirmaur.ac.in/mba-admissions-policy-2026",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[8]",
+          "label": "minimum eligibility (min percentile), ST, Male",
+          "verified": true,
+          "sourceUrl": "https://admissions.iimsirmaur.ac.in/mba-admissions-policy-2026",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[9]",
+          "label": "minimum eligibility (min percentile), ST, Female",
+          "verified": true,
+          "sourceUrl": "https://admissions.iimsirmaur.ac.in/mba-admissions-policy-2026",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[10]",
+          "label": "minimum eligibility (min percentile), General, PwD, Male",
+          "verified": true,
+          "sourceUrl": "https://admissions.iimsirmaur.ac.in/mba-admissions-policy-2026",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[11]",
+          "label": "minimum eligibility (min percentile), EWS, PwD, Male",
+          "verified": true,
+          "sourceUrl": "https://admissions.iimsirmaur.ac.in/mba-admissions-policy-2026",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[12]",
+          "label": "minimum eligibility (min percentile), NC-OBC, PwD, Male",
+          "verified": true,
+          "sourceUrl": "https://admissions.iimsirmaur.ac.in/mba-admissions-policy-2026",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[13]",
+          "label": "minimum eligibility (min percentile), SC, PwD, Male",
+          "verified": true,
+          "sourceUrl": "https://admissions.iimsirmaur.ac.in/mba-admissions-policy-2026",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[14]",
+          "label": "minimum eligibility (min percentile), ST, PwD, Male",
+          "verified": true,
+          "sourceUrl": "https://admissions.iimsirmaur.ac.in/mba-admissions-policy-2026",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[15]",
+          "label": "minimum eligibility (min percentile), General, PwD, Female",
+          "verified": true,
+          "sourceUrl": "https://admissions.iimsirmaur.ac.in/mba-admissions-policy-2026",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[16]",
+          "label": "minimum eligibility (min percentile), EWS, PwD, Female",
+          "verified": true,
+          "sourceUrl": "https://admissions.iimsirmaur.ac.in/mba-admissions-policy-2026",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[17]",
+          "label": "minimum eligibility (min percentile), NC-OBC, PwD, Female",
+          "verified": true,
+          "sourceUrl": "https://admissions.iimsirmaur.ac.in/mba-admissions-policy-2026",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[18]",
+          "label": "minimum eligibility (min percentile), SC, PwD, Female",
+          "verified": true,
+          "sourceUrl": "https://admissions.iimsirmaur.ac.in/mba-admissions-policy-2026",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[19]",
+          "label": "minimum eligibility (min percentile), ST, PwD, Female",
+          "verified": true,
+          "sourceUrl": "https://admissions.iimsirmaur.ac.in/mba-admissions-policy-2026",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        }
+      ]
+    },
+    {
+      "slug": "iim-jammu",
+      "name": "Indian Institute of Management Jammu",
+      "segment": "iim",
+      "hasCriteria": true,
+      "fields": [
+        {
+          "field": "acceptsCat",
+          "label": "Accepts CAT",
+          "verified": true,
+          "sourceUrl": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": null
+        },
+        {
+          "field": "criteria[0]",
+          "label": "minimum eligibility (min percentile), General, Male",
+          "verified": true,
+          "sourceUrl": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[1]",
+          "label": "minimum eligibility (min percentile), General, Female",
+          "verified": true,
+          "sourceUrl": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[2]",
+          "label": "minimum eligibility (min percentile), General, Transgender",
+          "verified": true,
+          "sourceUrl": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[3]",
+          "label": "minimum eligibility (min percentile), EWS, Male",
+          "verified": true,
+          "sourceUrl": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[4]",
+          "label": "minimum eligibility (min percentile), EWS, Female",
+          "verified": true,
+          "sourceUrl": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[5]",
+          "label": "minimum eligibility (min percentile), EWS, Transgender",
+          "verified": true,
+          "sourceUrl": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[6]",
+          "label": "minimum eligibility (min percentile), NC-OBC, Male",
+          "verified": true,
+          "sourceUrl": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[7]",
+          "label": "minimum eligibility (min percentile), NC-OBC, Female",
+          "verified": true,
+          "sourceUrl": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[8]",
+          "label": "minimum eligibility (min percentile), NC-OBC, Transgender",
+          "verified": true,
+          "sourceUrl": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[9]",
+          "label": "minimum eligibility (min percentile), SC, Male",
+          "verified": true,
+          "sourceUrl": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[10]",
+          "label": "minimum eligibility (min percentile), SC, Female",
+          "verified": true,
+          "sourceUrl": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[11]",
+          "label": "minimum eligibility (min percentile), SC, Transgender",
+          "verified": true,
+          "sourceUrl": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[12]",
+          "label": "minimum eligibility (min percentile), ST, Male",
+          "verified": true,
+          "sourceUrl": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[13]",
+          "label": "minimum eligibility (min percentile), ST, Female",
+          "verified": true,
+          "sourceUrl": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[14]",
+          "label": "minimum eligibility (min percentile), ST, Transgender",
+          "verified": true,
+          "sourceUrl": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[15]",
+          "label": "minimum eligibility (min percentile), General, PwD, Male",
+          "verified": true,
+          "sourceUrl": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[16]",
+          "label": "minimum eligibility (min percentile), EWS, PwD, Male",
+          "verified": true,
+          "sourceUrl": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[17]",
+          "label": "minimum eligibility (min percentile), NC-OBC, PwD, Male",
+          "verified": true,
+          "sourceUrl": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[18]",
+          "label": "minimum eligibility (min percentile), SC, PwD, Male",
+          "verified": true,
+          "sourceUrl": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[19]",
+          "label": "minimum eligibility (min percentile), ST, PwD, Male",
+          "verified": true,
+          "sourceUrl": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[20]",
+          "label": "minimum eligibility (min percentile), General, PwD, Female",
+          "verified": true,
+          "sourceUrl": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[21]",
+          "label": "minimum eligibility (min percentile), General, PwD, Transgender",
+          "verified": true,
+          "sourceUrl": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[22]",
+          "label": "minimum eligibility (min percentile), EWS, PwD, Female",
+          "verified": true,
+          "sourceUrl": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[23]",
+          "label": "minimum eligibility (min percentile), EWS, PwD, Transgender",
+          "verified": true,
+          "sourceUrl": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[24]",
+          "label": "minimum eligibility (min percentile), NC-OBC, PwD, Female",
+          "verified": true,
+          "sourceUrl": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[25]",
+          "label": "minimum eligibility (min percentile), NC-OBC, PwD, Transgender",
+          "verified": true,
+          "sourceUrl": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[26]",
+          "label": "minimum eligibility (min percentile), SC, PwD, Female",
+          "verified": true,
+          "sourceUrl": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[27]",
+          "label": "minimum eligibility (min percentile), SC, PwD, Transgender",
+          "verified": true,
+          "sourceUrl": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[28]",
+          "label": "minimum eligibility (min percentile), ST, PwD, Female",
+          "verified": true,
+          "sourceUrl": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[29]",
+          "label": "minimum eligibility (min percentile), ST, PwD, Transgender",
+          "verified": true,
+          "sourceUrl": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy.php",
+          "retrievedAt": "2026-12-19",
+          "stale": false,
+          "batch": "2026-28"
+        }
+      ]
+    },
+    {
+      "slug": "fms-delhi",
+      "name": "Faculty of Management Studies (FMS), University of Delhi",
+      "segment": "government",
+      "hasCriteria": true,
+      "fields": [
+        {
+          "field": "acceptsCat",
+          "label": "Accepts CAT",
+          "verified": true,
+          "sourceUrl": "https://www.fms.edu/static/programmes/MBA_2027.pdf",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "batch": null
+        },
+        {
+          "field": "academicMinimums",
+          "label": "Academic minimums",
+          "verified": true,
+          "sourceUrl": "https://www.fms.edu/static/programmes/MBA_2027.pdf",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "batch": null
+        },
+        {
+          "field": "criteria[0]",
+          "label": "shortlist (composite cutoff), General",
+          "verified": true,
+          "sourceUrl": "https://firebasestorage.googleapis.com/v0/b/fms-website-5b8c4.appspot.com/o/results%2Fmba-full-time%2F2026%2FNotice%3A-Shortlisting-of-candidates-for-Interview-Process-for-admission-to-MBA-Full-Time-Programme-2026-28-2026-1773674746888.pdf?alt=media&token=ba639f5b-bf5e-40a5-b0bc-fce38e221d3b",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[1]",
+          "label": "shortlist (composite cutoff), EWS",
+          "verified": true,
+          "sourceUrl": "https://firebasestorage.googleapis.com/v0/b/fms-website-5b8c4.appspot.com/o/results%2Fmba-full-time%2F2026%2FNotice%3A-Shortlisting-of-candidates-for-Interview-Process-for-admission-to-MBA-Full-Time-Programme-2026-28-2026-1773674746888.pdf?alt=media&token=ba639f5b-bf5e-40a5-b0bc-fce38e221d3b",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[2]",
+          "label": "shortlist (composite cutoff), NC-OBC",
+          "verified": true,
+          "sourceUrl": "https://firebasestorage.googleapis.com/v0/b/fms-website-5b8c4.appspot.com/o/results%2Fmba-full-time%2F2026%2FNotice%3A-Shortlisting-of-candidates-for-Interview-Process-for-admission-to-MBA-Full-Time-Programme-2026-28-2026-1773674746888.pdf?alt=media&token=ba639f5b-bf5e-40a5-b0bc-fce38e221d3b",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[3]",
+          "label": "shortlist (composite cutoff), SC",
+          "verified": true,
+          "sourceUrl": "https://firebasestorage.googleapis.com/v0/b/fms-website-5b8c4.appspot.com/o/results%2Fmba-full-time%2F2026%2FNotice%3A-Shortlisting-of-candidates-for-Interview-Process-for-admission-to-MBA-Full-Time-Programme-2026-28-2026-1773674746888.pdf?alt=media&token=ba639f5b-bf5e-40a5-b0bc-fce38e221d3b",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[4]",
+          "label": "shortlist (composite cutoff), ST",
+          "verified": true,
+          "sourceUrl": "https://firebasestorage.googleapis.com/v0/b/fms-website-5b8c4.appspot.com/o/results%2Fmba-full-time%2F2026%2FNotice%3A-Shortlisting-of-candidates-for-Interview-Process-for-admission-to-MBA-Full-Time-Programme-2026-28-2026-1773674746888.pdf?alt=media&token=ba639f5b-bf5e-40a5-b0bc-fce38e221d3b",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[5]",
+          "label": "shortlist (composite cutoff), All, PwD",
+          "verified": true,
+          "sourceUrl": "https://firebasestorage.googleapis.com/v0/b/fms-website-5b8c4.appspot.com/o/results%2Fmba-full-time%2F2026%2FNotice%3A-Shortlisting-of-candidates-for-Interview-Process-for-admission-to-MBA-Full-Time-Programme-2026-28-2026-1773674746888.pdf?alt=media&token=ba639f5b-bf5e-40a5-b0bc-fce38e221d3b",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "batch": "2026-28"
+        }
+      ]
+    },
+    {
+      "slug": "dse-commerce-delhi",
+      "name": "Department of Commerce, Delhi School of Economics, University of Delhi",
+      "segment": "government",
+      "hasCriteria": true,
+      "fields": [
+        {
+          "field": "acceptsCat",
+          "label": "Accepts CAT",
+          "verified": true,
+          "sourceUrl": "https://drive.google.com/file/d/14s5gosmCjlA1ZMes1HzSloks0ks-fJ20/view",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "batch": null
+        },
+        {
+          "field": "academicMinimums",
+          "label": "Academic minimums",
+          "verified": true,
+          "sourceUrl": "https://drive.google.com/file/d/14s5gosmCjlA1ZMes1HzSloks0ks-fJ20/view",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "batch": null
+        }
+      ]
+    },
+    {
+      "slug": "du-dfbe",
+      "name": "Department of Finance and Business Economics (DFBE), University of Delhi (formerly Department of Financial Studies)",
+      "segment": "government",
+      "hasCriteria": true,
+      "fields": [
+        {
+          "field": "acceptsCat",
+          "label": "Accepts CAT",
+          "verified": true,
+          "sourceUrl": "https://www.dbe-du.org/admission-brochure.pdf",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "batch": null
+        },
+        {
+          "field": "academicMinimums",
+          "label": "Academic minimums",
+          "verified": true,
+          "sourceUrl": "https://www.dbe-du.org/admission-brochure.pdf",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "batch": null
+        }
+      ]
+    },
+    {
+      "slug": "sjmsom-iit-bombay",
+      "name": "Shailesh J. Mehta School of Management (SJMSOM), IIT Bombay",
+      "segment": "government",
+      "hasCriteria": true,
+      "fields": [
+        {
+          "field": "acceptsCat",
+          "label": "Accepts CAT",
+          "verified": true,
+          "sourceUrl": "https://www.som.iitb.ac.in/mba-admission-criteria/",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "batch": null
+        },
+        {
+          "field": "academicMinimums",
+          "label": "Academic minimums",
+          "verified": true,
+          "sourceUrl": "https://www.som.iitb.ac.in/mba-admission-criteria/",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "batch": null
+        },
+        {
+          "field": "criteria[0]",
+          "label": "shortlist (composite cutoff), General",
+          "verified": false,
+          "sourceUrl": "https://www.som.iitb.ac.in/composite-score-cut-off/",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[1]",
+          "label": "shortlist (composite cutoff), EWS",
+          "verified": false,
+          "sourceUrl": "https://www.som.iitb.ac.in/composite-score-cut-off/",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[2]",
+          "label": "shortlist (composite cutoff), NC-OBC",
+          "verified": false,
+          "sourceUrl": "https://www.som.iitb.ac.in/composite-score-cut-off/",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[3]",
+          "label": "shortlist (composite cutoff), SC",
+          "verified": false,
+          "sourceUrl": "https://www.som.iitb.ac.in/composite-score-cut-off/",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[4]",
+          "label": "shortlist (composite cutoff), ST",
+          "verified": false,
+          "sourceUrl": "https://www.som.iitb.ac.in/composite-score-cut-off/",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[5]",
+          "label": "shortlist (composite cutoff), All, PwD",
+          "verified": false,
+          "sourceUrl": "https://www.som.iitb.ac.in/composite-score-cut-off/",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[6]",
+          "label": "shortlist (composite cutoff), General, Female",
+          "verified": false,
+          "sourceUrl": "https://www.som.iitb.ac.in/composite-score-cut-off/",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[7]",
+          "label": "shortlist (composite cutoff), EWS, Female",
+          "verified": false,
+          "sourceUrl": "https://www.som.iitb.ac.in/composite-score-cut-off/",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[8]",
+          "label": "shortlist (composite cutoff), NC-OBC, Female",
+          "verified": false,
+          "sourceUrl": "https://www.som.iitb.ac.in/composite-score-cut-off/",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[9]",
+          "label": "shortlist (composite cutoff), SC, Female",
+          "verified": false,
+          "sourceUrl": "https://www.som.iitb.ac.in/composite-score-cut-off/",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[10]",
+          "label": "shortlist (composite cutoff), ST, Female",
+          "verified": false,
+          "sourceUrl": "https://www.som.iitb.ac.in/composite-score-cut-off/",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[11]",
+          "label": "shortlist (composite cutoff), All, PwD, Female",
+          "verified": false,
+          "sourceUrl": "https://www.som.iitb.ac.in/composite-score-cut-off/",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "batch": "2026-28"
+        }
+      ]
+    },
+    {
+      "slug": "dms-iit-delhi",
+      "name": "Department of Management Studies (DMS), IIT Delhi",
+      "segment": "government",
+      "hasCriteria": true,
+      "fields": [
+        {
+          "field": "acceptsCat",
+          "label": "Accepts CAT",
+          "verified": true,
+          "sourceUrl": "https://dms.iitd.ac.in/admission-mba/",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "batch": null
+        },
+        {
+          "field": "academicMinimums",
+          "label": "Academic minimums",
+          "verified": true,
+          "sourceUrl": "https://dms.iitd.ac.in/admission-mba/",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "batch": null
+        },
+        {
+          "field": "criteria[0]",
+          "label": "shortlist (composite cutoff), General",
+          "verified": true,
+          "sourceUrl": "https://dms.iitd.ac.in/wp-content/uploads/2017/08/Shortlisting-Criteria_2026_mba-Full-Time.pdf",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[1]",
+          "label": "shortlist (composite cutoff), EWS",
+          "verified": true,
+          "sourceUrl": "https://dms.iitd.ac.in/wp-content/uploads/2017/08/Shortlisting-Criteria_2026_mba-Full-Time.pdf",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[2]",
+          "label": "shortlist (composite cutoff), NC-OBC",
+          "verified": true,
+          "sourceUrl": "https://dms.iitd.ac.in/wp-content/uploads/2017/08/Shortlisting-Criteria_2026_mba-Full-Time.pdf",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[3]",
+          "label": "shortlist (composite cutoff), SC",
+          "verified": true,
+          "sourceUrl": "https://dms.iitd.ac.in/wp-content/uploads/2017/08/Shortlisting-Criteria_2026_mba-Full-Time.pdf",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[4]",
+          "label": "shortlist (composite cutoff), ST",
+          "verified": true,
+          "sourceUrl": "https://dms.iitd.ac.in/wp-content/uploads/2017/08/Shortlisting-Criteria_2026_mba-Full-Time.pdf",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[5]",
+          "label": "shortlist (composite cutoff), All, PwD",
+          "verified": true,
+          "sourceUrl": "https://dms.iitd.ac.in/wp-content/uploads/2017/08/Shortlisting-Criteria_2026_mba-Full-Time.pdf",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "batch": "2026-28"
+        }
+      ]
+    },
+    {
+      "slug": "doms-iit-madras",
+      "name": "Department of Management Studies (DoMS), IIT Madras",
+      "segment": "government",
+      "hasCriteria": true,
+      "fields": [
+        {
+          "field": "acceptsCat",
+          "label": "Accepts CAT",
+          "verified": true,
+          "sourceUrl": "https://doms.iitm.ac.in/index.php/admissions/mba-admissions/",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "batch": null
+        },
+        {
+          "field": "academicMinimums",
+          "label": "Academic minimums",
+          "verified": true,
+          "sourceUrl": "https://doms.iitm.ac.in/index.php/admissions/mba-admissions/",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "batch": null
+        },
+        {
+          "field": "criteria[0]",
+          "label": "shortlist (composite cutoff), General",
+          "verified": true,
+          "sourceUrl": "https://doms.iitm.ac.in/wp-content/uploads/2026/09/DoMS_IITM_MBA_Admission_Report_2026-2028.pdf",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[1]",
+          "label": "shortlist (composite cutoff), EWS",
+          "verified": true,
+          "sourceUrl": "https://doms.iitm.ac.in/wp-content/uploads/2026/09/DoMS_IITM_MBA_Admission_Report_2026-2028.pdf",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[2]",
+          "label": "shortlist (composite cutoff), NC-OBC",
+          "verified": true,
+          "sourceUrl": "https://doms.iitm.ac.in/wp-content/uploads/2026/09/DoMS_IITM_MBA_Admission_Report_2026-2028.pdf",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[3]",
+          "label": "shortlist (composite cutoff), SC",
+          "verified": true,
+          "sourceUrl": "https://doms.iitm.ac.in/wp-content/uploads/2026/09/DoMS_IITM_MBA_Admission_Report_2026-2028.pdf",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[4]",
+          "label": "shortlist (composite cutoff), ST",
+          "verified": true,
+          "sourceUrl": "https://doms.iitm.ac.in/wp-content/uploads/2026/09/DoMS_IITM_MBA_Admission_Report_2026-2028.pdf",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "batch": "2026-28"
+        },
+        {
+          "field": "criteria[5]",
+          "label": "shortlist (composite cutoff), All, PwD",
+          "verified": true,
+          "sourceUrl": "https://doms.iitm.ac.in/wp-content/uploads/2026/09/DoMS_IITM_MBA_Admission_Report_2026-2028.pdf",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "batch": "2026-28"
+        }
+      ]
+    },
+    {
+      "slug": "vgsom-iit-kharagpur",
+      "name": "Vinod Gupta School of Management (VGSoM), IIT Kharagpur",
+      "segment": "government",
+      "hasCriteria": true,
+      "fields": [
+        {
+          "field": "acceptsCat",
+          "label": "Accepts CAT",
+          "verified": true,
+          "sourceUrl": "https://som.iitkgp.ac.in/MBA/selectionprocess.php",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "batch": null
+        },
+        {
+          "field": "academicMinimums",
+          "label": "Academic minimums",
+          "verified": true,
+          "sourceUrl": "https://som.iitkgp.ac.in/MBA/eligibilitycriteria.php",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "batch": null
+        },
+        {
+          "field": "criteria[0]",
+          "label": "minimum eligibility (min percentile), General",
+          "verified": true,
+          "sourceUrl": "https://som.iitkgp.ac.in/MBA/selectionprocess.php",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "batch": "2027-29"
+        },
+        {
+          "field": "criteria[1]",
+          "label": "minimum eligibility (min percentile), EWS",
+          "verified": true,
+          "sourceUrl": "https://som.iitkgp.ac.in/MBA/selectionprocess.php",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "batch": "2027-29"
+        },
+        {
+          "field": "criteria[2]",
+          "label": "minimum eligibility (min percentile), NC-OBC",
+          "verified": true,
+          "sourceUrl": "https://som.iitkgp.ac.in/MBA/selectionprocess.php",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "batch": "2027-29"
+        },
+        {
+          "field": "criteria[3]",
+          "label": "minimum eligibility (min percentile), SC",
+          "verified": true,
+          "sourceUrl": "https://som.iitkgp.ac.in/MBA/selectionprocess.php",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "batch": "2027-29"
+        },
+        {
+          "field": "criteria[4]",
+          "label": "minimum eligibility (min percentile), ST",
+          "verified": true,
+          "sourceUrl": "https://som.iitkgp.ac.in/MBA/selectionprocess.php",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "batch": "2027-29"
+        },
+        {
+          "field": "criteria[5]",
+          "label": "minimum eligibility (min percentile), All, PwD",
+          "verified": true,
+          "sourceUrl": "https://som.iitkgp.ac.in/MBA/selectionprocess.php",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "batch": "2027-29"
+        }
+      ]
+    },
+    {
+      "slug": "doms-iit-roorkee",
+      "name": "Department of Management Studies (DoMS), IIT Roorkee",
+      "segment": "government",
+      "hasCriteria": true,
+      "fields": [
+        {
+          "field": "acceptsCat",
+          "label": "Accepts CAT",
+          "verified": true,
+          "sourceUrl": "https://iitr.ac.in/Departments/Management%20Studies%20Department/Academics/Admissions%202025.html",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "batch": null
+        },
+        {
+          "field": "academicMinimums",
+          "label": "Academic minimums",
+          "verified": true,
+          "sourceUrl": "https://iitr.ac.in/Departments/Management%20Studies%20Department/Academics/Admissions%202025.html",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "batch": null
+        }
+      ]
+    },
+    {
+      "slug": "spjimr-mumbai",
+      "name": "Bharatiya Vidya Bhavan's S. P. Jain Institute of Management & Research (SPJIMR), Mumbai",
+      "segment": "private",
+      "hasCriteria": true,
+      "fields": [
+        {
+          "field": "acceptsCat",
+          "label": "Accepts CAT",
+          "verified": true,
+          "sourceUrl": "https://www.spjimr.org/wp-content/uploads/2026/09/eligibility-domestic-pgdm-27-29.pdf",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "batch": null
+        },
+        {
+          "field": "academicMinimums",
+          "label": "Academic minimums",
+          "verified": true,
+          "sourceUrl": "https://www.spjimr.org/wp-content/uploads/2026/09/eligibility-domestic-pgdm-27-29.pdf",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "batch": null
+        },
+        {
+          "field": "criteria[0]",
+          "label": "minimum eligibility (min percentile), All",
+          "verified": true,
+          "sourceUrl": "https://www.spjimr.org/wp-content/uploads/2026/09/eligibility-domestic-pgdm-27-29.pdf",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "batch": "2027-29"
+        }
+      ]
+    },
+    {
+      "slug": "mdi-gurgaon",
+      "name": "Management Development Institute (MDI), Gurgaon",
+      "segment": "private",
+      "hasCriteria": true,
+      "fields": [
+        {
+          "field": "acceptsCat",
+          "label": "Accepts CAT",
+          "verified": true,
+          "sourceUrl": "https://mdi.ac.in/admissions/post-graduate-diploma-in-management-pgdm",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "batch": null
+        },
+        {
+          "field": "academicMinimums",
+          "label": "Academic minimums",
+          "verified": false,
+          "sourceUrl": "https://mdi.ac.in/admissions/post-graduate-diploma-in-management-pgdm",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "batch": null
+        }
+      ]
+    },
+    {
+      "slug": "imt-ghaziabad",
+      "name": "Institute of Management Technology (IMT), Ghaziabad",
+      "segment": "private",
+      "hasCriteria": true,
+      "fields": [
+        {
+          "field": "acceptsCat",
+          "label": "Accepts CAT",
+          "verified": true,
+          "sourceUrl": "https://www.imt.edu/admissions/pgdm/",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "batch": null
+        },
+        {
+          "field": "academicMinimums",
+          "label": "Academic minimums",
+          "verified": true,
+          "sourceUrl": "https://www.imt.edu/admissions/pgdm/",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "batch": null
+        }
+      ]
+    },
+    {
+      "slug": "imi-delhi",
+      "name": "International Management Institute (IMI), New Delhi",
+      "segment": "private",
+      "hasCriteria": true,
+      "fields": [
+        {
+          "field": "acceptsCat",
+          "label": "Accepts CAT",
+          "verified": true,
+          "sourceUrl": "https://admission.imi.edu/delhi/",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "batch": null
+        },
+        {
+          "field": "academicMinimums",
+          "label": "Academic minimums",
+          "verified": false,
+          "sourceUrl": "https://admission.imi.edu/delhi/",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "batch": null
+        }
+      ]
+    },
+    {
+      "slug": "xim-bhubaneswar",
+      "name": "Xavier Institute of Management, XIM University, Bhubaneswar (XIMB)",
+      "segment": "private",
+      "hasCriteria": true,
+      "fields": [
+        {
+          "field": "acceptsCat",
+          "label": "Accepts CAT",
+          "verified": true,
+          "sourceUrl": "https://xim.edu.in/admission/pg-faq/",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "batch": null
+        },
+        {
+          "field": "academicMinimums",
+          "label": "Academic minimums",
+          "verified": true,
+          "sourceUrl": "https://xim.edu.in/admission/pg-faq/",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "batch": null
+        }
+      ]
+    },
+    {
+      "slug": "great-lakes-chennai",
+      "name": "Great Lakes Institute of Management, Chennai",
+      "segment": "private",
+      "hasCriteria": true,
+      "fields": [
+        {
+          "field": "acceptsCat",
+          "label": "Accepts CAT",
+          "verified": true,
+          "sourceUrl": "https://www.greatlakes.edu.in/chennai/pgdm/admissions",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "batch": null
+        },
+        {
+          "field": "academicMinimums",
+          "label": "Academic minimums",
+          "verified": true,
+          "sourceUrl": "https://www.greatlakes.edu.in/chennai/pgdm/admissions",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "batch": null
+        }
+      ]
+    },
+    {
+      "slug": "tapmi-manipal",
+      "name": "T. A. Pai Management Institute (TAPMI), Manipal",
+      "segment": "private",
+      "hasCriteria": true,
+      "fields": [
+        {
+          "field": "acceptsCat",
+          "label": "Accepts CAT",
+          "verified": true,
+          "sourceUrl": "https://www.tapmi.edu.in/admissions/",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "batch": null
+        },
+        {
+          "field": "academicMinimums",
+          "label": "Academic minimums",
+          "verified": true,
+          "sourceUrl": "https://www.tapmi.edu.in/admissions/",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "batch": null
+        }
+      ]
+    },
+    {
+      "slug": "gim-goa",
+      "name": "Goa Institute of Management (GIM)",
+      "segment": "private",
+      "hasCriteria": true,
+      "fields": [
+        {
+          "field": "acceptsCat",
+          "label": "Accepts CAT",
+          "verified": true,
+          "sourceUrl": "https://gim.ac.in/admission/admission-process/pgdm",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "batch": null
+        },
+        {
+          "field": "academicMinimums",
+          "label": "Academic minimums",
+          "verified": false,
+          "sourceUrl": "https://gim.ac.in/admission/admission-process/pgdm",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "batch": null
+        },
+        {
+          "field": "criteria[0]",
+          "label": "admission (past closing percentile), General",
+          "verified": true,
+          "sourceUrl": "https://gim.ac.in/sites/default/files/inline-files/Mandatory%20Disclosure-2025-26.pdf",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "batch": "2025-27"
+        }
+      ]
+    },
+    {
+      "slug": "fore-delhi",
+      "name": "FORE School of Management, New Delhi",
+      "segment": "private",
+      "hasCriteria": true,
+      "fields": [
+        {
+          "field": "acceptsCat",
+          "label": "Accepts CAT",
+          "verified": true,
+          "sourceUrl": "https://www.fsm.ac.in/admissions-in-pgdm",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "batch": null
+        },
+        {
+          "field": "academicMinimums",
+          "label": "Academic minimums",
+          "verified": false,
+          "sourceUrl": "https://www.fsm.ac.in/admissions-in-pgdm",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "batch": null
+        },
+        {
+          "field": "criteria[0]",
+          "label": "admission (past closing percentile), General",
+          "verified": true,
+          "sourceUrl": "https://www.fsm.ac.in/pdf/mandatory.pdf",
+          "retrievedAt": "2026-11-11",
+          "stale": false,
+          "batch": "2025-27"
+        }
+      ]
+    },
+    {
+      "slug": "kjsim-mumbai",
+      "name": "K J Somaiya Institute of Management (KJSIM), Mumbai",
+      "segment": "private",
+      "hasCriteria": true,
+      "fields": [
+        {
+          "field": "acceptsCat",
+          "label": "Accepts CAT",
+          "verified": true,
+          "sourceUrl": "https://kjsim.somaiya.edu/en/admission/mba/",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "batch": null
+        },
+        {
+          "field": "academicMinimums",
+          "label": "Academic minimums",
+          "verified": true,
+          "sourceUrl": "https://kjsim.somaiya.edu/en/admission/mba/",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "batch": null
+        }
+      ]
+    },
+    {
+      "slug": "bimtech-greater-noida",
+      "name": "Birla Institute of Management Technology (BIMTECH), Greater Noida",
+      "segment": "private",
+      "hasCriteria": true,
+      "fields": [
+        {
+          "field": "acceptsCat",
+          "label": "Accepts CAT",
+          "verified": true,
+          "sourceUrl": "https://www.bimtech.ac.in/admissions",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "batch": null
+        },
+        {
+          "field": "academicMinimums",
+          "label": "Academic minimums",
+          "verified": false,
+          "sourceUrl": "https://www.bimtech.ac.in/admissions",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "batch": null
+        },
+        {
+          "field": "criteria[0]",
+          "label": "admission (past closing percentile), General",
+          "verified": true,
+          "sourceUrl": "https://www.bimtech.ac.in/public/uploads/page_section_attributes/wifRSwELH50oIyz4YEsFgZiejABOXZMEkuqcYXzC.pdf",
+          "retrievedAt": "2026-11-11",
+          "stale": false,
+          "batch": "2021-23"
+        }
+      ]
+    },
+    {
+      "slug": "liba-chennai",
+      "name": "Loyola Institute of Business Administration (LIBA), Chennai",
+      "segment": "private",
+      "hasCriteria": true,
+      "fields": [
+        {
+          "field": "acceptsCat",
+          "label": "Accepts CAT",
+          "verified": true,
+          "sourceUrl": "https://fulltime-pgdm.liba.edu/",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "batch": null
+        },
+        {
+          "field": "academicMinimums",
+          "label": "Academic minimums",
+          "verified": true,
+          "sourceUrl": "https://fulltime-pgdm.liba.edu/",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "batch": null
+        },
+        {
+          "field": "criteria[0]",
+          "label": "shortlist (min percentile), General",
+          "verified": false,
+          "sourceUrl": "https://liba.edu/wp-content/uploads/2025/12/Mandatory-Disclosure-2025-26_signed.pdf",
+          "retrievedAt": "2026-12-20",
+          "stale": false,
+          "batch": "2025-27"
+        }
+      ]
+    },
+    {
+      "slug": "sp-jain-dubai",
+      "name": "S P Jain School of Global Management, Dubai",
+      "segment": "international",
+      "hasCriteria": true,
+      "fields": [
+        {
+          "field": "acceptsCat",
+          "label": "Accepts CAT",
+          "verified": true,
+          "sourceUrl": "https://www.spjain.ae/programs/postgraduate/gmba/admissions",
+          "retrievedAt": "2026-12-21",
+          "stale": false,
+          "batch": null
+        },
+        {
+          "field": "academicMinimums",
+          "label": "Academic minimums",
+          "verified": false,
+          "sourceUrl": "https://www.spjain.ae/programs/postgraduate/gmba/admissions",
+          "retrievedAt": "2026-12-21",
+          "stale": false,
+          "batch": null
+        }
+      ]
+    },
+    {
+      "slug": "siu-dubai",
+      "name": "Symbiosis International University, Dubai",
+      "segment": "international",
+      "hasCriteria": true,
+      "fields": [
+        {
+          "field": "acceptsCat",
+          "label": "Accepts CAT",
+          "verified": false,
+          "sourceUrl": null,
+          "retrievedAt": null,
+          "stale": false,
+          "batch": null
+        },
+        {
+          "field": "academicMinimums",
+          "label": "Academic minimums",
+          "verified": true,
+          "sourceUrl": "https://siu-dubai.ac.ae/mba-program",
+          "retrievedAt": "2026-12-21",
+          "stale": false,
+          "batch": null
+        }
+      ]
+    }
+  ],
+  "verificationAsOf": "2026-12-21",
   "capMeta": {
     "title": "Cut Off Merit for Maharashtra & Minority Seats CAP Round-I for Admission to First Year of Two Years Full Time Post Graduate Degree Course in Management viz . MBA/MMS for the Academic Year 2026-27.",
     "round": "CAP Round I",

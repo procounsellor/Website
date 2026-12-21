@@ -255,7 +255,7 @@ const SECTIONS: [keyof Pick<Cutoff, "overall" | "varc" | "dilr" | "qa">, string]
  * record carries a work-ex condition the student does not meet there is no
  * record (null: not checked), never one whose condition they fail.
  */
-export function pickByWorkEx(group: Cutoff[], workexMonths: number): Cutoff | null {
+export function pickByWorkEx<T extends { minWorkExMonths?: number | null }>(group: T[], workexMonths: number): T | null {
   const base = group.find((r) => r.minWorkExMonths == null) ?? null;
   const conditional = group
     .filter((r) => r.minWorkExMonths != null)

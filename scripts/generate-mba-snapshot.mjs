@@ -17,6 +17,10 @@
 //   ../procounsel-neet-api/data/mba/nirf-management.json     (optional; NIRF Management ranking)
 //   ../procounsel-neet-api/data/mba/specialisations.json     (optional; which institutes offer which
 //                                                             specialisation, each with an official source)
+//   ../procounsel-neet-api/data/mba/admission-criteria/<slug>.json + predictor-roster.json
+//                                                            (optional; CAT College Predictor 2.0)
+//   ../procounsel-neet-api/data/mba/admission-criteria/<slug>.json + predictor-roster.json
+//                                                            (optional; CAT College Predictor 2.0)
 //   ../procounsel-neet-api/data/mba/composite/<slug>.json    (optional; each IIM's interview-shortlisting
 //                                                             composite formula, with verbatim `quotes`)
 // (override the directory with MBA_DATA_DIR). Every figure in those files carries
@@ -1135,6 +1139,222 @@ function keepValid(entries, build, label) {
   return out;
 }
 
+// ── CAT College Predictor 2.0: admission criteria (admission-criteria/<slug>.json) ──
+//
+// One file per college, listed in predictor-roster.json. The authoritative validator
+// is procounsel-neet-api api/mba/admission_criteria_models.py; this re-checks the
+// shape the predictor relies on, strips the verbatim quotes, and leaves out (with a
+// warning) any file that does not validate. A roster college without a valid file
+// stays in the roster: the predictor lists it as not verified.
+
+const CRITERIA_SEGMENTS = new Set(["iim", "government", "private", "international"]);
+const CRITERIA_KINDS = new Set(["min_percentile", "past_closing_percentile", "composite_cutoff", "none"]);
+const CRITERIA_GATES = new Set(["minimum_eligibility", "shortlist", "admission"]);
+const CRITERIA_CATEGORIES = new Set([...CATEGORIES, "All"]);
+const ISO_DAY = /^\d{4}-\d{2}-\d{2}$/;
+const BATCH_RE = /^(\d{4})-(\d{2})$/;
+const pctOrNull = (v, where) => {
+  if (v === null || v === undefined) return null;
+  if (typeof v !== "number" || !Number.isFinite(v) || v < 0 || v > 100) throw new Error(`${where}: percentile out of range`);
+  return v;
+};
+
+function criteriaSource(src, where) {
+  if (!src || typeof src !== "object") throw new Error(`${where}: source missing`);
+  if (!strOrNull(src.title) || !/^https?:\/\//.test(String(src.url ?? ""))) throw new Error(`${where}: source needs a title and an http(s) url`);
+  if (!ISO_DAY.test(String(src.retrievedAt ?? ""))) throw new Error(`${where}: source needs retrievedAt (YYYY-MM-DD)`);
+  return { title: src.title, url: src.url, retrievedAt: src.retrievedAt };
+}
+
+function validBatch(v) {
+  const m = BATCH_RE.exec(String(v ?? ""));
+  return !!m && (Number(m[1]) + 2) % 100 === Number(m[2]);
+}
+
+function buildCriterion(c, where) {
+  if (!c || typeof c !== "object") throw new Error(`${where}: not an object`);
+  if (!CRITERIA_KINDS.has(c.kind)) throw new Error(`${where}: unknown kind ${c.kind}`);
+  if (!CRITERIA_GATES.has(c.gate)) throw new Error(`${where}: unknown gate ${c.gate}`);
+  if (!validBatch(c.batch)) throw new Error(`${where}: batch ${c.batch} must look like 2027-29`);
+  if (!CRITERIA_CATEGORIES.has(c.category)) throw new Error(`${where}: unknown category ${c.category}`);
+  if (c.gender != null && !GENDERS.has(c.gender)) throw new Error(`${where}: unknown gender ${c.gender}`);
+  if (c.pwd != null && typeof c.pwd !== "boolean") throw new Error(`${where}: pwd must be true, false or null`);
+  if (typeof c.verified !== "boolean") throw new Error(`${where}: verified must be a boolean`);
+  const work = c.minWorkExMonths ?? null;
+  if (work !== null && !(Number.isInteger(work) && work >= 1 && work <= 600)) throw new Error(`${where}: minWorkExMonths out of range`);
+  const pct = {
+    overall: pctOrNull(c.overall, where),
+    varc: pctOrNull(c.varc, where),
+    dilr: pctOrNull(c.dilr, where),
+    qa: pctOrNull(c.qa, where),
+  };
+  const hasPct = Object.values(pct).some((v) => v !== null);
+  const metric = strOrNull(c.metric);
+  const scale = numOrNull(c.scale);
+  const value = numOrNull(c.value);
+  if (c.kind === "composite_cutoff") {
+    if (metric === null || scale === null || value === null || !(scale > 0) || value < 0 || value > scale) {
+      throw new Error(`${where}: a composite_cutoff needs metric, scale and value (value ≤ scale)`);
+    }
+    if (hasPct) throw new Error(`${where}: a composite_cutoff carries no percentile`);
+  } else {
+    if (metric !== null || scale !== null || value !== null) throw new Error(`${where}: metric/scale/value belong to composite_cutoff`);
+    if (c.kind === "none" && hasPct) throw new Error(`${where}: kind "none" carries no figures`);
+    if (c.kind !== "none" && !hasPct) throw new Error(`${where}: ${c.kind} needs at least one percentile`);
+  }
+  if (!c.verified && !strOrNull(c.note)) throw new Error(`${where}: an unverified criterion must say why in note`);
+  return {
+    kind: c.kind,
+    gate: c.gate,
+    batch: c.batch,
+    category: c.category,
+    pwd: c.pwd ?? null,
+    gender: c.gender ?? null,
+    minWorkExMonths: work,
+    ...pct,
+    metric,
+    scale,
+    value,
+    source: criteriaSource(c.source, where),
+    verified: c.verified,
+    note: strOrNull(c.note),
+  };
+}
+
+/** admission-criteria/<slug>.json → AdmissionCriteria (quotes stripped); throws when invalid. */
+export function buildAdmissionCriteria(raw, expectedSlug) {
+  const where = `admission-criteria/${expectedSlug ?? raw?.slug ?? "?"}`;
+  if (!raw || typeof raw !== "object") throw new Error(`${where}: not an object`);
+  if (expectedSlug && raw.slug !== expectedSlug) throw new Error(`${where}: slug "${raw.slug}" does not match the file name`);
+  if (!strOrNull(raw.name) || !strOrNull(raw.programme)) throw new Error(`${where}: needs name and programme`);
+  if (!CRITERIA_SEGMENTS.has(raw.segment)) throw new Error(`${where}: unknown segment ${raw.segment}`);
+  if (!validBatch(raw.admissionBatch)) throw new Error(`${where}: admissionBatch ${raw.admissionBatch} must look like 2027-29`);
+  if (!Number.isInteger(raw.catYear)) throw new Error(`${where}: catYear must be a year`);
+  if (raw.acceptsCat !== null && typeof raw.acceptsCat !== "boolean") throw new Error(`${where}: acceptsCat must be true, false or null`);
+  const acceptsCatSource = raw.acceptsCatSource == null ? null : criteriaSource(raw.acceptsCatSource, `${where} acceptsCatSource`);
+  if (raw.acceptsCat !== null && !acceptsCatSource) throw new Error(`${where}: acceptsCat true/false needs acceptsCatSource`);
+  if (!Array.isArray(raw.criteria)) throw new Error(`${where}: criteria must be an array`);
+  const noCutoffReason = strOrNull(raw.noCutoffReason);
+  if (raw.criteria.length === 0 && !noCutoffReason) throw new Error(`${where}: a college without criteria needs noCutoffReason`);
+  if (raw.acceptsCat === false && raw.criteria.length > 0) throw new Error(`${where}: a college that does not accept CAT has no CAT criteria`);
+  if (!ISO_DAY.test(String(raw.lastReviewedAt ?? ""))) throw new Error(`${where}: lastReviewedAt must be YYYY-MM-DD`);
+  if (!(Number.isInteger(raw.staleAfterDays) && raw.staleAfterDays > 0)) throw new Error(`${where}: staleAfterDays must be a positive whole number`);
+  let academicMinimums = null;
+  if (raw.academicMinimums) {
+    const a = raw.academicMinimums;
+    const at = `${where} academicMinimums`;
+    const pctField = (v) => {
+      if (v === null || v === undefined) return null;
+      if (typeof v !== "number" || !(v > 0 && v <= 100)) throw new Error(`${at}: graduation % out of range`);
+      return v;
+    };
+    academicMinimums = {
+      graduationPct: pctField(a.graduationPct),
+      reservedGraduationPct: pctField(a.reservedGraduationPct),
+      otherRules: (Array.isArray(a.otherRules) ? a.otherRules : []).filter((x) => strOrNull(x)),
+      finalYearAllowed: typeof a.finalYearAllowed === "boolean" ? a.finalYearAllowed : null,
+      source: criteriaSource(a.source, at),
+      // The quote itself never ships; whether we hold one is the verification flag.
+      verified: !!strOrNull(a.quote),
+    };
+  }
+  return {
+    slug: raw.slug,
+    name: raw.name,
+    segment: raw.segment,
+    programme: raw.programme,
+    admissionBatch: raw.admissionBatch,
+    catYear: raw.catYear,
+    acceptsCat: raw.acceptsCat,
+    acceptsCatSource,
+    otherExams: (Array.isArray(raw.otherExams) ? raw.otherExams : []).filter((x) => strOrNull(x)),
+    academicMinimums,
+    criteria: raw.criteria.map((c, i) => buildCriterion(c, `${where} criteria[${i}]`)),
+    noCutoffReason: raw.criteria.length === 0 ? noCutoffReason : null,
+    lastReviewedAt: raw.lastReviewedAt,
+    staleAfterDays: raw.staleAfterDays,
+    notes: (Array.isArray(raw.notes) ? raw.notes : []).filter((x) => strOrNull(x)),
+  };
+}
+
+/** predictor-roster.json → the valid entries in display order (invalid or duplicate ones left out with a warning). */
+export function buildPredictorRoster(raw) {
+  if (raw === null || raw === undefined) return [];
+  if (!Array.isArray(raw)) {
+    console.warn("[mba-snapshot] predictor-roster.json is not a list; left out.");
+    return [];
+  }
+  const out = [];
+  const slugs = new Set();
+  const orders = new Set();
+  raw.forEach((e, i) => {
+    const ok =
+      e && typeof e === "object" && /^[a-z0-9][a-z0-9-]{1,60}$/.test(String(e.slug ?? "")) &&
+      CRITERIA_SEGMENTS.has(e.segment) && Number.isInteger(e.displayOrder) && e.displayOrder >= 1;
+    if (!ok || slugs.has(e.slug) || orders.has(e.displayOrder)) {
+      console.warn(`[mba-snapshot] predictor-roster.json entry ${i} (${e?.slug ?? "?"}) left out: invalid or duplicate.`);
+      return;
+    }
+    slugs.add(e.slug);
+    orders.add(e.displayOrder);
+    out.push({ slug: e.slug, segment: e.segment, profileSlug: strOrNull(e.profileSlug), dubaiSlug: strOrNull(e.dubaiSlug), displayOrder: e.displayOrder });
+  });
+  return out.sort((a, b) => a.displayOrder - b.displayOrder);
+}
+
+const dayNumber = (iso) => Math.floor(Date.parse(`${iso}T00:00:00Z`) / 86400000);
+
+/** True when a source read on `retrievedAt` is more than `days` days before `asOf` (both YYYY-MM-DD). */
+export function isStaleRead(retrievedAt, days, asOf) {
+  if (!ISO_DAY.test(String(retrievedAt ?? "")) || !ISO_DAY.test(String(asOf ?? ""))) return false;
+  return dayNumber(asOf) - dayNumber(retrievedAt) > days;
+}
+
+const GATE_WORDS = { minimum_eligibility: "minimum eligibility", shortlist: "shortlist", admission: "admission" };
+
+/**
+ * Per roster college, every figure the predictor can use, with whether it was
+ * verified in its official source, where, when it was read, and whether that
+ * read is older than the file's staleAfterDays on `asOf` (the generation date).
+ */
+export function buildVerification(roster, criteriaBySlug, asOf) {
+  return roster.map((entry) => {
+    const c = criteriaBySlug.get(entry.slug);
+    if (!c) return { slug: entry.slug, name: null, segment: entry.segment, hasCriteria: false, fields: [] };
+    const field = (id, label, verified, src, batch) => ({
+      field: id,
+      label,
+      verified,
+      sourceUrl: src?.url ?? null,
+      retrievedAt: src?.retrievedAt ?? null,
+      stale: src ? isStaleRead(src.retrievedAt, c.staleAfterDays, asOf) : false,
+      batch,
+    });
+    const fields = [
+      field("acceptsCat", "Accepts CAT", c.acceptsCat !== null && !!c.acceptsCatSource, c.acceptsCatSource, null),
+    ];
+    if (c.academicMinimums) {
+      fields.push(field("academicMinimums", "Academic minimums", c.academicMinimums.verified, c.academicMinimums.source, null));
+    }
+    c.criteria.forEach((r, i) => {
+      const who = [r.category, r.pwd === true ? "PwD" : null, r.gender, r.minWorkExMonths ? `${r.minWorkExMonths}+ months` : null].filter(Boolean).join(", ");
+      fields.push(field(`criteria[${i}]`, `${GATE_WORDS[r.gate]} (${r.kind.replace(/_/g, " ")}), ${who}`, r.verified, r.source, r.batch));
+    });
+    return { slug: entry.slug, name: c.name, segment: c.segment, hasCriteria: true, fields };
+  });
+}
+
+/** Valid criteria files (sorted by slug), the roster, and the verification list. */
+export function buildPredictorData({ admissionCriteria = [], predictorRoster = null, asOf }) {
+  const criteria = keepValid(admissionCriteria, buildAdmissionCriteria, "admission-criteria").sort((a, b) => a.slug.localeCompare(b.slug));
+  const roster = buildPredictorRoster(predictorRoster);
+  const bySlug = new Map(criteria.map((c) => [c.slug, c]));
+  for (const e of roster) {
+    if (!bySlug.has(e.slug)) console.warn(`[mba-snapshot] predictor roster: ${e.slug} has no valid admission-criteria file; shown as not verified.`);
+  }
+  return { admissionCriteria: criteria, predictorRoster: roster, verification: buildVerification(roster, bySlug, asOf), verificationAsOf: asOf };
+}
+
 // ── Previous-year CAT papers (content/<paperId>/) ────────────────────────────
 //
 // The actual CAT papers (paper.json with source.kind "official" and an integer
@@ -1294,6 +1514,9 @@ export function buildMbaSnapshot({
   specialisations = null,
   pyqPapers = [],
   composite = [],
+  admissionCriteria = [],
+  predictorRoster = null,
+  asOf = new Date().toISOString().slice(0, 10),
 }) {
   const extraFor = new Map();
   const otherColleges = [];
@@ -1411,6 +1634,8 @@ export function buildMbaSnapshot({
     pyqPapers: pyq,
     composite: compositePolicies,
     nirf: nirfTable,
+    // CAT College Predictor 2.0. Their dates stay out of retrievedAt, like the composite files.
+    ...buildPredictorData({ admissionCriteria, predictorRoster, asOf }),
     capMeta: cap ? { ...cap.meta, cityCounts: capCityCounts(cap, citySlugFor), rows: cap.rows.length } : null,
     // Not part of the bundled snapshot: written to its own module by main().
     __cap: cap,
@@ -1490,6 +1715,11 @@ export async function loadMbaData(dataDir) {
     nirf,
     pyqPapers: await readPyqPapers(path.join(dataDir, "content")),
     composite: await readFolder(path.join(dataDir, "composite")),
+    admissionCriteria: await readFolder(path.join(dataDir, "admission-criteria")),
+    predictorRoster: await readJson(path.join(dataDir, "predictor-roster.json")).catch((error) => {
+      if (error.code !== "ENOENT") console.warn(`[mba-snapshot] predictor-roster.json unreadable (${error.message}); left out.`);
+      return null;
+    }),
   };
 }
 
@@ -1590,6 +1820,7 @@ export async function main({ dataDir = process.env.MBA_DATA_DIR || DEFAULT_DATA_
       `${snapshot.exams.length} exam files, ${snapshot.catCutoffs.length} cut-off sets, ` +
       `${snapshot.specialisationListings.length} specialisation listings, ${snapshot.pyqPapers.length} previous-year papers, ` +
       `${snapshot.composite.length} shortlisting formulas, ` +
+      `predictor roster ${snapshot.predictorRoster.length} (${snapshot.admissionCriteria.length} criteria files), ` +
       `NIRF ${snapshot.nirf ? `${snapshot.nirf.year} (${snapshot.nirf.rankings.length} rows)` : "none"}; ` +
       `${routes.length} public routes; CAT versions ${snapshot.catExam.versions.map((v) => v.year).join("/")}, ` +
       `retrieved ${snapshot.retrievedAt}${previous === moduleText ? " (unchanged)" : ""}.`,

@@ -3,7 +3,18 @@
  * (same reason as site-routes.d.mts). Only what a TypeScript caller uses.
  */
 import type { MbaSnapshot } from "../src/data/mbaSnapshot";
-import type { CapCutoffs, CapMeta, CatCutoffSet, CompositePolicy, ExamInfo, MbaCollege, PyqPaper, SpecialisationListing } from "../src/data/mbaSnapshotTypes";
+import type {
+  AdmissionCriteria,
+  CapCutoffs,
+  CapMeta,
+  CatCutoffSet,
+  CompositePolicy,
+  ExamInfo,
+  MbaCollege,
+  PredictorRosterEntry,
+  PyqPaper,
+  SpecialisationListing,
+} from "../src/data/mbaSnapshotTypes";
 
 export declare const FRESHNESS_NOTE: string;
 export declare function stripQuotes<T>(value: T): T;
@@ -30,7 +41,14 @@ export declare function buildMbaSnapshot(raw: {
   specialisations?: unknown;
   pyqPapers?: { slug: string; data: unknown }[];
   composite?: { slug: string; data: unknown }[];
+  admissionCriteria?: { slug: string; data: unknown }[];
+  predictorRoster?: unknown;
+  /** The generation date staleness is measured from (YYYY-MM-DD); defaults to today. */
+  asOf?: string;
 }): MbaSnapshot;
+export declare function buildAdmissionCriteria(raw: unknown, expectedSlug?: string): AdmissionCriteria;
+export declare function buildPredictorRoster(raw: unknown): PredictorRosterEntry[];
+export declare function isStaleRead(retrievedAt: string, days: number, asOf: string): boolean;
 export declare function renderSnapshotModule(snapshot: MbaSnapshot): string;
 export declare function main(options?: {
   dataDir?: string;
