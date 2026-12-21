@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { Cite, MinimumsCaveat, TableWrap, Td, Th, ThresholdCell } from "@/components/mba-public/MbaPublicUi";
+import { Cite, MinimumsCaveat, Section, TableWrap, Td, Th, ThresholdCell } from "@/components/mba-public/MbaPublicUi";
 import { SelectionTimeline } from "@/components/mba-public/PartnerCollegeUi";
 import { MBA_CATEGORIES, type ProgramDetail } from "@/api/mba";
 import type { CatCutoffRecord, ExamCutoff, MbaCollege } from "@/data/mbaSnapshotTypes";
@@ -15,6 +15,7 @@ import {
 } from "@/lib/mbaPublic";
 import { TAB_ROW, bandFor, capRound, examShort } from "@/lib/mbaCollegeText";
 import { DEFAULT_COMPARE, comparePath } from "@/lib/mbaCompare";
+import { MIN_WHY_CHOOSE_BULLETS, type WhyChooseBullet } from "@/lib/mbaWhyChoose";
 import {
   COLLEGE_TABS,
   MBA_PATHS,
@@ -101,6 +102,33 @@ export function OnThisPage({ items }: { items: { id: string; label: string }[] }
         ))}
       </ol>
     </nav>
+  );
+}
+
+// ── Why choose ──────────────────────────────────────────────────────────────
+
+/**
+ * "Why should you choose <college>?": sourced facts only (src/lib/mbaWhyChoose.ts),
+ * each with its own source link. Renders nothing below two bullets.
+ */
+export function WhyChooseSection({ shortName, bullets }: { shortName: string; bullets: WhyChooseBullet[] }) {
+  if (bullets.length < MIN_WHY_CHOOSE_BULLETS) return null;
+  return (
+    <Section id="why-choose" title={`Why should you choose ${shortName}?`}>
+      <ul className="space-y-3">
+        {bullets.map((b) => (
+          <li key={b.id} className="flex gap-3 rounded-2xl border border-slate-200 bg-white p-4">
+            <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[#2F43F2]" aria-hidden />
+            <div className="min-w-0">
+              <p className="text-[14.5px] leading-6 text-slate-800">{b.text}</p>
+              <span className="mt-1 block">
+                <Cite source={b.source} />
+              </span>
+            </div>
+          </li>
+        ))}
+      </ul>
+    </Section>
   );
 }
 
