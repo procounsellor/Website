@@ -1149,7 +1149,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "source": {
             "kind": "official",
             "title": "IIM Bangalore — PGP (MBA) 2027-29 Admission Procedure, Annexure I: Cut-offs for the batch of 2026-28, based on CAT 2025",
-            "url": "https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admissions-process_2027.pdf",
+            "url": "https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admissions-process-2027.pdf",
             "year": 2025,
             "retrievedAt": "2026-12-19"
           }
@@ -1169,7 +1169,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "source": {
             "kind": "official",
             "title": "IIM Bangalore — PGP (MBA) 2027-29 Admission Procedure, Annexure I: Cut-offs for the batch of 2026-28, based on CAT 2025",
-            "url": "https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admissions-process_2027.pdf",
+            "url": "https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admissions-process-2027.pdf",
             "year": 2025,
             "retrievedAt": "2026-12-19"
           }
@@ -1189,7 +1189,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "source": {
             "kind": "official",
             "title": "IIM Bangalore — PGP (MBA) 2027-29 Admission Procedure, Annexure I: Cut-offs for the batch of 2026-28, based on CAT 2025",
-            "url": "https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admissions-process_2027.pdf",
+            "url": "https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admissions-process-2027.pdf",
             "year": 2025,
             "retrievedAt": "2026-12-19"
           }
@@ -1209,7 +1209,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "source": {
             "kind": "official",
             "title": "IIM Bangalore — PGP (MBA) 2027-29 Admission Procedure, Annexure I: Cut-offs for the batch of 2026-28, based on CAT 2025",
-            "url": "https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admissions-process_2027.pdf",
+            "url": "https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admissions-process-2027.pdf",
             "year": 2025,
             "retrievedAt": "2026-12-19"
           }
@@ -1229,7 +1229,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "source": {
             "kind": "official",
             "title": "IIM Bangalore — PGP (MBA) 2027-29 Admission Procedure, Annexure I: Cut-offs for the batch of 2026-28, based on CAT 2025",
-            "url": "https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admissions-process_2027.pdf",
+            "url": "https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admissions-process-2027.pdf",
             "year": 2025,
             "retrievedAt": "2026-12-19"
           }
@@ -1249,7 +1249,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "source": {
             "kind": "official",
             "title": "IIM Bangalore — PGP (MBA) 2027-29 Admission Procedure, Annexure I: Cut-offs for the batch of 2026-28, based on CAT 2025",
-            "url": "https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admissions-process_2027.pdf",
+            "url": "https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admissions-process-2027.pdf",
             "year": 2025,
             "retrievedAt": "2026-12-19"
           }
@@ -1269,7 +1269,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "source": {
             "kind": "official",
             "title": "IIM Bangalore — PGP (MBA) 2027-29 Admission Procedure, Annexure I: Cut-offs for the batch of 2026-28, based on CAT 2025",
-            "url": "https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admissions-process_2027.pdf",
+            "url": "https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admissions-process-2027.pdf",
             "year": 2025,
             "retrievedAt": "2026-12-19"
           }
@@ -1289,7 +1289,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "source": {
             "kind": "official",
             "title": "IIM Bangalore — PGP (MBA) 2027-29 Admission Procedure, Annexure I: Cut-offs for the batch of 2026-28, based on CAT 2025",
-            "url": "https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admissions-process_2027.pdf",
+            "url": "https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admissions-process-2027.pdf",
             "year": 2025,
             "retrievedAt": "2026-12-19"
           }
@@ -1309,7 +1309,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "source": {
             "kind": "official",
             "title": "IIM Bangalore — PGP (MBA) 2027-29 Admission Procedure, Annexure I: Cut-offs for the batch of 2026-28, based on CAT 2025",
-            "url": "https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admissions-process_2027.pdf",
+            "url": "https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admissions-process-2027.pdf",
             "year": 2025,
             "retrievedAt": "2026-12-19"
           }
@@ -1329,7 +1329,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
           "source": {
             "kind": "official",
             "title": "IIM Bangalore — PGP (MBA) 2027-29 Admission Procedure, Annexure I: Cut-offs for the batch of 2026-28, based on CAT 2025",
-            "url": "https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admissions-process_2027.pdf",
+            "url": "https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admissions-process-2027.pdf",
             "year": 2025,
             "retrievedAt": "2026-12-19"
           }
@@ -1361,7 +1361,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
         {
           "kind": "official",
           "title": "IIM Bangalore — PGP (MBA) 2027-29 Admission Procedure, Annexure I: Cut-offs for the batch of 2026-28, based on CAT 2025",
-          "url": "https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admissions-process_2027.pdf",
+          "url": "https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admissions-process-2027.pdf",
           "year": 2025,
           "retrievedAt": "2026-12-19"
         }
@@ -1374,7 +1374,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       "acceptedExamsSource": {
         "kind": "official",
         "title": "IIM Bangalore — PGP (MBA) 2027-29 Admission Procedure, Annexure I: Cut-offs for the batch of 2026-28, based on CAT 2025",
-        "url": "https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admissions-process_2027.pdf",
+        "url": "https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admissions-process-2027.pdf",
         "year": 2025,
         "retrievedAt": "2026-12-19"
       },
