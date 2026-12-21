@@ -280,7 +280,7 @@ describe("CAT college predictor page sends work experience", () => {
     await user.selectOptions(screen.getByLabelText(/^Gender/), "Male");
     const months = screen.getByLabelText("Work experience (months)");
     await user.type(months, "601");
-    await user.click(screen.getByRole("button", { name: "Check against IIM minimums" }));
+    await user.click(screen.getByRole("button", { name: "Check IIMs and all colleges" }));
     expect(await screen.findByText("Work experience must be whole months between 0 and 600.")).toBeInTheDocument();
     expect(check).not.toHaveBeenCalled();
 
@@ -288,7 +288,7 @@ describe("CAT college predictor page sends work experience", () => {
     // Typed minus signs and decimals are stripped as you type.
     await user.type(months, "-1.2");
     expect(months).toHaveValue("12");
-    await user.click(screen.getByRole("button", { name: "Check against IIM minimums" }));
+    await user.click(screen.getByRole("button", { name: "Check IIMs and all colleges" }));
     await waitFor(() => expect(check).toHaveBeenCalled());
     expect(check.mock.calls[0][0]).toEqual({ category: "General", pwd: false, gender: "Male", overall: 86, workExMonths: 12 });
     expect(JSON.parse(localStorage.getItem("pc:mbaEligibilityInput") || "null")).toMatchObject({ workExMonths: 12 });

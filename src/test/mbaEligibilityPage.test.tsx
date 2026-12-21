@@ -119,12 +119,12 @@ describe("CAT percentile eligibility tool — checking", () => {
     // The page always ends with the general MBA callback form; the result-specific one appears only after a check.
     expect(screen.getAllByTestId("quick-lead-form")).toHaveLength(1);
     expect(screen.queryByText("Want help deciding where to apply?")).not.toBeInTheDocument();
-    await user.click(screen.getByRole("button", { name: "Check against IIM minimums" }));
+    await user.click(screen.getByRole("button", { name: "Check IIMs and all colleges" }));
     expect(await screen.findByText("Enter your Overall percentile.")).toBeInTheDocument();
     expect(check).not.toHaveBeenCalled();
 
     await user.type(screen.getByLabelText("Overall percentile *"), "96");
-    await user.click(screen.getByRole("button", { name: "Check against IIM minimums" }));
+    await user.click(screen.getByRole("button", { name: "Check IIMs and all colleges" }));
 
     await waitFor(() => expect(check).toHaveBeenCalled());
     expect(check.mock.calls[0][0]).toEqual({ category: "General", pwd: false, overall: 96 });

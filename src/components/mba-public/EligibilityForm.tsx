@@ -1,4 +1,4 @@
-import { useId, type FormEvent } from "react";
+import { useId, type FormEvent, type ReactNode } from "react";
 import { Loader2 } from "lucide-react";
 import { MBA_CATEGORIES, type MbaCategory, type MbaGender } from "@/api/mba";
 import {
@@ -34,6 +34,7 @@ export default function EligibilityForm({
   onSubmit,
   pending,
   submitLabel = "Check against IIM minimums",
+  extra,
 }: {
   draft: EligibilityDraft;
   errors: EligibilityErrors;
@@ -41,6 +42,8 @@ export default function EligibilityForm({
   onSubmit: () => void;
   pending: boolean;
   submitLabel?: string;
+  /** More fields, rendered after work experience and before the button (the all-colleges predictor's profile). */
+  extra?: ReactNode;
 }) {
   const uid = useId();
   const set = <K extends keyof EligibilityDraft>(key: K, value: EligibilityDraft[K]) =>
@@ -163,6 +166,8 @@ export default function EligibilityForm({
           policy. A few IIMs set a lower minimum for candidates with work experience; enter 0 if you have none.
         </p>
       </div>
+
+      {extra}
 
       <button
         type="submit"
