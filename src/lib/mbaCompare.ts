@@ -7,7 +7,7 @@ import { absoluteUrl } from "@/lib/siteUrl.mjs";
  * first-time visitors see a real comparison; any `c` list is read after mount.
  */
 
-export const MAX_COMPARE = 4;
+export const MAX_COMPARE = 5;
 export const COMPARE_PARAM = "c";
 /** The example comparison on the bare URL: the three oldest IIMs. */
 export const DEFAULT_COMPARE = ["iim-ahmedabad", "iim-bangalore", "iim-calcutta"];

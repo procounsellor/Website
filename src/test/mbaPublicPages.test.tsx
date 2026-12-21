@@ -255,6 +255,18 @@ describe("MBA tools", () => {
     expect(hrefs().some((h) => h.startsWith("https://wa.me/"))).toBe(true);
   });
 
+  it("the compare page takes five colleges from the URL and drops a sixth", async () => {
+    renderAt(`${MBA_PATHS.compare}?c=iim-ahmedabad,iim-bangalore,iim-calcutta,iim-lucknow,iim-kozhikode,iim-indore`);
+    await waitFor(() =>
+      expect(
+        screen.getByRole("heading", { level: 2, name: /How do IIM Ahmedabad, IIM Bangalore, IIM Calcutta, IIM Lucknow, IIM Kozhikode compare\?/ }),
+      ).toBeInTheDocument(),
+    );
+    expect(screen.queryByRole("heading", { level: 2, name: /IIM Indore/ })).toBeNull();
+    expect(screen.getAllByRole("columnheader")).toHaveLength(6);
+    expect(screen.getByRole("combobox", { name: /You are comparing 5 colleges, the most at once/ })).toBeDisabled();
+  });
+
   it("a college profile links to the comparison", () => {
     renderAt("/mba-colleges/fms-delhi");
     expect(hrefs().some((h) => h.startsWith("/mba-colleges/compare?c=fms-delhi"))).toBe(true);

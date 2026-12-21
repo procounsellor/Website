@@ -264,15 +264,18 @@ function CompareTable({ colleges }: { colleges: MbaCollege[] }) {
         ),
     },
   ];
+  // Five columns get narrower so the table still fits the page on desktop; on phones it
+  // scrolls sideways with the row labels pinned on the left.
+  const colWidth = colleges.length >= 5 ? "min-w-[170px]" : "min-w-[200px]";
   return (
     <TableWrap caption={`Comparison of ${names(colleges.map((c) => c.slug)).join(", ")}`}>
       <thead>
         <tr>
-          <Th className="w-[170px]">
+          <Th className="sticky left-0 z-10 w-[130px] border-r sm:w-[160px]">
             <span className="sr-only">Detail</span>
           </Th>
           {colleges.map((c) => (
-            <Th key={c.slug} className="min-w-[200px] normal-case tracking-normal">
+            <Th key={c.slug} className={`${colWidth} normal-case tracking-normal`}>
               <Link to={institutePath(c.slug)} className="font-[Poppins] text-[14px] font-semibold text-[#2F43F2] hover:underline">
                 {c.shortName}
               </Link>
@@ -284,7 +287,7 @@ function CompareTable({ colleges }: { colleges: MbaCollege[] }) {
       <tbody>
         {rows.map((row) => (
           <tr key={row.label}>
-            <Td className="font-medium text-slate-600">{row.label}</Td>
+            <Td className="sticky left-0 z-10 border-r bg-white font-medium text-slate-600">{row.label}</Td>
             {colleges.map((c) => (
               <Td key={c.slug} className="text-[13px]">
                 {row.render(c)}
