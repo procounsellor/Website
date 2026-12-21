@@ -34,6 +34,7 @@ const DATA_PAGES = [
   { to: MBA_PATHS.pyqPapers, label: "CAT previous year papers", detail: "Actual papers as free timed tests in the app" },
   { to: MBA_PATHS.compare, label: "Compare MBA colleges", detail: "Up to five institutes side by side" },
   { to: MBA_PATHS.roiCalculator, label: "MBA fees & ROI calculator", detail: "EMI, total cost and payback" },
+  { to: MBA_PATHS.bestRoi, label: "Best ROI MBA colleges", detail: "Median salary ÷ total fee, from official figures" },
   { to: MBA_PATHS.deadlines, label: "MBA admission deadlines 2027", detail: "Official application and exam dates" },
   { to: MBA_PATHS.eligibility, label: "MBA eligibility", detail: "Degree and marks each exam asks for" },
   { to: MBA_PATHS.courses, label: "MBA courses", detail: "MBA, PGDM, MMS and formats compared" },

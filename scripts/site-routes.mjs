@@ -598,6 +598,7 @@ export function routeToPriority(route) {
     route === "/mba-entrance-exams/cat" ||
     route === "/mba-colleges/iim-cutoffs" ||
     route === "/mba-colleges/compare" ||
+    route === "/mba-colleges/best-roi" ||
     route === "/mba-fees-roi-calculator" ||
     route === "/mba-admission-deadlines"
   ) return "0.85";

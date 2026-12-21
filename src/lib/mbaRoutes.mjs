@@ -38,6 +38,8 @@ export const MBA_PATHS = Object.freeze({
   shortlistingCriteria: "/mba-resources/iim-shortlisting-criteria",
   pyqPapers: "/cat-previous-year-papers",
   compare: "/mba-colleges/compare",
+  /** Programmes ranked by published median salary ÷ total fee (src/pages/mba-public/MbaRoiFinder.tsx). */
+  bestRoi: "/mba-colleges/best-roi",
   roiCalculator: "/mba-fees-roi-calculator",
   deadlines: "/mba-admission-deadlines",
   eligibility: "/mba-eligibility",
@@ -530,6 +532,21 @@ export function publishedCollegeSlugs(snapshot) {
 
 const MIN_FIGURES_FOR_TABLE = 5;
 
+/**
+ * Programmes with a sourced total fee and a sourced median salary: the rows the
+ * best-ROI ranking (src/lib/mbaRoiRanking.ts) can start from. That page is
+ * published with at least MIN_FIGURES_FOR_TABLE of them.
+ */
+export function roiRankablePrograms(snapshot) {
+  const ok = (v) => typeof v === "number" && Number.isFinite(v) && v > 0;
+  const src = (s) => !!s && typeof s.url === "string" && s.url.trim() !== "";
+  return profileColleges(snapshot).flatMap((c) =>
+    (c.programs ?? [])
+      .filter((p) => ok(p.feeTotal) && src(p.feeSource) && ok(p.medianSalary) && src(p.salarySource))
+      .map((p) => ({ slug: c.slug, code: p.code ?? null })),
+  );
+}
+
 // ── IIM shortlisting formulas (composite/) ───────────────────────────────────
 
 /**
@@ -593,6 +610,8 @@ export function mbaPublishedRoutes(snapshot) {
     ...(colleges.length >= MIN_FIGURES_FOR_TABLE ? [MBA_PATHS.courses] : []),
     MBA_PATHS.colleges,
     ...(colleges.length >= 2 ? [MBA_PATHS.compare] : []),
+    // Ranks programmes by official median salary ÷ official fee: needs a table's worth of both.
+    ...(roiRankablePrograms(snapshot).length >= MIN_FIGURES_FOR_TABLE ? [MBA_PATHS.bestRoi] : []),
     MBA_PATHS.iimCutoffs,
     ...publishedPercentiles(snapshot).map(percentilePath),
     ...publishedCollegeSlugs(snapshot).map(collegePath),

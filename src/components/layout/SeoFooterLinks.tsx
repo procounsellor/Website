@@ -61,6 +61,7 @@ const TOOL_LINKS: { name: string; to: string }[] = [
   { name: "Free AI MBA Mock Interview", to: "/mba-mock-interview" },
   { name: "Compare MBA Colleges", to: "/mba-colleges/compare" },
   { name: "MBA Fees & ROI Calculator", to: "/mba-fees-roi-calculator" },
+  { name: "Best ROI MBA Colleges", to: "/mba-colleges/best-roi" },
   { name: "MBA Admission Deadlines", to: "/mba-admission-deadlines" },
   { name: "MBA Exam Calendar 2027", to: "/mba-resources/mba-exam-calendar-2027" },
   { name: "IIM Shortlists 2027", to: "/iim-shortlists-2027" },

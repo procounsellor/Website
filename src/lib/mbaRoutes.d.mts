@@ -9,7 +9,14 @@ export interface RoutableCollege {
   specialisations?: string[];
   acceptedExams?: string[];
   keyDates?: RoutableKeyDates | null;
-  programs?: { name: string; feeTotal: number | null; medianSalary: number | null }[];
+  programs?: {
+    code?: string;
+    name: string;
+    feeTotal: number | null;
+    medianSalary: number | null;
+    feeSource?: { url: string } | null;
+    salarySource?: { url: string } | null;
+  }[];
   cutoffs?: BandRecord[];
   nirfInstituteId?: string | null;
   selectionProcess?: unknown[];
@@ -108,6 +115,7 @@ export declare const MBA_PATHS: Readonly<{
   shortlistingCriteria: string;
   pyqPapers: string;
   compare: string;
+  bestRoi: string;
   roiCalculator: string;
   deadlines: string;
   eligibility: string;
@@ -222,4 +230,6 @@ export declare function bandCount(snapshot: RoutableSnapshot, p: number): number
 export declare function midBandInstituteCount(snapshot: RoutableSnapshot): number;
 export declare function publishedPercentiles(snapshot: RoutableSnapshot): number[];
 export declare function publishedCollegeSlugs(snapshot: RoutableSnapshot): string[];
+/** Programmes with a sourced total fee and a sourced median salary (the best-ROI page's gate). */
+export declare function roiRankablePrograms(snapshot: RoutableSnapshot): { slug: string; code: string | null }[];
 export declare function mbaPublishedRoutes(snapshot: RoutableSnapshot | null | undefined): string[];
