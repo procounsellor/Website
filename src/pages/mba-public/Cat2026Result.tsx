@@ -1,6 +1,7 @@
 import { Link } from "react-router-dom";
 import PageSEO from "@/components/SEO/PageSEO";
 import PercentileQuickCheck from "@/components/mba-public/PercentileQuickCheck";
+import AfterResultPackCard from "@/components/mba-public/AfterResultPackCard";
 import {
   Card,
   Cite,
@@ -371,6 +372,8 @@ export default function Cat2026Result() {
               ))}
             </ol>
           </Section>
+
+          <AfterResultPackCard />
 
           <ResultAlertCard />
 

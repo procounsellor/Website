@@ -15,6 +15,7 @@ const DESCRIPTION =
 const DATA_PAGES = [
   { to: MBA_PATHS.catResult, label: "CAT 2026 result", detail: "Status, scorecard download and what to do next" },
   { to: MBA_PATHS.shortlists2027, label: "IIM shortlists 2027 tracker", detail: "Interview call status for all 21 IIMs" },
+  { to: MBA_PATHS.afterResultPack, label: "CAT 2026 after-result pack", detail: "IIM criteria, minimums and GD-PI topics as a free PDF" },
   { to: MBA_PATHS.catPercentileOptions, label: "CAT 50 to 85 percentile options", detail: "Colleges in your band, other exams and next steps" },
   { to: MBA_PATHS.admissionChanges, label: "What changed for CAT 2026 admissions", detail: "IIM by IIM: 2027-29 policies out so far and what changed" },
   { to: MBA_PATHS.examCalendar, label: "MBA exam calendar 2027", detail: "XAT, SNAP, NMAT, MAT, CMAT and CAT dates on one timeline" },

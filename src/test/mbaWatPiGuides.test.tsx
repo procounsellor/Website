@@ -140,8 +140,8 @@ describe("page content", () => {
     cleanup();
   }, 30_000);
 
-  it("the WAT page has 40 practice topics labelled as practice, two worked essays, a GD section and the promised links", () => {
-    expect(WAT_TOPIC_COUNT).toBe(40);
+  it("the WAT page has 50 practice topics labelled as practice, two worked essays, a GD section and the promised links", () => {
+    expect(WAT_TOPIC_COUNT).toBe(50);
     const g = WAT_PI_GUIDES[1];
     const essays = g.sections.flatMap((s) => s.samples ?? []);
     expect(essays).toHaveLength(2);
@@ -155,8 +155,13 @@ describe("page content", () => {
     expect(screen.getByRole("heading", { name: "How is a GD different from a WAT?" })).toBeInTheDocument();
     // Format is stated only as the policies state it.
     expect(screen.getByText(/states the time limit, word limit, or whether you write by hand or type/)).toBeInTheDocument();
+    // Refreshed for the 2027 season: an ethics theme, 20 GD topics, and no claim that any topic was asked.
+    expect(screen.getAllByText("Ethics").length).toBeGreaterThan(0);
+    expect(screen.getByText(/Here are 20 GD practice topics written by ProCounsel — not topics any institute has announced or set/)).toBeInTheDocument();
+    expect(document.body.textContent).not.toMatch(/\b(was|were|been) asked\b/i);
+    expect(g.updated).toBe("2026-12-22");
     const links = hrefs();
-    for (const to of [GDPI_PLAN_PATH, QUESTION_BANK_PATH, MBA_PATHS.mockInterview]) expect(links, to).toContain(to);
+    for (const to of [GDPI_PLAN_PATH, QUESTION_BANK_PATH, MBA_PATHS.mockInterview, MBA_PATHS.afterResultPack]) expect(links, to).toContain(to);
     cleanup();
   }, 30_000);
 

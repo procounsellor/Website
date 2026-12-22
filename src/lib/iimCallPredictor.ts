@@ -401,6 +401,25 @@ export function latestPolicyStatusSentence(tool = "the tool"): string {
   );
 }
 
+/** The factors a formula uses, grouped the way students think about them. */
+export const SHORTLISTING_FACTORS: { label: string; inputs: CompositeInput[] }[] = [
+  { label: "CAT", inputs: ["catOverall", "catVarc", "catDilr", "catQa", "catScaledOverall", "catScaledVarc", "catScaledDilr", "catScaledQa"] },
+  { label: "Class 10", inputs: ["class10"] },
+  { label: "Class 12", inputs: ["class12"] },
+  { label: "Graduation", inputs: ["graduation"] },
+  { label: "Work-ex", inputs: ["workexMonths"] },
+  { label: "Gender", inputs: ["gender"] },
+  { label: "Discipline", inputs: ["discipline"] },
+];
+
+export function usesFactor(policy: CompositePolicy, inputs: CompositeInput[]): boolean {
+  return policy.parts.some((p) => p.components.some((c) => inputs.includes(c.input)));
+}
+
+/** "CAT, Class 10, Work-ex": the factor groups a policy's shortlisting score uses. */
+export const factorsUsed = (policy: CompositePolicy): string[] =>
+  SHORTLISTING_FACTORS.filter((f) => usesFactor(policy, f.inputs)).map((f) => f.label);
+
 /** "65" for 65%, "56" for 56 points: how each part's weight reads in a table. */
 export function weightLabel(policy: CompositePolicy, part: CompositePart): string {
   const scale = policyScale(policy);

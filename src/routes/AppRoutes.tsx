@@ -128,6 +128,7 @@ const IimShortlistingCriteriaPage = lazy(() => import('@/pages/mba-public/IimSho
 const CatPercentileOptionsPage = lazy(() => import('@/pages/mba-public/CatPercentileOptions'));
 const MbaExamCalendarPage = lazy(() => import('@/pages/mba-public/MbaExamCalendar'));
 const Cat2026AdmissionChangesPage = lazy(() => import('@/pages/mba-public/Cat2026AdmissionChanges'));
+const CatAfterResultPackPage = lazy(() => import('@/pages/mba-public/CatAfterResultPack'));
 const IimShortlistingCollegePage = lazy(() => import('@/pages/mba-public/IimShortlistingCollege'));
 const IimCutoffsPage = lazy(() => import('@/pages/mba-public/IimCutoffs'));
 const MbaCollegeSlugPage = lazy(() => import('@/pages/mba-public/MbaCollegeSlug'));
@@ -441,6 +442,7 @@ export default function AppRoutes() {
                         <Route path='/mba-resources/cat-50-to-85-percentile-options' element={<CatPercentileOptionsPage />} />
                         <Route path='/mba-resources/mba-exam-calendar-2027' element={<MbaExamCalendarPage />} />
                         <Route path='/mba-resources/cat-2026-admission-changes' element={<Cat2026AdmissionChangesPage />} />
+                        <Route path='/mba-resources/cat-2026-after-result-pack' element={<CatAfterResultPackPage />} />
                         <Route path='/mba-resources/:guide' element={<MbaGuidePage />} />
                         <Route path='/mba-without-cat' element={<MbaGuidePage />} />
                         <Route path='/mba-fees-roi-calculator' element={<MbaRoiCalculatorPage />} />

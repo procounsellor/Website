@@ -114,6 +114,7 @@ export declare const MBA_PATHS: Readonly<{
   percentilePredictor: string;
   callPredictor: string;
   shortlistingCriteria: string;
+  afterResultPack: string;
   pyqPapers: string;
   compare: string;
   bestRoi: string;

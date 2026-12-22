@@ -3,6 +3,7 @@ import { ArrowRight, BookOpenCheck, CalendarClock, ClipboardList, NotebookPen, S
 import PageSEO from "@/components/SEO/PageSEO";
 import CollegeTable from "@/components/mba-public/CollegeTable";
 import CatWhatsNew from "@/components/mba-public/CatWhatsNew";
+import AfterResultPackCard from "@/components/mba-public/AfterResultPackCard";
 import {
   Card,
   Cite,
@@ -271,6 +272,7 @@ export default function MbaAdmissionGuide() {
           )}
 
           <CatWhatsNew />
+          <AfterResultPackCard />
 
           <Section id="process" title="How does MBA admission work in India?">
             <ol className="grid gap-3 md:grid-cols-2 lg:grid-cols-4">
