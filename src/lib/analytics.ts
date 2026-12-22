@@ -91,6 +91,10 @@ export interface AnalyticsEvents {
   mba_cat_result_entered: { sections: number };
   mba_counsellor_card_open: { phase: string; topic: string };
   mba_tmay_drafted: { kind: string };
+  /** A signed-in student ticked the consent box and opened the WhatsApp alert chat (CAT result, then IIM shortlists). */
+  whatsapp_alert_optin: { topic: "cat_result" | "iim_shortlists"; page_path: string };
+  /** The compact app card on content pages: a store link opened, or the card closed. */
+  app_promo: { action: "click" | "dismiss"; store?: "play_store" | "app_store"; page_path: string };
 }
 
 /**

@@ -133,7 +133,7 @@ const FAQS: Faq[] = [
   },
   {
     q: "What score is needed for 99 percentile in CAT 2026?",
-    a: `About ${P99.overall} marks out of ${TOTAL_MAX}. In CAT 2024 and 2025 results, about ${P99.overall} marks reached the 99th percentile overall, and after Slot 1 candidates estimated 90+ for CAT 2026, so the two agree. There is no official table; the real figure is known only when results come out. No result date is announced; the CAT 2026 bulletin says it is likely by the first week of January 2027.`,
+    a: `About ${P99.overall} marks out of ${TOTAL_MAX}. In CAT 2024 and 2025 results, about ${P99.overall} marks reached the 99th percentile overall, and after Slot 1 candidates estimated 90+ for CAT 2026, so the two agree. There is no official table; the real figure is known only from the official scorecards. ${catResultSentence()}`,
   },
 ];
 

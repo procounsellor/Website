@@ -328,7 +328,7 @@ export default function IimShortlists2027() {
             </TableWrap>
           </Section>
 
-          <ResultAlertCard />
+          <ResultAlertCard page={PATH} />
 
           <Section id="how-shortlists-work" title="How do IIM shortlists work?">
             <ol className="grid gap-3 md:grid-cols-3">

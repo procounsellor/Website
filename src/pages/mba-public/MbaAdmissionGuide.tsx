@@ -1,4 +1,6 @@
 import { Link } from "react-router-dom";
+import AppPromoCard from "@/components/shared/AppPromoCard";
+import { ResultAlertCard } from "@/components/mba-public/ResultAlertCard";
 import { ArrowRight, BookOpenCheck, CalendarClock, ClipboardList, NotebookPen, Sparkles, Timer } from "lucide-react";
 import PageSEO from "@/components/SEO/PageSEO";
 import CollegeTable from "@/components/mba-public/CollegeTable";
@@ -26,7 +28,7 @@ import { MBA_EXAM_OVERVIEW } from "@/content/mbaExamsOverview";
 import { MBA_GUIDES } from "@/content/mbaGuides";
 import { GDPI_PLAN_PATH, IIMA_POLICY } from "@/content/mbaInterviewGuides";
 import { BUILD_DATE } from "@/lib/clientReady";
-import { CAT_2026_AFTER_EXAM, CAT_2026_OBJECTION_WINDOW, catHeld, catPhase, catResultClause, type CatDateRow, catPageUpdated } from "@/lib/catSeason";
+import { CAT_2026_AFTER_EXAM, CAT_2026_OBJECTION_WINDOW, RESULT_DECLARED_ON, catHeld, catPhase, catResultClause, catResultSentence, type CatDateRow, catPageUpdated } from "@/lib/catSeason";
 import {
   ALL_COLLEGES,
   CAT_2026_KEY_DATES,
@@ -145,8 +147,10 @@ const FEATURES = [
 
 const FAQS: Faq[] = [
   {
-    q: "When is CAT 2026, and when will the result come out?",
-    a: HELD
+    q: RESULT_DECLARED_ON ? "When was CAT 2026, and when did the result come out?" : "When is CAT 2026, and when will the result come out?",
+    a: RESULT_DECLARED_ON
+      ? `CAT ${CAT_LATEST.year} was held on ${examDate?.value ?? "29 Nov 2026"}. ${catResultSentence()} The score is used for admission to the 2027–29 MBA batch; CAT 2027 dates are not announced yet.`
+      : HELD
       ? `CAT ${CAT_LATEST.year} was held on ${examDate?.value ?? "29 Nov 2026"}. Response sheets and the provisional answer key were released on 3 Dec 2026 on iimcat.ac.in, with objections from ${CAT_2026_OBJECTION_WINDOW}; the final key and the result are awaited. No result date is announced: ${resultDate ? `the bulletin says the result is ${resultDate.value}` : "check iimcat.ac.in"}. The score is used for admission to the 2027–29 MBA batch; CAT 2027 dates are not announced yet.`
       : `CAT ${CAT_LATEST.year} is on ${examDate?.value ?? "the date in the official bulletin"}. ${resultDate ? `The bulletin says the result is ${resultDate.value}.` : ""} The score is used for admission to the 2027–29 MBA batch.`,
   },
@@ -484,6 +488,8 @@ export default function MbaAdmissionGuide() {
             </div>
           </Section>
 
+          <ResultAlertCard page={MBA_HUB_PATH} />
+
           <Section id="faq" title="Frequently asked questions">
             <FaqList faqs={FAQS} />
           </Section>
@@ -496,6 +502,8 @@ export default function MbaAdmissionGuide() {
               ...ALL_COLLEGES.flatMap((c) => [c.programs[0]?.feeSource, c.programs[0]?.salarySource]).filter((x) => !!x).map((x) => x!),
             ]}
           />
+
+          <AppPromoCard page={MBA_HUB_PATH} />
 
           <MbaConversion intent="MBA admission 2027 guide enquiry" formId="mba_admission_guide" />
         </Container>

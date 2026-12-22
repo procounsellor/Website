@@ -53,7 +53,7 @@ import {
 } from "@/lib/catPercentile";
 import PredictorApplyCard from "@/components/predictors/PredictorApplyCard";
 import { BUILD_DATE } from "@/lib/clientReady";
-import { catPageUpdated, catResultSentence } from "@/lib/catSeason";
+import { RESULT_DECLARED_ON, catPageUpdated, catResultSentence } from "@/lib/catSeason";
 import { LAST_VERIFIED_ISO, formatDay } from "@/lib/mbaPublic";
 
 /** The page's CAT-season wording follows the date; so does its updated date. */
@@ -100,7 +100,7 @@ const FAQS: Faq[] = [
     a: `About ${P99.overall} marks out of ${TOTAL_MAX}. In CAT 2024 and 2025 results (averaged), roughly ${P99.overall} reached the 99th percentile overall, with about ${P99.VARC} in VARC, ${P99.DILR} in DILR and ${P99.QA} in QA for the 99th sectional percentile. It is an estimate from past scorecards: the IIMs publish percentiles only with the result, and their sectional cut-offs mean a high total with one weak section can still miss a call.`,
   },
   {
-    q: "When will the CAT 2026 result come out?",
+    q: RESULT_DECLARED_ON ? "When did the CAT 2026 result come out?" : "When will the CAT 2026 result come out?",
     a: `${catResultSentence()} The official percentile on your scorecard replaces any estimate.`,
   },
   {

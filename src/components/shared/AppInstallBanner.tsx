@@ -2,12 +2,13 @@ import { useEffect, useState } from "react";
 import { useLocation } from "react-router-dom";
 import { X } from "lucide-react";
 import SmartImage from "@/components/ui/SmartImage";
+import { APP_BANNER_DISMISSED_KEY, APP_PROMO_CARD_ATTR } from "@/lib/appLinks";
 
 const QR_CODE_IMAGE_PATH = "/qr_procounsel.jpg";
 
 export const BANNER_DISMISS_EVENT = "appBannerDismissed";
 
-const DISMISSED_KEY = "pc_app_banner_dismissed_at";
+const DISMISSED_KEY = APP_BANNER_DISMISSED_KEY;
 const SHOWN_KEY = "pc_app_banner_shown_at";
 const DAY = 24 * 60 * 60 * 1000;
 /** Closed by the visitor: stays away this long. */
@@ -45,6 +46,8 @@ export default function AppInstallBanner() {
     if (now - readTime(SHOWN_KEY) < SHOW_EVERY_MS) return;
     const onScroll = () => {
       if (window.scrollY < SHOW_AFTER_SCROLL_PX) return;
+      // The page already shows the inline app card (AppPromoCard): one app prompt per page.
+      if (document.querySelector(`[${APP_PROMO_CARD_ATTR}]`)) return;
       setIsVisible(true);
       writeTime(SHOWN_KEY);
       window.removeEventListener("scroll", onScroll);

@@ -1,4 +1,5 @@
 import { Link, Navigate, useLocation } from "react-router-dom";
+import AppPromoCard from "@/components/shared/AppPromoCard";
 import { ArrowRight } from "lucide-react";
 import PageSEO from "@/components/SEO/PageSEO";
 import {
@@ -186,6 +187,8 @@ function Guide({ g }: { g: MbaGuide }) {
               </>
             }
           />
+
+          <AppPromoCard page={g.path} />
 
           <Section id="more" title="More MBA guides">
             <LinkCards label="More MBA guides" items={others.map((o) => ({ to: o.path, label: o.h1, detail: o.cardDetail }))} />
