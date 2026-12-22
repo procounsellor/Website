@@ -37,7 +37,7 @@ import {
 
 const PATH = MBA_PATHS.catResult;
 const CRUMBS = mbaCrumbs({ name: "Entrance exams", to: MBA_PATHS.exams }, { name: "CAT 2026 result" });
-const TITLE = "CAT 2026 Result: Expected Date & Scorecard";
+const TITLE = RESULT_DECLARED_ON ? "CAT 2026 Result Declared: Scorecard & Next Steps" : "CAT 2026 Result: Expected Date & Scorecard";
 const H1 = "CAT 2026 Result: Date, Scorecard Download and What to Do Next";
 const DESCRIPTION =
   "CAT 2026 result status, the official date window, how to download the scorecard, scaled score vs percentile, score validity and next steps after it.";
@@ -45,7 +45,7 @@ const DESCRIPTION =
 
 const FAQS: Faq[] = [
   {
-    q: "When will the CAT 2026 result be declared?",
+    q: RESULT_DECLARED_ON ? "When was the CAT 2026 result declared?" : "When will the CAT 2026 result be declared?",
     a: RESULT_DECLARED_ON
       ? `The CAT 2026 result was declared on ${formatDay(RESULT_DECLARED_ON)}. Scorecards are in your login on iimcat.ac.in.`
       : "No exact date has been announced. The CAT 2026 Information Bulletin says the result is likely to be declared by the first week of January 2027. For comparison, the CAT 2023 result was declared on 21 December 2023 (CAT Centre media release). We update this page as soon as the CAT Centre posts a date.",
@@ -114,7 +114,10 @@ const FIRST_72_HOURS: { when: string; text: string; to: string; label: string }[
   { when: "Hours 1–6", text: "Check every IIM's minimum percentiles for your category, overall and section by section.", to: MBA_PATHS.iimCutoffs, label: "IIM cut-offs 2027" },
   { when: "Hours 1–6", text: "Put your percentiles, academics and work experience into each IIM's own shortlisting formula.", to: MBA_PATHS.callPredictor, label: "IIM call predictor" },
   { when: "Hours 6–24", text: "List the colleges whose published figures your percentile clears, IIMs and others.", to: percentilePath(90), label: "MBA colleges at 90 percentile" },
-  { when: "Hours 6–24", text: "Still waiting on the result? Estimate your range from your raw score first.", to: MBA_PATHS.percentilePredictor, label: "CAT percentile predictor" },
+  // Only while the result is awaited.
+  ...(RESULT_DECLARED_ON
+    ? []
+    : [{ when: "Hours 6–24", text: "Still waiting on the result? Estimate your range from your raw score first.", to: MBA_PATHS.percentilePredictor, label: "CAT percentile predictor" }]),
   { when: "Hours 24–48", text: "Watch shortlist releases institute by institute, with links to each official notice.", to: MBA_PATHS.shortlists2027, label: "IIM shortlist tracker 2027" },
   { when: "Hours 24–72", text: "Start WAT, GD and PI preparation: your profile story, why MBA, current affairs.", to: "/mba-resources/how-to-prepare-for-gdpi-after-cat", label: "GD-PI preparation plan after CAT" },
   { when: "Hours 48–72", text: "Take a first mock interview and see where your answers are weak.", to: MBA_PATHS.mockInterview, label: "Free AI mock interview" },
@@ -242,21 +245,32 @@ export default function Cat2026Result() {
             </p>
           </Section>
 
-          <Section id="result-date" title="When will the CAT 2026 result be declared?">
+          <Section id="result-date" title={RESULT_DECLARED_ON ? "When was the CAT 2026 result declared?" : "When will the CAT 2026 result be declared?"}>
             <div className="max-w-3xl space-y-3 text-[14.5px] leading-7 text-slate-700">
+              {RESULT_DECLARED_ON ? (
+                <p>
+                  The CAT Centre declared the CAT 2026 result on {formatDay(RESULT_DECLARED_ON)}. Scorecards &ldquo;will be
+                  made accessible on the CAT website&rdquo;, the bulletin said, in your candidate login on iimcat.ac.in.
+                </p>
+              ) : (
               <p>
                 The CAT 2026 Information Bulletin says the results are &ldquo;likely to be declared by the First week of
                 January, 2027&rdquo;. No exact date has been announced. Scorecards &ldquo;will be made accessible on the CAT
                 website&rdquo;, and candidates may also be told individually by SMS.
               </p>
+              )}
+              {!RESULT_DECLARED_ON && (
               <p>
                 For reference, past results came out before that outer limit: the CAT 2023 result was declared on 21
                 December 2023, according to the CAT Centre&rsquo;s result media release. That is a past cycle, not a forecast
                 for CAT 2026.
               </p>
-              <p className="text-[13px] text-slate-500">
-                <Cite source={CAT_2023_RESULT_RELEASE} />
-              </p>
+              )}
+              {!RESULT_DECLARED_ON && (
+                <p className="text-[13px] text-slate-500">
+                  <Cite source={CAT_2023_RESULT_RELEASE} />
+                </p>
+              )}
             </div>
           </Section>
 
@@ -372,7 +386,7 @@ export default function Cat2026Result() {
             </ol>
           </Section>
 
-          <ResultAlertCard />
+          <ResultAlertCard page={PATH} />
 
           <Section id="faq" title="Frequently asked questions">
             <FaqList faqs={FAQS} />

@@ -1,4 +1,5 @@
 import { MdOutlineFileDownload } from "react-icons/md";
+import { APP_STORE_URL, PLAY_STORE_URL } from "@/lib/appLinks";
 
 const AppInstallCard = () => {
   return (
@@ -13,7 +14,7 @@ const AppInstallCard = () => {
           </p>
 
           <div className="mt-8 flex flex-col sm:flex-row gap-4 w-full sm:w-auto justify-center md:justify-start">
-            <a href="https://play.google.com/store/apps/details?id=com.catalystai.ProCounsel"
+            <a href={PLAY_STORE_URL}
               target="_blank"
               rel="noopener noreferrer"
              className="flex items-center justify-center gap-3 px-5 py-3 bg-white border border-gray-200 rounded-lg shadow-sm cursor-pointer transition-all duration-300 hover:scale-105 hover:shadow-lg">
@@ -25,7 +26,7 @@ const AppInstallCard = () => {
               <MdOutlineFileDownload className="h-5 w-5 text-[#13097D] ml-2"/>
             </a>
             <a
-            href="https://apps.apple.com/in/app/procounsel/id6752525886"
+            href={APP_STORE_URL}
             target="_blank"
             rel="noopener noreferrer"
             className="flex items-center justify-center gap-3 px-5 py-3 bg-white border border-gray-200 rounded-lg shadow-sm cursor-pointer transition-all duration-300 hover:scale-105 hover:shadow-lg">

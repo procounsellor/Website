@@ -1,6 +1,6 @@
 import type { Source } from "@/api/mba";
 import { RESULT_DECLARED_ON } from "@/lib/catSeason";
-import { CAT_2026_KEY_DATES } from "@/lib/mbaPublic";
+import { CAT_2026_KEY_DATES, formatDay } from "@/lib/mbaPublic";
 import { MBA_PATHS } from "@/lib/mbaRoutes.mjs";
 
 /**
@@ -10,7 +10,8 @@ import { MBA_PATHS } from "@/lib/mbaRoutes.mjs";
  * shortlists):
  *   1. change that milestone's `status` (and `when` once the date is official),
  *   2. when the result is declared, set RESULT_DECLARED_ON (lib/catSeason.ts) to the day it came
- *      out (YYYY-MM-DD) — the page's opening answer switches automatically,
+ *      out (YYYY-MM-DD) — the page's title, opening answer, FAQ, the result and scorecard rows
+ *      below and the WhatsApp alert all switch automatically (src/test/catResultDay*.test.tsx),
  *   3. set CAT_2026_RESULT_UPDATED to today (YYYY-MM-DD).
  *
  * Rules: a date goes in `when` only once the CAT Centre (iimcat.ac.in) or the
@@ -137,18 +138,23 @@ export const CAT_2026_TIMELINE: ResultMilestone[] = [
   {
     id: "result",
     label: "CAT 2026 result",
-    when: "“Likely to be declared by the First week of January, 2027” (bulletin); no exact date announced",
+    // Follows RESULT_DECLARED_ON: no edit needed here on result day.
+    when: RESULT_DECLARED_ON
+      ? `Declared on ${formatDay(RESULT_DECLARED_ON)}`
+      : "“Likely to be declared by the First week of January, 2027” (bulletin); no exact date announced",
     detail: "Scaled scores and percentiles, section-wise and overall. Candidates may also be told by SMS.",
-    status: "awaited",
+    status: RESULT_DECLARED_ON ? "done" : "awaited",
     verified: true,
     source: BULLETIN,
   },
   {
     id: "scorecard",
     label: "Scorecard download",
-    when: `From the result until ${CAT_2026_SCORE_VALID_UNTIL}`,
+    when: RESULT_DECLARED_ON
+      ? `From ${formatDay(RESULT_DECLARED_ON)} until ${CAT_2026_SCORE_VALID_UNTIL}`
+      : `From the result until ${CAT_2026_SCORE_VALID_UNTIL}`,
     detail: "Scorecards are made accessible on the CAT website, in your login, for as long as the score is valid.",
-    status: "awaited",
+    status: RESULT_DECLARED_ON ? "open" : "awaited",
     verified: true,
     source: BULLETIN,
   },

@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import AppPromoCard from "@/components/shared/AppPromoCard";
 import { ArrowRight, ExternalLink } from "lucide-react";
 import { usePartner } from "@/lib/partnerLinks";
 import {
@@ -527,6 +528,8 @@ function Page({ inst }: { inst: MbaCollege }) {
               </p>
             </Section>
           )}
+
+          <AppPromoCard page={path} />
 
           <MbaConversion
             intent={`${inst.shortName} admission enquiry`}

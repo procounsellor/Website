@@ -1,4 +1,5 @@
 import { useEffect, useId, useRef, useState, type FormEvent, type ReactNode } from "react";
+import { ResultAlertCard } from "@/components/mba-public/ResultAlertCard";
 import { Link } from "react-router-dom";
 import { Calculator } from "lucide-react";
 import PageSEO from "@/components/SEO/PageSEO";
@@ -636,6 +637,8 @@ export default function IimCallPredictor() {
               .
             </p>
           </Section>
+
+          <ResultAlertCard page={PATH} />
 
           <Section id="faq" title="Frequently asked questions">
             <FaqList faqs={FAQS} />
