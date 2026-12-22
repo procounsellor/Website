@@ -14,6 +14,7 @@ import {
   type Tier,
 } from "@/lib/catCollegePredictor";
 import { formatDay } from "@/lib/mbaPublic";
+import GapToFigure from "@/components/mba-public/GapToFigure";
 
 const TONE: Record<Tier, string> = {
   DREAM: "border-violet-200 bg-violet-50 text-violet-800",
@@ -97,6 +98,9 @@ function Row({ r }: { r: PredictorRow }) {
           </li>
         ))}
       </ul>
+      {/* Need +x (Dream, below a minimum) or +x above (Target, Safer), from the verified figure that set the tier.
+          Profile-based rows already ask for any missing sectional in their reasons. */}
+      <GapToFigure report={r.gap} showNotChecked={r.tier !== "PROFILE_BASED"} className="mt-2" />
       {r.history.length > 0 && (
         <div className="mt-2 rounded-lg bg-slate-50 p-3 text-[12.5px] leading-5 text-slate-600">
           <p className="font-semibold text-slate-700">For reference only (not used for this result)</p>

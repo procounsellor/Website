@@ -15,6 +15,7 @@ import { ALL_COLLEGES, nirfFor } from "@/lib/mbaPublic";
 import { collegePath, nirfRowFor } from "@/lib/mbaRoutes.mjs";
 import { dubaiCampusPath } from "@/lib/dubaiCampusRoutes.mjs";
 import type { PredictorProfile } from "@/lib/mbaProfileInput";
+import { gapReport, type GapReport } from "@/lib/percentileGap";
 
 /**
  * CAT College Predictor 2.0: every roster college (IIMs, government and private
@@ -102,6 +103,12 @@ export interface PredictorRow {
   badges: Badge[];
   history: HistoryRow[];
   composite: CompositeEstimate | null;
+  /**
+   * How far the entered percentiles are from the verified figure that set the tier (a minimum to apply, a
+   * shortlist or a past closing percentile). Null for composite cut-offs, a policy with no percentile
+   * figure, academic-only results and anything without a verified, current figure.
+   */
+  gap: GapReport | null;
   otherRules: string[];
   nirfRank: number | null;
   /** Our page for the college (profile or Dubai campus), when there is one. */
@@ -320,6 +327,7 @@ function evaluateCollege(
     badges: [],
     history: [],
     composite: null,
+    gap: null,
     otherRules: c?.academicMinimums?.otherRules ?? [],
   };
   const done = (tier: Tier, reasons: string[], extra: Partial<PredictorRow> = {}) => ({ ...base, ...extra, tier, reasons: [...reasons, ...(extra.reasons ?? [])] });
@@ -426,6 +434,16 @@ function evaluateCollege(
   const isIim = segment === "iim";
   const policy = (data.compositeOf ?? compositeFor)(c.slug);
   const estimate = isIim ? estimateComposite(policy, p) : null;
+  const values = { overall: p.overall, varc: p.varc, dilr: p.dilr, qa: p.qa };
+  /** The gap to one verified percentile row (category "All" rows apply to everyone, so no group is named). */
+  const gapTo = (r: AdmissionCriterion, kind: "minimum" | "shortlist" | "closing"): GapReport =>
+    gapReport(r, values, {
+      kind,
+      batch: r.batch,
+      past: r.batch !== batch,
+      group: r.category === "All" ? null : `${r.category}${r.pwd ? " (PwD)" : ""}`,
+      minWorkExMonths: r.minWorkExMonths ?? null,
+    });
 
   // "none": the institute says no percentile figure applies (IIM Bangalore 2027-29).
   const none = latestOf(groups.none)[0];
@@ -445,8 +463,10 @@ function evaluateCollege(
         if (value === null) missing.push(`Enter your ${label} percentile to check the ${fmt(min)} sectional minimum.`);
         else if (value < min) failed.push(`${name} ${minimum.batch}: published minimum is ${fmt(min)} (${label}); you entered ${fmt(value)}.`);
       }
-      if (failed.length) return done("BELOW_MINIMUM", [...failed, ...notes], applied(minimum));
-      if (missing.length) return done("PROFILE_BASED", [...missing, ...notes], { ...applied(minimum), composite: estimate });
+      if (failed.length) return done("BELOW_MINIMUM", [...failed, ...notes], { ...applied(minimum), gap: gapTo(minimum, "minimum") });
+      if (missing.length) {
+        return done("PROFILE_BASED", [...missing, ...notes], { ...applied(minimum), composite: estimate, gap: gapTo(minimum, "minimum") });
+      }
     } else if (!groups.figure.length && !groups.composite.length) {
       return done("PROFILE_BASED", [noRowReason(minRows, p, name, minRows[0].batch), ...notes], { ...applied(minRows[0]), composite: estimate });
     }
@@ -469,7 +489,8 @@ function evaluateCollege(
       const past = fig.kind === "past_closing_percentile" || fig.batch !== batch;
       const what = fig.kind === "past_closing_percentile" ? "closing percentile" : "shortlist percentile";
       const head = `${name}'s ${what} (${GATE_LABEL[fig.gate].toLowerCase()} gate) for ${fig.batch} was ${fmt(fig.overall)}, per ${sourceTitle(fig.source)}${past ? "; figures move every year" : ""}.`;
-      if (sectionUnknown.length && !sectionMisses.length) return done("PROFILE_BASED", [head, ...sectionUnknown, ...notes], applied(fig));
+      const figGap = gapTo(fig, fig.kind === "past_closing_percentile" ? "closing" : "shortlist");
+      if (sectionUnknown.length && !sectionMisses.length) return done("PROFILE_BASED", [head, ...sectionUnknown, ...notes], { ...applied(fig), gap: figGap });
       const tier = sectionMisses.length ? "DREAM" : tierAgainst(p.overall, fig.overall, SAFER_MARGIN, true);
       const where =
         tier === "DREAM"
@@ -479,7 +500,7 @@ function evaluateCollege(
           : tier === "TARGET"
             ? `You entered ${fmt(p.overall)}: at or above it by less than ${SAFER_MARGIN} percentile points.`
             : `You entered ${fmt(p.overall)}: ${SAFER_MARGIN} or more percentile points above it.`;
-      return done(tier, [head, where, ...notes], applied(fig));
+      return done(tier, [head, where, ...notes], { ...applied(fig), gap: figGap });
     }
     if (!minimum && !groups.composite.length) {
       return done("PROFILE_BASED", [noRowReason(figRows, p, name, figRows[0].batch), ...notes], applied(figRows[0]));
@@ -519,7 +540,7 @@ function evaluateCollege(
           ...(estimate ? [compositeText(estimate)] : []),
         ]
       : ["You meet the published minimum to apply; selection above it is by profile, and no shortlist figure is published."];
-    return done("PROFILE_BASED", [...reasons, ...notes], { ...applied(minimum), composite: estimate });
+    return done("PROFILE_BASED", [...reasons, ...notes], { ...applied(minimum), composite: estimate, gap: gapTo(minimum, "minimum") });
   }
   if (none) {
     return done("PROFILE_BASED", [none.note ?? `${name} publishes no percentile figure for ${batch}.`, ...(estimate ? [compositeText(estimate)] : []), ...notes], {

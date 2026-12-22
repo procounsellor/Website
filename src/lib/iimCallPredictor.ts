@@ -10,6 +10,7 @@ import type {
   MbaCollege,
 } from "@/data/mbaSnapshotTypes";
 import { LATEST_POLICY_BATCH, MBA_INSTITUTES, PREVIOUS_POLICY_BATCH, nirfFor, programsWithCutoffs } from "@/lib/mbaPublic";
+import { gapReport, type GapReport } from "@/lib/percentileGap";
 
 /**
  * The IIM call predictor and the shortlisting-criteria pages.
@@ -241,6 +242,11 @@ export interface MinimumCheck {
    */
   reason: string | null;
   source: OfficialSource | null;
+  /**
+   * How far each entered percentile is from the record's minimum (and which sections are not checked).
+   * Null when no record applies or the policy sets no CAT percentile minimum: nothing numeric is shown then.
+   */
+  gap: GapReport | null;
 }
 
 const SECTIONS: [keyof Pick<Cutoff, "overall" | "varc" | "dilr" | "qa">, string][] = [
@@ -270,7 +276,7 @@ export function pickByWorkEx<T extends { minWorkExMonths?: number | null }>(grou
 export function checkMinimum(inst: MbaCollege, p: Profile): MinimumCheck {
   const code = programsWithCutoffs(inst)[0] ?? null;
   const forProgram = inst.cutoffs.filter((c) => c.programCode === code);
-  const empty = { record: null, failedOn: [], notChecked: [], programCode: code };
+  const empty = { record: null, failedOn: [], notChecked: [], programCode: code, gap: null };
   if (!code || forProgram.length === 0) {
     return { ...empty, status: "unknown", policyBatch: null, reason: inst.cutoffNotes ?? "No official minimum on record.", source: null };
   }
@@ -293,7 +299,7 @@ export function checkMinimum(inst: MbaCollege, p: Profile): MinimumCheck {
   if (record.noPercentileMinimum) {
     // The latest policy sets no CAT percentile minimum (IIM Bangalore 2027-29); its notes say what applies instead
     // (a positive raw score in every section, not checked here). Older batches' figures do not apply.
-    return { record, programCode: code, policyBatch: batch, failedOn: [], notChecked: [], status: "meets", reason: record.notes, source: record.source };
+    return { record, programCode: code, policyBatch: batch, failedOn: [], notChecked: [], status: "meets", reason: record.notes, source: record.source, gap: null };
   }
   const failedOn: string[] = [];
   const notChecked: string[] = [];
@@ -313,6 +319,14 @@ export function checkMinimum(inst: MbaCollege, p: Profile): MinimumCheck {
     status: failedOn.length ? "below" : notChecked.length ? "unknown" : "meets",
     reason: null,
     source: record.source,
+    gap: gapReport(record, { overall: p.overall, varc: p.varc, dilr: p.dilr, qa: p.qa }, {
+      kind: "minimum",
+      batch,
+      // An IIM whose latest policy on record is an earlier batch (IIM Mumbai's 2026-28) is labelled as such.
+      past: batch !== LATEST_POLICY_BATCH,
+      group: label,
+      minWorkExMonths: record.minWorkExMonths ?? null,
+    }),
   };
 }
 

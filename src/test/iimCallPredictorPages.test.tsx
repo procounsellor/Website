@@ -1,5 +1,5 @@
 import { afterEach, describe, expect, it, vi } from "vitest";
-import { act, fireEvent, render, screen, waitFor } from "@testing-library/react";
+import { act, fireEvent, render, screen, waitFor, within } from "@testing-library/react";
 import { HelmetProvider } from "react-helmet-async";
 import { MemoryRouter, Route, Routes } from "react-router-dom";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
@@ -83,6 +83,8 @@ describe("IIM call predictor", () => {
 
     expect(screen.getByRole("button", { name: "Log in to see my IIM calls" })).toBeInTheDocument();
     expect(screen.queryByRole("heading", { name: "Your estimate, IIM by IIM" })).not.toBeInTheDocument();
+    // The gap to each minimum is part of the locked (blurred, inert) result, like the rest of it.
+    for (const gap of document.querySelectorAll('[data-testid="gap-to-figure"]')) expect(gap.closest("[inert]")).not.toBeNull();
     const saved = JSON.parse(localStorage.getItem("pc_predictor_search") || "null");
     expect(saved).toMatchObject({ exam: "CAT", tool: "IIM Call Predictor" });
     expect(saved.summary).toMatch(/^CAT 99 %ile .* → clears official minimums at \d+ of 21 IIMs \(estimate\)$/);
@@ -99,6 +101,12 @@ describe("IIM call predictor", () => {
     expect(names.slice(0, 3)).toEqual(["IIM Ahmedabad", "IIM Bangalore", "IIM Kozhikode"]);
     expect(screen.getByText(/NIRF 2025 rank 1$/)).toBeInTheDocument();
     expect(screen.getByText(/IIMs are listed in NIRF 2025 Management rank order, not by your chances/)).toBeInTheDocument();
+    // How far from each minimum, per section; IIM Bangalore (no CAT percentile minimum) shows nothing numeric.
+    const items = Array.from(document.querySelectorAll("#result ol > li"));
+    const rowOf = (name: string) => items.find((li) => li.querySelector("div:first-child a")?.textContent === name) as HTMLElement;
+    expect(within(rowOf("IIM Calcutta")).getByText("Overall: clears by 14.00 (you 99, minimum 85)")).toBeInTheDocument();
+    expect(within(rowOf("IIM Calcutta")).getByText("Clears the 2027-29 minimum to be considered by 14.00 overall.")).toBeInTheDocument();
+    expect(within(rowOf("IIM Bangalore")).queryByTestId("gap-to-figure")).not.toBeInTheDocument();
   }, 30_000);
 });
 
