@@ -14,6 +14,7 @@ import {
 } from "@/components/mba-public/PartnerCollegeUi";
 import PageSEO from "@/components/SEO/PageSEO";
 import { LeadHooks } from "@/components/mba-public/LeadHooks";
+import { CollegeCommunity } from "@/components/mba-public/community/MbaCommunitySections";
 import { CollegeTabNav, CutoffMinimums, OnThisPage, ProgramFacts, SelectionSteps, WhyChooseSection } from "@/components/mba-public/CollegeSections";
 import {
   Cite,
@@ -502,6 +503,8 @@ function Page({ inst }: { inst: MbaCollege }) {
               <FaqList faqs={faqs} />
             </Section>
           )}
+
+          <CollegeCommunity slug={inst.slug} shortName={inst.shortName} programmes={inst.programs.map((p) => p.name)} />
 
           <SourcesList
             sources={[...pageSources, ...(nirf && NIRF ? [NIRF.source] : [])]}
