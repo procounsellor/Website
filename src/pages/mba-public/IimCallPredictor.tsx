@@ -30,8 +30,8 @@ import {
   LAST_VERIFIED_ISO,
   LATEST_POLICY_BATCH,
   MBA_INSTITUTES,
-  NIRF,
   PREVIOUS_POLICY_BATCH,
+  NIRF,
   breadcrumbJsonLd,
   catYearForBatch,
   faqJsonLd,
@@ -55,6 +55,7 @@ import {
   cleanNumber,
   compositeFor,
   countByStatus,
+  latestPolicyStatusSentence,
   leadSummary,
   predictCalls,
   shareSummary,
@@ -69,10 +70,6 @@ import {
 const PATH = MBA_PATHS.callPredictor;
 const CRUMBS = mbaCrumbs({ name: "IIM call predictor" });
 const COUNT = MBA_INSTITUTES.length;
-const byStatus = (s: string) => COMPOSITE_POLICIES.filter((c) => c.status === s);
-const PUBLISHED_LATEST = byStatus("published").map((c) => c.shortName);
-const PREVIOUS = byStatus("previous_policy").map((c) => c.shortName);
-const NO_WEIGHTS = byStatus("not_published").map((c) => c.shortName);
 const RESULT_DATE = CAT_2026_KEY_DATES.find((d) => d.label === "Result");
 
 const CATEGORIES: MbaCategory[] = ["General", "EWS", "NC-OBC", "SC", "ST"];
@@ -108,7 +105,7 @@ const FAQS: Faq[] = [
   },
   {
     q: `Which IIMs have published their ${LATEST_POLICY_BATCH} shortlisting policy?`,
-    a: `As of the last check, ${joinNames(PUBLISHED_LATEST)} had published the policy for the batch admitted through CAT ${catYearForBatch(LATEST_POLICY_BATCH)}. For ${PREVIOUS.length} others the tool uses the ${PREVIOUS_POLICY_BATCH} policy and labels it, because that is the latest official one. ${joinNames(NO_WEIGHTS)} name the factors they use but publish no shortlisting weights, so no composite is shown for them.`,
+    a: latestPolicyStatusSentence(),
   },
   {
     q: "Why can't it calculate my composite for some IIMs?",
@@ -634,6 +631,16 @@ export default function IimCallPredictor() {
                 IIM cut-offs table
               </Link>
               .
+              {isPublished(MBA_PATHS.admissionChanges) && (
+                <>
+                  {" "}
+                  Which IIMs have published their {LATEST_POLICY_BATCH} policy, and what changed from {PREVIOUS_POLICY_BATCH}, is in{" "}
+                  <Link to={MBA_PATHS.admissionChanges} className="font-medium text-[#2F43F2] underline">
+                    what changed for CAT {catYearForBatch(LATEST_POLICY_BATCH)} admissions
+                  </Link>
+                  .
+                </>
+              )}
             </p>
           </Section>
 

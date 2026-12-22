@@ -9,7 +9,7 @@ import type {
   CompositeRule,
   MbaCollege,
 } from "@/data/mbaSnapshotTypes";
-import { LATEST_POLICY_BATCH, MBA_INSTITUTES, PREVIOUS_POLICY_BATCH, nirfFor, programsWithCutoffs } from "@/lib/mbaPublic";
+import { LATEST_POLICY_BATCH, MBA_INSTITUTES, PREVIOUS_POLICY_BATCH, catYearForBatch, joinNames, nirfFor, programsWithCutoffs } from "@/lib/mbaPublic";
 
 /**
  * The IIM call predictor and the shortlisting-criteria pages.
@@ -381,6 +381,25 @@ export const STATUS_LABEL: Record<CompositePolicy["status"], string> = {
   previous_policy: `${PREVIOUS_POLICY_BATCH} policy (${LATEST_POLICY_BATCH} not yet published)`,
   not_published: "No shortlisting weights published",
 };
+
+/** Short names of the IIMs whose shortlisting formula has this status, in the data's order. */
+export const compositeNamesByStatus = (status: CompositePolicy["status"]): string[] =>
+  COMPOSITE_POLICIES.filter((c) => c.status === status).map((c) => c.shortName);
+
+/**
+ * Which IIMs have published the latest batch's policy, in one answer: the call predictor's FAQ and the
+ * CAT 2026 admission-changes page both say it, so they cannot disagree. `tool` names what uses the older policy.
+ */
+export function latestPolicyStatusSentence(tool = "the tool"): string {
+  const published = compositeNamesByStatus("published");
+  const previous = compositeNamesByStatus("previous_policy");
+  const noWeights = compositeNamesByStatus("not_published");
+  return (
+    `As of the last check, ${joinNames(published)} had published the policy for the batch admitted through CAT ${catYearForBatch(LATEST_POLICY_BATCH)}. ` +
+    `For ${previous.length} others ${tool} uses the ${PREVIOUS_POLICY_BATCH} policy and labels it, because that is the latest official one. ` +
+    `${joinNames(noWeights)} name the factors they use but publish no shortlisting weights, so no composite is shown for them.`
+  );
+}
 
 /** "65" for 65%, "56" for 56 points: how each part's weight reads in a table. */
 export function weightLabel(policy: CompositePolicy, part: CompositePart): string {

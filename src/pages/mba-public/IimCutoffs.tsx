@@ -172,6 +172,15 @@ export default function IimCutoffs() {
               ) : null}
               The other rows show each IIM&rsquo;s previous policy (CAT {YEAR - 1}), marked &ldquo;last year&rdquo;: use
               them as a guide, not as this year&rsquo;s cut-off. We update each row as its IIM publishes.
+              {isPublished(MBA_PATHS.admissionChanges) && (
+                <>
+                  {" "}
+                  <Link to={MBA_PATHS.admissionChanges} className="font-semibold underline">
+                    See what changed for CAT {YEAR}, IIM by IIM
+                  </Link>
+                  .
+                </>
+              )}
             </div>
           </Container>
         )}
@@ -284,6 +293,15 @@ export default function IimCutoffs() {
               <li>
                 <strong className="font-semibold">Check the batch.</strong> Each row says which policy it comes from.
                 Figures can change when an IIM releases its next policy.
+                {isPublished(MBA_PATHS.admissionChanges) && (
+                  <>
+                    {" "}
+                    <Link to={MBA_PATHS.admissionChanges} className="font-medium text-[#2F43F2] underline">
+                      What changed for CAT {YEAR}
+                    </Link>{" "}
+                    lists each IIM&rsquo;s {CURRENT_BATCH} policy against the one before.
+                  </>
+                )}
               </li>
               <li>
                 <strong className="font-semibold">Minimum, not closing.</strong> Clearing a row makes you eligible to be

@@ -20,6 +20,7 @@ import {
 import type { ExamVersion, MarkingRule } from "@/api/mba";
 import CollegeTable from "@/components/mba-public/CollegeTable";
 import FactsTable from "@/components/mba-public/FactsTable";
+import CatWhatsNew from "@/components/mba-public/CatWhatsNew";
 import {
   ALL_COLLEGES,
   CAT_2025_MEDIA_RELEASE,
@@ -213,6 +214,8 @@ export default function CatExamPattern() {
         </Hero>
 
         <Container className="mt-8 space-y-12">
+          <CatWhatsNew />
+
           <Section
             id="sections"
             title={`What are the sections in CAT ${YEAR}?`}

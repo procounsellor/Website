@@ -33,6 +33,8 @@ export const MBA_PATHS = Object.freeze({
   catPercentileOptions: "/mba-resources/cat-50-to-85-percentile-options",
   /** Every MBA entrance exam date after CAT 2026 on one timeline (src/pages/mba-public/MbaExamCalendar.tsx). */
   examCalendar: "/mba-resources/mba-exam-calendar-2027",
+  /** What changed for CAT 2026 admissions (2027-29 batch), IIM by IIM (src/pages/mba-public/Cat2026AdmissionChanges.tsx). */
+  admissionChanges: "/mba-resources/cat-2026-admission-changes",
   percentilePredictor: "/cat-percentile-predictor",
   callPredictor: "/iim-call-predictor",
   shortlistingCriteria: "/mba-resources/iim-shortlisting-criteria",
@@ -566,6 +568,11 @@ export const MIN_SHORTLISTING_POLICIES = 10;
  * Every public MBA URL to prerender and list, in a stable order. /mba-counselling
  * is not here: it is a counselling category page and is listed with those.
  */
+/** How many policy batches the IIM minimums in the snapshot come from (2: "2026-28" and "2027-29"). */
+export function policyBatchCount(snapshot) {
+  return new Set((snapshot?.institutes ?? []).flatMap((i) => (i.cutoffs ?? []).map((c) => c.policyBatch))).size;
+}
+
 export function mbaPublishedRoutes(snapshot) {
   if (!snapshot || !Array.isArray(snapshot.institutes) || snapshot.institutes.length === 0) return [];
   const colleges = profileColleges(snapshot);
@@ -593,6 +600,8 @@ export function mbaPublishedRoutes(snapshot) {
     ...(midBandInstituteCount(snapshot) >= MIN_INSTITUTES_PER_BAND ? [MBA_PATHS.catPercentileOptions] : []),
     // The exam planner dates its steps from exams/<id>.json and the CAT result tracker: needs a few exams' dates.
     ...(exams.length >= 3 ? [MBA_PATHS.examCalendar] : []),
+    // Compares each IIM's newest policy batch with the one before: needs IIM minimums from two batches.
+    ...(policyBatchCount(snapshot) >= 2 ? [MBA_PATHS.admissionChanges] : []),
     MBA_PATHS.percentilePredictor,
     // Describes the app's AI mock interview (src/pages/mba/MbaLiveInterview.tsx); no data dependency.
     MBA_PATHS.mockInterview,

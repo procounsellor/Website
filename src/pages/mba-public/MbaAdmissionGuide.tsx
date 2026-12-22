@@ -2,6 +2,7 @@ import { Link } from "react-router-dom";
 import { ArrowRight, BookOpenCheck, CalendarClock, ClipboardList, NotebookPen, Sparkles, Timer } from "lucide-react";
 import PageSEO from "@/components/SEO/PageSEO";
 import CollegeTable from "@/components/mba-public/CollegeTable";
+import CatWhatsNew from "@/components/mba-public/CatWhatsNew";
 import {
   Card,
   Cite,
@@ -268,6 +269,8 @@ export default function MbaAdmissionGuide() {
               </ul>
             </Card>
           )}
+
+          <CatWhatsNew />
 
           <Section id="process" title="How does MBA admission work in India?">
             <ol className="grid gap-3 md:grid-cols-2 lg:grid-cols-4">

@@ -110,6 +110,7 @@ export declare const MBA_PATHS: Readonly<{
   shortlists2027: string;
   catPercentileOptions: string;
   examCalendar: string;
+  admissionChanges: string;
   percentilePredictor: string;
   callPredictor: string;
   shortlistingCriteria: string;
@@ -232,4 +233,6 @@ export declare function publishedPercentiles(snapshot: RoutableSnapshot): number
 export declare function publishedCollegeSlugs(snapshot: RoutableSnapshot): string[];
 /** Programmes with a sourced total fee and a sourced median salary (the best-ROI page's gate). */
 export declare function roiRankablePrograms(snapshot: RoutableSnapshot): { slug: string; code: string | null }[];
+/** How many policy batches the IIM minimums come from (the CAT 2026 admission-changes page needs 2). */
+export declare function policyBatchCount(snapshot: RoutableSnapshot | null | undefined): number;
 export declare function mbaPublishedRoutes(snapshot: RoutableSnapshot | null | undefined): string[];
