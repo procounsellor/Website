@@ -28,6 +28,8 @@ import IimShortlistingCollege from "@/pages/mba-public/IimShortlistingCollege";
 import IimCutoffs from "@/pages/mba-public/IimCutoffs";
 import MbaCollegeSlug from "@/pages/mba-public/MbaCollegeSlug";
 import MbaCollegesHub from "@/pages/mba-public/MbaCollegesHub";
+import IimCutoffsPastYears from "@/pages/mba-public/IimCutoffsPastYears";
+import NirfManagementRanking from "@/pages/mba-public/NirfManagementRanking";
 import MbaCollegesInCity from "@/pages/mba-public/MbaCollegesInCity";
 import EntranceExamsHub from "@/pages/mba-public/EntranceExamsHub";
 import ExamPage from "@/pages/mba-public/ExamPage";
@@ -93,6 +95,8 @@ function MbaRoutes() {
       <Route path="/iim-call-predictor/:slug" element={<IimCallPredictorCollege />} />
       <Route path="/mba-colleges" element={<MbaCollegesHub />} />
       <Route path="/mba-colleges/iim-cutoffs" element={<IimCutoffs />} />
+      <Route path="/mba-colleges/iim-cutoffs/past-years" element={<IimCutoffsPastYears />} />
+      <Route path="/mba-colleges/nirf-ranking" element={<NirfManagementRanking />} />
       <Route path="/mba-colleges/compare" element={<MbaCompare />} />
       <Route path="/mba-colleges/best-roi" element={<MbaRoiFinder />} />
       <Route path="/mba-colleges/:slug" element={<MbaCollegeSlug />} />

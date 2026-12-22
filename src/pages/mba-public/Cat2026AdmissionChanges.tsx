@@ -34,6 +34,7 @@ import {
   type Faq,
 } from "@/lib/mbaPublic";
 import { MBA_PATHS, shortlistingPath } from "@/lib/mbaRoutes.mjs";
+import { PAST_YEARS_PATH } from "@/lib/mbaArchive";
 import { latestPolicyStatusSentence } from "@/lib/iimCallPredictor";
 import {
   INSTITUTE_CHANGES,
@@ -338,6 +339,15 @@ export default function Cat2026AdmissionChanges() {
                 )}
                 .
               </li>
+              {isPublished(PAST_YEARS_PATH) && (
+                <li>
+                  See how each IIM&rsquo;s minimums moved before this year in{" "}
+                  <Link to={PAST_YEARS_PATH} className={link}>
+                    IIM cut-offs in past years (2021-23 to 2026-28)
+                  </Link>
+                  .
+                </li>
+              )}
               <li>
                 Follow interview calls on the{" "}
                 <Link to={MBA_PATHS.shortlists2027} className={link}>

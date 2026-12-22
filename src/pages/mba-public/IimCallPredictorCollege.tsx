@@ -51,6 +51,7 @@ import {
 } from "@/lib/mbaPublic";
 import { noMinimumSentence } from "@/lib/mbaCollegeText";
 import { MBA_PATHS, collegePath, collegeTabPath, iimCallPredictorPath, shortlistingPath } from "@/lib/mbaRoutes.mjs";
+import { PAST_YEARS_PATH, archiveFor, pastYearsAnchor } from "@/lib/mbaArchive";
 import { absoluteUrl } from "@/lib/siteUrl.mjs";
 import {
   EMPTY_PROFILE_DRAFT,
@@ -528,6 +529,24 @@ function CollegePredictor({ inst }: { inst: MbaCollege }) {
                 IIM cut-offs table
               </Link>
               .
+              {archiveFor(inst.slug)?.batches.some((b) => b.status === "found") && isPublished(collegeTabPath(inst.slug, "cutoff")) && (
+                <>
+                  {" "}
+                  {name}&rsquo;s minimums for earlier batches are in{" "}
+                  <Link to={pastYearsAnchor(inst.slug)} className="font-medium text-[#2F43F2] underline">
+                    {name} cut-offs in past years
+                  </Link>
+                  {isPublished(PAST_YEARS_PATH) && (
+                    <>
+                      , and every IIM&rsquo;s in{" "}
+                      <Link to={PAST_YEARS_PATH} className="font-medium text-[#2F43F2] underline">
+                        IIM cut-offs since 2021-23
+                      </Link>
+                    </>
+                  )}
+                  .
+                </>
+              )}
             </p>
             {others.length > 0 && (
               <ul className="mt-4 grid gap-2 sm:grid-cols-2 lg:grid-cols-3">

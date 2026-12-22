@@ -132,6 +132,8 @@ const Cat2026AdmissionChangesPage = lazy(() => import('@/pages/mba-public/Cat202
 const CatAfterResultPackPage = lazy(() => import('@/pages/mba-public/CatAfterResultPack'));
 const IimShortlistingCollegePage = lazy(() => import('@/pages/mba-public/IimShortlistingCollege'));
 const IimCutoffsPage = lazy(() => import('@/pages/mba-public/IimCutoffs'));
+const IimCutoffsPastYearsPage = lazy(() => import('@/pages/mba-public/IimCutoffsPastYears'));
+const NirfManagementRankingPage = lazy(() => import('@/pages/mba-public/NirfManagementRanking'));
 const MbaCollegeSlugPage = lazy(() => import('@/pages/mba-public/MbaCollegeSlug'));
 const CollegeTabPage = lazy(() => import('@/pages/mba-public/CollegeTabPage'));
 const MbaCollegesHubPage = lazy(() => import('@/pages/mba-public/MbaCollegesHub'));
@@ -433,6 +435,8 @@ export default function AppRoutes() {
                         <Route path='/iim-call-predictor/:slug' element={<IimCallPredictorCollegePage />} />
                         <Route path='/mba-colleges' element={<MbaCollegesHubPage />} />
                         <Route path='/mba-colleges/iim-cutoffs' element={<IimCutoffsPage />} />
+                        <Route path='/mba-colleges/iim-cutoffs/past-years' element={<IimCutoffsPastYearsPage />} />
+                        <Route path='/mba-colleges/nirf-ranking' element={<NirfManagementRankingPage />} />
                         <Route path='/mba-colleges/compare' element={<MbaComparePage />} />
                         <Route path='/mba-colleges/best-roi' element={<MbaRoiFinderPage />} />
                         {/* Institute profiles and mba-colleges-at-<N>-percentile pages share this flat namespace. */}

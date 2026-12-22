@@ -81,12 +81,14 @@ import {
   MBA_SPECIALISATIONS,
   cityPath,
   citySlugFor,
+  collegeTabPath,
   collegesOffering,
   examPath,
   percentilePath,
   specialisationPath,
 } from "@/lib/mbaRoutes.mjs";
 import { whyChooseSection } from "@/lib/mbaWhyChoose";
+import { NIRF_RANKING_PATH, PAST_YEARS_PATH, archiveFor, pastYearsAnchor } from "@/lib/mbaArchive";
 
 /** The partner page's key numbers: only figures the page already shows, each from its official source. */
 function keyStats(inst: MbaCollege, main: ProgramDetail | undefined): KeyStat[] {
@@ -401,6 +403,11 @@ function Page({ inst }: { inst: MbaCollege }) {
                       <span className="mt-1 block">
                         <Cite source={NIRF.source} />
                       </span>
+                      {isPublished(NIRF_RANKING_PATH) && (
+                        <Link to={NIRF_RANKING_PATH} className="mt-1 block text-[12.5px] font-medium text-[#2F43F2] hover:underline">
+                          NIRF {NIRF.year} management top 100, with last year&rsquo;s ranks
+                        </Link>
+                      )}
                     </Td>
                   </tr>
                 )}
@@ -447,6 +454,24 @@ function Page({ inst }: { inst: MbaCollege }) {
               }
             >
               <CutoffMinimums inst={inst} />
+              {isIim && archiveFor(inst.slug)?.batches.some((b) => b.status === "found") && isPublished(collegeTabPath(inst.slug, "cutoff")) && (
+                <p className="mt-3 text-[13.5px] text-slate-600">
+                  Past years:{" "}
+                  <Link to={pastYearsAnchor(inst.slug)} className="font-medium text-[#2F43F2] underline">
+                    {inst.shortName} cut-offs for every batch from {archiveFor(inst.slug)!.batches[0].batch} to{" "}
+                    {archiveFor(inst.slug)!.batches[archiveFor(inst.slug)!.batches.length - 1].batch}
+                  </Link>
+                  {isPublished(PAST_YEARS_PATH) && (
+                    <>
+                      {" "}
+                      ·{" "}
+                      <Link to={PAST_YEARS_PATH} className="font-medium text-[#2F43F2] underline">
+                        every IIM&rsquo;s past cut-offs
+                      </Link>
+                    </>
+                  )}
+                </p>
+              )}
             </Section>
           )}
 

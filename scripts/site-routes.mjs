@@ -602,6 +602,7 @@ export function routeToPriority(route) {
     route === "/mba-colleges" ||
     route === "/mba-entrance-exams/cat" ||
     route === "/mba-colleges/iim-cutoffs" ||
+    route === "/mba-colleges/nirf-ranking" ||
     route === "/mba-colleges/compare" ||
     route === "/mba-colleges/best-roi" ||
     route === "/mba-fees-roi-calculator" ||
@@ -618,6 +619,7 @@ export function routeToPriority(route) {
   if (route.startsWith("/study-abroad/universities/") && route.split("/").length === 5) return "0.7";
   if (route.startsWith("/study-abroad/universities")) return "0.8";
   if (route.startsWith("/mba-colleges/mba-colleges-at-")) return "0.8";
+  if (route === "/mba-colleges/iim-cutoffs/past-years") return "0.8";
   if (route === "/mba-resources/iim-shortlisting-criteria" || route.endsWith("/shortlisting-criteria")) return "0.8";
   // One call predictor per IIM (/iim-call-predictor/iim-ahmedabad), next to its shortlisting criteria page.
   if (route.startsWith("/iim-call-predictor/")) return "0.8";

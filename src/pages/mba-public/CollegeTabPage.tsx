@@ -28,6 +28,8 @@ import {
   type PeerRow,
 } from "@/components/mba-public/CollegeSections";
 import { LeadHooks } from "@/components/mba-public/LeadHooks";
+import { PastYearsCutoffs } from "@/components/mba-public/CutoffArchive";
+import { archiveFor, archiveSources } from "@/lib/mbaArchive";
 import { PartnerApplyTrigger } from "@/components/mba-public/PartnerApplyDialog";
 import type { OfficialSource } from "@/api/mba";
 import type { MbaCollege } from "@/data/mbaSnapshotTypes";
@@ -510,7 +512,27 @@ function CutoffPage({ inst, partner }: { inst: MbaCollege; partner: boolean }) {
       a: `No. A minimum is the lowest percentile to be considered at all; the percentile at which interview calls or admissions actually close is usually higher, and depends on the year's applicants and the college's composite score.`,
     },
   ];
-  const sources = [...inst.cutoffs.map((c) => c.source), ...published.map((r) => r.source)];
+  // Past batches 2021-23 to 2026-28 (cutoff-archive/): IIMs only, with at least one batch found.
+  const archive = inst.group === "IIM" ? archiveFor(inst.slug) : undefined;
+  const pastYears = archive && archive.batches.some((b) => b.status === "found") ? archive : undefined;
+  if (pastYears) {
+    const first = pastYears.batches[0].batch;
+    const last = pastYears.batches[pastYears.batches.length - 1].batch;
+    faqs.push({
+      q: `What were ${inst.shortName}'s cut-offs in previous years?`,
+      a: `The table under "Past years" gives ${inst.shortName}'s ${
+        pastYears.batches.some((b) => b.cutoffType === "applied_cutoff") ? "applied first-shortlist cut-offs" : "published minimum percentiles"
+      } for every batch from ${first} to ${last}, by category, each linked to the official document. ${
+        pastYears.batches.filter((b) => b.status === "missing").length
+          ? `Batches with no official document (${pastYears.batches
+              .filter((b) => b.status === "missing")
+              .map((b) => b.batch)
+              .join(", ")}) are marked "not found", never estimated.`
+          : "Every batch was found in an official document."
+      }`,
+    });
+  }
+  const sources = [...inst.cutoffs.map((c) => c.source), ...published.map((r) => r.source), ...(pastYears ? archiveSources(pastYears) : [])];
   return (
     <TabLayout
       inst={inst}
@@ -575,6 +597,14 @@ function CutoffPage({ inst, partner }: { inst: MbaCollege; partner: boolean }) {
           <div className="mt-4">
             <BandLink overall={Number.isFinite(generalOverall ?? NaN) ? generalOverall : null} />
           </div>
+        </Section>
+      )}
+      {pastYears && (
+        <Section
+          id="past-years"
+          title={`${inst.shortName} cut-offs in past years: ${pastYears.batches[0].batch} to ${pastYears.batches[pastYears.batches.length - 1].batch}`}
+        >
+          <PastYearsCutoffs inst={inst} archive={pastYears} />
         </Section>
       )}
       {published.length > 0 && (

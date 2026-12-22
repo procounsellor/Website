@@ -103,6 +103,8 @@ const PAGES: Page[] = [
   ["IIM call predictor", "Which IIMs may shortlist you", "/iim-call-predictor", "admission", "iim call predictor shortlist cat mba", 9],
   ["IIM shortlists 2027", "Shortlist and interview call tracker", "/iim-shortlists-2027", "admission", "iim shortlists 2027 interview calls tracker cat mba", 8],
   ["IIM cut-offs", "CAT cut-offs of every IIM", "/mba-colleges/iim-cutoffs", "admission", "iim cutoff cut off cat percentile mba", 9],
+  ["IIM cut-offs in past years", "Every IIM's CAT minimums, 2021-23 to 2026-28", "/mba-colleges/iim-cutoffs/past-years", "admission", "iim cutoff previous year past years last year 2021 2022 2023 2024 2025 trend cat percentile history", 8],
+  ["NIRF management ranking", "NIRF top 100 B-schools with last year's ranks", "/mba-colleges/nirf-ranking", "admission", "nirf ranking management mba 2025 2024 top 100 b-school business school rank list", 8],
   ["CAT counselling", "MBA admission help after CAT", "/cat-counselling", "admission", "cat counselling mba admission iim", 8],
   ["XAT counselling", "MBA admission help after XAT", "/xat-counselling", "admission", "xat counselling mba admission xlri", 7],
   ["XAT 2027 answer key", "Response sheet, answer key status and score calculator", "/xat-2027-answer-key", "admission", "xat answer key 2027 response sheet score calculator percentile result date xlri", 9],

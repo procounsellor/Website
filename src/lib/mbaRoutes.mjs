@@ -18,6 +18,10 @@ export const MBA_PATHS = Object.freeze({
   hub: "/mba-admission-2027",
   colleges: "/mba-colleges",
   iimCutoffs: "/mba-colleges/iim-cutoffs",
+  /** Every IIM's General minimums batch by batch, 2021-23 on (src/pages/mba-public/IimCutoffsPastYears.tsx). */
+  iimCutoffsPastYears: "/mba-colleges/iim-cutoffs/past-years",
+  /** NIRF Management top 100 with the previous edition's ranks (src/pages/mba-public/NirfManagementRanking.tsx). */
+  nirfRanking: "/mba-colleges/nirf-ranking",
   exams: "/mba-entrance-exams",
   specialisations: "/mba-specialisations",
   resources: "/mba-resources",
@@ -580,6 +584,29 @@ export function iimCallPredictorSlugs(snapshot) {
 /** The hub and the call predictor need most IIMs covered to be worth a page. */
 export const MIN_SHORTLISTING_POLICIES = 10;
 
+// ── NIRF editions (rankings/) and the IIM cut-off archive (cutoff-archive/) ──
+
+/** The ranking page needs a full edition: NIRF publishes ranks 1-100. */
+export const MIN_NIRF_ROWS = 50;
+/** The past-years hub needs most IIMs with at least one batch found. */
+export const MIN_ARCHIVE_IIMS = 10;
+
+export function nirfRankingLive(snapshot) {
+  return ((snapshot?.nirfRankings ?? [])[0]?.rankings ?? []).length >= MIN_NIRF_ROWS;
+}
+
+/** IIMs with an archive in the snapshot and at least one batch found in an official document. */
+export function archiveSlugs(snapshot) {
+  const iims = new Set((snapshot?.institutes ?? []).map((i) => i.slug));
+  return (snapshot?.cutoffArchive ?? [])
+    .filter((a) => iims.has(a.slug) && (a.batches ?? []).some((b) => b.status === "found"))
+    .map((a) => a.slug);
+}
+
+export function cutoffArchiveLive(snapshot) {
+  return archiveSlugs(snapshot).length >= MIN_ARCHIVE_IIMS;
+}
+
 /**
  * Every public MBA URL to prerender and list, in a stable order. /mba-counselling
  * is not here: it is a counselling category page and is listed with those.
@@ -633,10 +660,14 @@ export function mbaPublishedRoutes(snapshot) {
     ...(examsWithEligibility(snapshot).length >= 3 ? [MBA_PATHS.eligibility] : []),
     ...(colleges.length >= MIN_FIGURES_FOR_TABLE ? [MBA_PATHS.courses] : []),
     MBA_PATHS.colleges,
+    // The latest NIRF Management edition with the one before it (rankings/).
+    ...(nirfRankingLive(snapshot) ? [MBA_PATHS.nirfRanking] : []),
     ...(colleges.length >= 2 ? [MBA_PATHS.compare] : []),
     // Ranks programmes by official median salary ÷ official fee: needs a table's worth of both.
     ...(roiRankablePrograms(snapshot).length >= MIN_FIGURES_FOR_TABLE ? [MBA_PATHS.bestRoi] : []),
     MBA_PATHS.iimCutoffs,
+    // Each IIM's minimums batch by batch from 2021-23 (cutoff-archive/); full tables are on each cut-off tab.
+    ...(cutoffArchiveLive(snapshot) ? [MBA_PATHS.iimCutoffsPastYears] : []),
     ...publishedPercentiles(snapshot).map(percentilePath),
     ...publishedCollegeSlugs(snapshot).map(collegePath),
     ...colleges.flatMap((c) => collegeTabsFor(snapshot, c).map((tab) => collegeTabPath(c.slug, tab))),

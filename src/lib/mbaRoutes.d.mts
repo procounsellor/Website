@@ -90,6 +90,10 @@ export interface RoutableSnapshot {
   /** Each IIM's shortlisting formula (composite/); only slug, status and parts are read here. */
   composite?: { slug: string; status: string; parts: unknown[] }[];
   nirf?: { rankings: RoutableNirfRow[] } | null;
+  /** NIRF editions, newest first (rankings/); only the row count is read here. */
+  nirfRankings?: { year: number; rankings: unknown[] }[];
+  /** Each IIM's past cut-offs (cutoff-archive/); only slug and batch status are read here. */
+  cutoffArchive?: { slug: string; batches: { status: string }[] }[];
 }
 
 export declare const MBA_PATHS: Readonly<{
@@ -97,6 +101,8 @@ export declare const MBA_PATHS: Readonly<{
   hub: string;
   colleges: string;
   iimCutoffs: string;
+  iimCutoffsPastYears: string;
+  nirfRanking: string;
   exams: string;
   specialisations: string;
   resources: string;
@@ -137,6 +143,11 @@ export declare function collegeTabsFor(snapshot: RoutableSnapshot, college: Rout
 export declare function publishedShortlistingSlugs(snapshot: RoutableSnapshot): string[];
 export declare function iimCallPredictorSlugs(snapshot: RoutableSnapshot): string[];
 export declare const MIN_SHORTLISTING_POLICIES: number;
+export declare const MIN_NIRF_ROWS: number;
+export declare const MIN_ARCHIVE_IIMS: number;
+export declare function nirfRankingLive(snapshot: RoutableSnapshot | null | undefined): boolean;
+export declare function archiveSlugs(snapshot: RoutableSnapshot | null | undefined): string[];
+export declare function cutoffArchiveLive(snapshot: RoutableSnapshot | null | undefined): boolean;
 export declare function percentilePath(p: number): string;
 export declare function cityPath(slug: string): string;
 export declare function examPath(id: string): string;

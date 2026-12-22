@@ -46,6 +46,7 @@ import {
 } from "@/lib/mbaPublic";
 import { absoluteUrl } from "@/lib/siteUrl.mjs";
 import { MBA_PATHS, MBA_PERCENTILES, percentilePath } from "@/lib/mbaRoutes.mjs";
+import { PAST_YEARS_PATH } from "@/lib/mbaArchive";
 
 const COUNT = MBA_INSTITUTES.length;
 const GENERAL = overallRange("General");
@@ -330,6 +331,20 @@ export default function IimCutoffs() {
               )}
             </ul>
           </Section>
+
+          {isPublished(PAST_YEARS_PATH) && (
+            <Section id="past-years" title="What were the IIM cut-offs in past years?">
+              <p className="max-w-3xl text-[14.5px] leading-7 text-slate-700">
+                Every IIM&rsquo;s General minimums for each batch from 2021-23 (CAT 2020) to 2026-28 (CAT 2025), each linked
+                to the IIM&rsquo;s own document, are on{" "}
+                <Link to={PAST_YEARS_PATH} className="font-medium text-[#2F43F2] underline">
+                  IIM cut-offs in past years
+                </Link>
+                ; each IIM&rsquo;s cut-off page has its full category-wise tables. Years with no official document are
+                marked, never estimated.
+              </p>
+            </Section>
+          )}
 
           <Section id="faq" title="Frequently asked questions">
             <FaqList faqs={FAQS} />

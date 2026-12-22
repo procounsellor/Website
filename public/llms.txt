@@ -14,6 +14,7 @@ Last updated: 22 December 2026
 - [IIM call predictor](https://procounsel.co.in/iim-call-predictor/): composite score against each IIM's published shortlisting formula and minimums; each IIM also has its own predictor page under /iim-call-predictor/ (for example [IIM Ahmedabad call predictor](https://procounsel.co.in/iim-call-predictor/iim-ahmedabad/)) with its policy batch, weights, category-wise minimums and the gap to them
 - [IIM shortlisting criteria](https://procounsel.co.in/mba-resources/iim-shortlisting-criteria/): every IIM's shortlisting weights, from its admission policy
 - [IIM cut-offs](https://procounsel.co.in/mba-colleges/iim-cutoffs/): official minimum CAT percentiles by category
+- [IIM cut-offs in past years](https://procounsel.co.in/mba-colleges/iim-cutoffs/past-years/): every IIM's General CAT minimums for each batch from 2021-23 to 2026-28, each linked to the IIM's own document; years with no official document are marked, not estimated (full category tables on each IIM's cut-off page)
 - [IIM shortlists 2027](https://procounsel.co.in/iim-shortlists-2027/): interview call tracker: which IIMs have released their shortlists after the CAT 2026 result, with links to each
 - [MBA colleges at 99 percentile](https://procounsel.co.in/mba-colleges/mba-colleges-at-99-percentile/): IIMs and other programmes whose published minimums a 99 CAT percentile clears
 - [MBA colleges at 95 percentile](https://procounsel.co.in/mba-colleges/mba-colleges-at-95-percentile/): IIMs and other programmes whose published minimums a 95 CAT percentile clears
@@ -32,6 +33,7 @@ Last updated: 22 December 2026
 
 - [MBA admission guide 2027](https://procounsel.co.in/mba-admission-2027/): exams, dates, colleges and the admission process
 - [MBA colleges in India](https://procounsel.co.in/mba-colleges/): NIRF ranking and institute profiles with sourced figures
+- [NIRF management ranking](https://procounsel.co.in/mba-colleges/nirf-ranking/): NIRF 2025 Management top 100 with scores, each institute's 2024 rank and change, and which rows rank a parent IIT or university
 - [Compare MBA colleges](https://procounsel.co.in/mba-colleges/compare/): fees, median salary and CAT figures side by side
 - [MBA colleges at 90 percentile](https://procounsel.co.in/mba-colleges/mba-colleges-at-90-percentile/): programmes whose published minimums a CAT percentile clears (other bands linked from the page)
 - [CAT college predictor](https://procounsel.co.in/cat-college-predictor/): a percentile against published IIM minimums

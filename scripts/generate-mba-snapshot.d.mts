@@ -9,8 +9,10 @@ import type {
   CapMeta,
   CatCutoffSet,
   CompositePolicy,
+  CutoffArchive,
   ExamInfo,
   MbaCollege,
+  NirfEdition,
   PredictorRosterEntry,
   PyqPaper,
   SpecialisationListing,
@@ -30,6 +32,9 @@ export declare function buildSpecialisationListings(
 ): SpecialisationListing[];
 export declare function buildPyqPaper(raw: unknown, expectedId?: string): PyqPaper;
 export declare function buildCapCutoffs(raw: unknown): { meta: CapMeta; rows: CapCutoffs["rows"] };
+export declare function buildNirfEdition(raw: unknown, expectedFile?: string, profileSlugs?: Set<string>): NirfEdition;
+export declare const ARCHIVE_BATCHES: string[];
+export declare function buildCutoffArchive(raw: unknown, expectedSlug?: string): CutoffArchive;
 export declare function buildCompositePolicy(raw: unknown, expectedSlug?: string): CompositePolicy;
 export declare function buildMbaSnapshot(raw: {
   catExam: unknown;
@@ -40,6 +45,8 @@ export declare function buildMbaSnapshot(raw: {
   catCutoffIndex?: unknown;
   capCutoffs?: unknown;
   nirf?: unknown;
+  nirfEditions?: { slug: string; data: unknown }[];
+  cutoffArchives?: { slug: string; data: unknown }[];
   specialisations?: unknown;
   pyqPapers?: { slug: string; data: unknown }[];
   composite?: { slug: string; data: unknown }[];
