@@ -3,10 +3,12 @@ import { cleanup, fireEvent, render, screen, within } from "@testing-library/rea
 import { HelmetProvider } from "react-helmet-async";
 import { MemoryRouter, Route, Routes } from "react-router-dom";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
-import { existsSync, readFileSync, readdirSync } from "node:fs";
+import { existsSync, mkdtempSync, readFileSync, readdirSync } from "node:fs";
+import { tmpdir } from "node:os";
 import { join } from "node:path";
 import type { ReactElement } from "react";
 import { MBA_SNAPSHOT } from "@/data/mbaSnapshot";
+import { MBA_ARCHIVE_SNAPSHOT } from "@/data/mbaArchiveSnapshot";
 import NirfManagementRanking from "@/pages/mba-public/NirfManagementRanking";
 import IimCutoffsPastYears from "@/pages/mba-public/IimCutoffsPastYears";
 import CollegeTabPage from "@/pages/mba-public/CollegeTabPage";
@@ -21,6 +23,7 @@ import {
   buildCutoffArchive,
   buildMbaSnapshot,
   buildNirfEdition,
+  main,
   stripQuotes,
 } from "../../scripts/generate-mba-snapshot.mjs";
 import {
@@ -74,6 +77,9 @@ const general = (slug: string, b: string) => archiveRecords(batch(slug, b), "Gen
 afterEach(() => cleanup());
 
 // ── Generator ────────────────────────────────────────────────────────────────
+
+const DATA_DIR = process.env.MBA_DATA_DIR ?? join(process.cwd(), "../procounsel-neet-api-cutoffs/data/mba");
+const hasData = existsSync(join(DATA_DIR, "cutoff-archive")) && existsSync(join(DATA_DIR, "rankings"));
 
 const nirfSource = (year: number) => ({
   kind: "official",
@@ -283,16 +289,37 @@ describe("generator: cutoff-archive/<slug>.json", () => {
     expect(snap.nirfRankings[0].rankings[0].profileSlug).toBe("iim-test");
     expect(snap.cutoffArchive.map((a) => a.slug)).toEqual(["iim-test"]);
     expect(snap.retrievedAt).toBe("2026-11-01");
+    expect(snap.archiveIndex).toEqual({
+      nirfYears: [2025, 2024],
+      nirfRows: 1,
+      batches: ARCHIVE_BATCHES,
+      iims: [{ slug: "iim-test", missing: [], applied: false }],
+    });
     const without = buildMbaSnapshot(base);
     expect(without.nirfRankings).toEqual([]);
     expect(without.cutoffArchive).toEqual([]);
+    expect(without.archiveIndex.iims).toEqual([]);
+  });
+
+  it("main() writes the archive to its own module next to the snapshot, never into it", async () => {
+    const out = mkdtempSync(join(tmpdir(), "mba-archive-"));
+    const res = await main({
+      dataDir: DATA_DIR,
+      tsPath: join(out, "mbaSnapshot.ts"),
+      routesPath: join(out, "routes.json"),
+      capPath: join(out, "cap.ts"),
+    });
+    if (!hasData) return expect(res.written).toBe(false);
+    const snapText = readFileSync(join(out, "mbaSnapshot.ts"), "utf8");
+    const archiveText = readFileSync(join(out, "mbaArchiveSnapshot.ts"), "utf8");
+    expect(snapText).toContain('"archiveIndex"');
+    expect(snapText).not.toMatch(/"nirfRankings"|"cutoffArchive"/);
+    expect(archiveText).toContain("export const MBA_ARCHIVE_SNAPSHOT: MbaArchiveSnapshot");
+    expect(archiveText).toMatch(/"nirfRankings"[\s\S]*"cutoffArchive"/);
   });
 });
 
 // ── The committed snapshot against the data ──────────────────────────────────
-
-const DATA_DIR = process.env.MBA_DATA_DIR ?? join(process.cwd(), "../procounsel-neet-api-cutoffs/data/mba");
-const hasData = existsSync(join(DATA_DIR, "cutoff-archive")) && existsSync(join(DATA_DIR, "rankings"));
 
 describe("committed snapshot", () => {
   it("has both NIRF editions (100 rows each) and 21 IIM archives of six batches", () => {
@@ -344,7 +371,7 @@ describe("committed snapshot", () => {
         expect(b.records.length).toBeGreaterThan(0);
       }
     }
-    const text = JSON.stringify({ a: MBA_SNAPSHOT.cutoffArchive, n: MBA_SNAPSHOT.nirfRankings });
+    const text = JSON.stringify(MBA_ARCHIVE_SNAPSHOT);
     expect(text).not.toMatch(/"quote"|"notes"|"missingReason"|"note"/);
   });
 
@@ -368,7 +395,7 @@ describe("committed snapshot", () => {
     }
     for (const year of [2025, 2024]) {
       const raw = stripQuotes(JSON.parse(readFileSync(join(DATA_DIR, "rankings", `nirf-management-${year}.json`), "utf8")));
-      const mine = MBA_SNAPSHOT.nirfRankings.find((e) => e.year === year)!;
+      const mine = MBA_ARCHIVE_SNAPSHOT.nirfRankings.find((e) => e.year === year)!;
       expect(mine.rankings.map((r) => [r.rank, r.nirfInstituteId, r.name, r.city, r.state, r.score, r.match])).toEqual(
         raw.rankings.map((r: Record<string, unknown>) => [r.rank, r.nirfInstituteId, r.name, r.city, r.state, r.score, r.match]),
       );
@@ -391,8 +418,30 @@ describe("routes", () => {
     expect(readFileSync("src/routes/AppRoutes.tsx", "utf8")).toContain(`path='${path}'`);
   });
 
+  it("the bundled snapshot carries only the archive index; the data is its own module, kept out of the shared pages", () => {
+    const text = readFileSync("src/data/mbaSnapshot.ts", "utf8");
+    expect(text).not.toMatch(/"nirfRankings"|"cutoffArchive"/);
+    expect(MBA_SNAPSHOT.archiveIndex.iims.map((i) => i.slug)).toEqual(CUTOFF_ARCHIVE.map((a) => a.slug));
+    expect(MBA_SNAPSHOT.archiveIndex.nirfRows).toBe(100);
+    // Only the two archive pages, the lazily loaded tab section and the heavy lib may reach the data.
+    const heavy = /from "@\/lib\/mbaArchive"|from "@\/data\/mbaArchiveSnapshot"|from "@\/components\/mba-public\/CutoffArchive"/;
+    for (const f of [
+      "src/pages/mba-public/CollegeTabPage.tsx",
+      "src/pages/mba-public/CollegeProfile.tsx",
+      "src/pages/mba-public/MbaCollegesHub.tsx",
+      "src/pages/mba-public/IimCutoffs.tsx",
+      "src/pages/mba-public/PercentileColleges.tsx",
+      "src/pages/mba-public/Cat2026AdmissionChanges.tsx",
+      "src/pages/mba-public/IimCallPredictorCollege.tsx",
+      "src/lib/mbaPublic.ts",
+    ]) {
+      expect(readFileSync(f, "utf8"), f).not.toMatch(heavy);
+    }
+    expect(readFileSync("src/pages/mba-public/CollegeTabPage.tsx", "utf8")).toMatch(/lazy\(\(\) => import\("@\/components\/mba-public\/CutoffArchive"\)/);
+  });
+
   it("is gated on the data", () => {
-    const without = { ...MBA_SNAPSHOT, nirfRankings: [], cutoffArchive: [] };
+    const without = { ...MBA_SNAPSHOT, archiveIndex: { ...MBA_SNAPSHOT.archiveIndex, nirfRows: 0, iims: [] } };
     expect(mbaPublishedRoutes(without)).not.toContain(RANKING);
     expect(mbaPublishedRoutes(without)).not.toContain(PAST);
   });
@@ -500,9 +549,16 @@ describe("IIM cut-offs past years hub", () => {
 describe("an IIM's cut-off tab: past years", () => {
   const tab = (slug: string) => renderAt(<CollegeTabPage />, collegeTabPath(slug, "cutoff"), "/mba-colleges/:slug/:tab");
 
-  it("IIM Mumbai: three batches not found, three with figures and sources", () => {
-    tab("iim-mumbai");
+  const loaded = async () => {
     const section = document.getElementById("past-years")!;
+    expect(section).not.toBeNull();
+    await within(section).findByRole("heading", { name: /General category trend/ }, { timeout: 20_000 });
+    return section;
+  };
+
+  it("IIM Mumbai: three batches not found, three with figures and sources", async () => {
+    tab("iim-mumbai");
+    const section = await loaded();
     expect(section).not.toBeNull();
     expect(within(section).getByRole("heading", { level: 2 })).toHaveTextContent("IIM Mumbai cut-offs in past years: 2021-23 to 2026-28");
     const trend = within(section).getByRole("table", { name: /IIM Mumbai General \(non-PwD\)/ });
@@ -510,9 +566,9 @@ describe("an IIM's cut-off tab: past years", () => {
     for (const b of archive("iim-mumbai").batches.filter((x) => x.source)) expect(hrefs()).toContain(b.source!.url);
   });
 
-  it("IIM Kashipur: the 2022-24 table is labelled tentative; every category shown", () => {
+  it("IIM Kashipur: the 2022-24 table is labelled tentative; every category shown", async () => {
     tab("iim-kashipur");
-    const section = document.getElementById("past-years")!;
+    const section = await loaded();
     expect(within(section).getAllByText("Tentative").length).toBeGreaterThan(0);
     expect(within(section).getByText("The official document marks this table as tentative.")).toBeInTheDocument();
     const t = within(section).getByRole("table", { name: /IIM Kashipur CAT percentiles, 2022-24 batch, by category/ });
@@ -520,17 +576,17 @@ describe("an IIM's cut-off tab: past years", () => {
     expect(t.textContent).toMatch(/SC.*54/);
   });
 
-  it("IIM Bangalore: says these are the cut-offs it applied, not published minimums", () => {
+  it("IIM Bangalore: says these are the cut-offs it applied, not published minimums", async () => {
     tab("iim-bangalore");
-    const section = document.getElementById("past-years")!;
+    const section = await loaded();
     expect(section.textContent).toMatch(/cut-offs IIM Bangalore says it applied/);
     expect(within(section).getAllByText("Applied cut-offs").length).toBeGreaterThan(0);
     expect(section.textContent).not.toMatch(/Published minimums/);
   });
 
-  it("IIM Lucknow: one table per programme in a batch", () => {
+  it("IIM Lucknow: one table per programme in a batch", async () => {
     tab("iim-lucknow");
-    const section = document.getElementById("past-years")!;
+    const section = await loaded();
     expect(within(section).getAllByRole("table", { name: /IIM Lucknow .*2026-28 batch, by category/ })).toHaveLength(3);
   });
 

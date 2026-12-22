@@ -258,6 +258,26 @@ export interface CutoffArchive {
   batches: ArchiveBatch[];
 }
 
+/** The little the bundled snapshot carries about the archive; the data is in src/data/mbaArchiveSnapshot.ts. */
+export interface ArchiveIndex {
+  /** NIRF editions held, newest first. */
+  nirfYears: number[];
+  /** Rows in the newest edition. */
+  nirfRows: number;
+  /** The archive's batches, oldest first ("2021-23" ... "2026-28"). */
+  batches: string[];
+  /** IIMs with at least one batch found: their missing batches and whether the figures are applied cut-offs. */
+  iims: { slug: string; missing: string[]; applied: boolean }[];
+}
+
+/** src/data/mbaArchiveSnapshot.ts: loaded only by the pages that show past years. */
+export interface MbaArchiveSnapshot {
+  /** NIRF Management editions with slugs, newest first (rankings/). */
+  nirfRankings: NirfEdition[];
+  /** Each IIM's past CAT cut-offs, 2021-23 to 2026-28, sorted by slug (cutoff-archive/). */
+  cutoffArchive: CutoffArchive[];
+}
+
 /**
  * One actual CAT paper from procounsel-neet-api/data/mba/content/ (source.kind
  * "official"). Never carries a question, option, answer or solution.
@@ -370,10 +390,8 @@ export interface MbaSnapshot {
   /** Each IIM's interview-shortlisting composite formula (composite/), sorted by slug. */
   composite: CompositePolicy[];
   nirf: NirfRanking | null;
-  /** NIRF Management editions with slugs, newest first (rankings/). */
-  nirfRankings: NirfEdition[];
-  /** Each IIM's past CAT cut-offs, 2021-23 to 2026-28, sorted by slug (cutoff-archive/). */
-  cutoffArchive: CutoffArchive[];
+  /** What the route rule and links need to know about the archive module (src/data/mbaArchiveSnapshot.ts). */
+  archiveIndex: ArchiveIndex;
   /** CAT College Predictor 2.0: one criteria file per college that validates, sorted by slug. */
   admissionCriteria: AdmissionCriteria[];
   /** The colleges the predictor lists, in display order (empty until the data lands). */

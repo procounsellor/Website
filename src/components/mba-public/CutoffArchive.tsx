@@ -4,6 +4,7 @@ import { MBA_CATEGORIES } from "@/api/mba";
 import type { ArchiveBatch, ArchivedSource, CutoffArchive, MbaCollege } from "@/data/mbaSnapshotTypes";
 import { TableWrap, Td, Th, ThresholdCell } from "@/components/mba-public/MbaPublicUi";
 import {
+  archiveFor,
   NOT_FOUND_LABEL,
   PAST_YEARS_PATH,
   archiveKind,
@@ -273,6 +274,15 @@ export function PastYearsCutoffs({ inst, archive }: { inst: MbaCollege; archive:
       </div>
     </div>
   );
+}
+
+/**
+ * The cut-off tab's past-years block, loaded lazily (React.lazy in CollegeTabPage) so the
+ * archive data stays out of the tab's main chunk. Renders nothing for an IIM without one.
+ */
+export function PastYearsForCollege({ inst }: { inst: MbaCollege }) {
+  const archive = archiveFor(inst.slug);
+  return archive ? <PastYearsCutoffs inst={inst} archive={archive} /> : null;
 }
 
 /** A compact cell for the all-IIM hub: General, non-PwD, flagship. */

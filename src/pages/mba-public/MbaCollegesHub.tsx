@@ -34,7 +34,7 @@ import {
   webPageJsonLd,
 } from "@/lib/mbaPublic";
 import { MBA_CITIES, MBA_PATHS, MBA_PERCENTILES, cityPath, percentilePath } from "@/lib/mbaRoutes.mjs";
-import { NIRF_PREVIOUS, NIRF_RANKING_PATH } from "@/lib/mbaArchive";
+import { NIRF_RANKING_PATH, NIRF_YEARS } from "@/lib/mbaArchiveIndex";
 
 /** With the full ranking on its own page (/mba-colleges/nirf-ranking), this hub shows only the top of it. */
 const HUB_NIRF_ROWS = 10;
@@ -90,7 +90,7 @@ export default function MbaCollegesHub() {
   const description = `Best MBA colleges in India: the NIRF ${year} Management top ${rows.length} with scores, plus ${ALL_COLLEGES.length} verified profiles with fees, cut-offs and placements.`;
   const fullLink = fullRanking ? (
     <Link to={NIRF_RANKING_PATH} className="font-medium text-[#2F43F2] underline">
-      the full NIRF {year} top {allRows.length}{NIRF_PREVIOUS ? `, with ${NIRF_PREVIOUS.year} ranks` : ""}
+      the full NIRF {year} top {allRows.length}{NIRF_YEARS[1] ? `, with ${NIRF_YEARS[1]} ranks` : ""}
     </Link>
   ) : null;
 

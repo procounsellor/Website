@@ -1,4 +1,4 @@
-import type { ReactNode } from "react";
+import { lazy, Suspense, type ReactNode } from "react";
 import { Link, Navigate, useParams } from "react-router-dom";
 import { ArrowRight, ExternalLink } from "lucide-react";
 import PageSEO from "@/components/SEO/PageSEO";
@@ -28,8 +28,16 @@ import {
   type PeerRow,
 } from "@/components/mba-public/CollegeSections";
 import { LeadHooks } from "@/components/mba-public/LeadHooks";
-import { PastYearsCutoffs } from "@/components/mba-public/CutoffArchive";
-import { archiveFor, archiveSources } from "@/lib/mbaArchive";
+import {
+  FIRST_ARCHIVE_BATCH,
+  LAST_ARCHIVE_BATCH,
+  hasPastYears,
+  missingPastBatches,
+  pastYearsApplied,
+} from "@/lib/mbaArchiveIndex";
+
+/** The past-years tables and their data load as their own chunk; the prerender waits for it like a lazy page. */
+const PastYearsForCollege = lazy(() => import("@/components/mba-public/CutoffArchive").then((m) => ({ default: m.PastYearsForCollege })));
 import { PartnerApplyTrigger } from "@/components/mba-public/PartnerApplyDialog";
 import type { OfficialSource } from "@/api/mba";
 import type { MbaCollege } from "@/data/mbaSnapshotTypes";
@@ -513,26 +521,22 @@ function CutoffPage({ inst, partner }: { inst: MbaCollege; partner: boolean }) {
     },
   ];
   // Past batches 2021-23 to 2026-28 (cutoff-archive/): IIMs only, with at least one batch found.
-  const archive = inst.group === "IIM" ? archiveFor(inst.slug) : undefined;
-  const pastYears = archive && archive.batches.some((b) => b.status === "found") ? archive : undefined;
+  const pastYears = inst.group === "IIM" && hasPastYears(inst.slug);
   if (pastYears) {
-    const first = pastYears.batches[0].batch;
-    const last = pastYears.batches[pastYears.batches.length - 1].batch;
+    const missing = missingPastBatches(inst.slug);
     faqs.push({
       q: `What were ${inst.shortName}'s cut-offs in previous years?`,
       a: `The table under "Past years" gives ${inst.shortName}'s ${
-        pastYears.batches.some((b) => b.cutoffType === "applied_cutoff") ? "applied first-shortlist cut-offs" : "published minimum percentiles"
-      } for every batch from ${first} to ${last}, by category, each linked to the official document. ${
-        pastYears.batches.filter((b) => b.status === "missing").length
-          ? `Batches with no official document (${pastYears.batches
-              .filter((b) => b.status === "missing")
-              .map((b) => b.batch)
-              .join(", ")}) are marked "not found", never estimated.`
+        pastYearsApplied(inst.slug) ? "applied first-shortlist cut-offs" : "published minimum percentiles"
+      } for every batch from ${FIRST_ARCHIVE_BATCH} to ${LAST_ARCHIVE_BATCH}, by category, each linked to the official document. ${
+        missing.length
+          ? `Batches with no official document (${missing.join(", ")}) are marked "not found", never estimated.`
           : "Every batch was found in an official document."
       }`,
     });
   }
-  const sources = [...inst.cutoffs.map((c) => c.source), ...published.map((r) => r.source), ...(pastYears ? archiveSources(pastYears) : [])];
+  // The past batches' documents are linked next to each batch in that section.
+  const sources = [...inst.cutoffs.map((c) => c.source), ...published.map((r) => r.source)];
   return (
     <TabLayout
       inst={inst}
@@ -600,11 +604,10 @@ function CutoffPage({ inst, partner }: { inst: MbaCollege; partner: boolean }) {
         </Section>
       )}
       {pastYears && (
-        <Section
-          id="past-years"
-          title={`${inst.shortName} cut-offs in past years: ${pastYears.batches[0].batch} to ${pastYears.batches[pastYears.batches.length - 1].batch}`}
-        >
-          <PastYearsCutoffs inst={inst} archive={pastYears} />
+        <Section id="past-years" title={`${inst.shortName} cut-offs in past years: ${FIRST_ARCHIVE_BATCH} to ${LAST_ARCHIVE_BATCH}`}>
+          <Suspense fallback={<p className="text-[14px] text-slate-500">Loading past years&rsquo; cut-offs&hellip;</p>}>
+            <PastYearsForCollege inst={inst} />
+          </Suspense>
         </Section>
       )}
       {published.length > 0 && (

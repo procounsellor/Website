@@ -1,7 +1,8 @@
 import type { Cutoff, MbaCategory } from "@/api/mba";
-import { MBA_SNAPSHOT } from "@/data/mbaSnapshot";
+import { MBA_ARCHIVE_SNAPSHOT } from "@/data/mbaArchiveSnapshot";
 import type { ArchiveBatch, ArchiveCutoff, ArchivedSource, CutoffArchive, NirfEdition, NirfEditionRow } from "@/data/mbaSnapshotTypes";
-import { MBA_PATHS, collegeTabPath } from "@/lib/mbaRoutes.mjs";
+
+export { NIRF_RANKING_PATH, PAST_YEARS_PATH, pastYearsAnchor } from "@/lib/mbaArchiveIndex";
 
 /**
  * Past years, from the build-time snapshot: NIRF Management editions
@@ -9,14 +10,15 @@ import { MBA_PATHS, collegeTabPath } from "@/lib/mbaRoutes.mjs";
  * batch from 2021-23 (cutoff-archive/<slug>.json). Nothing here is estimated: a
  * batch without an official document stays "not found", and a rank in one
  * edition is matched to the other only by NIRF's own institute ID.
+ *
+ * The data is its own module (src/data/mbaArchiveSnapshot.ts): import this file
+ * only from the pages that show it, or from a lazily loaded part of a page;
+ * everything else uses src/lib/mbaArchiveIndex.ts.
  */
-
-export const NIRF_RANKING_PATH = MBA_PATHS.nirfRanking;
-export const PAST_YEARS_PATH = MBA_PATHS.iimCutoffsPastYears;
 
 // ── NIRF Management editions ─────────────────────────────────────────────────
 
-export const NIRF_EDITIONS: NirfEdition[] = MBA_SNAPSHOT.nirfRankings ?? [];
+export const NIRF_EDITIONS: NirfEdition[] = MBA_ARCHIVE_SNAPSHOT.nirfRankings ?? [];
 export const NIRF_LATEST: NirfEdition | null = NIRF_EDITIONS[0] ?? null;
 export const NIRF_PREVIOUS: NirfEdition | null = NIRF_EDITIONS[1] ?? null;
 
@@ -65,10 +67,8 @@ export function biggestMoves(rows: readonly RankingRow[], direction: "up" | "dow
 
 // ── IIM cut-off archive ──────────────────────────────────────────────────────
 
-export const CUTOFF_ARCHIVE: CutoffArchive[] = MBA_SNAPSHOT.cutoffArchive ?? [];
+export const CUTOFF_ARCHIVE: CutoffArchive[] = MBA_ARCHIVE_SNAPSHOT.cutoffArchive ?? [];
 export const archiveFor = (slug: string): CutoffArchive | undefined => CUTOFF_ARCHIVE.find((a) => a.slug === slug);
-/** "/mba-colleges/iim-ahmedabad/cutoff#past-years": an IIM's full past tables. */
-export const pastYearsAnchor = (slug: string): string => `${collegeTabPath(slug, "cutoff")}#past-years`;
 
 /** What a threshold cell renders (src/components/mba-public/MbaPublicUi.tsx ThresholdCell). */
 export type ArchiveFigures = Pick<Cutoff, "overall" | "varc" | "dilr" | "qa" | "gender" | "minWorkExMonths">;

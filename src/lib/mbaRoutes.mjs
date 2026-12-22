@@ -591,16 +591,15 @@ export const MIN_NIRF_ROWS = 50;
 /** The past-years hub needs most IIMs with at least one batch found. */
 export const MIN_ARCHIVE_IIMS = 10;
 
+/** Read from the snapshot's archiveIndex (the archive data itself is in its own module). */
 export function nirfRankingLive(snapshot) {
-  return ((snapshot?.nirfRankings ?? [])[0]?.rankings ?? []).length >= MIN_NIRF_ROWS;
+  return (snapshot?.archiveIndex?.nirfRows ?? 0) >= MIN_NIRF_ROWS;
 }
 
-/** IIMs with an archive in the snapshot and at least one batch found in an official document. */
+/** IIMs with an archive and at least one batch found in an official document. */
 export function archiveSlugs(snapshot) {
   const iims = new Set((snapshot?.institutes ?? []).map((i) => i.slug));
-  return (snapshot?.cutoffArchive ?? [])
-    .filter((a) => iims.has(a.slug) && (a.batches ?? []).some((b) => b.status === "found"))
-    .map((a) => a.slug);
+  return (snapshot?.archiveIndex?.iims ?? []).filter((a) => iims.has(a.slug)).map((a) => a.slug);
 }
 
 export function cutoffArchiveLive(snapshot) {

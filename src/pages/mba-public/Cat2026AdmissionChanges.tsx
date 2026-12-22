@@ -34,7 +34,7 @@ import {
   type Faq,
 } from "@/lib/mbaPublic";
 import { MBA_PATHS, shortlistingPath } from "@/lib/mbaRoutes.mjs";
-import { PAST_YEARS_PATH } from "@/lib/mbaArchive";
+import { PAST_YEARS_PATH } from "@/lib/mbaArchiveIndex";
 import { latestPolicyStatusSentence } from "@/lib/iimCallPredictor";
 import {
   INSTITUTE_CHANGES,

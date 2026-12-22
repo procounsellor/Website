@@ -11,6 +11,7 @@ import type {
   CompositePolicy,
   CutoffArchive,
   ExamInfo,
+  MbaArchiveSnapshot,
   MbaCollege,
   NirfEdition,
   PredictorRosterEntry,
@@ -54,14 +55,16 @@ export declare function buildMbaSnapshot(raw: {
   predictorRoster?: unknown;
   /** The generation date staleness is measured from (YYYY-MM-DD); defaults to today. */
   asOf?: string;
-}): MbaSnapshot;
+}): MbaSnapshot & MbaArchiveSnapshot;
 export declare function buildAdmissionCriteria(raw: unknown, expectedSlug?: string): AdmissionCriteria;
 export declare function buildPredictorRoster(raw: unknown): PredictorRosterEntry[];
 export declare function isStaleRead(retrievedAt: string, days: number, asOf: string): boolean;
+export declare function renderArchiveModule(archive: MbaArchiveSnapshot): string;
 export declare function renderSnapshotModule(snapshot: MbaSnapshot): string;
 export declare function main(options?: {
   dataDir?: string;
   tsPath?: string;
   routesPath?: string;
   capPath?: string;
+  archivePath?: string;
 }): Promise<{ written: boolean; snapshot?: MbaSnapshot; routes?: string[] }>;

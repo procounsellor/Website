@@ -90,10 +90,8 @@ export interface RoutableSnapshot {
   /** Each IIM's shortlisting formula (composite/); only slug, status and parts are read here. */
   composite?: { slug: string; status: string; parts: unknown[] }[];
   nirf?: { rankings: RoutableNirfRow[] } | null;
-  /** NIRF editions, newest first (rankings/); only the row count is read here. */
-  nirfRankings?: { year: number; rankings: unknown[] }[];
-  /** Each IIM's past cut-offs (cutoff-archive/); only slug and batch status are read here. */
-  cutoffArchive?: { slug: string; batches: { status: string }[] }[];
+  /** What the snapshot knows about the archive module: NIRF row count and the IIMs with past batches. */
+  archiveIndex?: { nirfRows: number; iims: { slug: string }[] } | null;
 }
 
 export declare const MBA_PATHS: Readonly<{

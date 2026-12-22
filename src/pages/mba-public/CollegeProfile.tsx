@@ -88,7 +88,7 @@ import {
   specialisationPath,
 } from "@/lib/mbaRoutes.mjs";
 import { whyChooseSection } from "@/lib/mbaWhyChoose";
-import { NIRF_RANKING_PATH, PAST_YEARS_PATH, archiveFor, pastYearsAnchor } from "@/lib/mbaArchive";
+import { FIRST_ARCHIVE_BATCH, LAST_ARCHIVE_BATCH, NIRF_RANKING_PATH, PAST_YEARS_PATH, hasPastYears, pastYearsAnchor } from "@/lib/mbaArchiveIndex";
 
 /** The partner page's key numbers: only figures the page already shows, each from its official source. */
 function keyStats(inst: MbaCollege, main: ProgramDetail | undefined): KeyStat[] {
@@ -454,12 +454,11 @@ function Page({ inst }: { inst: MbaCollege }) {
               }
             >
               <CutoffMinimums inst={inst} />
-              {isIim && archiveFor(inst.slug)?.batches.some((b) => b.status === "found") && isPublished(collegeTabPath(inst.slug, "cutoff")) && (
+              {isIim && hasPastYears(inst.slug) && isPublished(collegeTabPath(inst.slug, "cutoff")) && (
                 <p className="mt-3 text-[13.5px] text-slate-600">
                   Past years:{" "}
                   <Link to={pastYearsAnchor(inst.slug)} className="font-medium text-[#2F43F2] underline">
-                    {inst.shortName} cut-offs for every batch from {archiveFor(inst.slug)!.batches[0].batch} to{" "}
-                    {archiveFor(inst.slug)!.batches[archiveFor(inst.slug)!.batches.length - 1].batch}
+                    {inst.shortName} cut-offs for every batch from {FIRST_ARCHIVE_BATCH} to {LAST_ARCHIVE_BATCH}
                   </Link>
                   {isPublished(PAST_YEARS_PATH) && (
                     <>

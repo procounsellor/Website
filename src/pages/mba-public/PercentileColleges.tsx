@@ -40,7 +40,7 @@ import {
   type PercentileRow,
 } from "@/lib/mbaPublic";
 import { MBA_PATHS, MBA_PERCENTILES, percentilePath } from "@/lib/mbaRoutes.mjs";
-import { PAST_YEARS_PATH } from "@/lib/mbaArchive";
+import { PAST_YEARS_PATH } from "@/lib/mbaArchiveIndex";
 import { PERCENTILE_ANCHORS, TOTAL_MAX } from "@/lib/catPercentile";
 import { CALL_PREDICTOR, GDPI_PLAN_PATH, LOW_ACADEMICS_PATH } from "@/content/mbaInterviewGuides";
 import PercentileFilterBar from "@/components/mba-public/PercentileFilterBar";

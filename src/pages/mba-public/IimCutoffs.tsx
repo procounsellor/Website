@@ -46,7 +46,7 @@ import {
 } from "@/lib/mbaPublic";
 import { absoluteUrl } from "@/lib/siteUrl.mjs";
 import { MBA_PATHS, MBA_PERCENTILES, percentilePath } from "@/lib/mbaRoutes.mjs";
-import { PAST_YEARS_PATH } from "@/lib/mbaArchive";
+import { PAST_YEARS_PATH } from "@/lib/mbaArchiveIndex";
 
 const COUNT = MBA_INSTITUTES.length;
 const GENERAL = overallRange("General");
