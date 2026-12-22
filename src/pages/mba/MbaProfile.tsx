@@ -4,6 +4,7 @@ import { X } from 'lucide-react';
 import SkyBanner from '@/components/school-student/SkyBanner';
 import ProfileForm from '@/components/mba/ProfileForm';
 import ShellPortal from '@/components/mba/ShellPortal';
+import MyCommunityPosts from '@/components/mba/MyCommunityPosts';
 import { mbaErrorMessage } from '@/api/mba';
 import { DELETE_CONFIRM_PHRASE, useDeleteMyMbaData } from '@/api/mbaPrivacy';
 import { useMbaShell } from '@/lib/mbaShellContext';
@@ -94,7 +95,7 @@ export default function MbaProfile() {
   const { hash } = useLocation();
   // The dashboard, interview setup and TMAY builder link to /mba/profile#background.
   useEffect(() => {
-    if (hash === '#background') document.getElementById('background')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    if (hash === '#background' || hash === '#my-posts') document.getElementById(hash.slice(1))?.scrollIntoView({ behavior: 'smooth', block: 'start' });
   }, [hash]);
 
   return (
@@ -127,6 +128,8 @@ export default function MbaProfile() {
           />
         </div>
       </section>
+
+      <MyCommunityPosts />
 
       <section className="ss-panel flex flex-wrap items-center justify-between gap-3 p-5" aria-labelledby="mba-data-title">
         <div className="max-w-[560px]">

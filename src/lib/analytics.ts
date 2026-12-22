@@ -66,6 +66,8 @@ export interface AnalyticsEvents {
   /** No answer: the server failed (path=server; the estimate may still follow), or no estimate was possible either (path=estimate). */
   jee_predictor_error: { tool: "rank" | "college"; path: "server" | "estimate" };
   login_gate: { tool: string; action: "shown" | "login_click" };
+  /** College reviews / Q&A (pre-moderated): a review, question or answer was sent (target = "college:<slug>" / "exam:<id>"). */
+  mba_community_post: { kind: "review" | "question" | "answer"; target: string };
   mba_college_predictor_used: { tool: string; percentile_bucket?: string; results?: number };
   /** A filter on an "MBA colleges at N percentile" page was changed or cleared (value = the band id or state). */
   mba_percentile_filter: { percentile: number; filter: "type" | "fee" | "salary" | "state" | "clear"; value: string; results: number };

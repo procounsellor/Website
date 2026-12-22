@@ -20,6 +20,7 @@ import {
   Th,
 } from "@/components/mba-public/MbaPublicUi";
 import type { ExamVersion, MarkingRule } from "@/api/mba";
+import { ExamQna } from "@/components/mba-public/community/MbaCommunitySections";
 import CollegeTable from "@/components/mba-public/CollegeTable";
 import FactsTable from "@/components/mba-public/FactsTable";
 import CatWhatsNew from "@/components/mba-public/CatWhatsNew";
@@ -478,6 +479,8 @@ export default function CatExamPattern() {
           <Section id="faq" title="Frequently asked questions">
             <FaqList faqs={FAQS} />
           </Section>
+
+          <ExamQna examId="cat" name="CAT" />
 
           <SourcesList
             sources={[
