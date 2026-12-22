@@ -1,8 +1,10 @@
 import type { ReactNode } from "react";
 import { Link } from "react-router-dom";
 import { AlertTriangle, CheckCircle2, HelpCircle, XCircle } from "lucide-react";
-import type { EligibilityPart, EligibilityResponse, EligibilityResult, EligibilityStatus } from "@/api/mba";
+import type { EligibilityInput, EligibilityPart, EligibilityResponse, EligibilityResult, EligibilityStatus } from "@/api/mba";
 import { formatDay, pct } from "@/lib/mbaPublic";
+import { eligibilityGap } from "@/lib/percentileGap";
+import GapToFigure from "@/components/mba-public/GapToFigure";
 
 const STATUS: Record<EligibilityStatus, { label: string; tone: string; icon: typeof CheckCircle2 }> = {
   meets_minimum: { label: "Meets the published minimum", tone: "border-emerald-200 bg-emerald-50 text-emerald-800", icon: CheckCircle2 },
@@ -16,10 +18,13 @@ const partLabel = (p: EligibilityPart) => (p === "overall" ? "Overall" : p);
 
 function ResultRow({
   r,
+  input,
   institutePathFor,
   actions,
 }: {
   r: EligibilityResult;
+  /** The percentiles checked (the API echoes them), for the gap to each minimum. */
+  input: EligibilityInput | null | undefined;
   institutePathFor?: (slug: string) => string | null;
   actions?: ReactNode;
 }) {
@@ -62,6 +67,8 @@ function ResultRow({
             // A policy that sets no CAT percentile minimum (IIM Bangalore 2027-29): the notes say what applies.
             <p className="mt-2 text-[13px] text-slate-700">No CAT percentile minimum in this policy.</p>
           ) : null}
+          {/* How far from each minimum; the "Not checked" line above already asks for missing sectionals. */}
+          <GapToFigure report={eligibilityGap(r, input)} showNotChecked={false} className="mt-2" />
           {/* wrap-anywhere: one note carries a long unbroken PDF URL that made the page scroll sideways on phones. */}
           {r.notes && <p className="mt-2 text-[12.5px] leading-5 text-slate-500 wrap-anywhere">{r.notes}</p>}
           {r.source && (
@@ -127,6 +134,7 @@ export default function EligibilityResults({
                 <ResultRow
                   key={`${r.slug}-${r.programCode ?? ""}`}
                   r={r}
+                  input={response.input}
                   institutePathFor={institutePathFor}
                   actions={renderActions?.(r)}
                 />

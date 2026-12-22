@@ -7,6 +7,7 @@ import QuickLeadForm from "@/components/leads/QuickLeadForm";
 import LoginGate from "@/components/leads/LoginGate";
 import AfterResultPackCard from "@/components/mba-public/AfterResultPackCard";
 import WhatsAppShare from "@/components/predictors/WhatsAppShare";
+import GapToFigure from "@/components/mba-public/GapToFigure";
 import { useSignedIn } from "@/lib/loginGate";
 import { bucket, trackEvent } from "@/lib/analytics";
 import {
@@ -244,6 +245,8 @@ function ResultRow({ row }: { row: IimPrediction }) {
           minimum.reason
         )}
       </p>
+      {/* How far from the minimum, per section (never for a policy with no percentile minimum: gap is null there). */}
+      {!noMinimum && <GapToFigure report={minimum.gap} className="mt-2" />}
       <div className="mt-2 rounded-xl bg-slate-50 p-3 text-[13px] leading-6 text-slate-700">
         {composite.kind === "full" && (
           <>
