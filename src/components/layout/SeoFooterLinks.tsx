@@ -113,6 +113,8 @@ const EXPLORE_LINKS: { name: string; to: string }[] = [
   { name: "MET (Manipal) Counselling", to: "/met-counselling" },
   { name: "Law Counselling", to: "/law-counselling" },
   { name: "Law Colleges in India", to: "/law-colleges" },
+  { name: "NIT Cut-offs (JoSAA)", to: "/engineering-colleges" },
+  { name: "AIIMS MBBS Cut-offs", to: "/medical-colleges" },
   { name: "Career Counselling", to: "/career-counselling" },
   { name: "Study Abroad Consultants", to: "/study-abroad" },
   { name: "Study in Dubai: SIU Dubai, SP Jain Dubai", to: "/dubai-colleges" },
