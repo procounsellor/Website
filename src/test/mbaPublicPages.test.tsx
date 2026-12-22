@@ -18,6 +18,7 @@ import CatPercentilePredictor from "@/pages/mba-public/CatPercentilePredictor";
 import MbaMockInterview from "@/pages/mba-public/MbaMockInterview";
 import CatPreviousYearPapers from "@/pages/mba-public/CatPreviousYearPapers";
 import IimCallPredictor from "@/pages/mba-public/IimCallPredictor";
+import IimCallPredictorCollege from "@/pages/mba-public/IimCallPredictorCollege";
 import IimShortlistingCriteria from "@/pages/mba-public/IimShortlistingCriteria";
 import CatPercentileOptions from "@/pages/mba-public/CatPercentileOptions";
 import MbaExamCalendar from "@/pages/mba-public/MbaExamCalendar";
@@ -89,6 +90,7 @@ function MbaRoutes() {
       <Route path="/mba-mock-interview" element={<MbaMockInterview />} />
       <Route path="/cat-previous-year-papers" element={<CatPreviousYearPapers />} />
       <Route path="/iim-call-predictor" element={<IimCallPredictor />} />
+      <Route path="/iim-call-predictor/:slug" element={<IimCallPredictorCollege />} />
       <Route path="/mba-colleges" element={<MbaCollegesHub />} />
       <Route path="/mba-colleges/iim-cutoffs" element={<IimCutoffs />} />
       <Route path="/mba-colleges/compare" element={<MbaCompare />} />

@@ -124,6 +124,7 @@ const CatPercentilePredictorPage = lazy(() => import('@/pages/mba-public/CatPerc
 const MbaMockInterviewPage = lazy(() => import('@/pages/mba-public/MbaMockInterview'));
 const CatPreviousYearPapersPage = lazy(() => import('@/pages/mba-public/CatPreviousYearPapers'));
 const IimCallPredictorPage = lazy(() => import('@/pages/mba-public/IimCallPredictor'));
+const IimCallPredictorCollegePage = lazy(() => import('@/pages/mba-public/IimCallPredictorCollege'));
 const IimShortlistingCriteriaPage = lazy(() => import('@/pages/mba-public/IimShortlistingCriteria'));
 const CatPercentileOptionsPage = lazy(() => import('@/pages/mba-public/CatPercentileOptions'));
 const MbaExamCalendarPage = lazy(() => import('@/pages/mba-public/MbaExamCalendar'));
@@ -428,6 +429,8 @@ export default function AppRoutes() {
                         <Route path='/mba-mock-interview' element={<MbaMockInterviewPage />} />
                         <Route path='/cat-previous-year-papers' element={<CatPreviousYearPapersPage />} />
                         <Route path='/iim-call-predictor' element={<IimCallPredictorPage />} />
+                        {/* One IIM's call predictor, scoped to its own policy. */}
+                        <Route path='/iim-call-predictor/:slug' element={<IimCallPredictorCollegePage />} />
                         <Route path='/mba-colleges' element={<MbaCollegesHubPage />} />
                         <Route path='/mba-colleges/iim-cutoffs' element={<IimCutoffsPage />} />
                         <Route path='/mba-colleges/compare' element={<MbaComparePage />} />

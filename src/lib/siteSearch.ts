@@ -219,6 +219,11 @@ function generated(): SiteEntry[] {
     if (tab && card && TAB_LABEL[tab[2]]) {
       out.push(entry(`${card.shortName} ${TAB_LABEL[tab[2]]}`, [card.city, card.state].filter(Boolean).join(", "), url, "admission", `${card.name} ${TAB_WORDS[tab[2]]} mba`, 3));
     }
+    const predictor = url.match(/^\/iim-call-predictor\/([a-z0-9-]+)$/);
+    const iim = predictor ? MBA_COLLEGE_CARDS[predictor[1]] : undefined;
+    if (iim) {
+      out.push(entry(`${iim.shortName} call predictor`, "Its minimums and composite for your CAT profile", url, "admission", `${iim.name} call predictor shortlist interview chances cat 2026 composite score mba`, 4));
+    }
   }
   for (const c of DUBAI_CAMPUSES) {
     out.push(

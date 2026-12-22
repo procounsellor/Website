@@ -619,6 +619,8 @@ export function routeToPriority(route) {
   if (route.startsWith("/study-abroad/universities")) return "0.8";
   if (route.startsWith("/mba-colleges/mba-colleges-at-")) return "0.8";
   if (route === "/mba-resources/iim-shortlisting-criteria" || route.endsWith("/shortlisting-criteria")) return "0.8";
+  // One call predictor per IIM (/iim-call-predictor/iim-ahmedabad), next to its shortlisting criteria page.
+  if (route.startsWith("/iim-call-predictor/")) return "0.8";
   if (
     route.startsWith("/mba-colleges/") ||
     route.startsWith("/mba-colleges-in/") ||

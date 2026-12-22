@@ -69,6 +69,8 @@ export const examPath = (id) => `/mba-entrance-exams/${id}`;
 export const specialisationPath = (slug) => `/mba-specialisations/${slug}`;
 /** One IIM's interview-shortlisting formula, under its profile: /mba-colleges/iim-ahmedabad/shortlisting-criteria. */
 export const shortlistingPath = (slug) => `/mba-colleges/${slug}/shortlisting-criteria`;
+/** One IIM's call predictor, scoped to that IIM: /iim-call-predictor/iim-ahmedabad. */
+export const iimCallPredictorPath = (slug) => `${MBA_PATHS.callPredictor}/${slug}`;
 
 // ── College tab pages (/mba-colleges/<slug>/<tab>) ───────────────────────────
 
@@ -563,6 +565,18 @@ export function publishedShortlistingSlugs(snapshot) {
     .map((c) => c.slug);
 }
 
+/**
+ * IIMs with a call predictor page of their own: every IIM with official minimums
+ * or a shortlisting policy on record. An IIM that publishes no weights still has
+ * minimums to check (IIM Nagpur, IIM Rohtak); its page says no composite is shown.
+ */
+export function iimCallPredictorSlugs(snapshot) {
+  const composite = new Set((snapshot.composite ?? []).map((c) => c.slug));
+  return (snapshot.institutes ?? [])
+    .filter((i) => (i.cutoffs ?? []).length > 0 || composite.has(i.slug))
+    .map((i) => i.slug);
+}
+
 /** The hub and the call predictor need most IIMs covered to be worth a page. */
 export const MIN_SHORTLISTING_POLICIES = 10;
 
@@ -609,6 +623,8 @@ export function mbaPublishedRoutes(snapshot) {
     MBA_PATHS.mockInterview,
     // The call predictor and the formula pages read composite/ (each IIM's own shortlisting formula).
     ...(shortlistingLive ? [MBA_PATHS.callPredictor] : []),
+    // One call predictor per IIM, scoped to its policy (src/pages/mba-public/IimCallPredictorCollege.tsx).
+    ...(shortlistingLive ? iimCallPredictorSlugs(snapshot).map(iimCallPredictorPath) : []),
     // Lists the actual CAT papers in content/ (identity and pattern only, never questions).
     ...((snapshot.pyqPapers ?? []).length > 0 ? [MBA_PATHS.pyqPapers] : []),
     // The ROI calculator prefills from official fees and medians.

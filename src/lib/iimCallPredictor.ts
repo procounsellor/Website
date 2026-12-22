@@ -359,6 +359,10 @@ export function predictCalls(profile: Profile, institutes: MbaCollege[] = MBA_IN
     );
 }
 
+/** "IIM Bangalore": the IIMs whose latest policy sets no CAT percentile minimum, or "" when none. */
+export const noMinimumNames = (rows: IimPrediction[]) =>
+  joinNames(rows.filter((r) => r.minimum.record?.noPercentileMinimum).map((r) => r.inst.shortName));
+
 export function countByStatus(rows: IimPrediction[]): Record<MinimumStatus, number> {
   const out: Record<MinimumStatus, number> = { meets: 0, unknown: 0, below: 0 };
   for (const r of rows) out[r.minimum.status] += 1;
@@ -367,16 +371,33 @@ export function countByStatus(rows: IimPrediction[]): Record<MinimumStatus, numb
 
 const fmt = (n: number) => String(round2(n));
 
-/** The line saved on the lead: the profile and the headline count. */
-export function leadSummary(p: Profile, rows: IimPrediction[]): string {
-  const meets = countByStatus(rows).meets;
+/** The profile in one line, for the lead: percentiles, category, academics, work-ex. */
+export function profileSummary(p: Profile): string {
   const disc = DISCIPLINES.find((d) => d.value === p.discipline)?.label ?? p.discipline;
   const sectional = [p.varc, p.dilr, p.qa].every((v) => v !== null) ? ` (VARC ${p.varc}, DILR ${p.dilr}, QA ${p.qa})` : "";
   return (
     `CAT ${fmt(p.overall)} %ile${sectional}, ${p.category}${p.pwd ? " PwD" : ""}, ${p.gender}; ` +
-    `X ${fmt(p.class10)}%, XII ${fmt(p.class12)}%, grad ${fmt(p.graduation)}% (${disc}); ${p.workexMonths} months work-ex` +
-    ` → clears official minimums at ${meets} of ${rows.length} IIMs (estimate)`
+    `X ${fmt(p.class10)}%, XII ${fmt(p.class12)}%, grad ${fmt(p.graduation)}% (${disc}); ${p.workexMonths} months work-ex`
   );
+}
+
+/** The line saved on the lead: the profile and the headline count. */
+export function leadSummary(p: Profile, rows: IimPrediction[]): string {
+  const meets = countByStatus(rows).meets;
+  return `${profileSummary(p)} → clears official minimums at ${meets} of ${rows.length} IIMs (estimate)`;
+}
+
+const MINIMUM_WORDS: Record<MinimumStatus, string> = {
+  meets: "clears the official minimum",
+  below: "below the official minimum",
+  unknown: "minimum not checked",
+};
+
+/** The line saved on the lead from one IIM's call predictor page. */
+export function oneIimLeadSummary(p: Profile, row: IimPrediction): string {
+  const status = row.minimum.record?.noPercentileMinimum ? "no CAT percentile minimum" : MINIMUM_WORDS[row.minimum.status];
+  const composite = row.composite.kind === "full" ? `, composite ${fmt(row.composite.score)} / ${row.composite.scale}` : "";
+  return `${profileSummary(p)} → ${row.inst.shortName}: ${status}${composite} (estimate)`;
 }
 
 /** The share line: counts only, never the student's figures. */
