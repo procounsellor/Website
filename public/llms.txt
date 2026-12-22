@@ -2,7 +2,7 @@
 
 > ProCounsel (procounsel.co.in) is an admission counselling platform for students in India, run by CATALYSTAI TECHNOLOGY PRIVATE LIMITED, Pune. Students talk to admission counsellors and college seniors, and use free predictors, cut-offs and guides for MBA (CAT), NEET, JEE, MHT-CET and study abroad. The MBA pages take fees, cut-offs and selection criteria from each institute's or exam body's own documents, link the source and show the date it was last checked. Predictions are estimates from past data, not a guarantee of a call or admission.
 
-Last updated: 20 December 2026
+Last updated: 22 December 2026
 
 ## After CAT 2026
 
@@ -11,7 +11,7 @@ Last updated: 20 December 2026
 - [CAT score calculator](https://procounsel.co.in/cat-score-calculator/): your exact CAT score from your response sheet link (+3, −1 for a wrong MCQ, 0 for a wrong TITA)
 - [CAT percentile predictor](https://procounsel.co.in/cat-percentile-predictor/): expected score to an estimated percentile range
 - [CAT 2026 response sheet](https://procounsel.co.in/mba-resources/cat-response-sheet/): how to download it and calculate your score
-- [IIM call predictor](https://procounsel.co.in/iim-call-predictor/): composite score against each IIM's published shortlisting formula and minimums
+- [IIM call predictor](https://procounsel.co.in/iim-call-predictor/): composite score against each IIM's published shortlisting formula and minimums; each IIM also has its own predictor page under /iim-call-predictor/ (for example [IIM Ahmedabad call predictor](https://procounsel.co.in/iim-call-predictor/iim-ahmedabad/)) with its policy batch, weights, category-wise minimums and the gap to them
 - [IIM shortlisting criteria](https://procounsel.co.in/mba-resources/iim-shortlisting-criteria/): every IIM's shortlisting weights, from its admission policy
 - [IIM cut-offs](https://procounsel.co.in/mba-colleges/iim-cutoffs/): official minimum CAT percentiles by category
 - [IIM shortlists 2027](https://procounsel.co.in/iim-shortlists-2027/): interview call tracker: which IIMs have released their shortlists after the CAT 2026 result, with links to each
