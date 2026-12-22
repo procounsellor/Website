@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react";
+import { ResultAlertCard } from "@/components/mba-public/ResultAlertCard";
 import { catPageUpdated } from "@/lib/catSeason";
 import { BUILD_DATE } from "@/lib/clientReady";
 import { Link } from "react-router-dom";
@@ -480,6 +481,8 @@ export default function CatEligibilityTool() {
               <MinimumsCaveat />
             </div>
           </Section>
+
+          <ResultAlertCard page={ELIGIBILITY_TOOL_PATH} />
 
           <Section id="faq" title="Frequently asked questions">
             <FaqList faqs={FAQS} />

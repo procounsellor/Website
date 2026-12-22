@@ -1,4 +1,6 @@
 import { Link } from "react-router-dom";
+import AppPromoCard from "@/components/shared/AppPromoCard";
+import { ResultAlertCard } from "@/components/mba-public/ResultAlertCard";
 import PageSEO from "@/components/SEO/PageSEO";
 import {
   Card,
@@ -18,8 +20,10 @@ import {
   Th,
 } from "@/components/mba-public/MbaPublicUi";
 import type { ExamVersion, MarkingRule } from "@/api/mba";
+import { ExamQna } from "@/components/mba-public/community/MbaCommunitySections";
 import CollegeTable from "@/components/mba-public/CollegeTable";
 import FactsTable from "@/components/mba-public/FactsTable";
+import CatWhatsNew from "@/components/mba-public/CatWhatsNew";
 import {
   ALL_COLLEGES,
   CAT_2025_MEDIA_RELEASE,
@@ -129,8 +133,10 @@ const FAQS: Faq[] = [
       : "The official documents allow candidates to move between sections.",
   },
   {
-    q: `When will the CAT ${YEAR} result be declared?`,
-    a: resultDate
+    q: RESULT_DECLARED_ON ? `When was the CAT ${YEAR} result declared?` : `When will the CAT ${YEAR} result be declared?`,
+    a: RESULT_DECLARED_ON
+      ? `${catResultSentence()} Before it came the response sheets and provisional answer key (released 3 Dec 2026), the objection window (${CAT_2026_OBJECTION_WINDOW}) and the final answer key.`
+      : resultDate
       ? `No date is announced. The CAT ${YEAR} Information Bulletin says the result is ${resultDate.value}. Before it come the response sheets and provisional answer key (released 3 Dec 2026), the objection window (${CAT_2026_OBJECTION_WINDOW}) and the final answer key.`
       : "No result date has been published.",
   },
@@ -213,6 +219,8 @@ export default function CatExamPattern() {
         </Hero>
 
         <Container className="mt-8 space-y-12">
+          <CatWhatsNew />
+
           <Section
             id="sections"
             title={`What are the sections in CAT ${YEAR}?`}
@@ -466,9 +474,13 @@ export default function CatExamPattern() {
             />
           </Section>
 
+          <ResultAlertCard page={CAT_PATTERN_PATH} />
+
           <Section id="faq" title="Frequently asked questions">
             <FaqList faqs={FAQS} />
           </Section>
+
+          <ExamQna examId="cat" name="CAT" />
 
           <SourcesList
             sources={[
@@ -480,6 +492,8 @@ export default function CatExamPattern() {
             ]}
             intro={<>Official CAT Centre documents ({CAT_EXAM.officialUrl}), last checked on {formatDay(UPDATED_ISO)}.</>}
           />
+
+          <AppPromoCard page={CAT_PATTERN_PATH} />
 
           <RelatedMbaPages current={CAT_PATTERN_PATH} />
 

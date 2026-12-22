@@ -26,6 +26,7 @@ import {
   collegeTabsFor,
   percentilePath,
   shortlistingPath,
+  iimCallPredictorPath,
 } from "@/lib/mbaRoutes.mjs";
 
 /**
@@ -54,6 +55,9 @@ export function CollegeTabNav({ inst, active }: { inst: MbaCollege; active: "ove
   ];
   if (isPublished(shortlistingPath(inst.slug))) {
     items.push({ id: "shortlisting", label: "Shortlisting criteria", to: shortlistingPath(inst.slug) });
+  }
+  if (isPublished(iimCallPredictorPath(inst.slug))) {
+    items.push({ id: "call-predictor", label: "Call predictor", to: iimCallPredictorPath(inst.slug) });
   }
   if (isPublished(MBA_PATHS.compare)) {
     items.push({
@@ -198,7 +202,7 @@ export function ProgramFacts({ program }: { program: ProgramDetail }) {
 // ── Cut-offs ────────────────────────────────────────────────────────────────
 
 /** One programme's minimum CAT percentiles by category for one policy batch (the latest unless named). */
-function MinimumsTable({ inst, code, batch, caption, note }: { inst: MbaCollege; code: string; batch?: string; caption: string; note?: string }) {
+export function MinimumsTable({ inst, code, batch, caption, note }: { inst: MbaCollege; code: string; batch?: string; caption: string; note?: string }) {
   const nonPwd = MBA_CATEGORIES.map((c) => thresholdRows(inst, c.id, false, batch).find((r) => r.programCode === code)!);
   const pwdRows = MBA_CATEGORIES.map((c) => thresholdRows(inst, c.id, true, batch).find((r) => r.programCode === code)!);
   const latest = nonPwd[0];
@@ -321,6 +325,14 @@ export function CutoffMinimums({ inst }: { inst: MbaCollege }) {
             </Link>
           )}
           . Estimate yours with the{" "}
+          {isPublished(iimCallPredictorPath(inst.slug)) ? (
+            <>
+              <Link to={iimCallPredictorPath(inst.slug)} className="font-medium text-[#2F43F2] underline">
+                {inst.shortName} call predictor
+              </Link>{" "}
+              or check every IIM with the{" "}
+            </>
+          ) : null}
           <Link to={MBA_PATHS.callPredictor} className="font-medium text-[#2F43F2] underline">
             IIM call predictor
           </Link>

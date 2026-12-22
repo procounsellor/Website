@@ -46,6 +46,7 @@ import {
 } from "@/lib/mbaPublic";
 import { absoluteUrl } from "@/lib/siteUrl.mjs";
 import { MBA_PATHS, MBA_PERCENTILES, percentilePath } from "@/lib/mbaRoutes.mjs";
+import { PAST_YEARS_PATH } from "@/lib/mbaArchiveIndex";
 
 const COUNT = MBA_INSTITUTES.length;
 const GENERAL = overallRange("General");
@@ -172,6 +173,15 @@ export default function IimCutoffs() {
               ) : null}
               The other rows show each IIM&rsquo;s previous policy (CAT {YEAR - 1}), marked &ldquo;last year&rdquo;: use
               them as a guide, not as this year&rsquo;s cut-off. We update each row as its IIM publishes.
+              {isPublished(MBA_PATHS.admissionChanges) && (
+                <>
+                  {" "}
+                  <Link to={MBA_PATHS.admissionChanges} className="font-semibold underline">
+                    See what changed for CAT {YEAR}, IIM by IIM
+                  </Link>
+                  .
+                </>
+              )}
             </div>
           </Container>
         )}
@@ -284,6 +294,15 @@ export default function IimCutoffs() {
               <li>
                 <strong className="font-semibold">Check the batch.</strong> Each row says which policy it comes from.
                 Figures can change when an IIM releases its next policy.
+                {isPublished(MBA_PATHS.admissionChanges) && (
+                  <>
+                    {" "}
+                    <Link to={MBA_PATHS.admissionChanges} className="font-medium text-[#2F43F2] underline">
+                      What changed for CAT {YEAR}
+                    </Link>{" "}
+                    lists each IIM&rsquo;s {CURRENT_BATCH} policy against the one before.
+                  </>
+                )}
               </li>
               <li>
                 <strong className="font-semibold">Minimum, not closing.</strong> Clearing a row makes you eligible to be
@@ -312,6 +331,20 @@ export default function IimCutoffs() {
               )}
             </ul>
           </Section>
+
+          {isPublished(PAST_YEARS_PATH) && (
+            <Section id="past-years" title="What were the IIM cut-offs in past years?">
+              <p className="max-w-3xl text-[14.5px] leading-7 text-slate-700">
+                Every IIM&rsquo;s General minimums for each batch from 2021-23 (CAT 2020) to 2026-28 (CAT 2025), each linked
+                to the IIM&rsquo;s own document, are on{" "}
+                <Link to={PAST_YEARS_PATH} className="font-medium text-[#2F43F2] underline">
+                  IIM cut-offs in past years
+                </Link>
+                ; each IIM&rsquo;s cut-off page has its full category-wise tables. Years with no official document are
+                marked, never estimated.
+              </p>
+            </Section>
+          )}
 
           <Section id="faq" title="Frequently asked questions">
             <FaqList faqs={FAQS} />

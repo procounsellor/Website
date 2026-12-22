@@ -29,26 +29,12 @@ import {
   type Faq,
 } from "@/lib/mbaPublic";
 import { MBA_PATHS, shortlistingPath } from "@/lib/mbaRoutes.mjs";
-import { COMPOSITE_POLICIES, STATUS_LABEL, compositeFor, weightLabel } from "@/lib/iimCallPredictor";
-import type { CompositeInput, CompositePolicy } from "@/data/mbaSnapshotTypes";
+import { COMPOSITE_POLICIES, STATUS_LABEL, compositeFor, factorsUsed, usesFactor, weightLabel } from "@/lib/iimCallPredictor";
+import type { CompositePolicy } from "@/data/mbaSnapshotTypes";
+import AfterResultPackCard from "@/components/mba-public/AfterResultPackCard";
 
 const PATH = MBA_PATHS.shortlistingCriteria;
 const CRUMBS = mbaCrumbs({ name: "Resources", to: MBA_PATHS.resources }, { name: "IIM shortlisting criteria" });
-
-/** The factors a formula uses, grouped the way students think about them. */
-const FACTORS: { label: string; inputs: CompositeInput[] }[] = [
-  { label: "CAT", inputs: ["catOverall", "catVarc", "catDilr", "catQa", "catScaledOverall", "catScaledVarc", "catScaledDilr", "catScaledQa"] },
-  { label: "Class 10", inputs: ["class10"] },
-  { label: "Class 12", inputs: ["class12"] },
-  { label: "Graduation", inputs: ["graduation"] },
-  { label: "Work-ex", inputs: ["workexMonths"] },
-  { label: "Gender", inputs: ["gender"] },
-  { label: "Discipline", inputs: ["discipline"] },
-];
-
-function usesFactor(policy: CompositePolicy, inputs: CompositeInput[]): boolean {
-  return policy.parts.some((p) => p.components.some((c) => inputs.includes(c.input)));
-}
 
 const POLICIES = COMPOSITE_POLICIES;
 const byStatus = (s: CompositePolicy["status"]) => POLICIES.filter((c) => c.status === s);
@@ -172,7 +158,7 @@ export default function IimShortlistingCriteria() {
                             : "Not checked"}
                       </Td>
                       <Td className="text-[12.5px] text-slate-600">
-                        {c && c.parts.length > 0 ? FACTORS.filter((f) => usesFactor(c, f.inputs)).map((f) => f.label).join(", ") : "—"}
+                        {c && c.parts.length > 0 ? factorsUsed(c).join(", ") : "—"}
                       </Td>
                       <Td className="text-[12.5px]">
                         {c ? (
@@ -204,6 +190,8 @@ export default function IimShortlistingCriteria() {
               </Link>
             </Card>
           </Section>
+
+          <AfterResultPackCard />
 
           {NO_WEIGHTS.length > 0 && (
             <Section id="not-published" title="Which IIMs publish no shortlisting weights?">

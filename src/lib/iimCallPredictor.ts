@@ -9,7 +9,8 @@ import type {
   CompositeRule,
   MbaCollege,
 } from "@/data/mbaSnapshotTypes";
-import { LATEST_POLICY_BATCH, MBA_INSTITUTES, PREVIOUS_POLICY_BATCH, nirfFor, programsWithCutoffs } from "@/lib/mbaPublic";
+import { LATEST_POLICY_BATCH, MBA_INSTITUTES, PREVIOUS_POLICY_BATCH, catYearForBatch, joinNames, nirfFor, programsWithCutoffs } from "@/lib/mbaPublic";
+import { gapReport, type GapReport } from "@/lib/percentileGap";
 
 /**
  * The IIM call predictor and the shortlisting-criteria pages.
@@ -241,6 +242,11 @@ export interface MinimumCheck {
    */
   reason: string | null;
   source: OfficialSource | null;
+  /**
+   * How far each entered percentile is from the record's minimum (and which sections are not checked).
+   * Null when no record applies or the policy sets no CAT percentile minimum: nothing numeric is shown then.
+   */
+  gap: GapReport | null;
 }
 
 const SECTIONS: [keyof Pick<Cutoff, "overall" | "varc" | "dilr" | "qa">, string][] = [
@@ -270,7 +276,7 @@ export function pickByWorkEx<T extends { minWorkExMonths?: number | null }>(grou
 export function checkMinimum(inst: MbaCollege, p: Profile): MinimumCheck {
   const code = programsWithCutoffs(inst)[0] ?? null;
   const forProgram = inst.cutoffs.filter((c) => c.programCode === code);
-  const empty = { record: null, failedOn: [], notChecked: [], programCode: code };
+  const empty = { record: null, failedOn: [], notChecked: [], programCode: code, gap: null };
   if (!code || forProgram.length === 0) {
     return { ...empty, status: "unknown", policyBatch: null, reason: inst.cutoffNotes ?? "No official minimum on record.", source: null };
   }
@@ -293,7 +299,7 @@ export function checkMinimum(inst: MbaCollege, p: Profile): MinimumCheck {
   if (record.noPercentileMinimum) {
     // The latest policy sets no CAT percentile minimum (IIM Bangalore 2027-29); its notes say what applies instead
     // (a positive raw score in every section, not checked here). Older batches' figures do not apply.
-    return { record, programCode: code, policyBatch: batch, failedOn: [], notChecked: [], status: "meets", reason: record.notes, source: record.source };
+    return { record, programCode: code, policyBatch: batch, failedOn: [], notChecked: [], status: "meets", reason: record.notes, source: record.source, gap: null };
   }
   const failedOn: string[] = [];
   const notChecked: string[] = [];
@@ -313,6 +319,14 @@ export function checkMinimum(inst: MbaCollege, p: Profile): MinimumCheck {
     status: failedOn.length ? "below" : notChecked.length ? "unknown" : "meets",
     reason: null,
     source: record.source,
+    gap: gapReport(record, { overall: p.overall, varc: p.varc, dilr: p.dilr, qa: p.qa }, {
+      kind: "minimum",
+      batch,
+      // An IIM whose latest policy on record is an earlier batch (IIM Mumbai's 2026-28) is labelled as such.
+      past: batch !== LATEST_POLICY_BATCH,
+      group: label,
+      minWorkExMonths: record.minWorkExMonths ?? null,
+    }),
   };
 }
 
@@ -345,6 +359,10 @@ export function predictCalls(profile: Profile, institutes: MbaCollege[] = MBA_IN
     );
 }
 
+/** "IIM Bangalore": the IIMs whose latest policy sets no CAT percentile minimum, or "" when none. */
+export const noMinimumNames = (rows: IimPrediction[]) =>
+  joinNames(rows.filter((r) => r.minimum.record?.noPercentileMinimum).map((r) => r.inst.shortName));
+
 export function countByStatus(rows: IimPrediction[]): Record<MinimumStatus, number> {
   const out: Record<MinimumStatus, number> = { meets: 0, unknown: 0, below: 0 };
   for (const r of rows) out[r.minimum.status] += 1;
@@ -353,16 +371,33 @@ export function countByStatus(rows: IimPrediction[]): Record<MinimumStatus, numb
 
 const fmt = (n: number) => String(round2(n));
 
-/** The line saved on the lead: the profile and the headline count. */
-export function leadSummary(p: Profile, rows: IimPrediction[]): string {
-  const meets = countByStatus(rows).meets;
+/** The profile in one line, for the lead: percentiles, category, academics, work-ex. */
+export function profileSummary(p: Profile): string {
   const disc = DISCIPLINES.find((d) => d.value === p.discipline)?.label ?? p.discipline;
   const sectional = [p.varc, p.dilr, p.qa].every((v) => v !== null) ? ` (VARC ${p.varc}, DILR ${p.dilr}, QA ${p.qa})` : "";
   return (
     `CAT ${fmt(p.overall)} %ile${sectional}, ${p.category}${p.pwd ? " PwD" : ""}, ${p.gender}; ` +
-    `X ${fmt(p.class10)}%, XII ${fmt(p.class12)}%, grad ${fmt(p.graduation)}% (${disc}); ${p.workexMonths} months work-ex` +
-    ` → clears official minimums at ${meets} of ${rows.length} IIMs (estimate)`
+    `X ${fmt(p.class10)}%, XII ${fmt(p.class12)}%, grad ${fmt(p.graduation)}% (${disc}); ${p.workexMonths} months work-ex`
   );
+}
+
+/** The line saved on the lead: the profile and the headline count. */
+export function leadSummary(p: Profile, rows: IimPrediction[]): string {
+  const meets = countByStatus(rows).meets;
+  return `${profileSummary(p)} → clears official minimums at ${meets} of ${rows.length} IIMs (estimate)`;
+}
+
+const MINIMUM_WORDS: Record<MinimumStatus, string> = {
+  meets: "clears the official minimum",
+  below: "below the official minimum",
+  unknown: "minimum not checked",
+};
+
+/** The line saved on the lead from one IIM's call predictor page. */
+export function oneIimLeadSummary(p: Profile, row: IimPrediction): string {
+  const status = row.minimum.record?.noPercentileMinimum ? "no CAT percentile minimum" : MINIMUM_WORDS[row.minimum.status];
+  const composite = row.composite.kind === "full" ? `, composite ${fmt(row.composite.score)} / ${row.composite.scale}` : "";
+  return `${profileSummary(p)} → ${row.inst.shortName}: ${status}${composite} (estimate)`;
 }
 
 /** The share line: counts only, never the student's figures. */
@@ -381,6 +416,44 @@ export const STATUS_LABEL: Record<CompositePolicy["status"], string> = {
   previous_policy: `${PREVIOUS_POLICY_BATCH} policy (${LATEST_POLICY_BATCH} not yet published)`,
   not_published: "No shortlisting weights published",
 };
+
+/** Short names of the IIMs whose shortlisting formula has this status, in the data's order. */
+export const compositeNamesByStatus = (status: CompositePolicy["status"]): string[] =>
+  COMPOSITE_POLICIES.filter((c) => c.status === status).map((c) => c.shortName);
+
+/**
+ * Which IIMs have published the latest batch's policy, in one answer: the call predictor's FAQ and the
+ * CAT 2026 admission-changes page both say it, so they cannot disagree. `tool` names what uses the older policy.
+ */
+export function latestPolicyStatusSentence(tool = "the tool"): string {
+  const published = compositeNamesByStatus("published");
+  const previous = compositeNamesByStatus("previous_policy");
+  const noWeights = compositeNamesByStatus("not_published");
+  return (
+    `As of the last check, ${joinNames(published)} had published the policy for the batch admitted through CAT ${catYearForBatch(LATEST_POLICY_BATCH)}. ` +
+    `For ${previous.length} others ${tool} uses the ${PREVIOUS_POLICY_BATCH} policy and labels it, because that is the latest official one. ` +
+    `${joinNames(noWeights)} name the factors they use but publish no shortlisting weights, so no composite is shown for them.`
+  );
+}
+
+/** The factors a formula uses, grouped the way students think about them. */
+export const SHORTLISTING_FACTORS: { label: string; inputs: CompositeInput[] }[] = [
+  { label: "CAT", inputs: ["catOverall", "catVarc", "catDilr", "catQa", "catScaledOverall", "catScaledVarc", "catScaledDilr", "catScaledQa"] },
+  { label: "Class 10", inputs: ["class10"] },
+  { label: "Class 12", inputs: ["class12"] },
+  { label: "Graduation", inputs: ["graduation"] },
+  { label: "Work-ex", inputs: ["workexMonths"] },
+  { label: "Gender", inputs: ["gender"] },
+  { label: "Discipline", inputs: ["discipline"] },
+];
+
+export function usesFactor(policy: CompositePolicy, inputs: CompositeInput[]): boolean {
+  return policy.parts.some((p) => p.components.some((c) => inputs.includes(c.input)));
+}
+
+/** "CAT, Class 10, Work-ex": the factor groups a policy's shortlisting score uses. */
+export const factorsUsed = (policy: CompositePolicy): string[] =>
+  SHORTLISTING_FACTORS.filter((f) => usesFactor(policy, f.inputs)).map((f) => f.label);
 
 /** "65" for 65%, "56" for 56 points: how each part's weight reads in a table. */
 export function weightLabel(policy: CompositePolicy, part: CompositePart): string {

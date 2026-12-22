@@ -65,7 +65,7 @@ const FAQ: { q: string; a: ReactNode }[] = [
     a: (
       <>
         Go to <Link to="/mba/profile" className="font-semibold text-[var(--brand-purple-700)]">Profile</Link> and use{' '}
-        <strong>Delete my MBA data</strong>. It removes your attempts, practice history, plan, tickets and other MBA data. Doubts you posted stay
+        <strong>Delete my MBA data</strong>. It removes your attempts, practice history, plan, tickets, college reviews, questions and answers, and other MBA data. Doubts you posted stay
         for others (they contain other students&rsquo; answers) but are shown as &ldquo;Former student&rdquo;. Your ProCounsellor account itself is not
         deleted.
       </>

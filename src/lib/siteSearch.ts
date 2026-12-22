@@ -97,10 +97,14 @@ const PAGES: Page[] = [
   ["CAT 2026 answer key", "Memory-based questions, solutions, official key", "/cat-2026-answer-key", "admission", "cat 2026 answer key solutions official key mba", 10],
   ["CAT 2026 result", "Result date, scorecard and what to do next", "/cat-2026-result", "admission", "cat 2026 result scorecard percentile mba", 10],
   ["CAT 50 to 85 percentile options", "Colleges in your band, other exams and next steps", "/mba-resources/cat-50-to-85-percentile-options", "admission", "cat percentile 50 55 60 65 70 75 80 85 low good mba colleges options what to do retake", 8],
+  ["CAT 2026 admission changes", "What changed in IIM policies for the 2027-29 batch", "/mba-resources/cat-2026-admission-changes", "admission", "cat 2026 admission changes iim policy 2027-29 new rules minimum percentile cutoff changed iim bangalore no cutoff whats new", 8],
   ["MBA exam calendar 2027", "XAT, SNAP, NMAT, MAT and CMAT dates, and what to do next", "/mba-resources/mba-exam-calendar-2027", "admission", "mba entrance exams 2027 dates exam calendar schedule xat snap nmat mat cmat mah cet result dates planner", 9],
+  ["CAT 2026 after-result pack", "IIM criteria, minimums and GD-PI topics as a PDF", "/mba-resources/cat-2026-after-result-pack", "admission", "cat 2026 after result pack pdf iim shortlisting criteria cut offs minimum percentile wat gd pi topics checklist download", 8],
   ["IIM call predictor", "Which IIMs may shortlist you", "/iim-call-predictor", "admission", "iim call predictor shortlist cat mba", 9],
   ["IIM shortlists 2027", "Shortlist and interview call tracker", "/iim-shortlists-2027", "admission", "iim shortlists 2027 interview calls tracker cat mba", 8],
   ["IIM cut-offs", "CAT cut-offs of every IIM", "/mba-colleges/iim-cutoffs", "admission", "iim cutoff cut off cat percentile mba", 9],
+  ["IIM cut-offs in past years", "Every IIM's CAT minimums, 2021-23 to 2026-28", "/mba-colleges/iim-cutoffs/past-years", "admission", "iim cutoff previous year past years last year 2021 2022 2023 2024 2025 trend cat percentile history", 8],
+  ["NIRF management ranking", "NIRF top 100 B-schools with last year's ranks", "/mba-colleges/nirf-ranking", "admission", "nirf ranking management mba 2025 2024 top 100 b-school business school rank list", 8],
   ["CAT counselling", "MBA admission help after CAT", "/cat-counselling", "admission", "cat counselling mba admission iim", 8],
   ["XAT counselling", "MBA admission help after XAT", "/xat-counselling", "admission", "xat counselling mba admission xlri", 7],
   ["XAT 2027 answer key", "Response sheet, answer key status and score calculator", "/xat-2027-answer-key", "admission", "xat answer key 2027 response sheet score calculator percentile result date xlri", 9],
@@ -139,6 +143,8 @@ const PAGES: Page[] = [
   ["All colleges", "Search and filter every college", "/colleges", "college", "colleges college directory list", 8],
   ["MBA colleges", "Every MBA college with fees and cut-offs", "/mba-colleges", "college", "mba colleges pgdm b school management list", 9],
   ["Study abroad universities", "UK, USA, Australia and Ireland", "/study-abroad/universities", "college", "abroad universities uk usa australia ireland foreign", 5],
+  ["NIT cut-offs: JoSAA closing ranks", "Every NIT, programme by programme, quota and category", "/engineering-colleges", "college", "nit nits cutoff cutoffs cut off closing rank ranks josaa jee main engineering colleges college btech iit iits", 8],
+  ["AIIMS MBBS cut-offs", "NEET closing ranks at every AIIMS, round by round", "/medical-colleges", "college", "aiims mbbs neet cutoff cutoffs cut off closing rank ranks mcc medical colleges college", 8],
   ["Law colleges in India", "BA LLB, LLB and LLM: fees, seats, CLAT and MH-CET Law", "/law-colleges", "college", "law llb ballb bballb llm legal colleges college clat mh cet mhcet nlu nlus national university universities", 8],
   ["Colleges in Dubai", "SIU Dubai and SP Jain Dubai: courses, fees, admission", "/dubai-colleges", "college", "dubai uae study in dubai symbiosis siu sp jain spjain spj abroad campus campuses colleges universities bba mba", 9],
   ["International campuses in India", "UK, US and Australian universities in India", "/international-campuses", "college", "international foreign global university universities campus campuses india uk usa australia branch", 7],
@@ -214,6 +220,11 @@ function generated(): SiteEntry[] {
     const card = tab ? MBA_COLLEGE_CARDS[tab[1]] : undefined;
     if (tab && card && TAB_LABEL[tab[2]]) {
       out.push(entry(`${card.shortName} ${TAB_LABEL[tab[2]]}`, [card.city, card.state].filter(Boolean).join(", "), url, "admission", `${card.name} ${TAB_WORDS[tab[2]]} mba`, 3));
+    }
+    const predictor = url.match(/^\/iim-call-predictor\/([a-z0-9-]+)$/);
+    const iim = predictor ? MBA_COLLEGE_CARDS[predictor[1]] : undefined;
+    if (iim) {
+      out.push(entry(`${iim.shortName} call predictor`, "Its minimums and composite for your CAT profile", url, "admission", `${iim.name} call predictor shortlist interview chances cat 2026 composite score mba`, 4));
     }
   }
   for (const c of DUBAI_CAMPUSES) {

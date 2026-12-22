@@ -66,6 +66,8 @@ export interface AnalyticsEvents {
   /** No answer: the server failed (path=server; the estimate may still follow), or no estimate was possible either (path=estimate). */
   jee_predictor_error: { tool: "rank" | "college"; path: "server" | "estimate" };
   login_gate: { tool: string; action: "shown" | "login_click" };
+  /** College reviews / Q&A (pre-moderated): a review, question or answer was sent (target = "college:<slug>" / "exam:<id>"). */
+  mba_community_post: { kind: "review" | "question" | "answer"; target: string };
   mba_college_predictor_used: { tool: string; percentile_bucket?: string; results?: number };
   /** A filter on an "MBA colleges at N percentile" page was changed or cleared (value = the band id or state). */
   mba_percentile_filter: { percentile: number; filter: "type" | "fee" | "salary" | "state" | "clear"; value: string; results: number };
@@ -91,6 +93,10 @@ export interface AnalyticsEvents {
   mba_cat_result_entered: { sections: number };
   mba_counsellor_card_open: { phase: string; topic: string };
   mba_tmay_drafted: { kind: string };
+  /** A signed-in student ticked the consent box and opened the WhatsApp alert chat (CAT result, then IIM shortlists). */
+  whatsapp_alert_optin: { topic: "cat_result" | "iim_shortlists"; page_path: string };
+  /** The compact app card on content pages: a store link opened, or the card closed. */
+  app_promo: { action: "click" | "dismiss"; store?: "play_store" | "app_store"; page_path: string };
 }
 
 /**

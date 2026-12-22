@@ -9,8 +9,11 @@ import type {
   CapMeta,
   CatCutoffSet,
   CompositePolicy,
+  CutoffArchive,
   ExamInfo,
+  MbaArchiveSnapshot,
   MbaCollege,
+  NirfEdition,
   PredictorRosterEntry,
   PyqPaper,
   SpecialisationListing,
@@ -30,6 +33,9 @@ export declare function buildSpecialisationListings(
 ): SpecialisationListing[];
 export declare function buildPyqPaper(raw: unknown, expectedId?: string): PyqPaper;
 export declare function buildCapCutoffs(raw: unknown): { meta: CapMeta; rows: CapCutoffs["rows"] };
+export declare function buildNirfEdition(raw: unknown, expectedFile?: string, profileSlugs?: Set<string>): NirfEdition;
+export declare const ARCHIVE_BATCHES: string[];
+export declare function buildCutoffArchive(raw: unknown, expectedSlug?: string): CutoffArchive;
 export declare function buildCompositePolicy(raw: unknown, expectedSlug?: string): CompositePolicy;
 export declare function buildMbaSnapshot(raw: {
   catExam: unknown;
@@ -40,6 +46,8 @@ export declare function buildMbaSnapshot(raw: {
   catCutoffIndex?: unknown;
   capCutoffs?: unknown;
   nirf?: unknown;
+  nirfEditions?: { slug: string; data: unknown }[];
+  cutoffArchives?: { slug: string; data: unknown }[];
   specialisations?: unknown;
   pyqPapers?: { slug: string; data: unknown }[];
   composite?: { slug: string; data: unknown }[];
@@ -47,14 +55,16 @@ export declare function buildMbaSnapshot(raw: {
   predictorRoster?: unknown;
   /** The generation date staleness is measured from (YYYY-MM-DD); defaults to today. */
   asOf?: string;
-}): MbaSnapshot;
+}): MbaSnapshot & MbaArchiveSnapshot;
 export declare function buildAdmissionCriteria(raw: unknown, expectedSlug?: string): AdmissionCriteria;
 export declare function buildPredictorRoster(raw: unknown): PredictorRosterEntry[];
 export declare function isStaleRead(retrievedAt: string, days: number, asOf: string): boolean;
+export declare function renderArchiveModule(archive: MbaArchiveSnapshot): string;
 export declare function renderSnapshotModule(snapshot: MbaSnapshot): string;
 export declare function main(options?: {
   dataDir?: string;
   tsPath?: string;
   routesPath?: string;
   capPath?: string;
+  archivePath?: string;
 }): Promise<{ written: boolean; snapshot?: MbaSnapshot; routes?: string[] }>;

@@ -15,6 +15,10 @@
 //   ../procounsel-neet-api/data/mba/exams/<id>.json          (optional; XAT, SNAP, ...)
 //   ../procounsel-neet-api/data/mba/cat-cutoffs/<slug>.json  (optional; published CAT cut-offs)
 //   ../procounsel-neet-api/data/mba/nirf-management.json     (optional; NIRF Management ranking)
+//   ../procounsel-neet-api/data/mba/rankings/nirf-management-<year>.json
+//                                                            (optional; NIRF Management by edition, with slugs)
+//   ../procounsel-neet-api/data/mba/cutoff-archive/<slug>.json (optional; each IIM's past CAT cut-offs,
+//                                                             batches 2021-23 to 2026-28)
 //   ../procounsel-neet-api/data/mba/specialisations.json     (optional; which institutes offer which
 //                                                             specialisation, each with an official source)
 //   ../procounsel-neet-api/data/mba/admission-criteria/<slug>.json + predictor-roster.json
@@ -945,6 +949,168 @@ export function buildNirf(raw) {
   };
 }
 
+// ── rankings/nirf-management-<year>.json and cutoff-archive/<slug>.json ──
+//
+// Both are kept apart from the files above in the data repo (see its SOURCES.md
+// §11-12). Their retrieval dates stay out of the snapshot's retrievedAt: adding
+// past years must not re-date every MBA page.
+
+/** An Internet Archive copy of `url` (what was read when the official site refused a plain request). */
+const ARCHIVE_COPY_RE = /^https?:\/\/web\.archive\.org\/web\/\d{14}[a-z_]*\/(.+)$/;
+const bareUrl = (u) => String(u).replace(/^https?:\/\/(www\.)?/, "").split("?")[0].replace(/:80(?=\/|$)/, "").replace(/\/+$/, "").toLowerCase();
+
+function archiveCopyOf(copy, url, where) {
+  if (copy === null || copy === undefined) return null;
+  const m = ARCHIVE_COPY_RE.exec(String(copy));
+  if (!m || bareUrl(m[1]) !== bareUrl(url)) throw new Error(`${where}: archiveUrl is not an archived copy of ${url}`);
+  return copy;
+}
+
+const NIRF_HOSTS = new Set(["nirfindia.org", "www.nirfindia.org"]);
+const NIRF_MATCHES = new Set(["institute", "parent"]);
+
+/**
+ * One NIRF Management edition. Any row that fails a check fails the edition:
+ * a ranking table with gaps would misstate every rank after them.
+ * `profileSlug` is the first of the row's `slugs` that has a profile page.
+ */
+export function buildNirfEdition(raw, expectedFile, profileSlugs = new Set()) {
+  const data = stripQuotes(raw);
+  const where = `rankings/${expectedFile ?? data?.year ?? "?"}`;
+  if (!data || typeof data !== "object") throw new Error(`${where}: not an object`);
+  const year = Number.isInteger(data.year) ? data.year : null;
+  if (!year) throw new Error(`${where}: missing year`);
+  if (expectedFile && expectedFile !== `nirf-management-${year}`) throw new Error(`${where}: year ${year} does not match the file name`);
+  if (data.edition !== `India Rankings ${year}: Management`) throw new Error(`${where}: edition must be "India Rankings ${year}: Management"`);
+  const src = looseSource(data.source, `${where} source`);
+  if (!src) throw new Error(`${where}: missing source`);
+  if (!NIRF_HOSTS.has(hostOf(src.url)) && !NIRF_HOSTS.has(`www.${hostOf(src.url)}`)) throw new Error(`${where}: source must be nirfindia.org`);
+  if (!src.url.includes(String(year))) throw new Error(`${where}: source is not the ${year} page`);
+  const source = { ...src, year: src.year ?? year, archiveUrl: archiveCopyOf(data.source.archiveUrl, src.url, `${where} source`) };
+  let releaseSource = null;
+  try {
+    releaseSource = looseSource(data.releaseSource, `${where} releaseSource`);
+  } catch {
+    releaseSource = null;
+  }
+  const rows = Array.isArray(data.rankings) ? data.rankings : [];
+  if (rows.length === 0) throw new Error(`${where}: no rankings`);
+  const ids = new Set();
+  const rankings = rows.map((r, i) => {
+    const at = `${where} row ${i + 1}`;
+    if (!Number.isInteger(r?.rank) || r.rank < 1 || r.rank > 100) throw new Error(`${at}: rank must be 1-100`);
+    if (!/^IR-M-[A-Z]-\d+$/.test(String(r.nirfInstituteId ?? ""))) throw new Error(`${at}: bad nirfInstituteId`);
+    if (ids.has(r.nirfInstituteId)) throw new Error(`${at}: duplicate nirfInstituteId ${r.nirfInstituteId}`);
+    ids.add(r.nirfInstituteId);
+    for (const key of ["name", "city", "state"]) if (!strOrNull(r[key])) throw new Error(`${at}: missing ${key}`);
+    const score = numOrNull(r.score);
+    if (score === null || score < 0 || score > 100) throw new Error(`${at}: score must be 0-100`);
+    const slugs = Array.isArray(r.slugs) ? r.slugs.filter((s) => strOrNull(s)) : [];
+    const match = r.match ?? null;
+    if (match !== null && !NIRF_MATCHES.has(match)) throw new Error(`${at}: unknown match ${match}`);
+    if (Boolean(slugs.length) !== (match !== null)) throw new Error(`${at}: slugs and match go together`);
+    if (match === "parent" && !strOrNull(r.matchNote)) throw new Error(`${at}: a parent match needs matchNote`);
+    return {
+      rank: r.rank,
+      nirfInstituteId: r.nirfInstituteId,
+      name: r.name,
+      city: r.city,
+      state: r.state,
+      score,
+      profileSlug: slugs.find((s) => profileSlugs.has(s)) ?? null,
+      match,
+      matchNote: strOrNull(r.matchNote),
+    };
+  });
+  // Rank order with ties sharing a rank (two at 46 → the next is 48).
+  rankings.forEach((r, i) => {
+    if (i > 0 && r.rank < rankings[i - 1].rank) throw new Error(`${where}: rows are not in rank order`);
+    if (r.rank !== rankings.findIndex((x) => x.rank === r.rank) + 1) throw new Error(`${where}: rank ${r.rank} breaks the tie rule`);
+  });
+  return { year, edition: data.edition, releasedOn: strOrNull(data.releasedOn), source, releaseSource, rankings };
+}
+
+/** The admission batches the archive covers, oldest first (data repo: api/mba/cutoff_archive_models.py). */
+export const ARCHIVE_BATCHES = ["2021-23", "2022-24", "2023-25", "2024-26", "2025-27", "2026-28"];
+const ARCHIVE_STATUSES = new Set(["found", "missing", "no_percentile_minimum"]);
+const CUTOFF_TYPES = new Set(["published_minimum", "applied_cutoff"]);
+/** The IIMs' own domains (incl. CAP/JAP sub-sites) and NITIE, which became IIM Mumbai in 2023. */
+const IIM_HOST_RE = /(^|\.)(iim[a-z]*|nitie)\.(ac|edu)\.in$/;
+
+function archiveSource(src, where) {
+  const s = officialSource(src, where);
+  if (!s) return null;
+  if (!IIM_HOST_RE.test(hostOf(s.url))) throw new Error(`${where}: source is not an official IIM host (${s.url})`);
+  return { ...s, archiveUrl: archiveCopyOf(src.archiveUrl, s.url, where) };
+}
+
+/**
+ * One IIM's past CAT cut-offs, batch by batch. A batch without an official
+ * document is kept as `missing` (no figures, never estimated). `tentative` is
+ * set where the batch's notes or document title call the table tentative.
+ * Notes and missing reasons are research notes and stay in the data repo.
+ */
+export function buildCutoffArchive(raw, expectedSlug) {
+  const data = stripQuotes(raw);
+  const where = `cutoff-archive/${expectedSlug ?? data?.slug ?? "?"}`;
+  if (!data || typeof data !== "object") throw new Error(`${where}: not an object`);
+  if (expectedSlug && data.slug !== expectedSlug) throw new Error(`${where}: slug "${data.slug}" does not match the file name`);
+  if (!strOrNull(data.slug) || !strOrNull(data.name)) throw new Error(`${where}: missing slug or name`);
+  const list = Array.isArray(data.batches) ? data.batches : [];
+  if (list.map((b) => b?.batch).join() !== ARCHIVE_BATCHES.join()) throw new Error(`${where}: batches must be exactly ${ARCHIVE_BATCHES.join(", ")} in order`);
+  const batches = list.map((b) => {
+    const at = `${where} ${b.batch}`;
+    if (!ARCHIVE_STATUSES.has(b.status)) throw new Error(`${at}: unknown status ${b.status}`);
+    if (b.catYear !== Number(b.batch.slice(0, 4)) - 1) throw new Error(`${at}: catYear should be ${Number(b.batch.slice(0, 4)) - 1}`);
+    const recordsIn = Array.isArray(b.records) ? b.records : [];
+    if (b.status === "missing") {
+      if (recordsIn.length || !strOrNull(b.missingReason)) throw new Error(`${at}: a missing batch needs a reason and no records`);
+      return { batch: b.batch, catYear: b.catYear, status: "missing", cutoffType: null, tentative: false, records: [], source: null, extraSources: [] };
+    }
+    const source = archiveSource(b.source, at);
+    if (!source) throw new Error(`${at}: missing source`);
+    if (b.status === "found" && (!CUTOFF_TYPES.has(b.cutoffType) || recordsIn.length === 0)) throw new Error(`${at}: a found batch needs records and a cutoffType`);
+    if (b.status === "no_percentile_minimum" && (recordsIn.length || !strOrNull(b.notes))) throw new Error(`${at}: no_percentile_minimum needs notes and no records`);
+    const seen = new Set();
+    const records = recordsIn.map((r, i) => {
+      if (!CATEGORIES.has(r.category)) throw new Error(`${at} record ${i}: unknown category ${r.category}`);
+      if (r.gender !== null && r.gender !== undefined && !GENDERS.has(r.gender)) throw new Error(`${at} record ${i}: unknown gender ${r.gender}`);
+      const figures = [r.overall, r.varc, r.dilr, r.qa].map(numOrNull);
+      if (figures.every((v) => v === null)) throw new Error(`${at} record ${i}: no threshold`);
+      if (figures.some((v) => v !== null && (v < 0 || v > 100))) throw new Error(`${at} record ${i}: percentile out of range`);
+      const minWorkExMonths = Number.isInteger(r.minWorkExMonths) && r.minWorkExMonths > 0 ? r.minWorkExMonths : null;
+      const key = [r.programCode ?? null, r.category, r.pwd === true, r.gender ?? null, minWorkExMonths].join("|");
+      if (seen.has(key)) throw new Error(`${at}: duplicate record ${key}`);
+      seen.add(key);
+      // Keys that only qualify a row (programme, PwD, gender, work experience) are written only when set:
+      // the archive is ~2,000 rows and ships in the bundle.
+      return {
+        category: r.category,
+        ...(strOrNull(r.programCode) ? { programCode: r.programCode } : {}),
+        ...(r.pwd === true ? { pwd: true } : {}),
+        ...(r.gender ? { gender: r.gender } : {}),
+        ...(minWorkExMonths ? { minWorkExMonths } : {}),
+        overall: figures[0],
+        varc: figures[1],
+        dilr: figures[2],
+        qa: figures[3],
+      };
+    });
+    const extraSources = (Array.isArray(b.extraSources) ? b.extraSources : []).map((s, i) => archiveSource(s, `${at} extra source ${i}`));
+    return {
+      batch: b.batch,
+      catYear: b.catYear,
+      status: b.status,
+      cutoffType: b.status === "found" ? b.cutoffType : null,
+      tentative: /\btentative\b/i.test(`${b.notes ?? ""} ${b.source?.title ?? ""}`),
+      records,
+      source,
+      extraSources,
+    };
+  });
+  return { slug: data.slug, name: data.name, batches };
+}
+
 /**
  * specialisations.json → which institutes offer which specialisation:
  * `{ specialisations: { "<name>": [{ slug, institute, programme, evidence, source }] } }`.
@@ -1517,6 +1683,8 @@ export function buildMbaSnapshot({
   exams = [],
   catCutoffs = [],
   nirf = null,
+  nirfEditions = [],
+  cutoffArchives = [],
   catCutoffIndex = null,
   capCutoffs = null,
   specialisations = null,
@@ -1642,12 +1810,63 @@ export function buildMbaSnapshot({
     pyqPapers: pyq,
     composite: compositePolicies,
     nirf: nirfTable,
+    // NIRF Management editions by year, newest first, and each IIM's past cut-offs (2021-23 on).
+    // Their dates stay out of retrievedAt, like the composite files. main() writes both to their
+    // own module (mbaArchiveSnapshot.ts) so only the pages that show them load them; the bundled
+    // snapshot keeps archiveIndex, the little the route rule and the links need.
+    ...withArchiveIndex(
+      keepValid(nirfEditions, (data, slug) => buildNirfEdition(data, slug, new Set(profiles.map((p) => p.slug))), "rankings").sort(
+        (a, b) => b.year - a.year,
+      ),
+      keepValid(
+        cutoffArchives.filter(({ slug }) => iimSlugs.has(slug)),
+        buildCutoffArchive,
+        "cutoff-archive",
+      ).sort((a, b) => a.slug.localeCompare(b.slug)),
+    ),
     // CAT College Predictor 2.0. Their dates stay out of retrievedAt, like the composite files.
     ...buildPredictorData({ admissionCriteria, predictorRoster, asOf }),
     capMeta: cap ? { ...cap.meta, cityCounts: capCityCounts(cap, citySlugFor), rows: cap.rows.length } : null,
     // Not part of the bundled snapshot: written to its own module by main().
     __cap: cap,
   };
+}
+
+/**
+ * The full archive sections plus `archiveIndex`: which NIRF editions there are and how many rows the
+ * newest has, the archive's batches, and per IIM with at least one batch found, its missing batches
+ * and whether its figures are applied cut-offs.
+ */
+function withArchiveIndex(nirfRankings, cutoffArchive) {
+  const iims = cutoffArchive
+    .filter((a) => a.batches.some((b) => b.status === "found"))
+    .map((a) => ({
+      slug: a.slug,
+      missing: a.batches.filter((b) => b.status === "missing").map((b) => b.batch),
+      applied: a.batches.some((b) => b.cutoffType === "applied_cutoff"),
+    }));
+  return {
+    nirfRankings,
+    cutoffArchive,
+    archiveIndex: {
+      nirfYears: nirfRankings.map((e) => e.year),
+      nirfRows: nirfRankings[0]?.rankings.length ?? 0,
+      batches: [...ARCHIVE_BATCHES],
+      iims,
+    },
+  };
+}
+
+export function renderArchiveModule({ nirfRankings, cutoffArchive }) {
+  return [
+    "// AUTO-GENERATED by scripts/generate-mba-snapshot.mjs — do not edit by hand.",
+    "// Source: procounsel-neet-api/data/mba rankings/ (NIRF) and cutoff-archive/ (IIM documents).",
+    "// Kept out of mbaSnapshot.ts: only the NIRF ranking page and the past-years cut-off pages load it.",
+    'import type { MbaArchiveSnapshot } from "@/data/mbaSnapshotTypes";',
+    "",
+    `export const MBA_ARCHIVE_SNAPSHOT: MbaArchiveSnapshot = ${JSON.stringify({ nirfRankings, cutoffArchive }, null, 2)};`,
+    "",
+  ].join("\n");
 }
 
 export function renderSnapshotModule(snapshot) {
@@ -1721,6 +1940,9 @@ export async function loadMbaData(dataDir) {
       return null;
     }),
     nirf,
+    // rankings/nirf-management-<year>.json, one file per NIRF edition.
+    nirfEditions: (await readFolder(path.join(dataDir, "rankings"))).filter(({ slug }) => /^nirf-management-\d{4}$/.test(slug)),
+    cutoffArchives: await readFolder(path.join(dataDir, "cutoff-archive")),
     pyqPapers: await readPyqPapers(path.join(dataDir, "content")),
     composite: await readFolder(path.join(dataDir, "composite")),
     admissionCriteria: await readFolder(path.join(dataDir, "admission-criteria")),
@@ -1771,7 +1993,14 @@ async function readPyqPapers(dir) {
   return out;
 }
 
-export async function main({ dataDir = process.env.MBA_DATA_DIR || DEFAULT_DATA_DIR, tsPath = TS_PATH, routesPath = ROUTES_PATH, capPath = CAP_PATH } = {}) {
+export async function main({
+  dataDir = process.env.MBA_DATA_DIR || DEFAULT_DATA_DIR,
+  tsPath = TS_PATH,
+  routesPath = ROUTES_PATH,
+  capPath = CAP_PATH,
+  // Next to the snapshot module, so a test that writes the snapshot elsewhere writes this there too.
+  archivePath = path.join(path.dirname(tsPath), "mbaArchiveSnapshot.ts"),
+} = {}) {
   let raw;
   try {
     raw = await loadMbaData(dataDir);
@@ -1792,9 +2021,10 @@ export async function main({ dataDir = process.env.MBA_DATA_DIR || DEFAULT_DATA_
     return { written: false };
   }
 
-  const { __cap: cap, ...bundled } = snapshot;
+  const { __cap: cap, nirfRankings, cutoffArchive, ...bundled } = snapshot;
   snapshot = bundled;
   const moduleText = renderSnapshotModule(snapshot);
+  const archiveText = renderArchiveModule({ nirfRankings, cutoffArchive });
   // An out-of-date data folder once overwrote newer figures (Dec 2026: IIM Lucknow, JBIMS and CMAT
   // went back a fortnight). Never replace a snapshot with one built from older documents.
   const committed = /"retrievedAt": "(\d{4}-\d{2}-\d{2})"/.exec(await fs.readFile(tsPath, "utf8").catch(() => ""))?.[1];
@@ -1822,6 +2052,8 @@ export async function main({ dataDir = process.env.MBA_DATA_DIR || DEFAULT_DATA_
     /* first run */
   }
   if (previous !== moduleText) await fs.writeFile(tsPath, moduleText);
+  const previousArchive = await fs.readFile(archivePath, "utf8").catch(() => "");
+  if (previousArchive !== archiveText) await fs.writeFile(archivePath, archiveText);
   await fs.writeFile(routesPath, routesText);
   console.log(
     `[mba-snapshot] ${snapshot.institutes.length} IIMs, ${snapshot.colleges.length} other colleges, ` +
@@ -1829,7 +2061,8 @@ export async function main({ dataDir = process.env.MBA_DATA_DIR || DEFAULT_DATA_
       `${snapshot.specialisationListings.length} specialisation listings, ${snapshot.pyqPapers.length} previous-year papers, ` +
       `${snapshot.composite.length} shortlisting formulas, ` +
       `predictor roster ${snapshot.predictorRoster.length} (${snapshot.admissionCriteria.length} criteria files), ` +
-      `NIRF ${snapshot.nirf ? `${snapshot.nirf.year} (${snapshot.nirf.rankings.length} rows)` : "none"}; ` +
+      `NIRF ${snapshot.nirf ? `${snapshot.nirf.year} (${snapshot.nirf.rankings.length} rows)` : "none"}, ` +
+      `NIRF editions ${nirfRankings.map((e) => e.year).join("/") || "none"}, cut-off archive ${cutoffArchive.length} IIMs; ` +
       `${routes.length} public routes; CAT versions ${snapshot.catExam.versions.map((v) => v.year).join("/")}, ` +
       `retrieved ${snapshot.retrievedAt}${previous === moduleText ? " (unchanged)" : ""}.`,
   );

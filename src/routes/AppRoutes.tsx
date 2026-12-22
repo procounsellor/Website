@@ -124,11 +124,16 @@ const CatPercentilePredictorPage = lazy(() => import('@/pages/mba-public/CatPerc
 const MbaMockInterviewPage = lazy(() => import('@/pages/mba-public/MbaMockInterview'));
 const CatPreviousYearPapersPage = lazy(() => import('@/pages/mba-public/CatPreviousYearPapers'));
 const IimCallPredictorPage = lazy(() => import('@/pages/mba-public/IimCallPredictor'));
+const IimCallPredictorCollegePage = lazy(() => import('@/pages/mba-public/IimCallPredictorCollege'));
 const IimShortlistingCriteriaPage = lazy(() => import('@/pages/mba-public/IimShortlistingCriteria'));
 const CatPercentileOptionsPage = lazy(() => import('@/pages/mba-public/CatPercentileOptions'));
 const MbaExamCalendarPage = lazy(() => import('@/pages/mba-public/MbaExamCalendar'));
+const Cat2026AdmissionChangesPage = lazy(() => import('@/pages/mba-public/Cat2026AdmissionChanges'));
+const CatAfterResultPackPage = lazy(() => import('@/pages/mba-public/CatAfterResultPack'));
 const IimShortlistingCollegePage = lazy(() => import('@/pages/mba-public/IimShortlistingCollege'));
 const IimCutoffsPage = lazy(() => import('@/pages/mba-public/IimCutoffs'));
+const IimCutoffsPastYearsPage = lazy(() => import('@/pages/mba-public/IimCutoffsPastYears'));
+const NirfManagementRankingPage = lazy(() => import('@/pages/mba-public/NirfManagementRanking'));
 const MbaCollegeSlugPage = lazy(() => import('@/pages/mba-public/MbaCollegeSlug'));
 const CollegeTabPage = lazy(() => import('@/pages/mba-public/CollegeTabPage'));
 const MbaCollegesHubPage = lazy(() => import('@/pages/mba-public/MbaCollegesHub'));
@@ -186,6 +191,11 @@ const DubaiCampusesHubPage = lazy(() => import('@/pages/campuses/DubaiCampusesHu
 const DubaiCampusPage = lazy(() => import('@/pages/campuses/DubaiCampusPage'));
 const LawCollegesHubPage = lazy(() => import('@/pages/law/LawCollegesHub'));
 const LawCollegePage = lazy(() => import('@/pages/law/LawCollegePage'));
+// NIT/IIT (JoSAA) and AIIMS (MCC) college profiles: src/lib/engMedCollegeRoutes.mjs
+const EngineeringCollegesHubPage = lazy(() => import('@/pages/eng-med/EngineeringCollegesHub'));
+const EngineeringCollegePage = lazy(() => import('@/pages/eng-med/EngineeringCollegePage'));
+const MedicalCollegesHubPage = lazy(() => import('@/pages/eng-med/MedicalCollegesHub'));
+const MedicalCollegePage = lazy(() => import('@/pages/eng-med/MedicalCollegePage'));
 const ClatCutoffPage = lazy(() => import('@/pages/law/ClatCutoffPage'));
 const FreeMockTestPage = lazy(() => import('@/pages/free-mocks/FreeMockTestPage'));
 const FreeMockTestsHub = lazy(() => import('@/pages/free-mocks/FreeMockTestsHub'));
@@ -381,6 +391,10 @@ export default function AppRoutes() {
                         <Route path='/dubai-colleges/:slug' element={<DubaiCampusPage />} />
                         <Route path='/law-colleges' element={<LawCollegesHubPage />} />
                         <Route path='/law-colleges/:slug' element={<LawCollegePage />} />
+                        <Route path='/engineering-colleges' element={<EngineeringCollegesHubPage />} />
+                        <Route path='/engineering-colleges/:slug' element={<EngineeringCollegePage />} />
+                        <Route path='/medical-colleges' element={<MedicalCollegesHubPage />} />
+                        <Route path='/medical-colleges/:slug' element={<MedicalCollegePage />} />
                         <Route path='/clat-cutoff' element={<ClatCutoffPage />} />
 
                         {/* Study abroad — lead-generation landing page (SEO + paid traffic) */}
@@ -417,8 +431,12 @@ export default function AppRoutes() {
                         <Route path='/mba-mock-interview' element={<MbaMockInterviewPage />} />
                         <Route path='/cat-previous-year-papers' element={<CatPreviousYearPapersPage />} />
                         <Route path='/iim-call-predictor' element={<IimCallPredictorPage />} />
+                        {/* One IIM's call predictor, scoped to its own policy. */}
+                        <Route path='/iim-call-predictor/:slug' element={<IimCallPredictorCollegePage />} />
                         <Route path='/mba-colleges' element={<MbaCollegesHubPage />} />
                         <Route path='/mba-colleges/iim-cutoffs' element={<IimCutoffsPage />} />
+                        <Route path='/mba-colleges/iim-cutoffs/past-years' element={<IimCutoffsPastYearsPage />} />
+                        <Route path='/mba-colleges/nirf-ranking' element={<NirfManagementRankingPage />} />
                         <Route path='/mba-colleges/compare' element={<MbaComparePage />} />
                         <Route path='/mba-colleges/best-roi' element={<MbaRoiFinderPage />} />
                         {/* Institute profiles and mba-colleges-at-<N>-percentile pages share this flat namespace. */}
@@ -439,6 +457,8 @@ export default function AppRoutes() {
                         <Route path='/mba-resources/iim-shortlisting-criteria' element={<IimShortlistingCriteriaPage />} />
                         <Route path='/mba-resources/cat-50-to-85-percentile-options' element={<CatPercentileOptionsPage />} />
                         <Route path='/mba-resources/mba-exam-calendar-2027' element={<MbaExamCalendarPage />} />
+                        <Route path='/mba-resources/cat-2026-admission-changes' element={<Cat2026AdmissionChangesPage />} />
+                        <Route path='/mba-resources/cat-2026-after-result-pack' element={<CatAfterResultPackPage />} />
                         <Route path='/mba-resources/:guide' element={<MbaGuidePage />} />
                         <Route path='/mba-without-cat' element={<MbaGuidePage />} />
                         <Route path='/mba-fees-roi-calculator' element={<MbaRoiCalculatorPage />} />

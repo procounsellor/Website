@@ -7,6 +7,7 @@ import { EXAM_GUIDE_ROUTES } from "../src/lib/examGuideRoutes.mjs";
 import { INDIA_CAMPUS_ROUTES } from "../src/lib/indiaCampusRoutes.mjs";
 import { DUBAI_CAMPUS_ROUTES } from "../src/lib/dubaiCampusRoutes.mjs";
 import { LAW_COLLEGE_ROUTES } from "../src/lib/lawCollegeRoutes.mjs";
+import { ENG_MED_COLLEGE_ROUTES, ENG_MED_NOINDEX_ROUTES } from "../src/lib/engMedCollegeRoutes.mjs";
 import { FREE_MOCK_ROUTES } from "../src/lib/freeMockRoutes.mjs";
 import { JEE_RESULT_ROUTES } from "../src/lib/jeeResultRoutes.mjs";
 import { SNAP_ANSWER_KEY_ROUTES } from "../src/lib/snapAnswerKeyRoutes.mjs";
@@ -169,6 +170,8 @@ export const STATIC_ROUTES = [
   // ProCounsel partner campuses in Dubai (src/lib/dubaiCampusRoutes.mjs).
   ...DUBAI_CAMPUS_ROUTES,
   ...LAW_COLLEGE_ROUTES,
+  // NIT/IIT (JoSAA) and AIIMS (MCC) college profiles and their hubs (src/lib/engMedCollegeRoutes.mjs).
+  ...ENG_MED_COLLEGE_ROUTES,
 
   // Free JEE Main / NEET mock tests and their hub (src/lib/freeMockRoutes.mjs).
   ...FREE_MOCK_ROUTES,
@@ -536,6 +539,8 @@ export const SITEMAP_EXCLUDED_ROUTES = new Set([
   "/admissions/blog-authors/ashutosh-kumar",
   "/admissions/blog-authors/kiran-kudke",
   "/admissions/blog-authors/ananya",
+  // IIT pages whose JoSAA ranks are not verified yet (noindex; see src/lib/engMedCollegeRoutes.mjs).
+  ...ENG_MED_NOINDEX_ROUTES,
 ]);
 
 export async function getPublicRoutes() {
@@ -597,6 +602,7 @@ export function routeToPriority(route) {
     route === "/mba-colleges" ||
     route === "/mba-entrance-exams/cat" ||
     route === "/mba-colleges/iim-cutoffs" ||
+    route === "/mba-colleges/nirf-ranking" ||
     route === "/mba-colleges/compare" ||
     route === "/mba-colleges/best-roi" ||
     route === "/mba-fees-roi-calculator" ||
@@ -613,7 +619,10 @@ export function routeToPriority(route) {
   if (route.startsWith("/study-abroad/universities/") && route.split("/").length === 5) return "0.7";
   if (route.startsWith("/study-abroad/universities")) return "0.8";
   if (route.startsWith("/mba-colleges/mba-colleges-at-")) return "0.8";
+  if (route === "/mba-colleges/iim-cutoffs/past-years") return "0.8";
   if (route === "/mba-resources/iim-shortlisting-criteria" || route.endsWith("/shortlisting-criteria")) return "0.8";
+  // One call predictor per IIM (/iim-call-predictor/iim-ahmedabad), next to its shortlisting criteria page.
+  if (route.startsWith("/iim-call-predictor/")) return "0.8";
   if (
     route.startsWith("/mba-colleges/") ||
     route.startsWith("/mba-colleges-in/") ||
@@ -637,6 +646,8 @@ export function routeToPriority(route) {
     route.startsWith("/pro-buddies/profile/")
   ) return "0.75";
   if (route.startsWith("/college-details/")) return "0.75";
+  if (route === "/engineering-colleges" || route === "/medical-colleges") return "0.85";
+  if (route.startsWith("/engineering-colleges/") || route.startsWith("/medical-colleges/")) return "0.75";
   if (route.startsWith("/admissions/deadlines/")) return "0.7";
   if (route.startsWith("/admissions/blogs/slug/")) return "0.7";
   if (route === "/pro-buddies/listing" || route === "/pro-buddies/college-listing") return "0.75";

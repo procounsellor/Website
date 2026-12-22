@@ -3,7 +3,7 @@ import { readdirSync, readFileSync, statSync } from "node:fs";
 import { join, relative } from "node:path";
 import { fireEvent, render, screen, waitFor, within } from "@testing-library/react";
 import { HelmetProvider } from "react-helmet-async";
-import { MemoryRouter } from "react-router-dom";
+import { MemoryRouter, Route, Routes } from "react-router-dom";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import type { ComponentType } from "react";
 
@@ -46,6 +46,7 @@ import JEERankPredictor from "@/pages/JEERankPredictor";
 import JEECollegePredictor from "@/pages/JEECollegePredictor";
 import MHTCETCollegePredictor from "@/pages/MHTCETCollegePredictor";
 import IimCallPredictor from "@/pages/mba-public/IimCallPredictor";
+import IimCallPredictorCollege from "@/pages/mba-public/IimCallPredictorCollege";
 import CatEligibilityTool from "@/pages/mba-public/CatEligibilityTool";
 import CatPercentilePredictor from "@/pages/mba-public/CatPercentilePredictor";
 import CatScoreCalculator from "@/pages/mba-public/CatScoreCalculator";
@@ -59,6 +60,13 @@ function client() {
   c.setQueryData(PARTNER_LINKS_QUERY_KEY, []);
   return c;
 }
+
+/** One IIM's call predictor, under its route (the page reads the IIM from the URL). */
+const OneIimCallPredictor = () => (
+  <Routes>
+    <Route path="/iim-call-predictor/:slug" element={<IimCallPredictorCollege />} />
+  </Routes>
+);
 
 function renderNode(node: React.ReactNode, path = "/") {
   return render(
@@ -249,6 +257,7 @@ describe("on every predictor page, a card in the hero, above the tool", () => {
     ["/jee-college-predictor", "jee", JEECollegePredictor, "pages/JEECollegePredictor.tsx"],
     ["/mhtcet-college-predictor", "mhtcet", MHTCETCollegePredictor, "pages/MHTCETCollegePredictor.tsx"],
     ["/iim-call-predictor", "mba", IimCallPredictor, "pages/mba-public/IimCallPredictor.tsx"],
+    ["/iim-call-predictor/iim-ahmedabad", "mba", OneIimCallPredictor, "pages/mba-public/IimCallPredictorCollege.tsx"],
     ["/cat-college-predictor", "mba", CatEligibilityTool, "pages/mba-public/CatEligibilityTool.tsx"],
     ["/cat-percentile-predictor", "mba", CatPercentilePredictor, "pages/mba-public/CatPercentilePredictor.tsx"],
     ["/cat-score-calculator", "mba", CatScoreCalculator, "pages/mba-public/CatScoreCalculator.tsx"],

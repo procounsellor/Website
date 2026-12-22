@@ -16,6 +16,14 @@ const EXAM_GUIDE_LINKS = [
   { label: "All entrance exams", to: "/exams" },
 ];
 
+/** College cut-off pages built from official closing ranks (src/lib/engMedCollegeRoutes.mjs, lawCollegeRoutes.mjs). */
+const CUTOFF_PAGE_LINKS = [
+  { label: "NIT cut-offs (JoSAA)", to: "/engineering-colleges" },
+  { label: "AIIMS MBBS cut-offs (MCC)", to: "/medical-colleges" },
+  { label: "NEET cut-offs, round by round", to: "/neet-cutoffs" },
+  { label: "CLAT cut-off", to: "/clat-cutoff" },
+];
+
 interface OtherPredictorsProps {
   /** Path of the current predictor, so it's excluded from the suggestions. */
   currentPath: string;
@@ -83,6 +91,22 @@ export default function OtherPredictors({
             </Link>
           ))}
         </div>
+
+        <nav aria-label="College cut-offs" className="mt-6">
+          <h3 className="mb-3 text-[14px] font-semibold text-[#0E1629]">College cut-offs from official closing ranks</h3>
+          <ul className="flex flex-wrap gap-2">
+            {CUTOFF_PAGE_LINKS.filter((g) => g.to !== currentPath).map((g) => (
+              <li key={g.to}>
+                <Link
+                  to={g.to}
+                  className="inline-flex min-h-11 items-center rounded-lg border border-gray-200 bg-white px-4 text-[14px] font-medium text-gray-700 transition-colors hover:border-[#2F43F2]/40 hover:text-[#2F43F2]"
+                >
+                  {g.label}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </nav>
 
         <nav aria-label="Exam guides" className="mt-6">
           <h3 className="mb-3 text-[14px] font-semibold text-[#0E1629]">Exam guides: pattern, eligibility, dates and colleges</h3>

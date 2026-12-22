@@ -188,6 +188,96 @@ export interface NirfRanking {
   rankings: NirfRow[];
 }
 
+/** An official source read from an archived copy when the site itself refused a plain request. */
+export type ArchivedSource = OfficialSource & {
+  /** The Internet Archive copy of `url` that was read, or null when the live page was. */
+  archiveUrl: string | null;
+};
+
+/** One row of a NIRF Management edition (rankings/nirf-management-<year>.json). */
+export interface NirfEditionRow {
+  rank: number;
+  nirfInstituteId: string;
+  /** Name, city and state exactly as NIRF prints them. */
+  name: string;
+  city: string;
+  state: string;
+  /** Out of 100. */
+  score: number;
+  /** The first of the data's slugs for the same institution (certain matches only) with a profile page here. */
+  profileSlug: string | null;
+  /** "parent": NIRF ranks the parent IIT or university of the slugged school (see matchNote). */
+  match: "institute" | "parent" | null;
+  matchNote: string | null;
+}
+
+export interface NirfEdition {
+  year: number;
+  /** "India Rankings 2025: Management" */
+  edition: string;
+  releasedOn: string | null;
+  source: ArchivedSource;
+  releaseSource: OfficialSource | null;
+  rankings: NirfEditionRow[];
+}
+
+/** One threshold row of a past batch: same meaning as a policy cut-off; the source is on the batch. */
+export interface ArchiveCutoff {
+  category: MbaCategory;
+  /** Absent = the institute's flagship programme. Qualifying keys are written only when set. */
+  programCode?: string;
+  pwd?: true;
+  gender?: MbaGender;
+  minWorkExMonths?: number;
+  overall: number | null;
+  varc: number | null;
+  dilr: number | null;
+  qa: number | null;
+}
+
+export interface ArchiveBatch {
+  /** "2021-23" */
+  batch: string;
+  /** The CAT taken for the batch (2020 for 2021-23). */
+  catYear: number;
+  /** missing: no official document with the figures was found; nothing is estimated. */
+  status: "found" | "missing" | "no_percentile_minimum";
+  /** published_minimum: the policy's minimums; applied_cutoff: what the IIM says it applied (IIM Bangalore). */
+  cutoffType: "published_minimum" | "applied_cutoff" | null;
+  /** The document or its notes call the table tentative. */
+  tentative: boolean;
+  records: ArchiveCutoff[];
+  source: ArchivedSource | null;
+  extraSources: ArchivedSource[];
+}
+
+/** One IIM's past CAT cut-offs, batches 2021-23 to 2026-28 (cutoff-archive/<slug>.json). */
+export interface CutoffArchive {
+  slug: string;
+  name: string;
+  batches: ArchiveBatch[];
+}
+
+/** The little the bundled snapshot carries about the archive; the data is in src/data/mbaArchiveSnapshot.ts. */
+export interface ArchiveIndex {
+  /** NIRF editions held, newest first. */
+  nirfYears: number[];
+  /** Rows in the newest edition. */
+  nirfRows: number;
+  /** The archive's batches, oldest first ("2021-23" ... "2026-28"). */
+  batches: string[];
+  /** IIMs with at least one batch found: their missing batches and whether the figures are applied cut-offs. */
+  iims: { slug: string; missing: string[]; applied: boolean }[];
+}
+
+/** src/data/mbaArchiveSnapshot.ts: loaded only by the pages that show past years. */
+export interface MbaArchiveSnapshot {
+  /** NIRF Management editions with slugs, newest first (rankings/). */
+  nirfRankings: NirfEdition[];
+  /** Each IIM's past CAT cut-offs, 2021-23 to 2026-28, sorted by slug (cutoff-archive/). */
+  cutoffArchive: CutoffArchive[];
+}
+
 /**
  * One actual CAT paper from procounsel-neet-api/data/mba/content/ (source.kind
  * "official"). Never carries a question, option, answer or solution.
@@ -300,6 +390,8 @@ export interface MbaSnapshot {
   /** Each IIM's interview-shortlisting composite formula (composite/), sorted by slug. */
   composite: CompositePolicy[];
   nirf: NirfRanking | null;
+  /** What the route rule and links need to know about the archive module (src/data/mbaArchiveSnapshot.ts). */
+  archiveIndex: ArchiveIndex;
   /** CAT College Predictor 2.0: one criteria file per college that validates, sorted by slug. */
   admissionCriteria: AdmissionCriteria[];
   /** The colleges the predictor lists, in display order (empty until the data lands). */

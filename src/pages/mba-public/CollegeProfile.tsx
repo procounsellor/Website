@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import AppPromoCard from "@/components/shared/AppPromoCard";
 import { ArrowRight, ExternalLink } from "lucide-react";
 import { usePartner } from "@/lib/partnerLinks";
 import {
@@ -14,6 +15,7 @@ import {
 } from "@/components/mba-public/PartnerCollegeUi";
 import PageSEO from "@/components/SEO/PageSEO";
 import { LeadHooks } from "@/components/mba-public/LeadHooks";
+import { CollegeCommunity } from "@/components/mba-public/community/MbaCommunitySections";
 import { CollegeTabNav, CutoffMinimums, OnThisPage, ProgramFacts, SelectionSteps, WhyChooseSection } from "@/components/mba-public/CollegeSections";
 import {
   Cite,
@@ -79,12 +81,14 @@ import {
   MBA_SPECIALISATIONS,
   cityPath,
   citySlugFor,
+  collegeTabPath,
   collegesOffering,
   examPath,
   percentilePath,
   specialisationPath,
 } from "@/lib/mbaRoutes.mjs";
 import { whyChooseSection } from "@/lib/mbaWhyChoose";
+import { FIRST_ARCHIVE_BATCH, LAST_ARCHIVE_BATCH, NIRF_RANKING_PATH, PAST_YEARS_PATH, hasPastYears, pastYearsAnchor } from "@/lib/mbaArchiveIndex";
 
 /** The partner page's key numbers: only figures the page already shows, each from its official source. */
 function keyStats(inst: MbaCollege, main: ProgramDetail | undefined): KeyStat[] {
@@ -399,6 +403,11 @@ function Page({ inst }: { inst: MbaCollege }) {
                       <span className="mt-1 block">
                         <Cite source={NIRF.source} />
                       </span>
+                      {isPublished(NIRF_RANKING_PATH) && (
+                        <Link to={NIRF_RANKING_PATH} className="mt-1 block text-[12.5px] font-medium text-[#2F43F2] hover:underline">
+                          NIRF {NIRF.year} management top 100, with last year&rsquo;s ranks
+                        </Link>
+                      )}
                     </Td>
                   </tr>
                 )}
@@ -445,6 +454,23 @@ function Page({ inst }: { inst: MbaCollege }) {
               }
             >
               <CutoffMinimums inst={inst} />
+              {isIim && hasPastYears(inst.slug) && isPublished(collegeTabPath(inst.slug, "cutoff")) && (
+                <p className="mt-3 text-[13.5px] text-slate-600">
+                  Past years:{" "}
+                  <Link to={pastYearsAnchor(inst.slug)} className="font-medium text-[#2F43F2] underline">
+                    {inst.shortName} cut-offs for every batch from {FIRST_ARCHIVE_BATCH} to {LAST_ARCHIVE_BATCH}
+                  </Link>
+                  {isPublished(PAST_YEARS_PATH) && (
+                    <>
+                      {" "}
+                      ·{" "}
+                      <Link to={PAST_YEARS_PATH} className="font-medium text-[#2F43F2] underline">
+                        every IIM&rsquo;s past cut-offs
+                      </Link>
+                    </>
+                  )}
+                </p>
+              )}
             </Section>
           )}
 
@@ -503,6 +529,8 @@ function Page({ inst }: { inst: MbaCollege }) {
             </Section>
           )}
 
+          <CollegeCommunity slug={inst.slug} shortName={inst.shortName} programmes={inst.programs.map((p) => p.name)} />
+
           <SourcesList
             sources={[...pageSources, ...(nirf && NIRF ? [NIRF.source] : [])]}
             intro={
@@ -527,6 +555,8 @@ function Page({ inst }: { inst: MbaCollege }) {
               </p>
             </Section>
           )}
+
+          <AppPromoCard page={path} />
 
           <MbaConversion
             intent={`${inst.shortName} admission enquiry`}

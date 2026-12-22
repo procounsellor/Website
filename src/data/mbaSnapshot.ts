@@ -26784,6 +26784,136 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       }
     ]
   },
+  "archiveIndex": {
+    "nirfYears": [
+      2025,
+      2024
+    ],
+    "nirfRows": 100,
+    "batches": [
+      "2021-23",
+      "2022-24",
+      "2023-25",
+      "2024-26",
+      "2025-27",
+      "2026-28"
+    ],
+    "iims": [
+      {
+        "slug": "iim-ahmedabad",
+        "missing": [],
+        "applied": false
+      },
+      {
+        "slug": "iim-amritsar",
+        "missing": [],
+        "applied": false
+      },
+      {
+        "slug": "iim-bangalore",
+        "missing": [],
+        "applied": true
+      },
+      {
+        "slug": "iim-bodh-gaya",
+        "missing": [],
+        "applied": false
+      },
+      {
+        "slug": "iim-calcutta",
+        "missing": [],
+        "applied": false
+      },
+      {
+        "slug": "iim-indore",
+        "missing": [],
+        "applied": false
+      },
+      {
+        "slug": "iim-jammu",
+        "missing": [],
+        "applied": false
+      },
+      {
+        "slug": "iim-kashipur",
+        "missing": [],
+        "applied": false
+      },
+      {
+        "slug": "iim-kozhikode",
+        "missing": [
+          "2021-23"
+        ],
+        "applied": false
+      },
+      {
+        "slug": "iim-lucknow",
+        "missing": [],
+        "applied": false
+      },
+      {
+        "slug": "iim-mumbai",
+        "missing": [
+          "2021-23",
+          "2022-24",
+          "2023-25"
+        ],
+        "applied": false
+      },
+      {
+        "slug": "iim-nagpur",
+        "missing": [],
+        "applied": false
+      },
+      {
+        "slug": "iim-raipur",
+        "missing": [],
+        "applied": false
+      },
+      {
+        "slug": "iim-ranchi",
+        "missing": [],
+        "applied": false
+      },
+      {
+        "slug": "iim-rohtak",
+        "missing": [],
+        "applied": false
+      },
+      {
+        "slug": "iim-sambalpur",
+        "missing": [
+          "2022-24"
+        ],
+        "applied": false
+      },
+      {
+        "slug": "iim-shillong",
+        "missing": [],
+        "applied": false
+      },
+      {
+        "slug": "iim-sirmaur",
+        "missing": [],
+        "applied": false
+      },
+      {
+        "slug": "iim-tiruchirappalli",
+        "missing": [],
+        "applied": false
+      },
+      {
+        "slug": "iim-udaipur",
+        "missing": [],
+        "applied": false
+      },
+      {
+        "slug": "iim-visakhapatnam",
+        "missing": [],
+        "applied": false
+      }
+    ]
+  },
   "admissionCriteria": [
     {
       "slug": "bimtech-greater-noida",

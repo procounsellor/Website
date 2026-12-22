@@ -40,6 +40,7 @@ import {
   type PercentileRow,
 } from "@/lib/mbaPublic";
 import { MBA_PATHS, MBA_PERCENTILES, percentilePath } from "@/lib/mbaRoutes.mjs";
+import { PAST_YEARS_PATH } from "@/lib/mbaArchiveIndex";
 import { PERCENTILE_ANCHORS, TOTAL_MAX } from "@/lib/catPercentile";
 import { CALL_PREDICTOR, GDPI_PLAN_PATH, LOW_ACADEMICS_PATH } from "@/content/mbaInterviewGuides";
 import PercentileFilterBar from "@/components/mba-public/PercentileFilterBar";
@@ -588,6 +589,7 @@ export default function PercentileColleges({ p }: { p: number }) {
               items={[
                 { to: CALL_PREDICTOR.to, label: `Check every IIM: ${CALL_PREDICTOR.label}` },
                 ...(p <= 85 ? [{ to: MBA_PATHS.catPercentileOptions, label: "Options for a 50 to 85 percentile" }] : []),
+                { to: PAST_YEARS_PATH, label: "IIM cut-offs in past years, 2021-23 to 2026-28" },
                 { to: LOW_ACADEMICS_PATH, label: "IIM calls with low 10th/12th marks or no work experience" },
                 { to: GDPI_PLAN_PATH, label: "How to prepare for GDPI after CAT" },
                 { to: MBA_PATHS.mockInterview, label: "Free AI mock interview" },

@@ -34,7 +34,7 @@ import {
 } from "@/lib/mbaPublic";
 import { NoMinimumCutoffs } from "@/components/mba-public/CollegeSections";
 import { noMinimumSentence } from "@/lib/mbaCollegeText";
-import { MBA_PATHS, collegePath, shortlistingPath } from "@/lib/mbaRoutes.mjs";
+import { MBA_PATHS, collegePath, iimCallPredictorPath, shortlistingPath } from "@/lib/mbaRoutes.mjs";
 import {
   EXAMPLE_PROFILE,
   EXAMPLE_PROFILE_TEXT,
@@ -281,12 +281,26 @@ export default function IimShortlistingCollege() {
               <p className="text-[14px] leading-7 text-slate-700">
                 Work out your own {name} composite, and every other IIM&rsquo;s, from your percentiles and marks.
               </p>
-              <Link
-                to={MBA_PATHS.callPredictor}
-                className="inline-flex shrink-0 items-center justify-center rounded-xl bg-[#2F43F2] px-5 py-3 text-[14px] font-semibold text-white hover:bg-[#2335d0]"
-              >
-                Open the IIM call predictor
-              </Link>
+              <span className="flex shrink-0 flex-col items-start gap-1.5 sm:items-end">
+                {isPublished(iimCallPredictorPath(inst.slug)) && (
+                  <Link
+                    to={iimCallPredictorPath(inst.slug)}
+                    className="inline-flex items-center justify-center rounded-xl bg-[#2F43F2] px-5 py-3 text-[14px] font-semibold text-white hover:bg-[#2335d0]"
+                  >
+                    Open the {name} call predictor
+                  </Link>
+                )}
+                <Link
+                  to={MBA_PATHS.callPredictor}
+                  className={
+                    isPublished(iimCallPredictorPath(inst.slug))
+                      ? "text-[13px] font-medium text-[#2F43F2] underline"
+                      : "inline-flex items-center justify-center rounded-xl bg-[#2F43F2] px-5 py-3 text-[14px] font-semibold text-white hover:bg-[#2335d0]"
+                  }
+                >
+                  {isPublished(iimCallPredictorPath(inst.slug)) ? "Or every IIM at once" : "Open the IIM call predictor"}
+                </Link>
+              </span>
             </Card>
           </Section>
 

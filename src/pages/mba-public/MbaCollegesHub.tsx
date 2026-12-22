@@ -34,6 +34,10 @@ import {
   webPageJsonLd,
 } from "@/lib/mbaPublic";
 import { MBA_CITIES, MBA_PATHS, MBA_PERCENTILES, cityPath, percentilePath } from "@/lib/mbaRoutes.mjs";
+import { NIRF_RANKING_PATH, NIRF_YEARS } from "@/lib/mbaArchiveIndex";
+
+/** With the full ranking on its own page (/mba-colleges/nirf-ranking), this hub shows only the top of it. */
+const HUB_NIRF_ROWS = 10;
 
 const PATH = MBA_PATHS.colleges;
 const CRUMBS = mbaCrumbs({ name: "MBA colleges" });
@@ -44,7 +48,9 @@ const PROFILE_BY_RANK = new Map(
 );
 
 export default function MbaCollegesHub() {
-  const rows = NIRF?.rankings ?? [];
+  const fullRanking = isPublished(NIRF_RANKING_PATH);
+  const allRows = NIRF?.rankings ?? [];
+  const rows = fullRanking ? allRows.slice(0, HUB_NIRF_ROWS) : allRows;
   const top5 = rows.slice(0, 5).map((r) => r.name);
   const profileFor = (r: (typeof rows)[number]) => PROFILE_BY_RANK.get(`${r.rank}|${r.name}`);
   const iimRanked = MBA_INSTITUTES.filter((i) => nirfFor(i)).length;
@@ -82,6 +88,11 @@ export default function MbaCollegesHub() {
   ];
 
   const description = `Best MBA colleges in India: the NIRF ${year} Management top ${rows.length} with scores, plus ${ALL_COLLEGES.length} verified profiles with fees, cut-offs and placements.`;
+  const fullLink = fullRanking ? (
+    <Link to={NIRF_RANKING_PATH} className="font-medium text-[#2F43F2] underline">
+      the full NIRF {year} top {allRows.length}{NIRF_YEARS[1] ? `, with ${NIRF_YEARS[1]} ranks` : ""}
+    </Link>
+  ) : null;
 
   return (
     <>
@@ -115,7 +126,7 @@ export default function MbaCollegesHub() {
                   Education), the top five are {joinNames(top5)}.{" "}
                 </>
               ) : null}
-              Below is the full top {rows.length}, followed by the {ALL_COLLEGES.length} institutes whose fees, cut-offs and
+              Below {fullRanking ? `are the top ${rows.length}` : `is the full top ${rows.length}`}, followed by the {ALL_COLLEGES.length} institutes whose fees, cut-offs and
               placements we have checked against their own documents. A rank is a starting point; fit, fees and your
               profile decide the right college.
             </p>
@@ -130,7 +141,7 @@ export default function MbaCollegesHub() {
               lead={
                 <p>
                   Rank, name, city and score (out of 100) exactly as NIRF publishes them. Institutes with a ProCounsel
-                  profile are linked. <Cite source={NIRF.source} />
+                  profile are linked.{fullLink ? <> See {fullLink}.</> : null} <Cite source={NIRF.source} />
                 </p>
               }
             >

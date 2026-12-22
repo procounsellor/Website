@@ -90,6 +90,8 @@ export interface RoutableSnapshot {
   /** Each IIM's shortlisting formula (composite/); only slug, status and parts are read here. */
   composite?: { slug: string; status: string; parts: unknown[] }[];
   nirf?: { rankings: RoutableNirfRow[] } | null;
+  /** What the snapshot knows about the archive module: NIRF row count and the IIMs with past batches. */
+  archiveIndex?: { nirfRows: number; iims: { slug: string }[] } | null;
 }
 
 export declare const MBA_PATHS: Readonly<{
@@ -97,6 +99,8 @@ export declare const MBA_PATHS: Readonly<{
   hub: string;
   colleges: string;
   iimCutoffs: string;
+  iimCutoffsPastYears: string;
+  nirfRanking: string;
   exams: string;
   specialisations: string;
   resources: string;
@@ -110,9 +114,11 @@ export declare const MBA_PATHS: Readonly<{
   shortlists2027: string;
   catPercentileOptions: string;
   examCalendar: string;
+  admissionChanges: string;
   percentilePredictor: string;
   callPredictor: string;
   shortlistingCriteria: string;
+  afterResultPack: string;
   pyqPapers: string;
   compare: string;
   bestRoi: string;
@@ -125,6 +131,7 @@ export declare const MBA_PATHS: Readonly<{
 
 export declare function collegePath(slug: string): string;
 export declare function shortlistingPath(slug: string): string;
+export declare function iimCallPredictorPath(slug: string): string;
 
 export type CollegeTabId = "fees" | "cutoff" | "placements" | "admission";
 export declare const COLLEGE_TABS: ReadonlyArray<{ id: CollegeTabId; label: string }>;
@@ -132,7 +139,13 @@ export declare function collegeTabPath(slug: string, tab: CollegeTabId | string)
 export declare function catCutoffRecordsFor(snapshot: RoutableSnapshot, slug: string): BandRecord[];
 export declare function collegeTabsFor(snapshot: RoutableSnapshot, college: RoutableCollege | undefined | null): CollegeTabId[];
 export declare function publishedShortlistingSlugs(snapshot: RoutableSnapshot): string[];
+export declare function iimCallPredictorSlugs(snapshot: RoutableSnapshot): string[];
 export declare const MIN_SHORTLISTING_POLICIES: number;
+export declare const MIN_NIRF_ROWS: number;
+export declare const MIN_ARCHIVE_IIMS: number;
+export declare function nirfRankingLive(snapshot: RoutableSnapshot | null | undefined): boolean;
+export declare function archiveSlugs(snapshot: RoutableSnapshot | null | undefined): string[];
+export declare function cutoffArchiveLive(snapshot: RoutableSnapshot | null | undefined): boolean;
 export declare function percentilePath(p: number): string;
 export declare function cityPath(slug: string): string;
 export declare function examPath(id: string): string;
@@ -232,4 +245,6 @@ export declare function publishedPercentiles(snapshot: RoutableSnapshot): number
 export declare function publishedCollegeSlugs(snapshot: RoutableSnapshot): string[];
 /** Programmes with a sourced total fee and a sourced median salary (the best-ROI page's gate). */
 export declare function roiRankablePrograms(snapshot: RoutableSnapshot): { slug: string; code: string | null }[];
+/** How many policy batches the IIM minimums come from (the CAT 2026 admission-changes page needs 2). */
+export declare function policyBatchCount(snapshot: RoutableSnapshot | null | undefined): number;
 export declare function mbaPublishedRoutes(snapshot: RoutableSnapshot | null | undefined): string[];

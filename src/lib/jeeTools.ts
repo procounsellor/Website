@@ -60,6 +60,7 @@ export const JEE_PAGES: { label: string; to: string; detail: string }[] = [
   { label: "JEE Main exam guide", to: "/exams/jee-main", detail: "Pattern, eligibility and colleges" },
   { label: "JEE Advanced exam guide", to: "/exams/jee-advanced", detail: "The IIT entrance test" },
   { label: "JEE counselling", to: "/jee-counselling", detail: "JoSAA, state rounds and choice filling" },
+  { label: "NIT cut-offs", to: "/engineering-colleges", detail: "JoSAA closing ranks for every NIT, programme by programme" },
   { label: "Engineering counselling", to: "/engineering-counselling", detail: "Free help choosing a college and branch" },
 ];
 

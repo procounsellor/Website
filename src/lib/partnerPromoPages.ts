@@ -29,6 +29,7 @@ const FULL: RegExp[] = [
   /^\/free-[a-z0-9-]*mock-tests?$/,
   /^\/international-campuses(\/[^/]+)?$/,
   /^\/law-colleges(\/[^/]+)?$/,
+  /^\/(engineering|medical)-colleges(\/[^/]+)?$/,
   /^\/clat-cutoff$/,
   /^\/study-abroad(\/universities(\/.*)?)?$/,
   /^\/college-details\/[^/]+$/,
