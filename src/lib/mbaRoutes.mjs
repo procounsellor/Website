@@ -36,6 +36,8 @@ export const MBA_PATHS = Object.freeze({
   percentilePredictor: "/cat-percentile-predictor",
   callPredictor: "/iim-call-predictor",
   shortlistingCriteria: "/mba-resources/iim-shortlisting-criteria",
+  /** Login-gated pack of IIM criteria, minimums and GD-PI topics (src/pages/mba-public/CatAfterResultPack.tsx). */
+  afterResultPack: "/mba-resources/cat-2026-after-result-pack",
   pyqPapers: "/cat-previous-year-papers",
   compare: "/mba-colleges/compare",
   /** Programmes ranked by published median salary ÷ total fee (src/pages/mba-public/MbaRoiFinder.tsx). */
@@ -622,6 +624,8 @@ export function mbaPublishedRoutes(snapshot) {
     ...(withSalary >= MIN_FIGURES_FOR_TABLE ? [MBA_PATHS.placements] : []),
     MBA_PATHS.resources,
     ...(shortlistingLive ? [MBA_PATHS.shortlistingCriteria] : []),
+    // Bundles composite/ (each IIM's formula) with the cut-off tables: needs the same coverage as the criteria page.
+    ...(shortlistingLive ? [MBA_PATHS.afterResultPack] : []),
     ...MBA_GUIDE_PATHS,
   ];
 }

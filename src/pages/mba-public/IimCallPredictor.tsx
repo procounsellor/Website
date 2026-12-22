@@ -5,6 +5,7 @@ import PageSEO from "@/components/SEO/PageSEO";
 import PredictorApplyCard from "@/components/predictors/PredictorApplyCard";
 import QuickLeadForm from "@/components/leads/QuickLeadForm";
 import LoginGate from "@/components/leads/LoginGate";
+import AfterResultPackCard from "@/components/mba-public/AfterResultPackCard";
 import WhatsAppShare from "@/components/predictors/WhatsAppShare";
 import { useSignedIn } from "@/lib/loginGate";
 import { bucket, trackEvent } from "@/lib/analytics";
@@ -636,6 +637,8 @@ export default function IimCallPredictor() {
               .
             </p>
           </Section>
+
+          <AfterResultPackCard />
 
           <Section id="faq" title="Frequently asked questions">
             <FaqList faqs={FAQS} />

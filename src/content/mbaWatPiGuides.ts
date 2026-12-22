@@ -40,8 +40,10 @@ import { MBA_PATHS, collegePath } from "@/lib/mbaRoutes.mjs";
  */
 
 const UPDATED = "2026-12-07";
-/** The question bank and WAT topics pages, updated for IIM Lucknow's and IIM Kozhikode's 2027-29 policies. */
+/** The question bank page, updated for IIM Lucknow's and IIM Kozhikode's 2027-29 policies. */
 const UPDATED_IIML = "2026-12-17";
+/** The WAT topics page: practice set refreshed for the 2027 interview season (ethics theme, more GD topics). */
+const UPDATED_WAT = "2026-12-22";
 
 export const QUESTION_BANK_PATH = "/mba-resources/mba-interview-questions";
 export const WAT_TOPICS_PATH = "/mba-resources/wat-topics-2027";
@@ -460,6 +462,7 @@ const WAT_TOPICS: [string, string][] = [
   ["Technology and AI", "Remote work suits employees better than it suits organisations."],
   ["Technology and AI", "Social media platforms should be responsible for what their users post."],
   ["Technology and AI", "Digital banking brings convenience to some and exclusion to others."],
+  ["Technology and AI", "India should build its own AI models rather than rely on foreign ones."],
   ["Business", "Customer loyalty is dead in the age of instant delivery."],
   ["Business", "Start-ups should chase profit before growth."],
   ["Business", "Family businesses need professional managers to survive the next generation."],
@@ -467,6 +470,7 @@ const WAT_TOPICS: [string, string][] = [
   ["Business", "Employers should pay for their employees' mental-health care."],
   ["Business", "Mergers create giants, but not always value."],
   ["Business", "'Made in India' should mean 'designed in India'."],
+  ["Business", "Quick commerce is good for consumers but bad for neighbourhood stores."],
   ["Society", "Gig work offers freedom without security — and that is a problem."],
   ["Society", "Coaching culture has done more harm than good to Indian education."],
   ["Society", "Voting should be compulsory."],
@@ -480,14 +484,24 @@ const WAT_TOPICS: [string, string][] = [
   ["Policy and governance", "The retirement age should be raised."],
   ["Policy and governance", "Public sector banks should be privatised, not strengthened."],
   ["Policy and governance", "Cities, not states, should control their own planning budgets."],
+  ["Policy and governance", "Every large company should publish its carbon footprint."],
+  ["Ethics", "A company's first duty is to its shareholders, not to society."],
+  ["Ethics", "Whistle-blowers deserve protection even when they break company rules."],
+  ["Ethics", "Using AI to write a job or college application is a form of cheating."],
+  ["Ethics", "In business, the ends can justify the means."],
+  ["Ethics", "Employers should not track their employees' screens to measure productivity."],
+  ["Ethics", "Honesty is not always the best policy in a negotiation."],
   ["Abstract", "Failure is a better teacher than success."],
   ["Abstract", "The map is not the territory."],
   ["Abstract", "Silence is also an answer."],
   ["Abstract", "Speed is overrated."],
   ["Abstract", "Rules are for those who cannot think for themselves."],
   ["Abstract", "Every 'yes' is a 'no' to something else."],
+  ["Abstract", "Comfort is the enemy of growth."],
 ];
 export const WAT_TOPIC_COUNT = WAT_TOPICS.length;
+/** The WAT practice set by theme, for the CAT 2026 after-result pack. */
+export const WAT_PRACTICE_TOPICS: readonly (readonly [theme: string, topic: string])[] = WAT_TOPICS;
 
 const ESSAY_NOTE =
   "Two worked essays on topics from the list, written by ProCounsel to show the five-part structure. They are illustrations, not model answers to copy: the place names and situations are examples, and the essays use no statistics so as not to suggest figures you would have to defend.";
@@ -503,7 +517,8 @@ const ESSAYS: { label: string; text: string }[] = [
   },
 ];
 
-const GD_TOPICS = [
+/** ProCounsel's GD practice set (never topics an institute has announced or asked). */
+export const GD_TOPICS: readonly string[] = [
   "Working from the office should be the default again.",
   "Is an MBA still worth it in the age of AI?",
   "Higher education should be free for everyone.",
@@ -514,6 +529,26 @@ const GD_TOPICS = [
   "A start-up job beats a government job for a young graduate.",
   "Unpaid internships are exploitation, not opportunity.",
   "The customer is not always right.",
+  "A four-day work week would make Indian companies more productive.",
+  "Social media should be off-limits to children under 16.",
+  "India's demographic dividend could become a demographic burden.",
+  "AI should be allowed to grade school and college exams.",
+  "Online gaming should be regulated like gambling.",
+  "A four-year undergraduate degree should be the norm in India.",
+  "Smaller cities are India's next start-up hubs.",
+  "Influencer marketing does consumers more harm than good.",
+  "Abstract: Zero.",
+  "Abstract: Footprints.",
+];
+export const GD_TOPIC_COUNT = GD_TOPICS.length;
+
+/**
+ * Interview practice questions on current affairs and ethics from the question bank above, for the
+ * after-result pack: ProCounsel's practice set, not questions any institute has announced.
+ */
+export const PI_PRACTICE_QUESTIONS: readonly { theme: string; question: string }[] = [
+  ...CURRENT_QUESTIONS.rows.map((r) => ({ theme: "Current affairs and economy", question: r[0] })),
+  ...ETHICS_QUESTIONS.rows.map((r) => ({ theme: "Ethics and situations", question: r[0] })),
 ];
 
 const watTopics: MbaGuide = {
@@ -521,12 +556,12 @@ const watTopics: MbaGuide = {
   group: "interview",
   seoTitle: "WAT Topics 2027 for IIMs, With Sample Essays",
   description:
-    "40 WAT practice topics for IIM 2027 interviews, which IIMs hold a written test, a five-part essay structure, two worked sample essays and a practice plan.",
-  h1: "WAT Topics 2027: 40 Practice Topics, Essay Structure and Sample Essays",
+    `${WAT_TOPIC_COUNT} WAT practice topics for IIM 2027 interviews, which IIMs hold a written test, a five-part essay structure, two sample essays and a practice plan.`,
+  h1: `WAT Topics 2027: ${WAT_TOPIC_COUNT} Practice Topics, Essay Structure and Sample Essays`,
   answer:
-    "A WAT (written ability test) gives you a topic and a short, fixed time to write an essay; IIM Ahmedabad, IIM Calcutta and other IIMs hold one alongside the interview. Take a clear position early, support it with two or three reasoned points and examples, answer the other side, and conclude. Practise against the clock with the 40 topics below.",
-  cardDetail: "40 practice topics, essay structure and two worked essays",
-  updated: UPDATED_IIML,
+    `A WAT (written ability test) gives you a topic and a short, fixed time to write an essay; IIM Ahmedabad, IIM Calcutta and other IIMs hold one alongside the interview. Take a clear position early, support it with two or three reasoned points and examples, answer the other side, and conclude. Practise against the clock with the ${WAT_TOPIC_COUNT} topics below.`,
+  cardDetail: `${WAT_TOPIC_COUNT} practice topics, ${GD_TOPIC_COUNT} GD topics, essay structure and two worked essays`,
+  updated: UPDATED_WAT,
   takeaways: [
     `The written test carries real weight where it is published: ${IIMA_FINAL.awt}% at IIM Ahmedabad and ${IIMC_FINAL.wat} of 100 points at IIM Calcutta (2027-29). IIM Kozhikode has dropped its written test for this batch.`,
     "None of the policies we read states the time limit or word count, so practise to a range rather than one format.",
@@ -584,15 +619,17 @@ const watTopics: MbaGuide = {
       ],
     },
     {
-      h2: "Which topics should you practise? 40 WAT practice topics for 2027",
+      h2: `Which topics should you practise? ${WAT_TOPIC_COUNT} WAT practice topics for 2027`,
       paragraphs: [
         "These are practice topics written by ProCounsel, grouped by theme. They are not topics any IIM has announced or set for 2027. Each is phrased the way written-test prompts often are — a statement to agree or disagree with, or a question to weigh.",
+        "The themes follow what written tests and interviews commonly range over: the economy, business, technology and AI, society, policy and governance, ethics, and abstract prompts. Refreshed for the 2027 interview season in December 2026.",
       ],
       table: {
         caption: "WAT practice topics (ProCounsel practice set, not topics asked in 2027)",
         head: ["Theme", "Practice topic"],
         rows: WAT_TOPICS.map(([theme, topic]) => [theme, topic]),
       },
+      links: [{ to: MBA_PATHS.afterResultPack, label: "All these topics as a PDF: CAT 2026 after-result pack" }],
     },
     {
       h2: "What does a good WAT essay look like?",
@@ -638,9 +675,9 @@ const watTopics: MbaGuide = {
       h2: "How is a GD different from a WAT?",
       paragraphs: [
         "A group discussion (GD) is spoken and shared: a group discusses one topic while evaluators watch how each person contributes, listens and moves the discussion forward. A WAT is individual and written, and judges your argument on paper. Not every institute holds a GD; some use a group exercise, an extempore or a case instead, and the 2027-29 policies of IIM Ahmedabad and IIM Calcutta describe a written test and an interview rather than a GD.",
-        "If an institute that shortlists you holds a GD, practise with the same group twice a week. Some GD practice topics of ours:",
+        `If an institute that shortlists you holds a GD, practise with the same group twice a week. Here are ${GD_TOPIC_COUNT} GD practice topics written by ProCounsel — not topics any institute has announced or set:`,
       ],
-      bullets: GD_TOPICS,
+      bullets: [...GD_TOPICS],
       links: [
         { to: GDPI_PLAN_PATH, label: "How to prepare for a GD" },
         { to: INTERVIEW_HUB_PATH, label: "MBA interview preparation hub" },
