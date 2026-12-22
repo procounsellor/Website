@@ -347,6 +347,7 @@ export const COUNSELLING_EXAMS: CounsellingCategory[] = [
       { label: "JEE Main rank predictor", to: "/jee-rank-predictor" },
       { label: "JEE Main exam guide", to: "/exams/jee-main" },
       { label: "JEE Advanced exam guide", to: "/exams/jee-advanced" },
+      { label: "NIT cut-offs (JoSAA)", to: "/engineering-colleges" },
     ],
     cities: ["delhi", "mumbai", "pune", "bangalore", "kota"],
     priority: "core",

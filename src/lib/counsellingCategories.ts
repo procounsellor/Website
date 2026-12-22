@@ -98,6 +98,7 @@ export const COUNSELLING_CATEGORIES: CounsellingCategory[] = [
     tools: [
       { label: "JEE Rank Predictor", to: "/jee-rank-predictor" },
       { label: "JEE College Predictor", to: "/jee-college-predictor" },
+      { label: "NIT Cut-offs (JoSAA)", to: "/engineering-colleges" },
       { label: "MHT-CET College Predictor", to: "/mhtcet-college-predictor" },
       { label: "MHT-CET Option Form Filling", to: "/mhtcet-option-form-filling" },
     ],
@@ -303,6 +304,7 @@ export const COUNSELLING_CATEGORIES: CounsellingCategory[] = [
       { label: "NEET Cutoffs (Round-wise)", to: "/neet-cutoffs" },
       { label: "State NEET Counselling", to: "/neet-counselling" },
       { label: "MBBS Colleges in India", to: "/mbbs-colleges" },
+      { label: "AIIMS MBBS Cut-offs", to: "/medical-colleges" },
     ],
     cities: ["delhi", "mumbai", "bangalore", "pune", "lucknow"],
     priority: "core",

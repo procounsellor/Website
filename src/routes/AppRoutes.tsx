@@ -188,6 +188,11 @@ const DubaiCampusesHubPage = lazy(() => import('@/pages/campuses/DubaiCampusesHu
 const DubaiCampusPage = lazy(() => import('@/pages/campuses/DubaiCampusPage'));
 const LawCollegesHubPage = lazy(() => import('@/pages/law/LawCollegesHub'));
 const LawCollegePage = lazy(() => import('@/pages/law/LawCollegePage'));
+// NIT/IIT (JoSAA) and AIIMS (MCC) college profiles: src/lib/engMedCollegeRoutes.mjs
+const EngineeringCollegesHubPage = lazy(() => import('@/pages/eng-med/EngineeringCollegesHub'));
+const EngineeringCollegePage = lazy(() => import('@/pages/eng-med/EngineeringCollegePage'));
+const MedicalCollegesHubPage = lazy(() => import('@/pages/eng-med/MedicalCollegesHub'));
+const MedicalCollegePage = lazy(() => import('@/pages/eng-med/MedicalCollegePage'));
 const ClatCutoffPage = lazy(() => import('@/pages/law/ClatCutoffPage'));
 const FreeMockTestPage = lazy(() => import('@/pages/free-mocks/FreeMockTestPage'));
 const FreeMockTestsHub = lazy(() => import('@/pages/free-mocks/FreeMockTestsHub'));
@@ -383,6 +388,10 @@ export default function AppRoutes() {
                         <Route path='/dubai-colleges/:slug' element={<DubaiCampusPage />} />
                         <Route path='/law-colleges' element={<LawCollegesHubPage />} />
                         <Route path='/law-colleges/:slug' element={<LawCollegePage />} />
+                        <Route path='/engineering-colleges' element={<EngineeringCollegesHubPage />} />
+                        <Route path='/engineering-colleges/:slug' element={<EngineeringCollegePage />} />
+                        <Route path='/medical-colleges' element={<MedicalCollegesHubPage />} />
+                        <Route path='/medical-colleges/:slug' element={<MedicalCollegePage />} />
                         <Route path='/clat-cutoff' element={<ClatCutoffPage />} />
 
                         {/* Study abroad — lead-generation landing page (SEO + paid traffic) */}
