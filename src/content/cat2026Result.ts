@@ -45,7 +45,7 @@ export interface ResultMilestone {
 }
 
 /** Last time anyone checked the timeline against iimcat.ac.in (YYYY-MM-DD). */
-export const CAT_2026_RESULT_UPDATED = "2026-12-10";
+export const CAT_2026_RESULT_UPDATED = "2026-12-23";
 /** First publication of /cat-2026-result. Do not change. */
 export const CAT_2026_RESULT_PUBLISHED = "2026-12-07";
 export { RESULT_DECLARED_ON };

@@ -21,8 +21,10 @@ import {
 const { SEEN, TODAY } = vi.hoisted(() => ({ SEEN: "2026-12-23", TODAY: "2026-12-24" }));
 
 vi.mock("@/lib/catSeason", async (importOriginal) => {
-  const { withFinalKey } = await import("./catResultDayHarness");
-  return withFinalKey(await importOriginal(), SEEN);
+  // Pinned to the hours between the final key and the result (both 23 Dec 2026):
+  // the result switch is set too now; its state is tested in catResultDeclared.
+  const { withDeclared, withFinalKey } = await import("./catResultDayHarness");
+  return withDeclared(withFinalKey(await importOriginal(), SEEN), null);
 });
 vi.mock("@/lib/clientReady", async (importOriginal) => ({
   ...(await importOriginal<typeof import("@/lib/clientReady")>()),

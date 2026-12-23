@@ -1,6 +1,6 @@
 import type { CounsellingCategory } from "@/lib/counsellingCategories";
 import { ADMISSION_YEAR } from "@/lib/admissionYear";
-import { FINAL_KEY_SEEN_ON, catResultSentence } from "@/lib/catSeason";
+import { FINAL_KEY_SEEN_ON, RESULT_DECLARED_ON, catResultSentence } from "@/lib/catSeason";
 
 /**
  * Exam-specific counselling landing pages — `/mht-cet-counselling`,
@@ -910,7 +910,9 @@ export const COUNSELLING_EXAMS: CounsellingCategory[] = [
       "What to do after CAT 2026: answer key and result, IIM shortlists, CAP and JAP for some newer IIMs, WAT-PI preparation and choosing between offers. Free counselling call.",
     h1: "CAT Counselling 2026–27: What to Do After CAT, from Answer Key to Admission Offer",
     intro:
-      "CAT counselling is help with the decisions between the CAT exam and an MBA offer. CAT 2026 was held on 29 Nov 2026; check your score from the response sheet, apply where deadlines are still open and start WAT-PI preparation before the result. Most IIMs shortlist on their own; some newer IIMs use the common CAP and JAP processes.",
+      RESULT_DECLARED_ON
+        ? "CAT counselling is help with the decisions between the CAT exam and an MBA offer. CAT 2026 was held on 29 Nov 2026 and the result is out: download your scorecard from iimcat.ac.in, check which colleges your percentile clears, apply where deadlines are still open and prepare for WAT-PI now. Most IIMs shortlist on their own; some newer IIMs use the common CAP and JAP processes."
+        : "CAT counselling is help with the decisions between the CAT exam and an MBA offer. CAT 2026 was held on 29 Nov 2026; check your score from the response sheet, apply where deadlines are still open and start WAT-PI preparation before the result. Most IIMs shortlist on their own; some newer IIMs use the common CAP and JAP processes.",
     sections: [
       {
         heading: "What happens after CAT, from December to April",
@@ -952,9 +954,11 @@ export const COUNSELLING_EXAMS: CounsellingCategory[] = [
         ],
       },
       {
-        heading: "Prepare for WAT, GD and the interview before the result",
+        heading: RESULT_DECLARED_ON ? "Prepare for WAT, GD and the interview now" : "Prepare for WAT, GD and the interview before the result",
         paragraphs: [
-          "Calls can come within days of the result, so the weeks between CAT and the result are the best time to prepare. Waiting for a call before starting leaves very little time.",
+          RESULT_DECLARED_ON
+            ? "The result is out, and IIM calls can come within days of it, so start now. Waiting for a call before starting leaves very little time."
+            : "Calls can come within days of the result, so the weeks between CAT and the result are the best time to prepare. Waiting for a call before starting leaves very little time.",
         ],
         bullets: [
           "Your story: why an MBA, why now, and what you did in college or at work that shows it.",

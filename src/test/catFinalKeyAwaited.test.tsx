@@ -12,8 +12,9 @@ import { CLAIMS_FINAL_KEY, STALE_AFTER_FINAL_KEY, matching, renderRoute, seenTex
 const { TODAY } = vi.hoisted(() => ({ TODAY: "2026-12-24" }));
 
 vi.mock("@/lib/catSeason", async (importOriginal) => {
-  const { withFinalKey } = await import("./catResultDayHarness");
-  return withFinalKey(await importOriginal(), null);
+  // The result is pinned awaited too: this file is about the days before 23 Dec 2026.
+  const { withDeclared, withFinalKey } = await import("./catResultDayHarness");
+  return withDeclared(withFinalKey(await importOriginal(), null), null);
 });
 vi.mock("@/lib/clientReady", async (importOriginal) => ({
   ...(await importOriginal<typeof import("@/lib/clientReady")>()),

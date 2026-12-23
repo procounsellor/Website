@@ -58,7 +58,7 @@ const FAQS: Faq[] = [
   },
   {
     q: "How do I download the CAT 2026 scorecard?",
-    a: "Once the result is out, log in at iimcat.ac.in with your CAT user ID and password, open the scorecard from your candidate dashboard and save it as a PDF. The CAT 2026 bulletin says scorecards will be made accessible on the CAT website and candidates may also be told by SMS.",
+    a: (RESULT_DECLARED_ON ? "Log in" : "Once the result is out, log in") + " at iimcat.ac.in with your CAT user ID and password, open the scorecard from your candidate dashboard and save it as a PDF. The CAT 2026 bulletin says scorecards will be made accessible on the CAT website and candidates may also be told by SMS.",
   },
   {
     q: "How long is the CAT 2026 score valid?",
@@ -291,7 +291,7 @@ export default function Cat2026Result() {
               {[
                 ["Go to iimcat.ac.in", "The CAT 2026 bulletin says scorecards will be made accessible on the CAT website. Use only the official site."],
                 ["Log in", "Enter the CAT user ID and password you registered with. Forgotten password? Use the recovery option on the login page."],
-                ["Open the scorecard", "Open the scorecard link in your candidate dashboard once the result is declared."],
+                ["Open the scorecard", RESULT_DECLARED_ON ? "Open the scorecard link in your candidate dashboard." : "Open the scorecard link in your candidate dashboard once the result is declared."],
                 ["Save and print it", "Download the PDF, keep a copy in your email and print one for admission formalities."],
               ].map(([name, text], i) => (
                 <li key={name} className="rounded-2xl border border-slate-200 bg-white p-4">
