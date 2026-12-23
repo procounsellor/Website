@@ -28,7 +28,19 @@ import { MBA_EXAM_OVERVIEW } from "@/content/mbaExamsOverview";
 import { MBA_GUIDES } from "@/content/mbaGuides";
 import { GDPI_PLAN_PATH, IIMA_POLICY } from "@/content/mbaInterviewGuides";
 import { BUILD_DATE } from "@/lib/clientReady";
-import { CAT_2026_AFTER_EXAM, CAT_2026_OBJECTION_WINDOW, RESULT_DECLARED_ON, catHeld, catPhase, catResultClause, catResultSentence, type CatDateRow, catPageUpdated } from "@/lib/catSeason";
+import {
+  CAT_2026_AFTER_EXAM,
+  CAT_2026_OBJECTION_WINDOW,
+  RESULT_DECLARED_ON,
+  catHeld,
+  catPhase,
+  catResultClause,
+  catResultSentence,
+  type CatDateRow,
+  catPageUpdated,
+  finalKeyOut,
+  withFinalKeyDate,
+} from "@/lib/catSeason";
 import {
   ALL_COLLEGES,
   CAT_2026_KEY_DATES,
@@ -72,7 +84,9 @@ const TOP5 = NIRF?.rankings.slice(0, 5) ?? [];
 /** Pages are built daily, so "held" follows the build date (the prerender and the first render agree). */
 const HELD = catHeld(BUILD_DATE);
 /** The CAT-phase wording on this page changes with the date, so its updated date does too. */
-const UPDATED_ISO = catPageUpdated(BUILD_DATE, LAST_VERIFIED_ISO);
+/** THE FINAL KEY SWITCH (lib/catSeason), on the build day. */
+const FINAL_KEY = finalKeyOut(BUILD_DATE);
+const UPDATED_ISO = catPageUpdated(BUILD_DATE, withFinalKeyDate(BUILD_DATE, LAST_VERIFIED_ISO));
 const PHASE = catPhase(BUILD_DATE);
 const examDay = examDate ? examDate.value.split(",").slice(0, 2).join(",") : "late November";
 
@@ -151,7 +165,7 @@ const FAQS: Faq[] = [
     a: RESULT_DECLARED_ON
       ? `CAT ${CAT_LATEST.year} was held on ${examDate?.value ?? "29 Nov 2026"}. ${catResultSentence()} The score is used for admission to the 2027–29 MBA batch; CAT 2027 dates are not announced yet.`
       : HELD
-      ? `CAT ${CAT_LATEST.year} was held on ${examDate?.value ?? "29 Nov 2026"}. Response sheets and the provisional answer key were released on 3 Dec 2026 on iimcat.ac.in, with objections from ${CAT_2026_OBJECTION_WINDOW}; the final key and the result are awaited. No result date is announced: ${resultDate ? `the bulletin says the result is ${resultDate.value}` : "check iimcat.ac.in"}. The score is used for admission to the 2027–29 MBA batch; CAT 2027 dates are not announced yet.`
+      ? `CAT ${CAT_LATEST.year} was held on ${examDate?.value ?? "29 Nov 2026"}. Response sheets and the provisional answer key were released on 3 Dec 2026 on iimcat.ac.in, with objections from ${CAT_2026_OBJECTION_WINDOW}; ${FINAL_KEY ? "the final answer key is now out in the candidate login, and the result is awaited" : "the final key and the result are awaited"}. No result date is announced: ${resultDate ? `the bulletin says the result is ${resultDate.value}` : "check iimcat.ac.in"}. The score is used for admission to the 2027–29 MBA batch; CAT 2027 dates are not announced yet.`
       : `CAT ${CAT_LATEST.year} is on ${examDate?.value ?? "the date in the official bulletin"}. ${resultDate ? `The bulletin says the result is ${resultDate.value}.` : ""} The score is used for admission to the 2027–29 MBA batch.`,
   },
   {
@@ -235,7 +249,12 @@ export default function MbaAdmissionGuide() {
               </h2>
               <p className="mt-1.5 max-w-3xl text-[14px] leading-7 text-slate-700">
                 CAT {CAT_LATEST.year} is done. The provisional answer key and your response sheet are on iimcat.ac.in
-                {PHASE === "resultAwaited" ? "; the objection window has closed" : `; objections run ${CAT_2026_OBJECTION_WINDOW}`}.
+                {PHASE === "resultAwaited"
+                  ? FINAL_KEY
+                    ? "; the objection window has closed and the final answer key is now out in the same login"
+                    : "; the objection window has closed"
+                  : `; objections run ${CAT_2026_OBJECTION_WINDOW}`}
+                .
                 The result is awaited, and interview calls come after it, so use these weeks well:
               </p>
               <ul className="mt-3 grid gap-2 text-[14px] sm:grid-cols-2">

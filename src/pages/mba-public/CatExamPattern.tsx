@@ -48,7 +48,20 @@ import { ExamTabNav, type ExamTab } from "@/components/mba-public/ExamSections";
 import { LeadHooks } from "@/components/mba-public/LeadHooks";
 import { officialBrochure } from "@/lib/mbaCollegeText";
 import { BUILD_DATE } from "@/lib/clientReady";
-import { CAT_2026_AFTER_EXAM, CAT_2026_OBJECTION_WINDOW, catHeld, catPageUpdated, catPhase, catResultSentence, CAT_2026_DATES, RESULT_DECLARED_ON } from "@/lib/catSeason";
+import {
+  CAT_2026_AFTER_EXAM,
+  CAT_2026_OBJECTION_WINDOW,
+  catFinalKeySentence,
+  catHeld,
+  catPageUpdated,
+  catPhase,
+  catResultSentence,
+  CAT_2026_DATES,
+  finalKeyOut,
+  FINAL_KEY_SEEN_ON,
+  RESULT_DECLARED_ON,
+  withFinalKeyDate,
+} from "@/lib/catSeason";
 
 /** The CAT pages, as one row: this page's sections, then the CAT tools and data pages that are live. */
 const CAT_TABS: ExamTab[] = [
@@ -99,7 +112,9 @@ const sameDuration = CAT_LATEST.sections.every((s) => s.durationMinutes === perS
 const HELD = catHeld(BUILD_DATE);
 const PHASE = catPhase(BUILD_DATE);
 /** The CAT-phase wording on this page changes with the date, so its updated date does too. */
-const UPDATED_ISO = catPageUpdated(BUILD_DATE, LAST_VERIFIED_ISO);
+/** THE FINAL KEY SWITCH (lib/catSeason), on the build day. */
+const FINAL_KEY = finalKeyOut(BUILD_DATE) && FINAL_KEY_SEEN_ON ? FINAL_KEY_SEEN_ON : null;
+const UPDATED_ISO = catPageUpdated(BUILD_DATE, withFinalKeyDate(BUILD_DATE, LAST_VERIFIED_ISO));
 const examDay = examDate ? examDate.value.split(",").slice(0, 2).join(",") : "";
 /** Official dates in order: before the exam, the exam, after it (CAT Centre announcements), the result, score validity. */
 const DATE_ROWS = [
@@ -137,7 +152,9 @@ const FAQS: Faq[] = [
     a: RESULT_DECLARED_ON
       ? `${catResultSentence()} Before it came the response sheets and provisional answer key (released 3 Dec 2026), the objection window (${CAT_2026_OBJECTION_WINDOW}) and the final answer key.`
       : resultDate
-      ? `No date is announced. The CAT ${YEAR} Information Bulletin says the result is ${resultDate.value}. Before it come the response sheets and provisional answer key (released 3 Dec 2026), the objection window (${CAT_2026_OBJECTION_WINDOW}) and the final answer key.`
+      ? FINAL_KEY
+        ? `No date is announced. The CAT ${YEAR} Information Bulletin says the result is ${resultDate.value}. The steps before it are done: the response sheets and provisional answer key (released 3 Dec 2026), the objection window (${CAT_2026_OBJECTION_WINDOW}) and the final answer key, now out in the candidate login (seen on iimcat.ac.in on ${formatDay(FINAL_KEY)}).`
+        : `No date is announced. The CAT ${YEAR} Information Bulletin says the result is ${resultDate.value}. Before it come the response sheets and provisional answer key (released 3 Dec 2026), the objection window (${CAT_2026_OBJECTION_WINDOW}) and the final answer key.`
       : "No result date has been published.",
   },
   ...(HELD
@@ -191,7 +208,7 @@ export default function CatExamPattern() {
                 response sheets on {formatDay(CAT_2026_DATES.keyReleased)}; objections {PHASE === "objections" ? `are open, ${CAT_2026_OBJECTION_WINDOW}` : `closed on ${formatDay(CAT_2026_DATES.objectionsClose)}`}.{" "}
                 {PHASE === "selection"
                   ? (RESULT_DECLARED_ON ? catResultSentence() : "The bulletin said the result would come by the first week of January 2027; scorecards are on iimcat.ac.in.")
-                  : "The result is not declared yet; the bulletin says it is likely by the first week of January 2027."}{" "}
+                  : `${FINAL_KEY ? `${catFinalKeySentence(BUILD_DATE)} ` : ""}The result is not declared yet; the bulletin says it is likely by the first week of January 2027.`}{" "}
                 It was a {CAT_LATEST.totalDurationMinutes}-minute computer-based test with {CAT_LATEST.sections.length} sections
                 ({sectionOrder}){sameDuration ? `, ${perSection} minutes each` : ""}. CAT {YEAR + 1} dates are not announced yet.
               </p>

@@ -1,5 +1,5 @@
 import { BUILD_DATE } from "@/lib/clientReady";
-import { CAT_2026_OBJECTION_WINDOW, RESULT_DECLARED_ON, catPhase, catResultSentence } from "@/lib/catSeason";
+import { CAT_2026_OBJECTION_WINDOW, RESULT_DECLARED_ON, catFinalKeySentence, catPhase, catResultSentence, finalKeyOut } from "@/lib/catSeason";
 
 /**
  * Everything the home page says about MBA, NEET and JEE lives here, so the
@@ -235,7 +235,9 @@ export function catWhenAnswer(today: string = BUILD_DATE): string {
     case "objections":
       return `${held} Response sheets and the provisional answer key were released on 3 Dec 2026 on ${host}; objections to the key can be raised from ${CAT_2026_OBJECTION_WINDOW}. The final key and the result are awaited. ${result} CAT 2027 dates are not announced yet.`;
     case "resultAwaited":
-      return `${held} The answer key objection window closed on 10 Dec 2026; the final key and the result are awaited. ${result} CAT 2027 dates are not announced yet.`;
+      return finalKeyOut(today)
+        ? `${held} The answer key objection window closed on 10 Dec 2026. ${catFinalKeySentence(today)} ${result} CAT 2027 dates are not announced yet.`
+        : `${held} The answer key objection window closed on 10 Dec 2026; the final key and the result are awaited. ${result} CAT 2027 dates are not announced yet.`;
     default:
       return `${held} ${RESULT_DECLARED_ON ? result : `The result and scorecards are published in the candidate login on ${host}.`} CAT 2027 dates are not announced yet.`;
   }

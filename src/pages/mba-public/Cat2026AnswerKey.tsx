@@ -46,7 +46,16 @@ import {
 } from "@/content/cat2026AnswerKey";
 import PartnerCollegesWidget from "@/components/mba-public/PartnerCollegesWidget";
 import { BUILD_DATE } from "@/lib/clientReady";
-import { CAT_2026_OBJECTION_WINDOW, RESULT_DECLARED_ON, catPageUpdated, catPhase, catResultSentence } from "@/lib/catSeason";
+import {
+  CAT_2026_OBJECTION_WINDOW,
+  FINAL_KEY_SEEN_ON,
+  RESULT_DECLARED_ON,
+  catPageUpdated,
+  catPhase,
+  catResultSentence,
+  finalKeyOut,
+  withFinalKeyDate,
+} from "@/lib/catSeason";
 import { PERCENTILE_ANCHORS, TOTAL_MAX } from "@/lib/catPercentile";
 
 const P99 = PERCENTILE_ANCHORS.find((a) => a.percentile === 99)!;
@@ -58,11 +67,17 @@ const TITLE = "CAT 2026 Answer Key: Official & Memory-Based";
 const PHASE = catPhase(BUILD_DATE);
 /** Objections closed on 10 Dec 2026; every "raise an objection" line must say so after that. */
 const OBJECTIONS_CLOSED = PHASE === "resultAwaited" || PHASE === "selection";
-const DESCRIPTION = OBJECTIONS_CLOSED
+/** THE FINAL KEY SWITCH (lib/catSeason): the day the final key was seen on iimcat.ac.in, once the build day has reached it. */
+const FINAL_KEY = finalKeyOut(BUILD_DATE) ? FINAL_KEY_SEEN_ON : null;
+/** "seen on the official site on 23 Dec 2026": the site gives no release date, so never call it one. */
+const FINAL_KEY_SEEN = FINAL_KEY ? `seen on the official site on ${formatDay(FINAL_KEY)}` : "";
+const DESCRIPTION = FINAL_KEY
+  ? "CAT 2026 answer key: the official final key is out in the iimcat.ac.in login. Provisional key, memory-based questions with solutions and slot analysis."
+  : OBJECTIONS_CLOSED
   ? "CAT 2026 answer key: official provisional key (objections closed 10 Dec), final key status, memory-based questions with solutions and slot analysis."
   : "CAT 2026 answer key: official provisional key and objection window (8–10 Dec), memory-based questions with solutions, slot analysis and your score.";
-/** The later of the key's last edit and the day the phase copy last changed. */
-const UPDATED_ISO = catPageUpdated(BUILD_DATE, KEY_UPDATED_ISO) ?? KEY_UPDATED_ISO;
+/** The later of the key's last edit, the day the final key was seen and the day the phase copy last changed. */
+const UPDATED_ISO = catPageUpdated(BUILD_DATE, withFinalKeyDate(BUILD_DATE, KEY_UPDATED_ISO)) ?? KEY_UPDATED_ISO;
 const UPDATED = UPDATED_ISO === KEY_UPDATED_ISO ? KEY_UPDATED : formatDay(UPDATED_ISO);
 const OBJECTIONS_STATUS =
   PHASE === "objections"
@@ -84,14 +99,19 @@ const LEAD_OBJECTIONS =
     : PHASE === "selection"
       ? `Objections closed on 10 Dec 2026. ${RESULT_DECLARED_ON ? catResultSentence() : "The bulletin said the result would come by the first week of January 2027; scorecards are on iimcat.ac.in."}`
       : PHASE === "resultAwaited"
-        ? "Objections closed on 10 Dec 2026 (11:55 PM). The final key and the result are awaited, likely by the first week of January 2027 per the bulletin."
+        ? FINAL_KEY
+          ? "Objections closed on 10 Dec 2026 (11:55 PM) and were reviewed. The result is awaited, likely by the first week of January 2027 per the bulletin."
+          : "Objections closed on 10 Dec 2026 (11:55 PM). The final key and the result are awaited, likely by the first week of January 2027 per the bulletin."
         : `Objections: ${CAT_2026_OBJECTION_WINDOW}.`;
 
 /** The official key's status, one row per step. Dates are the CAT Centre's announcements on iimcat.ac.in. */
 const OFFICIAL_STATUS: { step: string; status: string }[] = [
   { step: "Response sheets and provisional answer key", status: "Released on 3 Dec 2026 in the candidate login" },
   { step: "Objection window", status: OBJECTIONS_STATUS },
-  { step: "Final answer key", status: "Awaited; published after objections are reviewed" },
+  {
+    step: "Final answer key",
+    status: FINAL_KEY ? `Out in the candidate login on iimcat.ac.in (${FINAL_KEY_SEEN})` : "Awaited; published after objections are reviewed",
+  },
   { step: "CAT 2026 result", status: RESULT_STATUS },
 ];
 
@@ -101,8 +121,9 @@ const SECTION_NAME: Record<CatSection, string> = {
   QA: "Quantitative Ability",
 };
 
-const ALERT_TEXT =
-  "Hi ProCounsel, I took CAT 2026. Please send me the official answer key and result updates, and help me with my expected percentile and IIM calls.";
+const ALERT_TEXT = FINAL_KEY
+  ? "Hi ProCounsel, I took CAT 2026. Please send me CAT 2026 result and IIM shortlist updates, and help me with my expected percentile and IIM calls."
+  : "Hi ProCounsel, I took CAT 2026. Please send me the official answer key and result updates, and help me with my expected percentile and IIM calls.";
 
 const FAQS: Faq[] = [
   {
@@ -111,7 +132,9 @@ const FAQS: Faq[] = [
   },
   {
     q: "Has the official CAT 2026 answer key been released?",
-    a: OBJECTIONS_CLOSED
+    a: FINAL_KEY
+      ? `Yes. The final answer key is out in the candidate login on iimcat.ac.in (${FINAL_KEY_SEEN}), after the objections were reviewed; the CAT Centre has not given a release date. The provisional key came with candidates' response sheets on 3 Dec 2026, and the objection window ran ${CAT_2026_OBJECTION_WINDOW}. The result comes next.`
+      : OBJECTIONS_CLOSED
       ? `Yes, the provisional one. The CAT Centre released candidates' response sheets with the provisional answer key on 3 Dec 2026 on iimcat.ac.in. The objection window ran ${CAT_2026_OBJECTION_WINDOW} and is now closed. The final answer key comes after the objections are reviewed; the result follows it.`
       : `Yes, the provisional one. The CAT Centre released candidates' response sheets with the provisional answer key on 3 Dec 2026 on iimcat.ac.in, and objections to the key can be raised from ${CAT_2026_OBJECTION_WINDOW}. The final answer key comes after the objections are reviewed and has not been released yet; the result follows it.`,
   },
@@ -119,7 +142,9 @@ const FAQS: Faq[] = [
     q: OBJECTIONS_CLOSED
       ? "Can I still raise an objection to the CAT 2026 answer key?"
       : "How do I raise an objection to the CAT 2026 answer key?",
-    a: OBJECTIONS_CLOSED
+    a: FINAL_KEY
+      ? `No. The objection window ran ${CAT_2026_OBJECTION_WINDOW} and has closed; no new objections are accepted. The objections received were reviewed and the final answer key is now out in your iimcat.ac.in login; scores are calculated from that final key.`
+      : OBJECTIONS_CLOSED
       ? `No. The objection window ran ${CAT_2026_OBJECTION_WINDOW} and has closed; no new objections are accepted. The IIMs review the objections received and publish the final answer key, and scores are calculated from that final key.`
       : `Log in at iimcat.ac.in with your CAT user ID and password during the objection window (${CAT_2026_OBJECTION_WINDOW}), open the answer key objection link, choose the question by its question ID, explain why the key is wrong and pay the fee shown on the form for each question. Check the exact closing time in your login: the window closes on time.`,
   },
@@ -264,11 +289,23 @@ export default function Cat2026AnswerKey() {
           answer={
             // Status first: "is the CAT answer key out?" is the question this page is found for.
             <p>
-              The official provisional CAT 2026 answer key is out: the CAT Centre released it with each candidate&rsquo;s response
-              sheet on 3 Dec 2026 at{" "}
-              <a href={CAT_EXAM.officialUrl} target="_blank" rel="noopener noreferrer" className="font-medium text-[#2F43F2] underline">
-                iimcat.ac.in
-              </a>
+              {FINAL_KEY ? (
+                <>
+                  The official CAT 2026 final answer key is out in the candidate login on{" "}
+                  <a href={CAT_EXAM.officialUrl} target="_blank" rel="noopener noreferrer" className="font-medium text-[#2F43F2] underline">
+                    iimcat.ac.in
+                  </a>{" "}
+                  ({FINAL_KEY_SEEN}). The provisional key came with each candidate&rsquo;s response sheet on 3 Dec 2026
+                </>
+              ) : (
+                <>
+                  The official provisional CAT 2026 answer key is out: the CAT Centre released it with each candidate&rsquo;s
+                  response sheet on 3 Dec 2026 at{" "}
+                  <a href={CAT_EXAM.officialUrl} target="_blank" rel="noopener noreferrer" className="font-medium text-[#2F43F2] underline">
+                    iimcat.ac.in
+                  </a>
+                </>
+              )}
               . {LEAD_OBJECTIONS} Below: {SLOT_1_QUESTIONS.length} questions recalled from the exam ({qaCount} Quant and 2
               VARC), with answers and step-by-step solutions on a free login, and section-wise analysis of all 3 slots.
             </p>
@@ -340,6 +377,7 @@ export default function Cat2026AnswerKey() {
             <p className="mt-2 text-[12px] text-slate-500">
               Dates as announced by the CAT Centre on iimcat.ac.in, which we cannot check automatically: confirm the exact
               times in your candidate login.
+              {FINAL_KEY && " The CAT Centre gave no release date for the final answer key; the date shown is the day we saw it on the official site."}
             </p>
             <h3 className="mb-2 mt-6 font-[Poppins] text-[16px] font-semibold">How to check your responses against the official key</h3>
             <ol className="list-decimal space-y-1.5 pl-5 text-[14px] leading-7 text-slate-700">
@@ -351,15 +389,32 @@ export default function Cat2026AnswerKey() {
               <li>
                 Save a PDF copy of the response sheet, then work out your score from it (steps below).
               </li>
+              {FINAL_KEY && (
+                <li>
+                  Open the final answer key in the same login and check whether the key changed for any question you
+                  answered. Rescore any such question with the final key.
+                </li>
+              )}
             </ol>
             {OBJECTIONS_CLOSED ? (
               <>
-                <h3 className="mb-2 mt-6 font-[Poppins] text-[16px] font-semibold">Objections are closed</h3>
-                <p className="text-[14px] leading-7 text-slate-700">
-                  The objection window ran {CAT_2026_OBJECTION_WINDOW} and no new objections are accepted. The IIMs review
-                  the objections received and publish the final answer key; your CAT score is calculated from that final
-                  key, so recalculate once it is out.
-                </p>
+                <h3 className="mb-2 mt-6 font-[Poppins] text-[16px] font-semibold">
+                  {FINAL_KEY ? "Objections are closed and the final key is out" : "Objections are closed"}
+                </h3>
+                {FINAL_KEY ? (
+                  <p className="text-[14px] leading-7 text-slate-700">
+                    The objection window ran {CAT_2026_OBJECTION_WINDOW} and no new objections are accepted. The objections
+                    received were reviewed and the final answer key is now out in your iimcat.ac.in login ({FINAL_KEY_SEEN}).
+                    Your CAT score is calculated from the final key, so recalculate if the key changed for any question you
+                    answered.
+                  </p>
+                ) : (
+                  <p className="text-[14px] leading-7 text-slate-700">
+                    The objection window ran {CAT_2026_OBJECTION_WINDOW} and no new objections are accepted. The IIMs review
+                    the objections received and publish the final answer key; your CAT score is calculated from that final
+                    key, so recalculate once it is out.
+                  </p>
+                )}
               </>
             ) : (
               <>
@@ -503,10 +558,13 @@ export default function Cat2026AnswerKey() {
               <div className="flex items-start gap-3">
                 <BellRing className="mt-1 h-5 w-5 shrink-0 text-[#2F43F2]" aria-hidden />
                 <div>
-                  <h2 className="font-[Poppins] text-[17px] font-semibold">Don&rsquo;t miss the final key and the result</h2>
+                  <h2 className="font-[Poppins] text-[17px] font-semibold">
+                    {FINAL_KEY ? "Don’t miss the result and IIM shortlists" : "Don’t miss the final key and the result"}
+                  </h2>
                   <p className="mt-1 text-[14px] leading-6 text-slate-700">
-                    Get a WhatsApp message when the CAT Centre releases the final answer key and the result, with help
-                    reading your score.
+                    {FINAL_KEY
+                      ? "Get a WhatsApp message when the CAT Centre declares the result and when IIMs post their interview shortlists, with help reading your score."
+                      : "Get a WhatsApp message when the CAT Centre releases the final answer key and the result, with help reading your score."}
                   </p>
                 </div>
               </div>

@@ -10,6 +10,8 @@ import { bucket, trackEvent } from "@/lib/analytics";
 import { describeRange, percentileRange, type PredictorSection } from "@/lib/catPercentile";
 import { whatsappShareUrl } from "@/lib/catScore";
 import { MBA_PATHS } from "@/lib/mbaRoutes.mjs";
+import { BUILD_DATE } from "@/lib/clientReady";
+import { finalKeyOut } from "@/lib/catSeason";
 import { absoluteUrl } from "@/lib/siteUrl.mjs";
 import { scoreSheetLink, sheetLinkProblem, type QStatus, type SheetScore } from "@/lib/catResponseSheet";
 
@@ -260,8 +262,11 @@ export default function ResponseSheetScorer({ year, resultDate }: { year: number
                   </tbody>
                 </TableWrap>
                 <p className="mt-2 text-[12.5px] leading-5 text-slate-500">
-                  Scored against the provisional answer key in your response sheet. The final key can change after
-                  objections. Estimated percentiles use CAT 2024–25 scorecard data (see the{" "}
+                  Scored against the provisional answer key in your response sheet.{" "}
+                  {finalKeyOut(BUILD_DATE)
+                    ? "The final answer key is now out on iimcat.ac.in: open it in your CAT login and check whether the key changed for any of your answers after objections, then rescore those questions."
+                    : "The final key can change after objections."}{" "}
+                  Estimated percentiles use CAT 2024–25 scorecard data (see the{" "}
                   <Link to={MBA_PATHS.percentilePredictor} className="underline">
                     percentile predictor
                   </Link>

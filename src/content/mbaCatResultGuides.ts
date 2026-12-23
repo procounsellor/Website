@@ -1,10 +1,10 @@
 import type { OfficialSource, Source } from "@/api/mba";
 import type { MbaGuide } from "@/content/mbaGuides";
-import { CAT_2026_KEY_DATES, CAT_EXAM, CAT_MARKING_SOURCE } from "@/lib/mbaPublic";
+import { CAT_2026_KEY_DATES, CAT_EXAM, CAT_MARKING_SOURCE, formatDay } from "@/lib/mbaPublic";
 import { PERCENTILE_ANCHORS } from "@/lib/catPercentile";
 import { MBA_PATHS, examPath } from "@/lib/mbaRoutes.mjs";
 import { BUILD_DATE } from "@/lib/clientReady";
-import { RESULT_DECLARED_ON, catPageUpdated, catPhase, catResultSentence } from "@/lib/catSeason";
+import { FINAL_KEY_SEEN_ON, RESULT_DECLARED_ON, catPageUpdated, catPhase, catResultSentence, finalKeyOut, withFinalKeyDate } from "@/lib/catSeason";
 
 /**
  * Post-CAT guides: the response sheet, answer key objections and what comes
@@ -18,8 +18,10 @@ const CONTENT_UPDATED = "2026-12-03";
 const PHASE = catPhase(BUILD_DATE);
 /** True once the 8–10 Dec 2026 objection window is over. */
 const OBJECTIONS_CLOSED = PHASE === "resultAwaited" || PHASE === "selection";
-/** The day the phase wording last changed, when that is later than the content review. */
-const UPDATED = catPageUpdated(BUILD_DATE, CONTENT_UPDATED) ?? CONTENT_UPDATED;
+/** THE FINAL KEY SWITCH (lib/catSeason): the final answer key is out on iimcat.ac.in. */
+const FINAL_KEY = finalKeyOut(BUILD_DATE);
+/** The day the phase or final-key wording last changed, when that is later than the content review. */
+const UPDATED = catPageUpdated(BUILD_DATE, withFinalKeyDate(BUILD_DATE, CONTENT_UPDATED)) ?? CONTENT_UPDATED;
 const SCORE_CALCULATOR = "/cat-score-calculator";
 
 const bulletin = CAT_2026_KEY_DATES.find((d) => d.label === "Admit card download")?.source;
@@ -55,7 +57,9 @@ export const CAT_RESULT_GUIDES: MbaGuide[] = [
     answer:
       `The CAT 2026 response sheet shows every question you were given, the answer you marked and the provisional answer key. The CAT Centre released it on 3 December 2026 on iimcat.ac.in. Download it with your CAT login, paste its link into a score calculator for your exact score${
         OBJECTIONS_CLOSED
-          ? `. The objection window ran from 8 to 10 December and is closed; the final key follows. ${catResultSentence()}`
+          ? `. The objection window ran from 8 to 10 December and is closed; ${
+              FINAL_KEY ? "the final answer key is now out in your iimcat.ac.in login, so recheck your score against it" : "the final key follows"
+            }. ${catResultSentence()}`
           : ", and raise objections in the window from 8 to 10 December if a key looks wrong."
       }`,
     cardDetail: OBJECTIONS_CLOSED
@@ -72,7 +76,9 @@ export const CAT_RESULT_GUIDES: MbaGuide[] = [
       "Download it from iimcat.ac.in with your CAT user ID and password; save a PDF copy straight away.",
       "Scoring: +3 for a correct answer, −1 for a wrong MCQ, 0 for a wrong TITA or an unanswered question.",
       OBJECTIONS_CLOSED
-        ? "Objections to the provisional key ran from 8 to 10 December 2026 and are closed; the final key comes with the result."
+        ? FINAL_KEY
+          ? "Objections to the provisional key ran from 8 to 10 December 2026 and are closed; the final answer key is out in your iimcat.ac.in login."
+          : "Objections to the provisional key ran from 8 to 10 December 2026 and are closed; the final key comes with the result."
         : "Objections to the provisional key: 8 to 10 December 2026, as announced on iimcat.ac.in.",
     ],
     sections: [
@@ -88,7 +94,7 @@ export const CAT_RESULT_GUIDES: MbaGuide[] = [
             examDay ? ["CAT 2026 exam", examDay.value] : null,
             ["Response sheet and provisional answer key", "3 December 2026"],
             ["Objection window for the answer key", OBJECTIONS_CLOSED ? "8 to 10 December 2026 (closed)" : "8 to 10 December 2026"],
-            ["Final answer key", "After objections are reviewed"],
+            ["Final answer key", FINAL_KEY && FINAL_KEY_SEEN_ON ? `Out in the candidate login (seen on iimcat.ac.in on ${formatDay(FINAL_KEY_SEEN_ON)})` : "After objections are reviewed"],
             result ? ["Result", RESULT_DECLARED_ON ? result.value : "Likely by the first week of January 2027 (CAT 2026 bulletin)"] : null,
           ]),
         },
@@ -171,7 +177,9 @@ export const CAT_RESULT_GUIDES: MbaGuide[] = [
         ? {
             h2: "Can you still object to the CAT 2026 answer key?",
             paragraphs: [
-              "No. The objection window ran from 8 to 10 December 2026 and has closed; no new objections are accepted. The IIMs review the objections they received, fix the final answer key and use it for the result. If a question's key changes, every candidate's score for that question is recalculated, so recheck your score with the final key once it is out.",
+              FINAL_KEY
+                ? "No. The objection window ran from 8 to 10 December 2026 and has closed; no new objections are accepted. The IIMs reviewed the objections they received and the final answer key is now out in your iimcat.ac.in login; it is used for the result. If a question's key changed, every candidate's score for that question is recalculated, so check whether any of your answers' keys changed and recheck your score with the final key."
+                : "No. The objection window ran from 8 to 10 December 2026 and has closed; no new objections are accepted. The IIMs review the objections they received, fix the final answer key and use it for the result. If a question's key changes, every candidate's score for that question is recalculated, so recheck your score with the final key once it is out.",
             ],
           }
         : {
@@ -190,9 +198,11 @@ export const CAT_RESULT_GUIDES: MbaGuide[] = [
       {
         h2: "What happens after the response sheet?",
         bullets: [
-          OBJECTIONS_CLOSED
-            ? "The objections received are reviewed and the final answer key is fixed."
-            : "Objections are reviewed and the final answer key is fixed.",
+          FINAL_KEY
+            ? "The objections received were reviewed and the final answer key is out in your iimcat.ac.in login: recheck your score against it."
+            : OBJECTIONS_CLOSED
+              ? "The objections received are reviewed and the final answer key is fixed."
+              : "Objections are reviewed and the final answer key is fixed.",
           "Scores are normalised across the three slots, so your scaled score can differ from the raw score on your sheet.",
           `The result and percentiles come out. ${catResultSentence()}`,
           "IIMs and other CAT colleges then shortlist for WAT, GD and PI rounds using percentiles, sectional minimums and academic profile.",
@@ -208,7 +218,7 @@ export const CAT_RESULT_GUIDES: MbaGuide[] = [
     faqs: [
       {
         q: "Is the CAT response sheet the same as the answer key?",
-        a: "Not quite. The response sheet is your personal record of the questions you got and the answers you marked; the CAT Centre's provisional answer key is shown on it, with the correct option ticked. The final answer key comes after objections.",
+        a: `Not quite. The response sheet is your personal record of the questions you got and the answers you marked; the CAT Centre's provisional answer key is shown on it, with the correct option ticked. ${FINAL_KEY ? "The final answer key, published after objections, is now out in your iimcat.ac.in login." : "The final answer key comes after objections."}`,
       },
       {
         q: "How do I download the CAT 2026 response sheet as a PDF?",

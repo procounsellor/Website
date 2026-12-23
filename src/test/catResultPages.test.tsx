@@ -11,6 +11,8 @@ import { MBA_SNAPSHOT } from "@/data/mbaSnapshot";
 import { MBA_PATHS, mbaPublishedRoutes } from "@/lib/mbaRoutes.mjs";
 import { STATIC_ROUTES, routeToChangeFreq } from "../../scripts/site-routes.mjs";
 import { CAT_2026_TIMELINE, milestoneStatus } from "@/content/cat2026Result";
+import { FINAL_KEY_SEEN_ON } from "@/lib/catSeason";
+import { formatDay } from "@/lib/mbaPublic";
 import { IIM_SHORTLIST_ROWS, OTHER_SHORTLIST_ROWS, shortlistFormat } from "@/content/iimShortlists2027";
 import { compositeFor } from "@/lib/iimCallPredictor";
 
@@ -129,7 +131,8 @@ describe("/cat-2026-result", () => {
   it("every milestone cites a source and no future step claims a made-up date", () => {
     for (const m of CAT_2026_TIMELINE) {
       expect(m.source.url, m.id).toMatch(/^https:\/\//);
-      if (m.id === "final-key") expect(m.when).toBe("Not announced");
+      // The final key follows THE FINAL KEY SWITCH: the day it was seen on iimcat.ac.in, never a release date.
+      if (m.id === "final-key") expect(m.when).toBe(FINAL_KEY_SEEN_ON ? `Out; seen on iimcat.ac.in on ${formatDay(FINAL_KEY_SEEN_ON)}` : "Not announced");
     }
   });
 });

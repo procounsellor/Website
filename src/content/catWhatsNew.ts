@@ -4,9 +4,11 @@ import {
   CAT_2026_DATES,
   CAT_2026_OBJECTION_WINDOW,
   CAT_2026_WEBSITE,
+  FINAL_KEY_SEEN_ON,
   RESULT_DECLARED_ON,
   catPhase,
   catResultSentence,
+  finalKeyOut,
 } from "@/lib/catSeason";
 import { CAT_2026_KEY_DATES, CAT_PATTERN_PATH, LATEST_POLICY_BATCH, PREVIOUS_POLICY_BATCH, catYearForBatch, isPublished, joinNames } from "@/lib/mbaPublic";
 import { MBA_PATHS } from "@/lib/mbaRoutes.mjs";
@@ -28,6 +30,10 @@ import { INSTITUTE_CHANGES, PUBLISHED_CHANGES, changesInState } from "@/lib/catP
  * The result entry follows THE RESULT SWITCH (RESULT_DECLARED_ON in
  * lib/catSeason): awaited, it quotes the bulletin and is pinned first; once the
  * date is set it becomes a dated "declared" entry.
+ *
+ * The final key entry follows THE FINAL KEY SWITCH (FINAL_KEY_SEEN_ON): it is
+ * dated the day the key was seen on iimcat.ac.in ("Checked"), never a release
+ * date, which the CAT Centre did not give.
  */
 
 const CHANGES_PATH = MBA_PATHS.admissionChanges;
@@ -97,6 +103,19 @@ function policyEntries(): CatWhatsNewEntry[] {
   return out;
 }
 
+/** The CAT 2026 final answer key, once FINAL_KEY_SEEN_ON is set and `today` has reached it. */
+export function catFinalKeyEntry(today: string, seen: string | null = FINAL_KEY_SEEN_ON): CatWhatsNewEntry | null {
+  if (!seen || !finalKeyOut(today, seen)) return null;
+  return {
+    id: "cat-final-key",
+    date: seen,
+    dateKind: "checked",
+    text: "CAT 2026 final answer key available on iimcat.ac.in (candidate login).",
+    href: MBA_PATHS.answerKey,
+    source: { kind: "official", title: "CAT 2026 official website (iimcat.ac.in): candidate login, final answer key", url: "https://iimcat.ac.in", year: 2026, retrievedAt: seen },
+  };
+}
+
 /** The fixed, dated CAT and XAT entries. */
 function examEntries(today: string): CatWhatsNewEntry[] {
   const exam = keyDate("Exam date");
@@ -145,8 +164,13 @@ function examEntries(today: string): CatWhatsNewEntry[] {
 }
 
 /** Every entry, the pinned one first and then newest first. */
-export function catWhatsNew(today: string, declared: string | null = RESULT_DECLARED_ON): CatWhatsNewEntry[] {
-  const all = [catResultEntry(today, declared), ...policyEntries(), ...examEntries(today)];
+export function catWhatsNew(
+  today: string,
+  declared: string | null = RESULT_DECLARED_ON,
+  finalKeySeen: string | null = FINAL_KEY_SEEN_ON,
+): CatWhatsNewEntry[] {
+  const finalKey = catFinalKeyEntry(today, finalKeySeen);
+  const all = [catResultEntry(today, declared), ...(finalKey ? [finalKey] : []), ...policyEntries(), ...examEntries(today)];
   const pinned = all.filter((e) => e.pinned);
   const rest = all.filter((e) => !e.pinned).sort((a, b) => b.date.localeCompare(a.date) || a.id.localeCompare(b.id));
   return [...pinned, ...rest];

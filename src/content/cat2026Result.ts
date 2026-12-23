@@ -1,5 +1,5 @@
 import type { Source } from "@/api/mba";
-import { RESULT_DECLARED_ON } from "@/lib/catSeason";
+import { FINAL_KEY_SEEN_ON, RESULT_DECLARED_ON } from "@/lib/catSeason";
 import { CAT_2026_KEY_DATES, formatDay } from "@/lib/mbaPublic";
 import { MBA_PATHS } from "@/lib/mbaRoutes.mjs";
 
@@ -13,6 +13,8 @@ import { MBA_PATHS } from "@/lib/mbaRoutes.mjs";
  *      out (YYYY-MM-DD) — the page's title, opening answer, FAQ, the result and scorecard rows
  *      below and the WhatsApp alert all switch automatically (src/test/catResultDay*.test.tsx),
  *   3. set CAT_2026_RESULT_UPDATED to today (YYYY-MM-DD).
+ * The final answer key row follows FINAL_KEY_SEEN_ON (lib/catSeason), the day
+ * it was seen on iimcat.ac.in; tests: src/test/catFinalKey*.test.tsx.
  *
  * Rules: a date goes in `when` only once the CAT Centre (iimcat.ac.in) or the
  * institute has announced it. Until then say "Not announced" or quote the
@@ -129,11 +131,16 @@ export const CAT_2026_TIMELINE: ResultMilestone[] = [
   {
     id: "final-key",
     label: "Final answer key",
-    when: "Not announced",
-    detail: "Published after the objections are reviewed. Your raw score is worked out on this key.",
-    status: "awaited",
-    verified: true,
-    source: CAT_WEBSITE,
+    // Follows FINAL_KEY_SEEN_ON (lib/catSeason). The CAT Centre gave no release date,
+    // so the date shown is the day it was seen on iimcat.ac.in, not a release date.
+    when: FINAL_KEY_SEEN_ON ? `Out; seen on iimcat.ac.in on ${formatDay(FINAL_KEY_SEEN_ON)}` : "Not announced",
+    detail: FINAL_KEY_SEEN_ON
+      ? "In your iimcat.ac.in candidate login, after the review of objections. Your raw score is worked out on this key: recheck any answer whose key changed."
+      : "Published after the objections are reviewed. Your raw score is worked out on this key.",
+    status: FINAL_KEY_SEEN_ON ? "done" : "awaited",
+    // Seen on the site (in the candidate login), not a document we could link.
+    verified: !FINAL_KEY_SEEN_ON,
+    source: FINAL_KEY_SEEN_ON ? { ...CAT_WEBSITE, retrievedAt: FINAL_KEY_SEEN_ON } : CAT_WEBSITE,
   },
   {
     id: "result",

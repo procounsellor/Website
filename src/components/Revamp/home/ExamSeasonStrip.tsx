@@ -1,7 +1,7 @@
 import { useToday } from "@/lib/clientReady";
 import { Link } from "react-router-dom";
 import { JEE_SESSION1, NEXT_EXAM, formatExamDay, type ExamKey } from "@/data/homeExams";
-import { CAT_2026_DATES, catPhase, isoDaysBetween } from "@/lib/catSeason";
+import { CAT_2026_DATES, catPhase, finalKeyOut, isoDaysBetween } from "@/lib/catSeason";
 
 interface StripContent {
   text: string;
@@ -24,7 +24,8 @@ const AFTER_LINKS = [
 /**
  * What the CAT strip says on a given day (YYYY-MM-DD): a countdown before the
  * exam, good luck on the day, then the post-exam steps in order (exam held →
- * response sheet and provisional key → objections → result awaited), and
+ * response sheet and provisional key → objections → result awaited, with the
+ * final key once it is out), and
  * nothing once the season is over. The exam-day checklist is never offered
  * after the exam.
  */
@@ -54,7 +55,9 @@ function catStrip(today: string): StripContent | null {
     case "objections":
       return { text: `${name} answer key objections are open till 10 Dec, 11:55 PM`, badge: "Objections open", links: AFTER_LINKS };
     case "resultAwaited":
-      return { text: `${name} result awaited. Use the wait to start GD-PI preparation`, badge: "Result awaited", links: AFTER_LINKS };
+      return finalKeyOut(today)
+        ? { text: `${name} final answer key is out in your iimcat.ac.in login. Result awaited`, badge: "Final key out", links: AFTER_LINKS }
+        : { text: `${name} result awaited. Use the wait to start GD-PI preparation`, badge: "Result awaited", links: AFTER_LINKS };
     default:
       return { text: "After CAT 2026: IIM shortlists and WAT-PI season", links: AFTER_LINKS.slice(1) };
   }

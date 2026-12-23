@@ -39,8 +39,41 @@ export const CAT_2026_DATES = {
  */
 export const RESULT_DECLARED_ON: string | null = null;
 
+/**
+ * THE FINAL KEY SWITCH: the day we saw the CAT 2026 final answer key on the
+ * official site, iimcat.ac.in (YYYY-MM-DD), or null while it is awaited. The
+ * site shows it in the candidate login and gives no release date, so pages say
+ * "seen on the official site on <date>", never a release date. Setting it moves
+ * every page at once: answer key, result tracker, calculator, guides, home
+ * answer and What's New. Null brings back the "final key awaited" wording.
+ */
+export const FINAL_KEY_SEEN_ON: string | null = "2026-12-23";
+
 const dayWords = (iso: string) =>
   new Date(`${iso}T00:00:00Z`).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" });
+
+/** True when the final answer key is out on `today` (YYYY-MM-DD). */
+export const finalKeyOut = (today: string, seen: string | null = FINAL_KEY_SEEN_ON): boolean => !!seen && today >= seen;
+
+/**
+ * The final key's status as one full sentence, for a page built on `today`:
+ * where to find it once it is out, else that it follows the objections.
+ */
+export const catFinalKeySentence = (today: string, seen: string | null = FINAL_KEY_SEEN_ON): string =>
+  seen && finalKeyOut(today, seen)
+    ? `The CAT 2026 final answer key is out in the candidate login on iimcat.ac.in (seen on the official site on ${dayWords(seen)}).`
+    : "The CAT 2026 final answer key is awaited; it follows the review of objections.";
+
+/**
+ * The day the final-key wording went live (FINAL_KEY_SEEN_ON once `today` has
+ * reached it), else `dataIso` unchanged: pass the result to catPageUpdated on
+ * pages that show the final key's status, so their "last updated" date moves
+ * with the switch and never earlier.
+ */
+export function withFinalKeyDate(today: string, dataIso: string | undefined, seen: string | null = FINAL_KEY_SEEN_ON): string | undefined {
+  if (!seen || !finalKeyOut(today, seen)) return dataIso;
+  return !dataIso || seen > dataIso ? seen : dataIso;
+}
 
 /** Where the result stands, as one full sentence. */
 export const catResultSentence = (declared: string | null = RESULT_DECLARED_ON): string =>
@@ -153,13 +186,24 @@ export const CAT_2026_AFTER_EXAM: CatDateRow[] = [
     value: "8 Dec 2026 (12 noon) to 10 Dec 2026 (11:55 PM), as announced on iimcat.ac.in; confirm the closing time in your login",
     source: CAT_2026_WEBSITE,
   },
-  {
-    label: "Final answer key",
-    value: "Not announced yet; it follows the review of objections",
-    tentative: true,
-    source: CAT_2026_WEBSITE,
-  },
+  catFinalKeyRow(),
 ];
+
+/** The "Final answer key" row of CAT_2026_AFTER_EXAM, from THE FINAL KEY SWITCH. */
+export function catFinalKeyRow(seen: string | null = FINAL_KEY_SEEN_ON): CatDateRow {
+  return seen
+    ? {
+        label: "Final answer key",
+        value: `Out in the candidate login on iimcat.ac.in (seen on the official site on ${dayWords(seen)})`,
+        source: { ...CAT_2026_WEBSITE, retrievedAt: seen },
+      }
+    : {
+        label: "Final answer key",
+        value: "Not announced yet; it follows the review of objections",
+        tentative: true,
+        source: CAT_2026_WEBSITE,
+      };
+}
 
 /** "8–10 Dec 2026 (closes 11:55 PM on 10 Dec)" — one phrase for banners and FAQs. */
 export const CAT_2026_OBJECTION_WINDOW = "8 Dec 2026 (12 noon) to 10 Dec 2026 (11:55 PM)";
