@@ -64,7 +64,7 @@ import { absoluteUrl } from "@/lib/siteUrl.mjs";
 import PredictorApplyCard from "@/components/predictors/PredictorApplyCard";
 import ResponseSheetScorer from "@/components/mba-public/ResponseSheetScorer";
 import { BUILD_DATE } from "@/lib/clientReady";
-import { CAT_2026_DATES, FINAL_KEY_SEEN_ON, RESULT_DECLARED_ON, catPageUpdated, catResultSentence, finalKeyOut, withFinalKeyDate } from "@/lib/catSeason";
+import { CAT_2026_DATES, FINAL_KEY_SEEN_ON, RESULT_DECLARED_ON, catPageUpdated, catResultClause, catResultSentence, finalKeyOut, withFinalKeyDate } from "@/lib/catSeason";
 
 /** Response sheets and the provisional key are out (the copy below says so once they are). */
 const KEY_OUT = BUILD_DATE >= CAT_2026_DATES.keyReleased;
@@ -495,7 +495,7 @@ export default function CatScoreCalculator() {
                     {formatDay(CAT_2026_DATES.keyReleased)} at iimcat.ac.in. Objections {OBJECTIONS_CLOSED ? "closed" : "close"} on{" "}
                     {formatDay(CAT_2026_DATES.objectionsClose)};{" "}
                     {FINAL_KEY
-                      ? `the final answer key is now out in the same login (seen on iimcat.ac.in on ${formatDay(FINAL_KEY)}), and the result follows.`
+                      ? `the final answer key is now out in the same login (seen on iimcat.ac.in on ${formatDay(FINAL_KEY)}), and the result ${RESULT_DECLARED_ON && BUILD_DATE >= RESULT_DECLARED_ON ? catResultClause() : "follows"}.`
                       : "the final key follows, with the result."}
                   </>
                 ) : (

@@ -26,6 +26,7 @@ import Cat2026AnswerKey from "@/pages/mba-public/Cat2026AnswerKey";
 import CatEligibilityTool from "@/pages/mba-public/CatEligibilityTool";
 import MbaAdmissionGuide from "@/pages/mba-public/MbaAdmissionGuide";
 import MbaExamCalendar from "@/pages/mba-public/MbaExamCalendar";
+import CatScoreCalculator from "@/pages/mba-public/CatScoreCalculator";
 import ExamSeasonStrip from "@/components/Revamp/home/ExamSeasonStrip";
 import { RESULT_DECLARED_ON, catPhase } from "@/lib/catSeason";
 import { CAT_2026_RESULT_UPDATED, CAT_2026_TIMELINE } from "@/content/cat2026Result";
@@ -63,6 +64,7 @@ describe("on the day the CAT 2026 result was declared", () => {
     ["/cat-college-predictor", <CatEligibilityTool />],
     ["/mba-admission-2027", <MbaAdmissionGuide />],
     ["/mba-resources/mba-exam-calendar-2027", <MbaExamCalendar />],
+    ["/cat-score-calculator", <CatScoreCalculator />],
   ] as const)("%s has no stale result wording", (path, element) => {
     renderRoute(path, element);
     expect(matching(seenText(), STALE_AFTER_RESULT)).toEqual([]);

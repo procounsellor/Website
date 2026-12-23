@@ -152,6 +152,8 @@ export const STALE_AFTER_RESULT: RegExp[] = [
   /tentatively in the first week of January/i,
   /when will the CAT 2026 result/i,
   /still waiting on the result/i,
+  /and the result follows/i,
+  /percentile comes with the result/i,
 ];
 
 /** A declared date or "result is out" claim: never before the switch is set. */
