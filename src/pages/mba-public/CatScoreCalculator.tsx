@@ -64,12 +64,14 @@ import { absoluteUrl } from "@/lib/siteUrl.mjs";
 import PredictorApplyCard from "@/components/predictors/PredictorApplyCard";
 import ResponseSheetScorer from "@/components/mba-public/ResponseSheetScorer";
 import { BUILD_DATE } from "@/lib/clientReady";
-import { CAT_2026_DATES, RESULT_DECLARED_ON, catPageUpdated, catResultSentence } from "@/lib/catSeason";
+import { CAT_2026_DATES, FINAL_KEY_SEEN_ON, RESULT_DECLARED_ON, catPageUpdated, catResultSentence, finalKeyOut, withFinalKeyDate } from "@/lib/catSeason";
 
 /** Response sheets and the provisional key are out (the copy below says so once they are). */
 const KEY_OUT = BUILD_DATE >= CAT_2026_DATES.keyReleased;
 const OBJECTIONS_CLOSED = BUILD_DATE > CAT_2026_DATES.objectionsClose;
-const UPDATED_ISO = catPageUpdated(BUILD_DATE, LAST_VERIFIED_ISO);
+/** THE FINAL KEY SWITCH (lib/catSeason), on the build day. */
+const FINAL_KEY = finalKeyOut(BUILD_DATE) && FINAL_KEY_SEEN_ON ? FINAL_KEY_SEEN_ON : null;
+const UPDATED_ISO = catPageUpdated(BUILD_DATE, withFinalKeyDate(BUILD_DATE, LAST_VERIFIED_ISO));
 
 const YEAR = CAT_LATEST.year;
 const SECTIONS = CAT_LATEST.sections;
@@ -491,7 +493,10 @@ export default function CatScoreCalculator() {
                   <>
                     The CAT Centre released each candidate&rsquo;s response sheet and the provisional answer key on{" "}
                     {formatDay(CAT_2026_DATES.keyReleased)} at iimcat.ac.in. Objections {OBJECTIONS_CLOSED ? "closed" : "close"} on{" "}
-                    {formatDay(CAT_2026_DATES.objectionsClose)}; the final key follows, with the result.
+                    {formatDay(CAT_2026_DATES.objectionsClose)};{" "}
+                    {FINAL_KEY
+                      ? `the final answer key is now out in the same login (seen on iimcat.ac.in on ${formatDay(FINAL_KEY)}), and the result follows.`
+                      : "the final key follows, with the result."}
                   </>
                 ) : (
                   <>
@@ -521,7 +526,11 @@ export default function CatScoreCalculator() {
                   For each section, compare the answer you marked with the key. Count MCQs right, MCQs wrong and type-in
                   answers right; skip questions you left unanswered.
                 </li>
-                <li>Enter the counts above. Recount with the final answer key if any answer changes after objections.</li>
+                <li>
+                  {FINAL_KEY
+                    ? "Enter the counts above. The final answer key is out in your login: recount any question whose key changed after objections."
+                    : "Enter the counts above. Recount with the final answer key if any answer changes after objections."}
+                </li>
                 <li>
                   Your scorecard will show scaled scores and percentiles after normalisation across slots, so it can differ
                   from the raw score here.

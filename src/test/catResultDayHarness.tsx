@@ -44,8 +44,55 @@ export function withDeclared(orig: typeof CatSeason, declared: string | null): t
 /** The functions withDeclared re-wraps. */
 export const WRAPPED = ["catPhase", "catPhaseSince", "catPageUpdated", "catResultSentence", "catResultClause"];
 
-/** Exported functions in catSeason.ts that read RESULT_DECLARED_ON, directly or through another such function. */
-export function catSeasonSwitchReaders(): string[] {
+/**
+ * Final-key rehearsal: the catSeason module as it would be with
+ * FINAL_KEY_SEEN_ON set to `seen` (or null: the key still awaited). Every
+ * export that reads the switch is re-wrapped, as in withDeclared;
+ * `catSeasonSwitchReaders("FINAL_KEY_SEEN_ON")` fails the tests if a new one
+ * is added without being wrapped here.
+ */
+export function withFinalKey(orig: typeof CatSeason, seen: string | null): typeof CatSeason {
+  return {
+    ...orig,
+    FINAL_KEY_SEEN_ON: seen,
+    finalKeyOut: (today: string, s: string | null = seen) => orig.finalKeyOut(today, s),
+    catFinalKeySentence: (today: string, s: string | null = seen) => orig.catFinalKeySentence(today, s),
+    withFinalKeyDate: (today: string, dataIso: string | undefined, s: string | null = seen) => orig.withFinalKeyDate(today, dataIso, s),
+    catFinalKeyRow: (s: string | null = seen) => orig.catFinalKeyRow(s),
+    CAT_2026_AFTER_EXAM: orig.CAT_2026_AFTER_EXAM.map((r) => (r.label === "Final answer key" ? orig.catFinalKeyRow(seen) : r)),
+  };
+}
+
+/** The exports withFinalKey re-wraps. */
+export const FINAL_KEY_WRAPPED = ["CAT_2026_AFTER_EXAM", "catFinalKeyRow", "catFinalKeySentence", "finalKeyOut", "withFinalKeyDate"];
+
+/** Wording that must be gone once the final answer key is out. */
+export const STALE_AFTER_FINAL_KEY: RegExp[] = [
+  /final (answer )?key (and the result )?(is |are )?(still )?awaited/i,
+  /final key and (the )?result (are awaited|follow)/i,
+  /final (answer )?key (follows|comes next|comes with the result|comes after)/i,
+  /final (answer )?key once it is out/i,
+  /recalculate (your score )?once it is out/i,
+  /final (answer )?key[^.]{0,40}has not been released/i,
+  /Final answer key\s*(Awaited|Not announced)/i,
+  /Awaited; published after objections/i,
+  /Not announced yet; it follows the review of objections/i,
+  /miss the final key/i,
+  /releases the final answer key and the result/i,
+  /final key can change after objections/i,
+];
+
+/** A claim that the final key is out: never while the switch is null. */
+export const CLAIMS_FINAL_KEY: RegExp[] = [
+  // "once / when the final answer key is out" is a condition, not a claim.
+  /(?<!(when|once|until|after|before) (the )?)final (answer )?key (is )?(now )?out/i,
+  /seen on (the official site|iimcat\.ac\.in) on/i,
+  /Final key out/i,
+  /final answer key available/i,
+];
+
+/** Exported names in catSeason.ts that read `constName`, directly or through another such export. */
+export function catSeasonSwitchReaders(constName = "RESULT_DECLARED_ON"): string[] {
   const src = readFileSync(resolve(__dirname, "../lib/catSeason.ts"), "utf8")
     .replace(/\/\*[\s\S]*?\*\//g, "")
     .replace(/\/\/.*$/gm, "");
@@ -56,8 +103,8 @@ export function catSeasonSwitchReaders(): string[] {
   while (grew) {
     grew = false;
     for (const { name, body } of named) {
-      if (readers.has(name) || name === "RESULT_DECLARED_ON") continue;
-      const uses = /RESULT_DECLARED_ON/.test(body) || [...readers].some((r) => new RegExp(`\\b${r}\\(`).test(body));
+      if (readers.has(name) || name === constName) continue;
+      const uses = new RegExp(`\\b${constName}\\b`).test(body) || [...readers].some((r) => new RegExp(`\\b${r}\\(`).test(body));
       if (uses) {
         readers.add(name);
         grew = true;

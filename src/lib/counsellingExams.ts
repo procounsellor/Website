@@ -1,6 +1,6 @@
 import type { CounsellingCategory } from "@/lib/counsellingCategories";
 import { ADMISSION_YEAR } from "@/lib/admissionYear";
-import { catResultSentence } from "@/lib/catSeason";
+import { FINAL_KEY_SEEN_ON, catResultSentence } from "@/lib/catSeason";
 
 /**
  * Exam-specific counselling landing pages — `/mht-cet-counselling`,
@@ -872,7 +872,8 @@ export const COUNSELLING_EXAMS: CounsellingCategory[] = [
   {
     slug: "cat-counselling",
     name: "CAT Counselling",
-    updated: "2026-12-12",
+    // The final-key wording below follows FINAL_KEY_SEEN_ON (lib/catSeason).
+    updated: FINAL_KEY_SEEN_ON && FINAL_KEY_SEEN_ON > "2026-12-12" ? FINAL_KEY_SEEN_ON : "2026-12-12",
     sources: [
       { title: "CAT 2026 official website (iimcat.ac.in)", url: "https://iimcat.ac.in/" },
       { title: "State CET Cell, Maharashtra (MBA/MMS CAP)", url: "https://cetcell.mahacet.org/" },
@@ -918,7 +919,9 @@ export const COUNSELLING_EXAMS: CounsellingCategory[] = [
         ],
         bullets: [
           "Early December: the CAT Centre releases each candidate's response sheet with the provisional answer key. For CAT 2026 this came out on 3 Dec 2026 on iimcat.ac.in, and objections to the key were accepted from 8 Dec 2026 (12 noon) to 10 Dec 2026 (11:55 PM), as announced there; the window is now closed.",
-          `After the objections: the final answer key, then the result. ${catResultSentence()}`,
+          FINAL_KEY_SEEN_ON
+            ? `After the objections: the final answer key, then the result. The CAT 2026 final answer key is now out in the candidate login on iimcat.ac.in; recheck your score against it. ${catResultSentence()}`
+            : `After the objections: the final answer key, then the result. ${catResultSentence()}`,
           "January onwards: shortlists. Each IIM and B-school announces its own interview calls. IIM Ahmedabad's 2027-29 admission policy, for example, says shortlist emails go out tentatively by the second week of January 2027.",
           "January to April: written ability tests, group discussions or group exercises, and personal interviews, institute by institute. MDI Gurgaon, for example, lists its WAT-GD-PI rounds between February and April 2027.",
           "From April: final merit lists, offers, waitlist movement and fee deadlines, each on the institute's own schedule.",
@@ -1033,7 +1036,9 @@ export const COUNSELLING_EXAMS: CounsellingCategory[] = [
       {
         question: "What happens after the CAT 2026 exam?",
         answer:
-          "Response sheets and the provisional answer key were released on 3 Dec 2026 on iimcat.ac.in, objections ran from 8 to 10 Dec 2026 and are closed, and the final key and result follow. Shortlists come from January 2027, then written tests and interviews, mostly between January and April.",
+          `Response sheets and the provisional answer key were released on 3 Dec 2026 on iimcat.ac.in, objections ran from 8 to 10 Dec 2026 and are closed, ${
+            FINAL_KEY_SEEN_ON ? "the final answer key is now out in the candidate login, and the result follows" : "and the final key and result follow"
+          }. Shortlists come from January 2027, then written tests and interviews, mostly between January and April.`,
       },
       {
         question: "When is the CAT 2026 result?",

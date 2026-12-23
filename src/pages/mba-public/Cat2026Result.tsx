@@ -20,7 +20,8 @@ import {
 } from "@/components/mba-public/MbaPublicUi";
 import { CAT_EXAM, articleJsonLd, breadcrumbJsonLd, faqJsonLd, formatDay, mbaCrumbs, type Faq } from "@/lib/mbaPublic";
 import { MBA_PATHS, percentilePath } from "@/lib/mbaRoutes.mjs";
-import { useToday } from "@/lib/clientReady";
+import { BUILD_DATE, useToday } from "@/lib/clientReady";
+import { FINAL_KEY_SEEN_ON, finalKeyOut, withFinalKeyDate } from "@/lib/catSeason";
 import { ResultAlertCard } from "@/components/mba-public/ResultAlertCard";
 import {
   CAT_2023_RESULT_RELEASE,
@@ -37,6 +38,10 @@ import {
 } from "@/content/cat2026Result";
 
 const PATH = MBA_PATHS.catResult;
+/** THE FINAL KEY SWITCH (lib/catSeason), on the build day. */
+const FINAL_KEY = finalKeyOut(BUILD_DATE) ? FINAL_KEY_SEEN_ON : null;
+/** The page's own "last updated": the timeline check, or the day the final key was seen if later. */
+const PAGE_UPDATED = withFinalKeyDate(BUILD_DATE, CAT_2026_RESULT_UPDATED) ?? CAT_2026_RESULT_UPDATED;
 const CRUMBS = mbaCrumbs({ name: "Entrance exams", to: MBA_PATHS.exams }, { name: "CAT 2026 result" });
 const TITLE = RESULT_DECLARED_ON ? "CAT 2026 Result Declared: Scorecard & Next Steps" : "CAT 2026 Result: Expected Date & Scorecard";
 const H1 = "CAT 2026 Result: Date, Scorecard Download and What to Do Next";
@@ -133,7 +138,7 @@ export default function Cat2026Result() {
       description: DESCRIPTION,
       path: PATH,
       datePublished: CAT_2026_RESULT_PUBLISHED,
-      dateModified: CAT_2026_RESULT_UPDATED,
+      dateModified: PAGE_UPDATED,
     }),
     faqJsonLd(FAQS),
     breadcrumbJsonLd(CRUMBS, PATH),
@@ -148,7 +153,7 @@ export default function Cat2026Result() {
           eyebrow={RESULT_DECLARED_ON ? "CAT 2026 · result declared" : "CAT 2026 · result awaited"}
           title={H1}
           officialData={false}
-          updated={formatDay(CAT_2026_RESULT_UPDATED)}
+          updated={formatDay(PAGE_UPDATED)}
           leadHeading="Know your IIM chances the day the result is out"
           leadSubheading="Share your number and an MBA counsellor will call you after the result with the IIMs and other colleges to target, and how to prepare for interviews. Free, no login needed."
           answer={
@@ -163,7 +168,10 @@ export default function Cat2026Result() {
                 The CAT 2026 result has not been declared yet. The CAT Centre says it is likely by the first week of January
                 2027, and your scorecard, with your scaled score and percentile for each section and overall, will be in your
                 login on iimcat.ac.in. Response sheets and the provisional answer key came out
-                on 3 December 2026 and objections closed on 10 December; the final answer key comes next.
+                on 3 December 2026 and objections closed on 10 December;{" "}
+                {FINAL_KEY
+                  ? `the final answer key is now out in the candidate login (seen on iimcat.ac.in on ${formatDay(FINAL_KEY)}).`
+                  : "the final answer key comes next."}
               </p>
             )
           }
@@ -201,8 +209,10 @@ export default function Cat2026Result() {
             title="CAT 2026 result status: what is done and what is awaited"
             lead={
               <p>
-                Every step from the exam to the IIM shortlists, with its official date. Last checked against iimcat.ac.in and
-                the IIMs&rsquo; admission policies on {formatDay(CAT_2026_RESULT_UPDATED)}.
+                Every step from the exam to the IIM shortlists, with its official date.{" "}
+                {FINAL_KEY && FINAL_KEY > CAT_2026_RESULT_UPDATED
+                  ? `The final answer key was seen on iimcat.ac.in on ${formatDay(FINAL_KEY)}; the other steps were last checked against iimcat.ac.in and the IIMs’ admission policies on ${formatDay(CAT_2026_RESULT_UPDATED)}.`
+                  : `Last checked against iimcat.ac.in and the IIMs’ admission policies on ${formatDay(CAT_2026_RESULT_UPDATED)}.`}
               </p>
             }
           >
@@ -243,6 +253,7 @@ export default function Cat2026Result() {
               The response sheet and objection dates are the CAT Centre&rsquo;s notices on iimcat.ac.in, which cannot be
               linked directly; confirm exact times in your candidate login. A date appears here only once the CAT Centre or
               the institute has published it.
+              {FINAL_KEY && " The CAT Centre gave no release date for the final answer key: its date is the day we saw it on the official site."}
             </p>
           </Section>
 
