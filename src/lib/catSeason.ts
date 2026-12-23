@@ -37,7 +37,7 @@ export const CAT_2026_DATES = {
  * (YYYY-MM-DD), or null while it is awaited. Setting it moves every page at
  * once: the result page, home strip, answer key, predictor, calendar and guides.
  */
-export const RESULT_DECLARED_ON: string | null = null;
+export const RESULT_DECLARED_ON: string | null = "2026-12-23";
 
 /**
  * THE FINAL KEY SWITCH: the day we saw the CAT 2026 final answer key on the

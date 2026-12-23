@@ -190,8 +190,9 @@ describe("What's New", () => {
   });
 
   it("the result entry follows the catSeason switch", () => {
-    // Today's switch.
-    expect(entries.find((e) => e.id === "cat-result")!.text).toBe(RESULT_DECLARED_ON ? catResultSentence() : catResultSentence(null));
+    // Today's switch, on this block's day: a result declared later is not out yet.
+    const outOnDay = !!RESULT_DECLARED_ON && today >= RESULT_DECLARED_ON;
+    expect(entries.find((e) => e.id === "cat-result")!.text).toBe(outOnDay ? catResultSentence() : catResultSentence(null));
     // Awaited: the bulletin's words, pinned, no invented date.
     const awaited = catResultEntry("2026-12-22", null);
     expect(awaited).toMatchObject({ pinned: true, dateKind: "checked", text: catResultSentence(null) });

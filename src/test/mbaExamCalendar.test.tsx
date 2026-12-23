@@ -27,6 +27,13 @@ import ROUTES_JSON from "../../scripts/mba-routes.json";
 
 vi.mock("@/components/leads/QuickLeadForm", () => ({ default: () => <div data-testid="quick-lead-form" /> }));
 
+// Written while the CAT 2026 result was awaited: pin THE RESULT SWITCH to null
+// (it was set on 23 Dec 2026). The declared state: catResultDayAfter, catResultDeclared.
+vi.mock("@/lib/catSeason", async (importOriginal) => {
+  const { withDeclared } = await import("./catResultDayHarness");
+  return withDeclared(await importOriginal(), null);
+});
+
 const PATH = MBA_PATHS.examCalendar;
 const EVENTS = plannerEvents();
 const byId = (id: string) => EVENTS.find((e) => e.id === id)!;

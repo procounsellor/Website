@@ -223,7 +223,8 @@ export function catWhenAnswer(today: string = BUILD_DATE): string {
   const cat = EXAM_DATES[0];
   const host = cat.site.replace(/^https?:\/\//, "").replace(/\/$/, "");
   const held = `${cat.name} was held on ${cat.long}, in three sessions, by IIM Indore for the IIMs.`;
-  const result = catResultSentence();
+  // Only a day on or after the declaration may say the result is out.
+  const result = catResultSentence(RESULT_DECLARED_ON && today >= RESULT_DECLARED_ON ? RESULT_DECLARED_ON : null);
   switch (catPhase(today)) {
     case "before":
       return `${cat.name} is on ${cat.long}. It is run by the ${cat.body}; admit cards and slot timings are on ${host}.`;

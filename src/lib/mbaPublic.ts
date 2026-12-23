@@ -57,8 +57,38 @@ export const getInstitute = (slug: string | undefined): MbaCollege | undefined =
   slug ? ALL_COLLEGES.find((i) => i.slug === slug) : undefined;
 
 export const NIRF = MBA_SNAPSHOT.nirf;
+/**
+ * exams/cat.json keeps the bulletin's expected result line ("Likely by the first
+ * week of January 2027"), which the backend's dashboard also reads. Once THE
+ * RESULT SWITCH (lib/catSeason) is set, CAT's "Result" row follows it instead.
+ */
+function withCatResult(e: ExamInfo): ExamInfo {
+  if (e.id !== "cat" || !RESULT_DECLARED_ON) return e;
+  const declared = RESULT_DECLARED_ON;
+  return {
+    ...e,
+    dates: e.dates.map((d) =>
+      d.label === "Result"
+        ? {
+            ...d,
+            value: `Declared on ${formatDay(declared)}; scorecards are in the candidate login on iimcat.ac.in`,
+            tentative: false,
+            iso: declared,
+            source: {
+              kind: "official",
+              title: "CAT 2026 official website (iimcat.ac.in): result and scorecard in the candidate login",
+              url: "https://iimcat.ac.in/",
+              year: 2026,
+              retrievedAt: declared,
+            },
+          }
+        : d,
+    ),
+  };
+}
+const EXAMS: ExamInfo[] = MBA_SNAPSHOT.exams.map(withCatResult);
 /** An exam's official facts from exams/<id>.json (CAT's supplement the pattern in cat_exam.json). */
-export const examInfo = (id: string): ExamInfo | undefined => MBA_SNAPSHOT.exams.find((e) => e.id === id);
+export const examInfo = (id: string): ExamInfo | undefined => EXAMS.find((e) => e.id === id);
 /** Schools checked for an official CAT cut-off that publish none (never placed in a band). */
 export const MBA_SNAPSHOT_NOT_PUBLISHED = MBA_SNAPSHOT.catCutoffNotPublished;
 export const nirfFor = (college: MbaCollege): NirfRow | null => nirfRowFor(MBA_SNAPSHOT, college);
