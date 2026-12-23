@@ -1056,11 +1056,17 @@ export const COUNSELLING_EXAMS: CounsellingCategory[] = [
         answer:
           "There is no single percentile that guarantees admission to any IIM. Each IIM publishes minimum percentiles by category, overall and section-wise, but interview calls usually need more, and composite scores that include academics and work experience decide the shortlist.",
       },
-      {
-        question: "Should I start interview preparation before the CAT result?",
-        answer:
-          "Yes. Some institutes call candidates within days of the result, so the weeks before it are the best time to prepare your story, your subjects, current affairs, essays and mock interviews.",
-      },
+      RESULT_DECLARED_ON
+        ? {
+            question: "When should I start interview preparation?",
+            answer:
+              "Now. Some institutes send calls within days of the result, so prepare your story, your subjects, current affairs, essays and mock interviews before the first shortlist arrives.",
+          }
+        : {
+            question: "Should I start interview preparation before the CAT result?",
+            answer:
+              "Yes. Some institutes call candidates within days of the result, so the weeks before it are the best time to prepare your story, your subjects, current affairs, essays and mock interviews.",
+          },
       {
         question: "How should I choose MBA colleges after CAT?",
         answer:

@@ -84,7 +84,8 @@ describe("on the day the CAT 2026 result was declared", () => {
     const cat = COUNSELLING_EXAMS.find((c) => c.slug === "cat-counselling")!;
     const corpus = JSON.stringify(cat);
     expect(corpus).toMatch(/the result is out/);
-    expect(corpus).not.toMatch(/before the result/);
+    expect(corpus).not.toMatch(/before the (CAT )?result/);
+    expect(corpus).toMatch(/When should I start interview preparation\?/);
     expect(matching(corpus, STALE_AFTER_RESULT)).toEqual([]);
     expect(catWhenAnswer(TODAY)).toMatch(/declared on 23 Dec 2026/);
     expect(catWhenAnswer("2026-12-22")).not.toMatch(/declared on/);
