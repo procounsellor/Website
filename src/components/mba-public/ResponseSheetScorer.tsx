@@ -11,7 +11,7 @@ import { describeRange, percentileRange, type PredictorSection } from "@/lib/cat
 import { whatsappShareUrl } from "@/lib/catScore";
 import { MBA_PATHS } from "@/lib/mbaRoutes.mjs";
 import { BUILD_DATE } from "@/lib/clientReady";
-import { finalKeyOut } from "@/lib/catSeason";
+import { RESULT_DECLARED_ON, finalKeyOut } from "@/lib/catSeason";
 import { absoluteUrl } from "@/lib/siteUrl.mjs";
 import { scoreSheetLink, sheetLinkProblem, type QStatus, type SheetScore } from "@/lib/catResponseSheet";
 
@@ -270,7 +270,10 @@ export default function ResponseSheetScorer({ year, resultDate }: { year: number
                   <Link to={MBA_PATHS.percentilePredictor} className="underline">
                     percentile predictor
                   </Link>
-                  ); your official percentile comes with the result{resultDate ? `, ${resultDate}` : ""}.
+                  );{" "}
+                  {RESULT_DECLARED_ON && BUILD_DATE >= RESULT_DECLARED_ON
+                    ? "your official percentiles are on your CAT scorecard in the iimcat.ac.in login."
+                    : `your official percentile comes with the result${resultDate ? `, ${resultDate}` : ""}.`}
                 </p>
                 {result.notes.map((n) => (
                   <p key={n} className="mt-2 rounded-lg bg-amber-50 px-3 py-2 text-[12.5px] text-amber-900">

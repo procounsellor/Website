@@ -1,6 +1,6 @@
 import type { CounsellingCategory } from "@/lib/counsellingCategories";
 import { ADMISSION_YEAR } from "@/lib/admissionYear";
-import { FINAL_KEY_SEEN_ON, RESULT_DECLARED_ON, catResultSentence } from "@/lib/catSeason";
+import { FINAL_KEY_SEEN_ON, RESULT_DECLARED_ON, catResultClause, catResultSentence } from "@/lib/catSeason";
 
 /**
  * Exam-specific counselling landing pages — `/mht-cet-counselling`,
@@ -1041,7 +1041,9 @@ export const COUNSELLING_EXAMS: CounsellingCategory[] = [
         question: "What happens after the CAT 2026 exam?",
         answer:
           `Response sheets and the provisional answer key were released on 3 Dec 2026 on iimcat.ac.in, objections ran from 8 to 10 Dec 2026 and are closed, ${
-            FINAL_KEY_SEEN_ON ? "the final answer key is now out in the candidate login, and the result follows" : "and the final key and result follow"
+            RESULT_DECLARED_ON
+              ? `the final answer key came out in the candidate login and the result ${catResultClause()}`
+              : FINAL_KEY_SEEN_ON ? "the final answer key is now out in the candidate login, and the result follows" : "and the final key and result follow"
           }. Shortlists come from January 2027, then written tests and interviews, mostly between January and April.`,
       },
       {
