@@ -1,0 +1,267 @@
+{
+ "exam": "xat",
+ "metric": "percentile",
+ "year": "2026",
+ "round": null,
+ "retrievedAt": "2026-12-24",
+ "sources": [
+  {
+   "title": "XLRI Unveils XAT 2025 Cutoffs (press release)",
+   "publisher": "XLRI - Xavier School of Management",
+   "url": "https://xatonline.in/assets/pdf/Press_Release_XLRI%20Cutoffs.pdf"
+  },
+  {
+   "title": "PGDM admissions: Cut-off for 2027",
+   "publisher": "Xavier Institute of Social Service (XISS), Ranchi",
+   "url": "https://xiss.ac.in/admission/"
+  },
+  {
+   "title": "Mandatory Disclosure 2026",
+   "publisher": "FORE School of Management, New Delhi",
+   "url": "https://www.fsm.ac.in/pdf/Mandatory-Disclosure-2026.pdf"
+  },
+  {
+   "title": "Mandatory Disclosure 2025-26",
+   "publisher": "Goa Institute of Management",
+   "url": "https://gim.ac.in/sites/default/files/inline-files/Mandatory%20Disclosure-2025-26.pdf"
+  },
+  {
+   "title": "Mandatory Disclosure (academic year 2025-26)",
+   "publisher": "T A Pai Management Institute, Manipal",
+   "url": "https://www.tapmi.edu.in/wp-content/uploads/2026/01/Mandatory-Disclosure.pdf"
+  },
+  {
+   "title": "Mandatory Disclosures 2025-26",
+   "publisher": "National Insurance Academy, Pune",
+   "url": "https://pgdm.niapune.org.in/uploads/Mandatory%20Disclosures%202025-26-20.11.2025.pdf"
+  },
+  {
+   "title": "PGDM (Banking & Financial Services) Mandatory Disclosure",
+   "publisher": "National Institute of Bank Management, Pune",
+   "url": "https://pgdm.nibmindia.org/media/documents/MD-1.pdf"
+  },
+  {
+   "title": "Admissions 2027: entrance exam cutoff scores for batch 2027-29",
+   "publisher": "Institute of Management Technology, Nagpur",
+   "url": "https://www.imtnagpur.ac.in/admissions/"
+  },
+  {
+   "title": "Eligibility Criteria for MBA 2027-29 Intake",
+   "publisher": "IFMR Graduate School of Business, Krea University",
+   "url": "https://krea.edu.in/ifmr-gsb/admissions/mba/eligibility/"
+  },
+  {
+   "title": "PGDM programme page: Entrance Exam Test cut off for PGDM 2026-28 batch",
+   "publisher": "Prin. L. N. Welingkar Institute of Management Development & Research",
+   "url": "https://www.welingkar.org/programmes/full-time-programme-in-mumbai/pgdm"
+  },
+  {
+   "title": "Mandatory Disclosure 2025-26",
+   "publisher": "Loyola Institute of Business Administration, Chennai",
+   "url": "https://liba.edu/wp-content/uploads/2025/12/Mandatory-Disclosure-2025-26_signed.pdf"
+  },
+  {
+   "title": "Mandatory Disclosure 2026",
+   "publisher": "New Delhi Institute of Management",
+   "url": "https://www.ndimdelhi.org/wp-content/uploads/2026/02/Mandatory_Disclosure-2026.pdf"
+  },
+  {
+   "title": "Mandatory Disclosure 2022-2024",
+   "publisher": "Thiagarajar School of Management, Madurai",
+   "url": "https://tsm.ac.in/documents/1771588641041-Mandatory-Disclosure-2024.pdf"
+  },
+  {
+   "title": "Mandatory Disclosure 2026",
+   "publisher": "SCMS Cochin School of Business",
+   "url": "https://scms.edu.in/wp-content/uploads/2026/09/SCMS-Cochin-Mandatory-Disclosure-2026-.pdf"
+  },
+  {
+   "title": "Admissions",
+   "publisher": "Jagannath International Management School, Kalkaji, New Delhi",
+   "url": "https://www.jagannath.org/admissions/index.html"
+  },
+  {
+   "title": "PGDM Admissions",
+   "publisher": "SSIM-IIBS, New Delhi",
+   "url": "https://www.iibsdelhi.com/admissions"
+  },
+  {
+   "title": "PGDM PRIME Programme",
+   "publisher": "Pune Institute of Business Management",
+   "url": "https://www.pibm.in/pgdm-prime-programme.html"
+  },
+  {
+   "title": "MBA admissions",
+   "publisher": "ATLAS SkillTech University (ISME), Mumbai",
+   "url": "https://atlasuniversity.edu.in/schools/isme/admissions/postgraduate/admissions-mba-master-of-business-administration"
+  },
+  {
+   "title": "AICTE Mandatory Disclosures (February 2026)",
+   "publisher": "S. P. Jain Institute of Management & Research, Mumbai",
+   "url": "https://www.spjimr.org/wp-content/uploads/2026/02/mandatory-disclosures-aicte.pdf"
+  }
+ ],
+ "notes": [
+  "XLRI figures are the interview cut-offs it announced for XAT 2025. Women have lower cut-offs than men, and each section has its own minimum too.",
+  "Where an institute publishes one cut-off for everyone, that figure is used for every category.",
+  "A minimum only makes you eligible or brings you into consideration. Institutes then look at academics, work experience, group discussion and interview.",
+  "Each institute's latest published figure is used, and some are a few years old. Older ones show their batch year."
+ ],
+ "maxScores": [],
+ "domicile": false,
+ "categories": {
+  "": [
+   "Christian",
+   "EWS",
+   "General",
+   "OBC",
+   "PwD",
+   "SC",
+   "ST"
+  ]
+ },
+ "universities": {},
+ "courses": [
+  "MBA",
+  "MBA (Artificial Intelligence & Data Science)",
+  "MBA (Banking and Financial Services)",
+  "MBA (Human Resource Management)",
+  "MBA (International Business)",
+  "MBA (Marketing Management)",
+  "PGDM",
+  "PGDM (BDA)",
+  "PGDM (Banking & Financial Services)",
+  "PGDM (EMP), weekend",
+  "PGDM (FM)",
+  "PGDM (Financial Management)",
+  "PGDM (IB)",
+  "PGDM (International Business)",
+  "PGDM (Marketing)",
+  "PGDM - FM",
+  "PGDM - HRM",
+  "PGDM - MM",
+  "PGDM - RM",
+  "PGDM Business Design",
+  "PGDM Business Design & Innovation",
+  "PGDM Business Management (BM), engineering/technology graduates",
+  "PGDM Business Management (BM), non-engineering graduates",
+  "PGDM E-Business",
+  "PGDM Healthcare Management",
+  "PGDM Human Resource Management (HRM), engineering/technology graduates",
+  "PGDM Human Resource Management (HRM), non-engineering graduates",
+  "PGDM Media and Entertainment",
+  "PGDM NextGen Flagship Program",
+  "PGDM PRIME",
+  "PGDM Research & Business Analytics",
+  "PGDM Retail",
+  "PGDM Rural Management"
+ ],
+ "quotas": [],
+ "byGender": true,
+ "colleges": 20,
+ "rows": 68,
+ "defaultCategory": "General",
+ "kinds": [
+  "closing",
+  "minimum"
+ ],
+ "mixedYears": true,
+ "top": [
+  {
+   "college": "XLRI Xavier School of Management",
+   "city": "Jamshedpur",
+   "course": "PGDM Business Management (BM), engineering/technology graduates",
+   "cutoff": 96,
+   "maxScore": null,
+   "kind": "minimum"
+  },
+  {
+   "college": "National Institute of Bank Management (NIBM)",
+   "city": "Pune",
+   "course": "PGDM (Banking & Financial Services)",
+   "cutoff": 94,
+   "maxScore": null,
+   "kind": "closing"
+  },
+  {
+   "college": "Goa Institute of Management (GIM)",
+   "city": "Sanquelim",
+   "course": "PGDM",
+   "cutoff": 87,
+   "maxScore": null,
+   "kind": "closing"
+  },
+  {
+   "college": "T A Pai Management Institute (TAPMI)",
+   "city": "Manipal",
+   "course": "MBA",
+   "cutoff": 85,
+   "maxScore": null,
+   "kind": "minimum"
+  },
+  {
+   "college": "FORE School of Management",
+   "city": "New Delhi",
+   "course": "PGDM",
+   "cutoff": 80,
+   "maxScore": null,
+   "kind": "closing"
+  },
+  {
+   "college": "National Insurance Academy (NIA)",
+   "city": "Pune",
+   "course": "PGDM",
+   "cutoff": 80,
+   "maxScore": null,
+   "kind": "minimum"
+  },
+  {
+   "college": "Welingkar Institute of Management (WeSchool), Mumbai",
+   "city": "Mumbai",
+   "course": "PGDM",
+   "cutoff": 80,
+   "maxScore": null,
+   "kind": "minimum"
+  },
+  {
+   "college": "Welingkar Institute of Management (WeSchool), Bengaluru",
+   "city": "Bengaluru",
+   "course": "PGDM",
+   "cutoff": 75,
+   "maxScore": null,
+   "kind": "minimum"
+  },
+  {
+   "college": "Loyola Institute of Business Administration (LIBA)",
+   "city": "Chennai",
+   "course": "PGDM",
+   "cutoff": 75,
+   "maxScore": null,
+   "kind": "minimum"
+  },
+  {
+   "college": "Pune Institute of Business Management (PIBM)",
+   "city": "Pune",
+   "course": "PGDM PRIME",
+   "cutoff": 75,
+   "maxScore": null,
+   "kind": "minimum"
+  },
+  {
+   "college": "Institute of Management Technology (IMT) Nagpur",
+   "city": "Nagpur",
+   "course": "PGDM",
+   "cutoff": 70,
+   "maxScore": null,
+   "kind": "minimum"
+  },
+  {
+   "college": "IFMR Graduate School of Business, Krea University",
+   "city": "Sri City",
+   "course": "MBA",
+   "cutoff": 70,
+   "maxScore": null,
+   "kind": "minimum"
+  }
+ ]
+}

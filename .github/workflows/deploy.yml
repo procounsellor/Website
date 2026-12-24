@@ -55,7 +55,6 @@ jobs:
           # API Base URLs
           VITE_API_BASE_URL: ${{ secrets.VITE_API_BASE_URL }}
           VITE_CHATBOT_API_URL: ${{ secrets.VITE_CHATBOT_API_URL }}
-          VITE_COLLEGE_SEARCH_API_URL: ${{ secrets.VITE_COLLEGE_SEARCH_API_URL }}
           VITE_NEET_COUNSELLING_API_URL: ${{ secrets.VITE_NEET_COUNSELLING_API_URL }}
           # Moderated student reviews and Q&A on MBA college pages and the CAT page (public flag, not a secret).
           VITE_MBA_COMMUNITY_ENABLED: 'true'

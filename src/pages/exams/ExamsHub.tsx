@@ -31,7 +31,18 @@ const PREDICTOR_LINKS = [
   { to: "/jee-rank-predictor", label: "JEE rank predictor" },
   { to: "/jee-college-predictor", label: "JEE college predictor" },
   { to: "/mhtcet-college-predictor", label: "MHT-CET college predictor" },
+  { to: "/jee-advanced-college-predictor", label: "JEE Advanced college predictor" },
+  { to: "/clat-college-predictor", label: "CLAT college predictor" },
+  { to: "/mh-cet-law-college-predictor", label: "MH-CET Law college predictor" },
+  { to: "/cuet-ug-college-predictor", label: "CUET UG college predictor" },
+  { to: "/cuet-pg-college-predictor", label: "CUET PG college predictor" },
   { to: "/cat-college-predictor", label: "CAT college predictor" },
+  { to: "/xat-college-predictor", label: "XAT college predictor" },
+  { to: "/cmat-college-predictor", label: "CMAT college predictor" },
+  { to: "/nmat-college-predictor", label: "NMAT college predictor" },
+  { to: "/mat-college-predictor", label: "MAT college predictor" },
+  { to: "/gmat-college-predictor", label: "GMAT college predictor" },
+  { to: "/mah-mba-cet-college-predictor", label: "MAH MBA CET college predictor" },
   { to: "/predictors", label: "All free predictors" },
 ];
 

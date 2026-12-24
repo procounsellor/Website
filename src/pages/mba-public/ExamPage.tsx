@@ -34,6 +34,7 @@ import {
   type Faq,
 } from "@/lib/mbaPublic";
 import { CAP_META } from "@/lib/mahCap";
+import { EXAM_PREDICTOR_SLUGS, examPredictorPath } from "@/lib/examPredictorRoutes.mjs";
 import { MBA_EXAMS, MBA_PATHS, cityPath, examPath, freeMockPath } from "@/lib/mbaRoutes.mjs";
 import { SNAP_ANSWER_KEY_PATH } from "@/lib/snapAnswerKeyRoutes.mjs";
 import { PRACTICE_READY_EXAMS } from "@/content/mbaPracticeExams";
@@ -484,6 +485,13 @@ function Page({ e }: { e: ExamInfo }) {
           <SourcesList sources={[...e.sources, ...(isMah && CAP_META ? [CAP_META.source] : [])]} />
 
           <Section id="other-exams" title="Other MBA entrance exams">
+            {EXAM_PREDICTOR_SLUGS.includes(e.id) && (
+              <p className="mb-4 text-[15px]">
+                <Link to={examPredictorPath(e.id)} className="font-semibold text-[#2F43F2] hover:underline">
+                  {e.shortName} college predictor: colleges for your score
+                </Link>
+              </p>
+            )}
             <LinkChips label="Other MBA entrance exams" items={siblings.map((x) => ({ to: examPath(x.id), label: x.short }))} />
             <p className="mt-3 text-[13.5px]">
               <Link to="/mba-resources/cat-vs-xat-vs-snap-vs-nmat" className="font-medium text-[#2F43F2] hover:underline">

@@ -1,5 +1,7 @@
 import { beforeEach, describe, expect, it, vi } from 'vitest';
-import { searchColleges, updateUserCollege } from '@/api/user';
+import { searchColleges } from '@/api/collegeSearch';
+import { NEET_API_URL } from '@/api/neetApiBase';
+import { updateUserCollege } from '@/api/user';
 
 const ok = (body: unknown = {}) => new Response(JSON.stringify(body), {
   status: 200,
@@ -17,7 +19,7 @@ describe('user college API', () => {
   it('uses the ProBuddy signup college-search API', async () => {
     vi.mocked(fetch).mockResolvedValue(ok({ results: [{ id: 1, college_name: 'VIT Pune' }] }));
     expect(await searchColleges('VIT Pune')).toHaveLength(1);
-    expect(String(vi.mocked(fetch).mock.calls[0][0])).toBe('https://college-search-api.vercel.app/search?q=VIT%20Pune&limit=20');
+    expect(String(vi.mocked(fetch).mock.calls[0][0])).toBe(`${NEET_API_URL}/api/v1/college-search?q=VIT%20Pune&limit=20`);
   });
 
   it('PATCHes the selected college name with user authentication', async () => {

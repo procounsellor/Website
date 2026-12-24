@@ -1,0 +1,137 @@
+{
+ "exam": "mat",
+ "metric": "percentile",
+ "year": "2026",
+ "round": null,
+ "retrievedAt": "2026-12-24",
+ "sources": [
+  {
+   "title": "Mandatory Disclosure 2026",
+   "publisher": "New Delhi Institute of Management",
+   "url": "https://www.ndimdelhi.org/wp-content/uploads/2026/02/Mandatory_Disclosure-2026.pdf"
+  },
+  {
+   "title": "Admission Notification and Information Brochure, MBA Programme 2026-28",
+   "publisher": "National Institute of Technology, Silchar",
+   "url": "https://doms.nits.ac.in/storage/notice-documents/notice_69e5f8338b7631776678963.pdf"
+  },
+  {
+   "title": "Mandatory Disclosure 2022-2024",
+   "publisher": "Thiagarajar School of Management, Madurai",
+   "url": "https://tsm.ac.in/documents/1771588641041-Mandatory-Disclosure-2024.pdf"
+  },
+  {
+   "title": "Admissions",
+   "publisher": "Jagannath International Management School, Kalkaji, New Delhi",
+   "url": "https://www.jagannath.org/admissions/index.html"
+  },
+  {
+   "title": "PGDM Admissions",
+   "publisher": "SSIM-IIBS, New Delhi",
+   "url": "https://www.iibsdelhi.com/admissions"
+  },
+  {
+   "title": "AICTE Mandatory Disclosures (February 2026)",
+   "publisher": "S. P. Jain Institute of Management & Research, Mumbai",
+   "url": "https://www.spjimr.org/wp-content/uploads/2026/02/mandatory-disclosures-aicte.pdf"
+  },
+  {
+   "title": "Mandatory Disclosure 2025-26",
+   "publisher": "Ramachandran International Institute of Management, Pune",
+   "url": "https://adm.riimpune.edu.in/uploads/Mandatory_Disclosure_RIIM_2025_26_Final_Dtd_05_06_2026_Revised_1_839ae2bd2a.pdf"
+  }
+ ],
+ "notes": [
+  "Few institutes publish a MAT cut-off, so this is a short list and not every college that accepts MAT.",
+  "Some institutes set a MAT composite score (out of 800) instead of a percentile: SCMS Cochin 400, SSIM-IIBS PGDM 550. They are not in this list.",
+  "Where an institute publishes one cut-off for everyone, that figure is used for every category.",
+  "A minimum only makes you eligible or brings you into consideration. Institutes then look at academics, work experience, group discussion and interview.",
+  "Each institute's latest published figure is used, and some are a few years old. Older ones show their batch year."
+ ],
+ "maxScores": [],
+ "domicile": false,
+ "categories": {
+  "": [
+   "EWS",
+   "General"
+  ]
+ },
+ "universities": {},
+ "courses": [
+  "MBA",
+  "PGDM",
+  "PGDM (EMP), weekend",
+  "PGDM (Financial Management)",
+  "PGDM (International Business)",
+  "PGDM (Marketing)",
+  "PGDM NextGen Flagship Program"
+ ],
+ "quotas": [],
+ "byGender": false,
+ "colleges": 7,
+ "rows": 12,
+ "defaultCategory": "General",
+ "kinds": [
+  "closing",
+  "minimum"
+ ],
+ "mixedYears": true,
+ "top": [
+  {
+   "college": "New Delhi Institute of Management (NDIM)",
+   "city": "New Delhi",
+   "course": "PGDM",
+   "cutoff": 70,
+   "maxScore": null,
+   "kind": "minimum"
+  },
+  {
+   "college": "Thiagarajar School of Management (TSM)",
+   "city": "Madurai",
+   "course": "PGDM",
+   "cutoff": 65,
+   "maxScore": null,
+   "kind": "minimum"
+  },
+  {
+   "college": "Jagannath International Management School (JIMS), Kalkaji",
+   "city": "New Delhi",
+   "course": "PGDM",
+   "cutoff": 60,
+   "maxScore": null,
+   "kind": "minimum"
+  },
+  {
+   "college": "SSIM-IIBS",
+   "city": "New Delhi",
+   "course": "PGDM NextGen Flagship Program",
+   "cutoff": 60,
+   "maxScore": null,
+   "kind": "minimum"
+  },
+  {
+   "college": "S. P. Jain Institute of Management & Research (SPJIMR)",
+   "city": "Mumbai",
+   "course": "PGDM (EMP), weekend",
+   "cutoff": 59.4,
+   "maxScore": null,
+   "kind": "closing"
+  },
+  {
+   "college": "National Institute of Technology (NIT) Silchar",
+   "city": "Silchar",
+   "course": "MBA",
+   "cutoff": 50,
+   "maxScore": null,
+   "kind": "minimum"
+  },
+  {
+   "college": "Ramachandran International Institute of Management (RIIM)",
+   "city": "Pune",
+   "course": "PGDM",
+   "cutoff": 1.71,
+   "maxScore": null,
+   "kind": "closing"
+  }
+ ]
+}

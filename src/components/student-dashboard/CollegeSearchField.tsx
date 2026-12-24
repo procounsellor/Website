@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { Loader2, Search } from 'lucide-react';
-import { searchColleges, type CollegeSearchResult } from '@/api/user';
+import { searchColleges, type CollegeSearchResult } from '@/api/collegeSearch';
 
 interface CollegeSearchFieldProps {
   value: string;

@@ -1,0 +1,194 @@
+{
+ "exam": "mah-mba-cet",
+ "metric": "percentile",
+ "year": "2026-27",
+ "round": "CAP Round I",
+ "retrievedAt": "2026-11-11",
+ "sources": [
+  {
+   "title": "Cut Off Merit for Maharashtra & Minority Seats CAP Round-I for Admission to First Year of Two Years Full Time Post Graduate Degree Course in Management viz . MBA/MMS for the Academic Year 2026-27.",
+   "publisher": "State Common Entrance Test Cell, Maharashtra State, Mumbai",
+   "url": "https://mba2026.mahacet.org.in/mba_26/home"
+  }
+ ],
+ "notes": [
+  "These are CAP Round I figures for Maharashtra and minority seats; later rounds usually close lower.",
+  "All India seats are published separately and are not included.",
+  "CAP merit accepts MAH-MBA/MMS CET, CAT and CMAT percentiles."
+ ],
+ "maxScores": [],
+ "domicile": false,
+ "categories": {
+  "": [
+   "Defence (NT-B)",
+   "Defence (NT-C)",
+   "Defence (NT-D)",
+   "Defence (OBC)",
+   "Defence (Open)",
+   "Defence (SC)",
+   "Defence (SEBC)",
+   "Defence (VJ/DT)",
+   "EWS",
+   "Minority",
+   "NT-B",
+   "NT-C",
+   "NT-D",
+   "OBC",
+   "Open",
+   "Orphan",
+   "PwD (NT-B)",
+   "PwD (NT-C)",
+   "PwD (NT-D)",
+   "PwD (OBC)",
+   "PwD (Open)",
+   "PwD (SC)",
+   "PwD (SEBC)",
+   "PwD (VJ/DT)",
+   "SC",
+   "SEBC",
+   "ST",
+   "TFWS (tuition fee waiver)",
+   "VJ/DT"
+  ]
+ },
+ "universities": {},
+ "courses": [
+  "(MBA)Agribusiness Management",
+  "(MBA)Pharmaceutical Management",
+  "MBA",
+  "MBA ( Finance )",
+  "MBA ( Human Resource Development)",
+  "MBA (Banking and Financial Services)",
+  "MBA (Business Administration)",
+  "MBA (Business Analytics)",
+  "MBA (Digital Marketing)",
+  "MBA (Environment)",
+  "MBA (Family Managed Business)",
+  "MBA (General)",
+  "MBA (Health Care and Hospital Management)",
+  "MBA (Marketing and Finance)",
+  "MBA - Innovation, Entrepreneurship and Venture Development (IEV)",
+  "MBA Information Technology Systems Management",
+  "MBA(FIN TECH)",
+  "MBA(Human Resource Management)",
+  "MBA(Information Technology)",
+  "MBA(Marketing Management)",
+  "MBA(Marketing)",
+  "MBA(PROJECT MANAGEMENT)",
+  "MMS"
+ ],
+ "quotas": [
+  "Home University seats, for home university candidates",
+  "Home University seats, for other university candidates",
+  "Minority seats",
+  "Other Than Home University seats, for home university candidates",
+  "Other Than Home University seats, for other university candidates",
+  "State Level seats"
+ ],
+ "byGender": false,
+ "colleges": 397,
+ "rows": 4400,
+ "defaultCategory": "Open",
+ "kinds": [
+  "closing"
+ ],
+ "mixedYears": false,
+ "top": [
+  {
+   "college": "Jamnalal Bajaj Institute of Management Studies, Mumbai",
+   "city": "Mumbai",
+   "course": "MMS",
+   "cutoff": 99.9618138,
+   "maxScore": null,
+   "kind": "closing"
+  },
+  {
+   "college": "Sydenham Institute of Management Studies & Research & Entrepreneurship Education(SIMSREE), Mumbai",
+   "city": "Mumbai",
+   "course": "MMS",
+   "cutoff": 99.8568019,
+   "maxScore": null,
+   "kind": "closing"
+  },
+  {
+   "college": "Prin. L. N. Welingkar Institute of Management Development & Research, Mumbai",
+   "city": "Mumbai",
+   "course": "MMS",
+   "cutoff": 99.5868527,
+   "maxScore": null,
+   "kind": "closing"
+  },
+  {
+   "college": "Department of Management Sciences (PUMBA), University of Pune",
+   "city": "Pune",
+   "course": "MBA",
+   "cutoff": 99.5417661,
+   "maxScore": null,
+   "kind": "closing"
+  },
+  {
+   "college": "COEP Technological University",
+   "city": null,
+   "course": "MBA",
+   "cutoff": 99.0464788,
+   "maxScore": null,
+   "kind": "closing"
+  },
+  {
+   "college": "S.I.E.S. College of Management Studies, Mumbai",
+   "city": "Mumbai",
+   "course": "MMS",
+   "cutoff": 98.8864793,
+   "maxScore": null,
+   "kind": "closing"
+  },
+  {
+   "college": "Bombay St. Xavier College Soc.'s Xavier Institute of Management & Research, Mumbai",
+   "city": "Mumbai",
+   "course": "MMS",
+   "cutoff": 98.7942019,
+   "maxScore": null,
+   "kind": "closing"
+  },
+  {
+   "college": "Chetana's Ramprasad Khandelwal Institute of Management & Research, Mumbai",
+   "city": "Mumbai",
+   "course": "MMS",
+   "cutoff": 98.6432406,
+   "maxScore": null,
+   "kind": "closing"
+  },
+  {
+   "college": "MET's Institute of Management, Mumbai",
+   "city": "Mumbai",
+   "course": "MMS",
+   "cutoff": 98.3751657,
+   "maxScore": null,
+   "kind": "closing"
+  },
+  {
+   "college": "Alkesh Dinesh Modi Institute for Financial & Management Studies, Mumbai",
+   "city": "Mumbai",
+   "course": "MMS",
+   "cutoff": 97.6895488,
+   "maxScore": null,
+   "kind": "closing"
+  },
+  {
+   "college": "Lala Lajpatrai Institute of Management, Mumbai",
+   "city": "Mumbai",
+   "course": "MMS",
+   "cutoff": 97.6895488,
+   "maxScore": null,
+   "kind": "closing"
+  },
+  {
+   "college": "Indira College of Engineering & Management, Pune",
+   "city": "Pune",
+   "course": "MBA",
+   "cutoff": 97.3559096,
+   "maxScore": null,
+   "kind": "closing"
+  }
+ ]
+}

@@ -1,0 +1,194 @@
+{
+ "exam": "mh-cet-law",
+ "metric": "percentile",
+ "year": "2026",
+ "round": "CAP Round I",
+ "retrievedAt": "2026-12-24",
+ "sources": [
+  {
+   "title": "Institute-Wise Roundwise Cutoff List, LL.B. (Five Year Integrated Course) Admissions 2026-27",
+   "publisher": "State Common Entrance Test Cell, Maharashtra",
+   "url": "https://llb5cap26.mahacet.org/Public/InstituteWiseCutOffList.aspx"
+  },
+  {
+   "title": "Institute-Wise Roundwise Cutoff List, LL.B. (3 Years) Admissions 2026-27",
+   "publisher": "State Common Entrance Test Cell, Maharashtra",
+   "url": "https://llb3cap26.mahacet.org/Public/InstituteWiseCutOffList.aspx"
+  }
+ ],
+ "notes": [
+  "Figures are MH-CET Law percentiles, not marks out of 150. The 5-year and 3-year courses have separate entrance tests, so their percentiles cannot be compared with each other.",
+  "These are Round I closing percentiles. Later CAP rounds fill only the seats still vacant and can close lower or higher, so a percentile a little below these figures may still get a seat later.",
+  "A category with no row had no Round I allotment in the published list; that does not mean seats are open to any percentile.",
+  "Institute-level and management seats filled after the CAP rounds are not included.",
+  "PwD, Defence and Orphan seats are listed as separate categories, for example \"Open (PwD)\", and can close far below the regular seats. Minority seats have their own eligibility rules.",
+  "Next year's cut-offs will differ with the number of candidates, seats and choices."
+ ],
+ "maxScores": [],
+ "domicile": false,
+ "categories": {
+  "": [
+   "EWS",
+   "EWS (Defence)",
+   "EWS (PwD)",
+   "NT-B",
+   "NT-B (PwD)",
+   "NT-C",
+   "NT-C (Defence)",
+   "NT-C (Orphan)",
+   "NT-C (PwD)",
+   "NT-D",
+   "NT-D (PwD)",
+   "OBC",
+   "OBC (Defence)",
+   "OBC (Orphan)",
+   "OBC (PwD)",
+   "Open",
+   "Open (Defence)",
+   "Open (Orphan)",
+   "Open (PwD)",
+   "SC",
+   "SC (Defence)",
+   "SC (Orphan)",
+   "SC (PwD)",
+   "SEBC",
+   "SEBC (Defence)",
+   "SEBC (Orphan)",
+   "SEBC (PwD)",
+   "ST",
+   "ST (Defence)",
+   "ST (PwD)",
+   "VJ/DT",
+   "VJ/DT (Orphan)",
+   "VJ/DT (PwD)"
+  ]
+ },
+ "universities": {},
+ "courses": [
+  "B.A. LL.B (5 years)",
+  "B.A. LL.B (5 years), Aided-Minority seats",
+  "B.A. LL.B (5 years), Government Aided seats",
+  "B.A. LL.B (5 years), Government Self Financed seats",
+  "B.A. LL.B (5 years), Government seats",
+  "B.A. LL.B (5 years), Un-Aided Minority seats",
+  "B.A. LL.B (5 years), Un-Aided seats",
+  "B.B.A. LL.B (5 years)",
+  "B.Com. LL.B (5 years)",
+  "LL.B (3 years)",
+  "LL.B (3 years), Aided-Minority seats",
+  "LL.B (3 years), Government Aided seats",
+  "LL.B (3 years), Un-Aided Minority seats",
+  "LL.B (3 years), Un-Aided seats"
+ ],
+ "quotas": [
+  "Maharashtra",
+  "Minority",
+  "Outside Maharashtra (OMS)"
+ ],
+ "byGender": true,
+ "colleges": 232,
+ "rows": 4864,
+ "defaultCategory": "Open",
+ "kinds": [
+  "closing"
+ ],
+ "mixedYears": false,
+ "top": [
+  {
+   "college": "Government Law College",
+   "city": "Mumbai",
+   "course": "B.A. LL.B (5 years), Government seats",
+   "cutoff": 99.8741055,
+   "maxScore": null,
+   "kind": "closing"
+  },
+  {
+   "college": "ILS Law College, Pune",
+   "city": "Pune",
+   "course": "B.A. LL.B (5 years)",
+   "cutoff": 99.6289425,
+   "maxScore": null,
+   "kind": "closing"
+  },
+  {
+   "college": "SVKMs Pravin Gandhi College of Law",
+   "city": "Mumbai",
+   "course": "B.A. LL.B (5 years)",
+   "cutoff": 99.3941955,
+   "maxScore": null,
+   "kind": "closing"
+  },
+  {
+   "college": "DES Shri. Navalmal Firodia Law College, Pune",
+   "city": "Pune",
+   "course": "B.B.A. LL.B (5 years)",
+   "cutoff": 99.2181288,
+   "maxScore": null,
+   "kind": "closing"
+  },
+  {
+   "college": "University of Mumbai Law Academy",
+   "city": "Mumbai",
+   "course": "B.B.A. LL.B (5 years)",
+   "cutoff": 98.9997182,
+   "maxScore": null,
+   "kind": "closing"
+  },
+  {
+   "college": "Rizvi Law College",
+   "city": "Mumbai",
+   "course": "B.A. LL.B (5 years)",
+   "cutoff": 98.9597138,
+   "maxScore": null,
+   "kind": "closing"
+  },
+  {
+   "college": "Adv. Balasaheb Apte College of Law",
+   "city": "Mumbai",
+   "course": "B.A. LL.B (5 years)",
+   "cutoff": 98.7954353,
+   "maxScore": null,
+   "kind": "closing"
+  },
+  {
+   "college": "Dr D Y Patil Unitech Societys Dr D Y Patil Law College Pimpri Pune",
+   "city": "Pune",
+   "course": "B.A. LL.B (5 years)",
+   "cutoff": 98.281206,
+   "maxScore": null,
+   "kind": "closing"
+  },
+  {
+   "college": "Marathwada Mitra Mandal's Shankarrao Chavan Law College, Pune",
+   "city": "Pune",
+   "course": "B.A. LL.B (5 years)",
+   "cutoff": 98.0652001,
+   "maxScore": null,
+   "kind": "closing"
+  },
+  {
+   "college": "A. B. M. S. Parishad's Yashwantrao Chavan Law College",
+   "city": "Pune",
+   "course": "B.A. LL.B (5 years)",
+   "cutoff": 96.682164,
+   "maxScore": null,
+   "kind": "closing"
+  },
+  {
+   "college": "Progressive Education Society Modern Law College",
+   "city": "Pune",
+   "course": "B.A. LL.B (5 years)",
+   "cutoff": 96.6737344,
+   "maxScore": null,
+   "kind": "closing"
+  },
+  {
+   "college": "Samarth Law College",
+   "city": "Kalyan",
+   "course": "B.A. LL.B (5 years)",
+   "cutoff": 96.2313328,
+   "maxScore": null,
+   "kind": "closing"
+  }
+ ]
+}

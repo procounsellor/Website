@@ -164,6 +164,17 @@ const LiveSessionsPage = lazy(() => import('@/pages/LiveSessionsPage'));
 const NotificationsPage = lazy(() => import('@/pages/NotificationsPage'));
 const JEERankPredictorPage = lazy(() => import('@/pages/JEERankPredictor'));
 const JEECollegePredictorPage = lazy(() => import('@/pages/JEECollegePredictor'));
+const JeeAdvancedCollegePredictorPage = lazy(() => import('@/pages/exam-predictors/JeeAdvancedCollegePredictor'));
+const ClatCollegePredictorPage = lazy(() => import('@/pages/exam-predictors/ClatCollegePredictor'));
+const MhCetLawCollegePredictorPage = lazy(() => import('@/pages/exam-predictors/MhCetLawCollegePredictor'));
+const XatCollegePredictorPage = lazy(() => import('@/pages/exam-predictors/XatCollegePredictor'));
+const CmatCollegePredictorPage = lazy(() => import('@/pages/exam-predictors/CmatCollegePredictor'));
+const NmatCollegePredictorPage = lazy(() => import('@/pages/exam-predictors/NmatCollegePredictor'));
+const MatCollegePredictorPage = lazy(() => import('@/pages/exam-predictors/MatCollegePredictor'));
+const GmatCollegePredictorPage = lazy(() => import('@/pages/exam-predictors/GmatCollegePredictor'));
+const CuetUgCollegePredictorPage = lazy(() => import('@/pages/exam-predictors/CuetUgCollegePredictor'));
+const CuetPgCollegePredictorPage = lazy(() => import('@/pages/exam-predictors/CuetPgCollegePredictor'));
+const MahMbaCetCollegePredictorPage = lazy(() => import('@/pages/exam-predictors/MahMbaCetCollegePredictor'));
 const MHTCETCollegePredictorPage = lazy(() => import('@/pages/MHTCETCollegePredictor'));
 // The NEET predictors are served on their existing (ranking) paths by the v2
 // pages built on the new API — the primary URLs keep their SEO equity while
@@ -366,6 +377,17 @@ export default function AppRoutes() {
                         <Route path='/jee-main-score-calculator' element={<JeeScoreCalculatorPage />} />
                         <Route path='/jee-main-shift-wise-percentile-predictor' element={<JeeShiftPercentilePage />} />
                         <Route path='/mhtcet-college-predictor' element={<MHTCETCollegePredictorPage />} />
+                        <Route path='/jee-advanced-college-predictor' element={<JeeAdvancedCollegePredictorPage />} />
+                        <Route path='/clat-college-predictor' element={<ClatCollegePredictorPage />} />
+                        <Route path='/mh-cet-law-college-predictor' element={<MhCetLawCollegePredictorPage />} />
+                        <Route path='/xat-college-predictor' element={<XatCollegePredictorPage />} />
+                        <Route path='/cmat-college-predictor' element={<CmatCollegePredictorPage />} />
+                        <Route path='/nmat-college-predictor' element={<NmatCollegePredictorPage />} />
+                        <Route path='/mat-college-predictor' element={<MatCollegePredictorPage />} />
+                        <Route path='/gmat-college-predictor' element={<GmatCollegePredictorPage />} />
+                        <Route path='/cuet-ug-college-predictor' element={<CuetUgCollegePredictorPage />} />
+                        <Route path='/cuet-pg-college-predictor' element={<CuetPgCollegePredictorPage />} />
+                        <Route path='/mah-mba-cet-college-predictor' element={<MahMbaCetCollegePredictorPage />} />
                         <Route path='/neet-rank-predictor' element={<NEETRankPredictorPage />} />
                         {/* Rebuilt on the v1 counselling API. Same URL as before:
                             it is indexed and linked, so the page changed, not the path. */}

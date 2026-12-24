@@ -1,3 +1,5 @@
+import { EXAM_PREDICTOR_ROUTES } from "@/lib/examPredictorRoutes.mjs";
+
 /**
  * Which pages show the partner college strip (PartnerPromoStrip) at the top
  * of the page, under the header: content and tool pages (blogs, exam guides,
@@ -50,9 +52,10 @@ export function partnerPromoMode(pathname: string): PartnerPromoMode | null {
  * (PredictorApplyCard, `lg:hidden`). There the strip is left out on phones:
  * it pushed the form 139px down, off the first screen.
  */
-const CARD_AFTER_TOOL = new Set([
+const CARD_AFTER_TOOL = new Set<string>([
   "/jee-rank-predictor",
   "/jee-college-predictor",
+  ...EXAM_PREDICTOR_ROUTES,
   "/cat-percentile-predictor",
   "/cat-college-predictor",
   "/cat-score-calculator",

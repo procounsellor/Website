@@ -1,0 +1,259 @@
+{
+ "exam": "cmat",
+ "metric": "percentile",
+ "year": "2026",
+ "round": null,
+ "retrievedAt": "2026-12-24",
+ "sources": [
+  {
+   "title": "Cut Off Merit for All India Seats of CAP Round-III, MBA/MMS, Academic Year 2026-27",
+   "publisher": "State Common Entrance Test Cell, Maharashtra",
+   "url": "https://mba2026.mahacet.org.in/mba_26/home"
+  },
+  {
+   "title": "Cut Off Merit for All India Seats of CAP Round-II, MBA/MMS, Academic Year 2026-27",
+   "publisher": "State Common Entrance Test Cell, Maharashtra",
+   "url": "https://mba2026.mahacet.org.in/mba_26/home"
+  },
+  {
+   "title": "Cut Off Merit for All India Seats of CAP Round-I, MBA/MMS, Academic Year 2026-27",
+   "publisher": "State Common Entrance Test Cell, Maharashtra",
+   "url": "https://mba2026.mahacet.org.in/mba_26/home"
+  },
+  {
+   "title": "PGDM admissions: Cut-off for 2027",
+   "publisher": "Xavier Institute of Social Service (XISS), Ranchi",
+   "url": "https://xiss.ac.in/admission/"
+  },
+  {
+   "title": "Mandatory Disclosures 2025-26",
+   "publisher": "National Insurance Academy, Pune",
+   "url": "https://pgdm.niapune.org.in/uploads/Mandatory%20Disclosures%202025-26-20.11.2025.pdf"
+  },
+  {
+   "title": "PGDM (Banking & Financial Services) Mandatory Disclosure",
+   "publisher": "National Institute of Bank Management, Pune",
+   "url": "https://pgdm.nibmindia.org/media/documents/MD-1.pdf"
+  },
+  {
+   "title": "Admissions 2027: entrance exam cutoff scores for batch 2027-29",
+   "publisher": "Institute of Management Technology, Nagpur",
+   "url": "https://www.imtnagpur.ac.in/admissions/"
+  },
+  {
+   "title": "Eligibility Criteria for MBA 2027-29 Intake",
+   "publisher": "IFMR Graduate School of Business, Krea University",
+   "url": "https://krea.edu.in/ifmr-gsb/admissions/mba/eligibility/"
+  },
+  {
+   "title": "PGDM programme page: Entrance Exam Test cut off for PGDM 2026-28 batch",
+   "publisher": "Prin. L. N. Welingkar Institute of Management Development & Research",
+   "url": "https://www.welingkar.org/programmes/full-time-programme-in-mumbai/pgdm"
+  },
+  {
+   "title": "Mandatory Disclosure 2026",
+   "publisher": "New Delhi Institute of Management",
+   "url": "https://www.ndimdelhi.org/wp-content/uploads/2026/02/Mandatory_Disclosure-2026.pdf"
+  },
+  {
+   "title": "Mandatory Disclosure 2022-2024",
+   "publisher": "Thiagarajar School of Management, Madurai",
+   "url": "https://tsm.ac.in/documents/1771588641041-Mandatory-Disclosure-2024.pdf"
+  },
+  {
+   "title": "Mandatory Disclosure 2026",
+   "publisher": "SCMS Cochin School of Business",
+   "url": "https://scms.edu.in/wp-content/uploads/2026/09/SCMS-Cochin-Mandatory-Disclosure-2026-.pdf"
+  },
+  {
+   "title": "Admissions",
+   "publisher": "Jagannath International Management School, Kalkaji, New Delhi",
+   "url": "https://www.jagannath.org/admissions/index.html"
+  },
+  {
+   "title": "PGDM Admissions",
+   "publisher": "SSIM-IIBS, New Delhi",
+   "url": "https://www.iibsdelhi.com/admissions"
+  },
+  {
+   "title": "Admission Notification and Information Brochure, MBA Programme 2026-28",
+   "publisher": "National Institute of Technology, Silchar",
+   "url": "https://doms.nits.ac.in/storage/notice-documents/notice_69e5f8338b7631776678963.pdf"
+  },
+  {
+   "title": "Mandatory Disclosure 2025-26",
+   "publisher": "Ramachandran International Institute of Management, Pune",
+   "url": "https://adm.riimpune.edu.in/uploads/Mandatory_Disclosure_RIIM_2025_26_Final_Dtd_05_06_2026_Revised_1_839ae2bd2a.pdf"
+  }
+ ],
+ "notes": [
+  "Maharashtra rows are the lowest All India seat allotment printed for each course across CAP Rounds I to III of 2026-27. The round is shown on each row.",
+  "The Maharashtra All India merit list ranks MAH-CET, CAT and CMAT percentiles together, so the last admitted student may have used any of these tests. Maharashtra state candidates need a MAH-CET score.",
+  "Very low Maharashtra percentiles are real: those colleges had empty All India seats.",
+  "Gujarat (ACPC) admits on CMAT but publishes only state merit numbers, so its colleges are not listed.",
+  "Where an institute publishes one cut-off for everyone, that figure is used for every category.",
+  "A minimum only makes you eligible or brings you into consideration. Institutes then look at academics, work experience, group discussion and interview.",
+  "Each institute's latest published figure is used, and some are a few years old. Older ones show their batch year."
+ ],
+ "maxScores": [],
+ "domicile": false,
+ "categories": {
+  "": [
+   "EWS",
+   "General",
+   "OBC",
+   "PwD",
+   "SC",
+   "ST"
+  ]
+ },
+ "universities": {},
+ "courses": [
+  "(MBA)Agribusiness Management",
+  "(MBA)Pharmaceutical Management",
+  "M.B.A. (General)",
+  "M.B.A.(Human Resource Management)",
+  "M.B.A.(Information Technology)",
+  "M.B.A.(Marketing Management)",
+  "M.B.A.(Marketing)",
+  "MBA",
+  "MBA ( Finance )",
+  "MBA ( Human Resource Development)",
+  "MBA (Business Administration)",
+  "MBA (Business Analytics)",
+  "MBA (Environment)",
+  "MBA (Family Managed Business)",
+  "MBA (Health Care and Hospital Management)",
+  "MBA (Marketing and Finance)",
+  "MBA(FIN TECH)",
+  "MBA(PROJECT MANAGEMENT)",
+  "MMS",
+  "PGDM",
+  "PGDM (Banking & Financial Services)",
+  "PGDM (Financial Management)",
+  "PGDM (International Business)",
+  "PGDM (Marketing)",
+  "PGDM - FM",
+  "PGDM - HRM",
+  "PGDM - MM",
+  "PGDM - RM",
+  "PGDM Business Design",
+  "PGDM Business Design & Innovation",
+  "PGDM E-Business",
+  "PGDM Healthcare Management",
+  "PGDM Media and Entertainment",
+  "PGDM Research & Business Analytics",
+  "PGDM Retail",
+  "PGDM Rural Management"
+ ],
+ "quotas": [
+  "All India"
+ ],
+ "byGender": false,
+ "colleges": 411,
+ "rows": 471,
+ "defaultCategory": "General",
+ "kinds": [
+  "closing",
+  "minimum"
+ ],
+ "mixedYears": true,
+ "top": [
+  {
+   "college": "Jamnalal Bajaj Institute of Management Studies, Mumbai",
+   "city": "Mumbai",
+   "course": "MMS",
+   "cutoff": 99.99,
+   "maxScore": null,
+   "kind": "closing"
+  },
+  {
+   "college": "Sydenham Institute of Management Studies & Research & Entrepreneurship Education(SIMSREE), Mumbai",
+   "city": "Mumbai",
+   "course": "MMS",
+   "cutoff": 99.9519231,
+   "maxScore": null,
+   "kind": "closing"
+  },
+  {
+   "college": "Prin. L. N. Welingkar Institute of Management Development & Research, Mumbai",
+   "city": "Mumbai",
+   "course": "MMS",
+   "cutoff": 99.9027899,
+   "maxScore": null,
+   "kind": "closing"
+  },
+  {
+   "college": "Department of Management Sciences (PUMBA), University of Pune",
+   "city": "University of Pune",
+   "course": "MBA",
+   "cutoff": 99.8423768,
+   "maxScore": null,
+   "kind": "closing"
+  },
+  {
+   "college": "Bombay St. Xavier College Soc.'s Xavier Institute of Management & Research, Mumbai",
+   "city": "Mumbai",
+   "course": "MMS",
+   "cutoff": 99.8250219,
+   "maxScore": null,
+   "kind": "closing"
+  },
+  {
+   "college": "S.I.E.S. College of Management Studies, Mumbai",
+   "city": "Mumbai",
+   "course": "MMS",
+   "cutoff": 99.7272845,
+   "maxScore": null,
+   "kind": "closing"
+  },
+  {
+   "college": "COEP Technological University",
+   "city": null,
+   "course": "MBA",
+   "cutoff": 99.68953,
+   "maxScore": null,
+   "kind": "closing"
+  },
+  {
+   "college": "Chetana's Ramprasad Khandelwal Institute of Management & Research, Mumbai",
+   "city": "Mumbai",
+   "course": "MMS",
+   "cutoff": 99.2218717,
+   "maxScore": null,
+   "kind": "closing"
+  },
+  {
+   "college": "MET's Institute of Management, Mumbai",
+   "city": "Mumbai",
+   "course": "MMS",
+   "cutoff": 98.975449,
+   "maxScore": null,
+   "kind": "closing"
+  },
+  {
+   "college": "National Institute of Bank Management (NIBM)",
+   "city": "Pune",
+   "course": "PGDM (Banking & Financial Services)",
+   "cutoff": 98.5,
+   "maxScore": null,
+   "kind": "closing"
+  },
+  {
+   "college": "Lala Lajpatrai Institute of Management, Mumbai",
+   "city": "Mumbai",
+   "course": "MMS",
+   "cutoff": 98.4629862,
+   "maxScore": null,
+   "kind": "closing"
+  },
+  {
+   "college": "Indira College of Engineering & Management, Pune",
+   "city": "Pune",
+   "course": "MBA",
+   "cutoff": 96.995801,
+   "maxScore": null,
+   "kind": "closing"
+  }
+ ]
+}

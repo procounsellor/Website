@@ -34,17 +34,17 @@ export default function PredictorsHub() {
   return (
     <>
       <PageSEO
-        title="Free Rank & College Predictors – CAT, NEET, JEE, MHT-CET | ProCounsel"
-        description="Free rank and college predictors for NEET, JEE Main, MHT-CET and CAT, plus a study abroad university predictor. Free to use: sign in with your mobile number to see your full result."
+        title="Free Rank & College Predictors – CAT, NEET, JEE, CLAT | ProCounsel"
+        description="Free rank and college predictors for NEET, JEE, MHT-CET, CLAT, MH-CET Law, CUET, CAT and other MBA exams, plus a study abroad university predictor. Free to use: sign in with your mobile number to see your full result."
         canonical="/predictors"
         jsonLd={webPageJsonLd({
           type: "CollectionPage",
           name: "Free rank and college predictors",
-          description: "Free rank and college predictors for NEET, JEE Main, MHT-CET and CAT, plus a study abroad university predictor.",
+          description: "Free rank and college predictors for NEET, JEE, MHT-CET, CLAT, MH-CET Law, CUET, CAT and other MBA exams, plus a study abroad university predictor.",
           path: "/predictors",
           crumbs: [{ name: "Predictors" }],
         })}
-        keywords="college predictor, rank predictor, NEET rank predictor, NEET college predictor, JEE rank predictor, JEE college predictor, MHT CET college predictor, CAT college predictor, study abroad university predictor"
+        keywords="college predictor, rank predictor, NEET rank predictor, NEET college predictor, JEE rank predictor, JEE college predictor, MHT CET college predictor, JEE Advanced college predictor, CLAT college predictor, MAH MBA CET college predictor, CAT college predictor, study abroad university predictor"
       />
 
       <div className="min-h-screen bg-[#F6F8FE] pb-16">
