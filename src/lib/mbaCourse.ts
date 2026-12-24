@@ -1,3 +1,4 @@
+import { EXAM_PREDICTOR_ROUTES } from "@/lib/examPredictorRoutes.mjs";
 /** Role the Java backend returns for users whose interestedCourse is "mba". */
 export const MBA_STUDENT_ROLE = "mbaStudent" as const;
 
@@ -50,7 +51,8 @@ export function onboardingNext(state: unknown): string {
 }
 
 /** The free predictors outside the MBA section; their results also need a login. */
-const OPEN_TOOL_PATHS = [
+const OPEN_TOOL_PATHS: readonly string[] = [
+  ...EXAM_PREDICTOR_ROUTES,
   "/jee-rank-predictor",
   "/jee-college-predictor",
   "/mhtcet-college-predictor",

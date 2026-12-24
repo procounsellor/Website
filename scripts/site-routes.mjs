@@ -3,6 +3,7 @@ import { readFileSync } from "node:fs";
 import path from "node:path";
 import { SITE_ORIGIN, absoluteUrl } from "../src/lib/siteUrl.mjs";
 import { MBA_PROFILE_FOR_COLLEGE } from "../src/lib/collegeProfileAlias.mjs";
+import { EXAM_PREDICTOR_ROUTES } from "../src/lib/examPredictorRoutes.mjs";
 import { EXAM_GUIDE_ROUTES } from "../src/lib/examGuideRoutes.mjs";
 import { INDIA_CAMPUS_ROUTES } from "../src/lib/indiaCampusRoutes.mjs";
 import { DUBAI_CAMPUS_ROUTES } from "../src/lib/dubaiCampusRoutes.mjs";
@@ -194,6 +195,7 @@ export const STATIC_ROUTES = [
   "/jee-rank-predictor",
   "/jee-college-predictor",
   "/mhtcet-college-predictor",
+  ...EXAM_PREDICTOR_ROUTES,
 
   // MBA (public; prerendered from src/data/mbaSnapshot.ts; gated by data)
   ...MBA_PUBLIC_ROUTES,
@@ -581,6 +583,7 @@ export function routeToPriority(route) {
     route === "/jee-rank-predictor" ||
     route === "/jee-college-predictor" ||
     route === "/mhtcet-college-predictor" ||
+    EXAM_PREDICTOR_ROUTES.includes(route) ||
     route === "/predictors"
   ) return "0.85";
   if (

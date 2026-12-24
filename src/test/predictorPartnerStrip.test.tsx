@@ -44,6 +44,17 @@ import NEETPredictor from "@/pages/neet/NEETPredictor";
 import NEETCutoffAnalyzer from "@/pages/neet/NEETCutoffAnalyzer";
 import JEERankPredictor from "@/pages/JEERankPredictor";
 import JEECollegePredictor from "@/pages/JEECollegePredictor";
+import JeeAdvancedCollegePredictor from "@/pages/exam-predictors/JeeAdvancedCollegePredictor";
+import ClatCollegePredictor from "@/pages/exam-predictors/ClatCollegePredictor";
+import MhCetLawCollegePredictor from "@/pages/exam-predictors/MhCetLawCollegePredictor";
+import XatCollegePredictor from "@/pages/exam-predictors/XatCollegePredictor";
+import CmatCollegePredictor from "@/pages/exam-predictors/CmatCollegePredictor";
+import NmatCollegePredictor from "@/pages/exam-predictors/NmatCollegePredictor";
+import MatCollegePredictor from "@/pages/exam-predictors/MatCollegePredictor";
+import GmatCollegePredictor from "@/pages/exam-predictors/GmatCollegePredictor";
+import CuetUgCollegePredictor from "@/pages/exam-predictors/CuetUgCollegePredictor";
+import CuetPgCollegePredictor from "@/pages/exam-predictors/CuetPgCollegePredictor";
+import MahMbaCetCollegePredictor from "@/pages/exam-predictors/MahMbaCetCollegePredictor";
 import MHTCETCollegePredictor from "@/pages/MHTCETCollegePredictor";
 import IimCallPredictor from "@/pages/mba-public/IimCallPredictor";
 import IimCallPredictorCollege from "@/pages/mba-public/IimCallPredictorCollege";
@@ -256,6 +267,17 @@ describe("on every predictor page, a card in the hero, above the tool", () => {
     ["/jee-rank-predictor", "jee", JEERankPredictor, "pages/JEERankPredictor.tsx"],
     ["/jee-college-predictor", "jee", JEECollegePredictor, "pages/JEECollegePredictor.tsx"],
     ["/mhtcet-college-predictor", "mhtcet", MHTCETCollegePredictor, "pages/MHTCETCollegePredictor.tsx"],
+    ["/jee-advanced-college-predictor", "jee", JeeAdvancedCollegePredictor, "components/predictors/ExamCollegePredictor.tsx"],
+    ["/clat-college-predictor", "law", ClatCollegePredictor, "components/predictors/ExamCollegePredictor.tsx"],
+    ["/mh-cet-law-college-predictor", "law", MhCetLawCollegePredictor, "components/predictors/ExamCollegePredictor.tsx"],
+    ["/xat-college-predictor", "mba", XatCollegePredictor, "components/predictors/ExamCollegePredictor.tsx"],
+    ["/cmat-college-predictor", "mba", CmatCollegePredictor, "components/predictors/ExamCollegePredictor.tsx"],
+    ["/nmat-college-predictor", "mba", NmatCollegePredictor, "components/predictors/ExamCollegePredictor.tsx"],
+    ["/mat-college-predictor", "mba", MatCollegePredictor, "components/predictors/ExamCollegePredictor.tsx"],
+    ["/gmat-college-predictor", "mba", GmatCollegePredictor, "components/predictors/ExamCollegePredictor.tsx"],
+    ["/cuet-ug-college-predictor", "cuetug", CuetUgCollegePredictor, "components/predictors/ExamCollegePredictor.tsx"],
+    ["/cuet-pg-college-predictor", "cuetpg", CuetPgCollegePredictor, "components/predictors/ExamCollegePredictor.tsx"],
+    ["/mah-mba-cet-college-predictor", "mba", MahMbaCetCollegePredictor, "components/predictors/ExamCollegePredictor.tsx"],
     ["/iim-call-predictor", "mba", IimCallPredictor, "pages/mba-public/IimCallPredictor.tsx"],
     ["/iim-call-predictor/iim-ahmedabad", "mba", OneIimCallPredictor, "pages/mba-public/IimCallPredictorCollege.tsx"],
     ["/cat-college-predictor", "mba", CatEligibilityTool, "pages/mba-public/CatEligibilityTool.tsx"],
@@ -271,10 +293,10 @@ describe("on every predictor page, a card in the hero, above the tool", () => {
     const cards = screen.getAllByTestId("predictor-apply-card");
     // The MBA, JEE and NEET rank tools put the tool first on phones: the hero card
     // is desktop-only and a phone-only copy follows the tool. Elsewhere: one card.
-    const phoneCopy = exam === "mba" || exam === "jee" || path === "/neet-rank-predictor";
+    const phoneCopy = exam === "mba" || exam === "jee" || exam === "law" || exam.startsWith("cuet") || path === "/neet-rank-predictor";
     expect(cards).toHaveLength(phoneCopy ? 2 : 1);
     expect(cards[0]).toHaveAttribute("data-exam", exam);
-    expect(within(cards[0]).getByRole("heading", { level: 2 })).toHaveTextContent(/Get (admission help|help applying)|Free NEET counselling call/);
+    expect(within(cards[0]).getByRole("heading", { level: 2 })).toHaveTextContent(/Get (admission help|help applying)|Free (NEET|law|CUET UG|CUET PG) counselling call/);
     const h1 = container.querySelectorAll("h1");
     expect(h1).toHaveLength(1);
     // The H1 comes first; the tool (any form, field or tab list) comes after the card.
@@ -304,7 +326,8 @@ describe("on every predictor page, a card in the hero, above the tool", () => {
         .filter((f) => readFileSync(f, "utf8").includes(`from "@/components/predictors/${module}"`))
         .map((f) => relative(src, f).split("\\").join("/"))
         .sort();
-    expect(usersOf("PredictorApplyCard")).toEqual(PAGES.map((p) => p[3]).sort());
+    // The exam college predictors share one component, which usersOf (pages only) does not list.
+    expect(usersOf("PredictorApplyCard")).toEqual(PAGES.map((p) => p[3]).filter((f) => f.startsWith("pages/")).sort());
     // The exam guides (/exams/<slug>) show the strip for their exam: a student
     // reading about NEET or JEE is as close to applying as one on a predictor.
     expect(usersOf("PredictorPartnerStrip")).toEqual(["pages/exams/ExamGuidePage.tsx"]);

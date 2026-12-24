@@ -419,9 +419,10 @@ export const EXAM_GUIDES: ExamGuide[] = [
     ],
     cutoffs: [
       "There are two kinds of JEE Advanced cut-off: the minimum subject and total marks to get a rank at all, and the JoSAA opening and closing ranks for each IIT, branch and category, which change every year and round.",
-      "Our JEE tools work on JEE Main ranks: use them to see your NIT, IIIT and GFTI options, which go into the same JoSAA choice list as the IITs.",
+      "Our JEE Advanced college predictor shows the IITs and branches your rank reached in the final JoSAA round. Use the JEE Main college predictor for NITs, IIITs and GFTIs, which go into the same JoSAA choice list.",
     ],
     tools: [
+      { label: "JEE Advanced college predictor", to: "/jee-advanced-college-predictor", detail: "IITs and branches for your rank" },
       { label: "JEE Main college predictor", to: "/jee-college-predictor", detail: "NIT, IIIT and GFTI options for your JEE Main rank" },
       { label: "JEE Main rank predictor", to: "/jee-rank-predictor", detail: "Your JEE Main rank from your marks" },
       { label: "JEE counselling guide", to: "/jee-counselling", detail: "JoSAA choice filling, round by round" },
@@ -643,9 +644,10 @@ export const EXAM_GUIDES: ExamGuide[] = [
     cutoffs: [
       "CLAT cut-offs are the closing ranks in each NLU's allotment lists, which the Consortium publishes round by round during counselling. They depend on your category, domicile, the NLU and the round, and they change every year.",
       `Our CLAT cut-off page lists the ${CLAT_CUTOFF_YEAR} closing ranks at ${new Set(CLAT_CUTOFFS_2026.map((e) => e.nlu)).size} NLUs, for General and every category, from the Consortium's own allotment lists. The General closing ranks in the final list were ${CLAT_TOP}.`,
-      "ProCounsel does not publish a CLAT rank or college predictor. A counsellor can help you read the allotment lists and order your NLU preferences.",
+      "Our CLAT college predictor lists the NLUs your All India Rank reached in the last allotment list, for your category and home state. A counsellor can help you read the allotment lists and order your NLU preferences.",
     ],
     tools: [
+      { label: "CLAT college predictor", to: "/clat-college-predictor", detail: "NLUs for your All India Rank" },
       { label: "CLAT cut-offs 2026", to: "/clat-cutoff", detail: "NLU-wise closing ranks, every category" },
       { label: "Law colleges in India", to: "/law-colleges", detail: "Fees, seats and the tests each one accepts" },
       { label: "MNLU Mumbai", to: "/law-colleges/mnlu-mumbai", detail: "Fees, seats and CLAT admission" },
@@ -781,9 +783,10 @@ export const EXAM_GUIDES: ExamGuide[] = [
     ],
     cutoffs: [
       "MH-CET Law cut-offs are the closing percentiles in each CAP round's allotment lists, which the CET Cell publishes college by college. They depend on the college, your category, candidature type and the round, and they change every year.",
-      "ProCounsel does not publish an MH-CET Law college predictor. A counsellor can help you read last year's CAP allotments and order your option form.",
+      "Our MH-CET Law college predictor lists the colleges your percentile reached in last year's CAP Round I, for the 5-year and 3-year LLB. A counsellor can help you read last year's CAP allotments and order your option form.",
     ],
     tools: [
+      { label: "MH-CET Law college predictor", to: "/mh-cet-law-college-predictor", detail: "Colleges for your 5-year or 3-year percentile" },
       { label: "Law colleges in India", to: "/law-colleges", detail: "Fees, seats and the tests each one accepts" },
       { label: "GLC Mumbai", to: "/law-colleges/glc-mumbai", detail: "Fees, seats and MH-CET Law admission" },
       { label: "ILS Law College, Pune", to: "/law-colleges/ils-law-college-pune", detail: "Fees, seats and MH-CET Law admission" },
@@ -897,6 +900,7 @@ export const EXAM_GUIDES: ExamGuide[] = [
       "A ProCounsel counsellor can help you match your CUET subjects to the programmes you want and plan your university applications.",
     ],
     tools: [
+      { label: "CUET UG college predictor", to: "/cuet-ug-college-predictor", detail: "Colleges for your score, university by university" },
       { label: "College directory", to: "/colleges", detail: "Search colleges by city, exam and fee" },
       { label: "Law colleges in India", to: "/law-colleges", detail: "BA LLB fees, seats and entrance tests" },
       { label: "Admission deadlines", to: "/admissions/deadlines", detail: "Upcoming exam and admission dates" },
@@ -998,6 +1002,7 @@ export const EXAM_GUIDES: ExamGuide[] = [
       "A ProCounsel counsellor can help you choose papers and shortlist universities.",
     ],
     tools: [
+      { label: "CUET PG college predictor", to: "/cuet-pg-college-predictor", detail: "Colleges for your score, university by university" },
       { label: "College directory", to: "/colleges", detail: "Search colleges by city, exam and fee" },
       { label: "MBA entrance exams", to: "/mba-entrance-exams", detail: "CAT, XAT, SNAP, NMAT and more" },
       { label: "Admission deadlines", to: "/admissions/deadlines", detail: "Upcoming exam and admission dates" },

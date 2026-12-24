@@ -82,6 +82,116 @@ export const PREDICTORS: PredictorItem[] = [
     tint: "linear-gradient(135deg, #ECFEFF 0%, #FFFFFF 100%)",
   },
   {
+    title: "JEE Advanced College Predictor",
+    exam: "JEE Advanced",
+    description:
+      "See the IITs and branches your JEE Advanced rank reaches, from the final JoSAA round.",
+    path: "/jee-advanced-college-predictor",
+    icon: <GraduationCap className="h-6 w-6" />,
+    accent: "#4338CA",
+    tint: "linear-gradient(135deg, #EEF2FF 0%, #FFFFFF 100%)",
+  },
+  {
+    title: "CLAT College Predictor",
+    exam: "CLAT",
+    description:
+      "Find the National Law Universities your CLAT rank reaches, with home-state seats included.",
+    path: "/clat-college-predictor",
+    icon: <Scale className="h-6 w-6" />,
+    accent: "#0F766E",
+    tint: "linear-gradient(135deg, #F0FDFA 0%, #FFFFFF 100%)",
+  },
+  {
+    title: "MH-CET Law College Predictor",
+    exam: "MH-CET Law",
+    description:
+      "Match your 5-year or 3-year LLB percentile with Maharashtra law colleges, from the CAP Round I cut-offs.",
+    path: "/mh-cet-law-college-predictor",
+    icon: <Scale className="h-6 w-6" />,
+    accent: "#0F766E",
+    tint: "linear-gradient(135deg, #F0FDFA 0%, #FFFFFF 100%)",
+  },
+  {
+    title: "CUET UG College Predictor",
+    exam: "CUET UG",
+    description:
+      "Match your CUET UG score with Delhi University, BHU and other colleges, from the 2026 cut-offs.",
+    path: "/cuet-ug-college-predictor",
+    icon: <GraduationCap className="h-6 w-6" />,
+    accent: "#B45309",
+    tint: "linear-gradient(135deg, #FFF7ED 0%, #FFFFFF 100%)",
+  },
+  {
+    title: "CUET PG College Predictor",
+    exam: "CUET PG",
+    description:
+      "Match your CUET PG score with courses at Delhi University, BHU and Jammu, from the 2026 cut-offs.",
+    path: "/cuet-pg-college-predictor",
+    icon: <GraduationCap className="h-6 w-6" />,
+    accent: "#B45309",
+    tint: "linear-gradient(135deg, #FFF7ED 0%, #FFFFFF 100%)",
+  },
+  {
+    title: "XAT College Predictor",
+    exam: "XAT",
+    description:
+      "See the B-schools whose published XAT cut-off your percentile meets, XLRI included.",
+    path: "/xat-college-predictor",
+    icon: <Briefcase className="h-6 w-6" />,
+    accent: "#7B1FA2",
+    tint: "linear-gradient(135deg, #F7EEFB 0%, #FFFFFF 100%)",
+  },
+  {
+    title: "CMAT College Predictor",
+    exam: "CMAT",
+    description:
+      "Match your CMAT percentile with Maharashtra's All India MBA seats and other B-schools.",
+    path: "/cmat-college-predictor",
+    icon: <Briefcase className="h-6 w-6" />,
+    accent: "#7B1FA2",
+    tint: "linear-gradient(135deg, #F7EEFB 0%, #FFFFFF 100%)",
+  },
+  {
+    title: "NMAT College Predictor",
+    exam: "NMAT",
+    description:
+      "Check your NMAT score against the cut-offs B-schools have published.",
+    path: "/nmat-college-predictor",
+    icon: <Briefcase className="h-6 w-6" />,
+    accent: "#7B1FA2",
+    tint: "linear-gradient(135deg, #F7EEFB 0%, #FFFFFF 100%)",
+  },
+  {
+    title: "MAT College Predictor",
+    exam: "MAT",
+    description:
+      "Check your MAT percentile against the cut-offs B-schools have published.",
+    path: "/mat-college-predictor",
+    icon: <Briefcase className="h-6 w-6" />,
+    accent: "#7B1FA2",
+    tint: "linear-gradient(135deg, #F7EEFB 0%, #FFFFFF 100%)",
+  },
+  {
+    title: "GMAT College Predictor",
+    exam: "GMAT",
+    description:
+      "Check your GMAT score against the cut-offs Indian B-schools have published.",
+    path: "/gmat-college-predictor",
+    icon: <Briefcase className="h-6 w-6" />,
+    accent: "#7B1FA2",
+    tint: "linear-gradient(135deg, #F7EEFB 0%, #FFFFFF 100%)",
+  },
+  {
+    title: "MAH MBA CET College Predictor",
+    exam: "MAH MBA CET",
+    description:
+      "Match your percentile with Maharashtra MBA and MMS colleges, from the CAP Round I cut-offs.",
+    path: "/mah-mba-cet-college-predictor",
+    icon: <Briefcase className="h-6 w-6" />,
+    accent: "#7B1FA2",
+    tint: "linear-gradient(135deg, #F7EEFB 0%, #FFFFFF 100%)",
+  },
+  {
     title: "CAT Percentile Predictor",
     exam: "CAT / MBA",
     description:

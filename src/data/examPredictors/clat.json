@@ -1,0 +1,500 @@
+{
+ "exam": "clat",
+ "metric": "rank",
+ "year": "2026",
+ "round": "5th (final) allotment list",
+ "retrievedAt": "2026-12-10",
+ "sources": [
+  {
+   "title": "CLAT 2026 UG, 5th (final) allotment list: National Law School of India University (NLSIU), Bengaluru",
+   "publisher": "Consortium of National Law Universities",
+   "url": "https://s3.ap-south-1.amazonaws.com/files2026.consortiumofnlus.ac.in/list5/UG-NationalLawSchoolofIndiaUniversityNLSIUBengaluru-2026.pdf"
+  },
+  {
+   "title": "CLAT 2026 UG, 5th (final) allotment list: NALSAR University of Law (NALSAR), Hyderabad",
+   "publisher": "Consortium of National Law Universities",
+   "url": "https://s3.ap-south-1.amazonaws.com/files2026.consortiumofnlus.ac.in/list5/UG-NALSARUniversityofLawNALSARHyderabad-2026.pdf"
+  },
+  {
+   "title": "CLAT 2026 UG, 5th (final) allotment list: The West Bengal National University of Juridical Sciences (WBNUJS), Kolkata",
+   "publisher": "Consortium of National Law Universities",
+   "url": "https://s3.ap-south-1.amazonaws.com/files2026.consortiumofnlus.ac.in/list5/UG-TheWestBengalNationalUniversityofJuridicalSciencesWBNUJSKolkata-2026.pdf"
+  },
+  {
+   "title": "CLAT 2026 UG, 5th (final) allotment list: National Law University (NLU), Jodhpur, BA LLB (Hons.)",
+   "publisher": "Consortium of National Law Universities",
+   "url": "https://s3.ap-south-1.amazonaws.com/files2026.consortiumofnlus.ac.in/list5/UG-NationalLawUniversityNLUJodhpur-2026.pdf"
+  },
+  {
+   "title": "CLAT 2026 UG, 5th (final) allotment list: Gujarat National Law University (GNLU), Gandhinagar",
+   "publisher": "Consortium of National Law Universities",
+   "url": "https://s3.ap-south-1.amazonaws.com/files2026.consortiumofnlus.ac.in/list5/UG-GujaratNationalLawUniversityGNLUGandhinagar-2026.pdf"
+  },
+  {
+   "title": "CLAT 2026 UG, 5th (final) allotment list: National Law University (NLU), Jodhpur, BBA LLB (Hons.)",
+   "publisher": "Consortium of National Law Universities",
+   "url": "https://s3.ap-south-1.amazonaws.com/files2026.consortiumofnlus.ac.in/list5/UG-NationalLawUniversityNLUJodhpurBBALLBHons-2026.pdf"
+  },
+  {
+   "title": "CLAT 2026 UG, 5th (final) allotment list: The National Law Institute University (NLIU), Bhopal, BA LLB (Hons.)",
+   "publisher": "Consortium of National Law Universities",
+   "url": "https://s3.ap-south-1.amazonaws.com/files2026.consortiumofnlus.ac.in/list5/UG-TheNationalLawInstituteUniversityNLIUBhopalBALLBHons-2026.pdf"
+  },
+  {
+   "title": "CLAT 2026 UG, 5th (final) allotment list: Maharashtra National Law University (MNLU), Mumbai",
+   "publisher": "Consortium of National Law Universities",
+   "url": "https://s3.ap-south-1.amazonaws.com/files2026.consortiumofnlus.ac.in/list5/UG-MaharashtraNationalLawUniversityMNLUMumbai-2026.pdf"
+  },
+  {
+   "title": "CLAT 2026 UG, 5th (final) allotment list: Dr. Ram Manohar Lohiya National Law University (RMLNLU), Lucknow",
+   "publisher": "Consortium of National Law Universities",
+   "url": "https://s3.ap-south-1.amazonaws.com/files2026.consortiumofnlus.ac.in/list5/UG-DrRamManoharLohiyaNationalLawUniversityRMLNLULucknow-2026.pdf"
+  },
+  {
+   "title": "CLAT 2026 UG, 5th (final) allotment list: Hidayatullah National Law University (HNLU), Raipur",
+   "publisher": "Consortium of National Law Universities",
+   "url": "https://s3.ap-south-1.amazonaws.com/files2026.consortiumofnlus.ac.in/list5/UG-HidayatullahNationalLawUniversityHNLURaipur-2026.pdf"
+  },
+  {
+   "title": "CLAT 2026 UG, 5th (final) allotment list: National Law University Odisha (NLUO), BA LLB (Hons.)",
+   "publisher": "Consortium of National Law Universities",
+   "url": "https://s3.ap-south-1.amazonaws.com/files2026.consortiumofnlus.ac.in/list5/UG-NationalLawUniversityOdishaNLUOBALLB-2026.pdf"
+  },
+  {
+   "title": "CLAT 2026 UG, 5th (final) allotment list: National Law University Odisha (NLUO), BBA LLB (Hons.)",
+   "publisher": "Consortium of National Law Universities",
+   "url": "https://s3.ap-south-1.amazonaws.com/files2026.consortiumofnlus.ac.in/list5/UG-NationalLawUniversityOdishaNLUOBBALLB-2026.pdf"
+  },
+  {
+   "title": "CLAT 2026 UG, 5th (final) allotment list: Rajiv Gandhi National University of Law (RGNUL), Punjab",
+   "publisher": "Consortium of National Law Universities",
+   "url": "https://s3.ap-south-1.amazonaws.com/files2026.consortiumofnlus.ac.in/list5/UG-RajivGandhiNationalUniversityofLawRGNULPunjab-2026.pdf"
+  },
+  {
+   "title": "CLAT 2026 UG, 5th (final) allotment list: The National University of Advanced Legal Studies (NUALS), Kochi",
+   "publisher": "Consortium of National Law Universities",
+   "url": "https://s3.ap-south-1.amazonaws.com/files2026.consortiumofnlus.ac.in/list5/UG-TheNationalUniversityofAdvancedLegalStudiesNUALSKochi-2026.pdf"
+  },
+  {
+   "title": "CLAT 2026 UG, 5th (final) allotment list: Chanakya National Law University (CNLU), Patna, BA LLB (Hons.)",
+   "publisher": "Consortium of National Law Universities",
+   "url": "https://s3.ap-south-1.amazonaws.com/files2026.consortiumofnlus.ac.in/list5/UG-ChanakyaNationalLawUniversityCNLUPatnaBALLBHons-2026.pdf"
+  },
+  {
+   "title": "CLAT 2026 UG, 5th (final) allotment list: Chanakya National Law University (CNLU), Patna, BBA LLB (Hons.)",
+   "publisher": "Consortium of National Law Universities",
+   "url": "https://s3.ap-south-1.amazonaws.com/files2026.consortiumofnlus.ac.in/list5/UG-ChanakyaNationalLawUniversityCNLUPatnaBBALLBHons-2026.pdf"
+  },
+  {
+   "title": "CLAT 2026 UG, 5th (final) allotment list: Damodaram Sanjivayya National Law University (DSNLU), Visakhapatnam",
+   "publisher": "Consortium of National Law Universities",
+   "url": "https://s3.ap-south-1.amazonaws.com/files2026.consortiumofnlus.ac.in/list5/UG-DamodaramSanjivayyaNationalLawUniversityDSNLUVisakhapatnam-2026.pdf"
+  },
+  {
+   "title": "CLAT 2026 UG, 5th (final) allotment list: Maharashtra National Law University (MNLU), Nagpur, BA LLB (Hons.)",
+   "publisher": "Consortium of National Law Universities",
+   "url": "https://s3.ap-south-1.amazonaws.com/files2026.consortiumofnlus.ac.in/list5/UG-MaharashtraNationalLawUniversityMNLUNagpurBALLBHons-2026.pdf"
+  },
+  {
+   "title": "CLAT 2026 UG, 5th (final) allotment list: National University of Study and Research in Law (NUSRL), Ranchi, BA LLB (Hons.)",
+   "publisher": "Consortium of National Law Universities",
+   "url": "https://s3.ap-south-1.amazonaws.com/files2026.consortiumofnlus.ac.in/list5/UG-NationalUniversityofStudyandResearchinLawNUSRLRanchiBALLBHons-2026.pdf"
+  },
+  {
+   "title": "CLAT 2026 UG, 5th (final) allotment list: Maharashtra National Law University (MNLU), Nagpur, BBA LLB (Hons.)",
+   "publisher": "Consortium of National Law Universities",
+   "url": "https://s3.ap-south-1.amazonaws.com/files2026.consortiumofnlus.ac.in/list5/UG-MaharashtraNationalLawUniversityMNLUNagpurBBALLBHonours-2026.pdf"
+  },
+  {
+   "title": "CLAT 2026 UG, 5th (final) allotment list: National University of Study and Research in Law (NUSRL), Ranchi, BBA LLB (Hons.)",
+   "publisher": "Consortium of National Law Universities",
+   "url": "https://s3.ap-south-1.amazonaws.com/files2026.consortiumofnlus.ac.in/list5/UG-NationalUniversityofStudyandResearchinLawNUSRLRanchiBBALLBHons-2026.pdf"
+  },
+  {
+   "title": "CLAT 2026 UG, 5th (final) allotment list: Tamil Nadu National Law University (TNNLU), Tiruchirappalli, BA LLB (Hons.)",
+   "publisher": "Consortium of National Law Universities",
+   "url": "https://s3.ap-south-1.amazonaws.com/files2026.consortiumofnlus.ac.in/list5/UG-TamilNaduNationalLawUniversityTNNLUTiruchirappalliBALLBHons-2026.pdf"
+  },
+  {
+   "title": "CLAT 2026 UG, 5th (final) allotment list: Tamil Nadu National Law University (TNNLU), Tiruchirappalli, BCom LLB (Hons.)",
+   "publisher": "Consortium of National Law Universities",
+   "url": "https://s3.ap-south-1.amazonaws.com/files2026.consortiumofnlus.ac.in/list5/UG-TamilNaduNationalLawUniversityTNNLUTiruchirappalliBComLLBHons-2026.pdf"
+  },
+  {
+   "title": "CLAT 2026 UG, 5th (final) allotment list: National Law University (DBRANLU), Sonepat",
+   "publisher": "Consortium of National Law Universities",
+   "url": "https://s3.ap-south-1.amazonaws.com/files2026.consortiumofnlus.ac.in/list5/UG-NationalLawUniversityDBRANLUSonepat-2026.pdf"
+  },
+  {
+   "title": "CLAT 2026 UG, 5th (final) allotment list: Maharashtra National Law University (MNLU), Chhatrapati Sambhajinagar, BA LLB (Hons.)",
+   "publisher": "Consortium of National Law Universities",
+   "url": "https://s3.ap-south-1.amazonaws.com/files2026.consortiumofnlus.ac.in/list5/UG-MaharashtraNationalLawUniversityMNLUChhatrapatiSambhajinagarBALLBHons-2026.pdf"
+  },
+  {
+   "title": "CLAT 2026 UG, 5th (final) allotment list: National Law University and Judicial Academy (NLUJA), Assam",
+   "publisher": "Consortium of National Law Universities",
+   "url": "https://s3.ap-south-1.amazonaws.com/files2026.consortiumofnlus.ac.in/list5/UG-NationalLawUniversityandJudicialAcademyNLUJAAssam-2026.pdf"
+  },
+  {
+   "title": "CLAT 2026 UG, 5th (final) allotment list: Maharashtra National Law University (MNLU), Chhatrapati Sambhajinagar, BBA LLB (Hons.)",
+   "publisher": "Consortium of National Law Universities",
+   "url": "https://s3.ap-south-1.amazonaws.com/files2026.consortiumofnlus.ac.in/list5/UG-MaharashtraNationalLawUniversityMNLUChhatrapatiSambhajinagarBBALLBHons-2026.pdf"
+  },
+  {
+   "title": "CLAT 2026 UG, 5th (final) allotment list: Himachal Pradesh National Law University (HPNLU), Shimla, BA LLB (Hons.)",
+   "publisher": "Consortium of National Law Universities",
+   "url": "https://s3.ap-south-1.amazonaws.com/files2026.consortiumofnlus.ac.in/list5/UG-HimachalPradeshNationalLawUniversityHPNLUShimlaBALLBHons-2026.pdf"
+  },
+  {
+   "title": "CLAT 2026 UG, 5th (final) allotment list: Himachal Pradesh National Law University (HPNLU), Shimla, BBA LLB (Hons.)",
+   "publisher": "Consortium of National Law Universities",
+   "url": "https://s3.ap-south-1.amazonaws.com/files2026.consortiumofnlus.ac.in/list5/UG-HimachalPradeshNationalLawUniversityHPNLUShimlaBBALLBHons-2026.pdf"
+  },
+  {
+   "title": "CLAT 2026 UG, 5th (final) allotment list: National Law University Tripura (NLUT), Agartala",
+   "publisher": "Consortium of National Law Universities",
+   "url": "https://s3.ap-south-1.amazonaws.com/files2026.consortiumofnlus.ac.in/list5/UG-NationalLawUniversityTripuraNLUTAgartala-2026.pdf"
+  },
+  {
+   "title": "CLAT 2026 UG, 5th (final) allotment list: India International University of Legal Education and Research Goa, BA LLB (Hons.)",
+   "publisher": "Consortium of National Law Universities",
+   "url": "https://s3.ap-south-1.amazonaws.com/files2026.consortiumofnlus.ac.in/list5/UG-IndiaInternationalUniversityofLegalEducationandResearchGoaBALLBHons-2026.pdf"
+  },
+  {
+   "title": "CLAT 2026 UG, 5th (final) allotment list: India International University of Legal Education and Research Goa, BBA LLB (Hons.)",
+   "publisher": "Consortium of National Law Universities",
+   "url": "https://s3.ap-south-1.amazonaws.com/files2026.consortiumofnlus.ac.in/list5/UG-IndiaInternationalUniversityofLegalEducationandResearchGoaBBALLBHons-2026.pdf"
+  }
+ ],
+ "notes": [
+  "Closing figures are CLAT All India Ranks, for every category.",
+  "DNLU Jabalpur, RPNLU Prayagraj and NLU Meghalaya are not covered: no CLAT 2026 list from the Consortium was found for them."
+ ],
+ "maxScores": [],
+ "domicile": true,
+ "categories": {
+  "": [
+   "EWS",
+   "General",
+   "J&K Migrants",
+   "J&K Residents",
+   "OBC",
+   "PwD",
+   "PwD (OBC)",
+   "PwD (SC)",
+   "PwD (ST)",
+   "SC",
+   "ST",
+   "Wards of J &K Migrants",
+   "Wards of Kashmiri Migrants / Kashmiri Pandits / Kashmiri Hindu Families (Non-Migrants)"
+  ],
+  "Andhra Pradesh": [
+   "BC (Group-A)",
+   "BC (Group-B)",
+   "BC (Group-C)",
+   "BC (Group-D)",
+   "BC (Group-E)",
+   "EWS",
+   "General",
+   "SC (Group 2)",
+   "SC (Group 3)",
+   "ST"
+  ],
+  "Assam": [
+   "EWS",
+   "General",
+   "OBC",
+   "SC",
+   "ST",
+   "Wards of Defense Personnel posted"
+  ],
+  "Bihar": [
+   "Backward Classes",
+   "EWS",
+   "Extremely Backward Classes",
+   "SC",
+   "ST",
+   "Women of Backward Classes"
+  ],
+  "Chhattisgarh": [
+   "General",
+   "OBC",
+   "PwD",
+   "SC",
+   "ST"
+  ],
+  "Goa": [
+   "General"
+  ],
+  "Gujarat": [
+   "General"
+  ],
+  "Haryana": [
+   "BC-A",
+   "BC-B",
+   "Deprived Scheduled Castes",
+   "EWS",
+   "General",
+   "PwD",
+   "SC"
+  ],
+  "Himachal Pradesh": [
+   "EWS",
+   "General",
+   "SC",
+   "ST",
+   "Wards of Serving/Retired/Defence Personnel"
+  ],
+  "Jharkhand": [
+   "Backward Classes",
+   "EWS",
+   "Extremely Backward Classes",
+   "General",
+   "PwD",
+   "SC",
+   "ST"
+  ],
+  "Karnataka": [
+   "EWS",
+   "General",
+   "OBC",
+   "SC",
+   "ST"
+  ],
+  "Kerala": [
+   "EWS",
+   "General",
+   "SC",
+   "SEBC - Dheevara and related communities",
+   "SEBC - Ezhava, Thiyya, Billava",
+   "SEBC - Kudumbi",
+   "SEBC - Kusavan and related communities",
+   "SEBC - Latin Catholic and Anglo Indian",
+   "SEBC - Muslims",
+   "SEBC - Other Backward Christian",
+   "SEBC - Other Backward Hindus",
+   "SEBC - Viswakarma and related communities",
+   "ST"
+  ],
+  "Madhya Pradesh": [
+   "General",
+   "OBC",
+   "SC",
+   "ST"
+  ],
+  "Maharashtra": [
+   "Denotified Tribes (A)",
+   "EWS",
+   "Nomadic Tribes (B)",
+   "Nomadic Tribes (C)",
+   "Nomadic Tribes (D)",
+   "OBC",
+   "Orphan",
+   "PwD",
+   "SC",
+   "ST",
+   "Socially & Educationally Backward category (SEBC)",
+   "Special Backward Class",
+   "Wards of Ex Servicemen/ Defence Personnel"
+  ],
+  "Odisha": [
+   "General",
+   "SC",
+   "ST",
+   "Socially & Educationally Backward category (SEBC)"
+  ],
+  "Punjab": [
+   "Backward Category",
+   "General"
+  ],
+  "Rajasthan": [
+   "General",
+   "Most Backward Class",
+   "SC"
+  ],
+  "Tamil Nadu": [
+   "B.C(O) Government School Student Quota",
+   "Backward Class (Muslim)",
+   "Backward Class (other than Backward Classes Muslims)",
+   "Eminent Sports Persons",
+   "General",
+   "Most Backward Class and Denotified Communities",
+   "PwD",
+   "S.C(A) Government School Student Quota",
+   "S.C(O) Government School Student Quota",
+   "ST-TN Government School Student Quota",
+   "Scheduled Caste (Arunthathiyars)",
+   "Scheduled Caste (Others)",
+   "Sons/ daughters of Ex-servicemen"
+  ],
+  "Telangana": [
+   "EWS",
+   "General",
+   "OBC(A)",
+   "OBC(B)",
+   "OBC(C)",
+   "OBC(D)",
+   "OBC(E)",
+   "SC (Group 2)",
+   "SC (Group 3)",
+   "ST"
+  ],
+  "Tripura": [
+   "General",
+   "SC",
+   "ST"
+  ],
+  "Uttar Pradesh": [
+   "Dependents of Freedom Fighters",
+   "EWS",
+   "OBC",
+   "SC",
+   "ST",
+   "Sons/daughters of defence personnel deployed or defence personnel either retired or killed"
+  ],
+  "West Bengal": [
+   "General",
+   "Other Backward Class - A",
+   "Other Backward Class - B",
+   "PwD",
+   "SC",
+   "ST"
+  ]
+ },
+ "universities": {},
+ "courses": [
+  "5-year integrated law (UG)",
+  "BA LLB (Hons.)",
+  "BBA LLB (Hons.)",
+  "BCom LLB (Hons.)"
+ ],
+ "quotas": [
+  "Andhra Pradesh",
+  "Assam",
+  "Bihar",
+  "Chhattisgarh",
+  "Goa",
+  "Gujarat",
+  "Haryana",
+  "Himachal Pradesh",
+  "Jharkhand",
+  "Karnataka",
+  "Kerala",
+  "Madhya Pradesh",
+  "Maharashtra",
+  "Odisha",
+  "Punjab",
+  "Rajasthan",
+  "Tamil Nadu",
+  "Telangana",
+  "Tripura",
+  "Uttar Pradesh",
+  "West Bengal"
+ ],
+ "byGender": false,
+ "colleges": 23,
+ "rows": 356,
+ "defaultCategory": "General",
+ "kinds": [
+  "closing"
+ ],
+ "mixedYears": false,
+ "top": [
+  {
+   "college": "National Law School of India University (NLSIU), Bengaluru",
+   "city": "Bengaluru",
+   "course": "5-year integrated law (UG)",
+   "cutoff": 120,
+   "maxScore": null,
+   "kind": "closing"
+  },
+  {
+   "college": "NALSAR University of Law (NALSAR), Hyderabad",
+   "city": "Hyderabad",
+   "course": "5-year integrated law (UG)",
+   "cutoff": 168,
+   "maxScore": null,
+   "kind": "closing"
+  },
+  {
+   "college": "The West Bengal National University of Juridical Sciences (WBNUJS), Kolkata",
+   "city": "Kolkata",
+   "course": "5-year integrated law (UG)",
+   "cutoff": 343,
+   "maxScore": null,
+   "kind": "closing"
+  },
+  {
+   "college": "National Law University (NLU), Jodhpur",
+   "city": "Jodhpur",
+   "course": "BA LLB (Hons.)",
+   "cutoff": 364,
+   "maxScore": null,
+   "kind": "closing"
+  },
+  {
+   "college": "Gujarat National Law University (GNLU), Gandhinagar",
+   "city": "Gandhinagar",
+   "course": "5-year integrated law (UG)",
+   "cutoff": 398,
+   "maxScore": null,
+   "kind": "closing"
+  },
+  {
+   "college": "The National Law Institute University (NLIU), Bhopal",
+   "city": "Bhopal",
+   "course": "BA LLB (Hons.)",
+   "cutoff": 459,
+   "maxScore": null,
+   "kind": "closing"
+  },
+  {
+   "college": "Maharashtra National Law University (MNLU), Mumbai",
+   "city": "Mumbai",
+   "course": "5-year integrated law (UG)",
+   "cutoff": 501,
+   "maxScore": null,
+   "kind": "closing"
+  },
+  {
+   "college": "Dr. Ram Manohar Lohiya National Law University (RMLNLU), Lucknow",
+   "city": "Lucknow",
+   "course": "5-year integrated law (UG)",
+   "cutoff": 799,
+   "maxScore": null,
+   "kind": "closing"
+  },
+  {
+   "college": "Hidayatullah National Law University (HNLU), Raipur",
+   "city": "Raipur",
+   "course": "5-year integrated law (UG)",
+   "cutoff": 806,
+   "maxScore": null,
+   "kind": "closing"
+  },
+  {
+   "college": "National Law University Odisha (NLUO)",
+   "city": "Cuttack",
+   "course": "BA LLB (Hons.)",
+   "cutoff": 848,
+   "maxScore": null,
+   "kind": "closing"
+  },
+  {
+   "college": "Rajiv Gandhi National University of Law (RGNUL), Punjab",
+   "city": "Patiala",
+   "course": "5-year integrated law (UG)",
+   "cutoff": 1141,
+   "maxScore": null,
+   "kind": "closing"
+  },
+  {
+   "college": "The National University of Advanced Legal Studies (NUALS), Kochi",
+   "city": "Kochi",
+   "course": "5-year integrated law (UG)",
+   "cutoff": 1158,
+   "maxScore": null,
+   "kind": "closing"
+  }
+ ]
+}

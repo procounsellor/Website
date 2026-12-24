@@ -52,7 +52,7 @@ export async function updateUserProfile(
       const errorBody = await response.text();
       throw new Error(`HTTP ${response.status}: Failed to update profile. Server responded with: ${errorBody}`);
     }
-    
+
     const contentType = response.headers.get("content-type");
     if (contentType && contentType.includes("application/json")) {
         return await response.json();
@@ -102,27 +102,6 @@ export async function uploadUserPhoto(
     console.error('Upload User Photo Error:', error);
     throw error;
   }
-}
-
-export interface CollegeSearchResult {
-  id: number;
-  college_name: string;
-  university_name?: string;
-  state?: string;
-  district?: string;
-  college_type?: string | null;
-}
-
-export async function searchColleges(query: string): Promise<CollegeSearchResult[]> {
-  const trimmedQuery = query.trim();
-  if (trimmedQuery.length < 3) return [];
-
-  const response = await fetch(
-    `https://college-search-api.vercel.app/search?q=${encodeURIComponent(trimmedQuery)}&limit=20`
-  );
-  if (!response.ok) throw new Error('Failed to search colleges');
-  const data = await response.json();
-  return Array.isArray(data.results) ? data.results : [];
 }
 
 export async function updateUserCollege(

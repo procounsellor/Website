@@ -134,7 +134,13 @@ Each IIM's own page gives its official minimum CAT percentiles by category, prog
 - [Admission counselling](https://procounsel.co.in/counselling/): college admission and career counselling across India
 - [CAT counselling](https://procounsel.co.in/cat-counselling/): what to do after CAT: shortlisting IIMs and B-schools for a percentile, CAP and JAP, and WAT-PI
 - [MBA counselling](https://procounsel.co.in/mba-counselling/): help choosing where to apply after CAT, XAT, SNAP, NMAT, CMAT or MAH-CET
-- [Free rank and college predictors](https://procounsel.co.in/predictors/): NEET, JEE Main, MHT-CET and CAT
+- [Free rank and college predictors](https://procounsel.co.in/predictors/): NEET, JEE, MHT-CET, CLAT, MH-CET Law, CAT and other MBA exams
+- [JEE Advanced college predictor](https://procounsel.co.in/jee-advanced-college-predictor/): a JEE Advanced rank against the final JoSAA 2026 closing ranks of the IITs
+- [CLAT college predictor](https://procounsel.co.in/clat-college-predictor/): a CLAT rank against the NLUs' final CLAT 2026 allotment list, by category and home state
+- [MH-CET Law college predictor](https://procounsel.co.in/mh-cet-law-college-predictor/): a 5-year or 3-year LLB percentile against the CAP Round I 2026-27 cut-offs of Maharashtra's law colleges
+- [CUET UG college predictor](https://procounsel.co.in/cuet-ug-college-predictor/): a CUET UG score against the 2026 cut-off scores Delhi University, BHU and other universities published (CUET PG has its own at /cuet-pg-college-predictor/)
+- [XAT college predictor](https://procounsel.co.in/xat-college-predictor/): an XAT percentile against the cut-offs institutes have published (also /cmat-, /nmat-, /mat- and /gmat-college-predictor/)
+- [MAH MBA CET college predictor](https://procounsel.co.in/mah-mba-cet-college-predictor/): a percentile against the CAP Round I 2026-27 cut-offs of Maharashtra's MBA and MMS colleges
 - [Study abroad](https://procounsel.co.in/study-abroad/): universities in the UK, USA, Australia and Ireland for Indian students
 
 ## About

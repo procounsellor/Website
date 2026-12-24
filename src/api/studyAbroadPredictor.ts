@@ -1,6 +1,7 @@
+import { NEET_API_URL } from "@/api/neetApiBase";
 // The predictor always uses the deployed service, including during local
 // frontend development, so dev and production exercise the same AI backend.
-export const STUDY_ABROAD_PREDICTOR_API = "https://college-search-api.vercel.app";
+const STUDY_ABROAD_PREDICTOR_API = `${NEET_API_URL}/api/v1`;
 
 export interface StudyAbroadPredictorInput {
   studyLevel: "Bachelors" | "Masters" | "MBA" | "PhD";
@@ -53,7 +54,7 @@ export async function predictStudyAbroadColleges(
     headers: { Accept: "application/json", "Content-Type": "application/json" },
     body: JSON.stringify(input),
   });
-  const body = await response.json().catch(() => ({})) as StudyAbroadPrediction & { error?: string };
-  if (!response.ok) throw new Error(body.error || "Could not create university matches.");
+  const body = await response.json().catch(() => ({})) as StudyAbroadPrediction & { detail?: unknown };
+  if (!response.ok) throw new Error(typeof body.detail === "string" ? body.detail : "Could not create university matches.");
   return body;
 }

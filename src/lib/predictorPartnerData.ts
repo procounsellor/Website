@@ -31,11 +31,12 @@ import type { CollegeApiResponse } from "@/types/academic";
  * - neet: MEDICAL_PARTNERS (empty today: the free counselling call only).
  * - cuetug / cuetpg: no colleges (CUET admits to central and other
  *   universities, none of them partners): the free counselling call only.
+ * - law: no colleges yet: the free counselling call only.
  * - abroad: a few universities from the study-abroad lists; Apply opens the
  *   study-abroad application form.
  */
 
-export type PredictorStripExam = "neet" | "jee" | "mhtcet" | "mba" | "abroad" | "cuetug" | "cuetpg";
+export type PredictorStripExam = "neet" | "jee" | "mhtcet" | "mba" | "abroad" | "cuetug" | "cuetpg" | "law";
 
 /** Where a partner block sits on the page (sent with its analytics events). */
 export type PartnerPlacement = "strip" | "hero";
@@ -108,6 +109,15 @@ export const PARTNER_COPY: Record<PredictorStripExam, ExamCopy> = {
     seeAll: null,
     course: "Postgraduate admissions",
     leadExam: "CUET PG",
+  },
+  law: {
+    title: "We help you get admission",
+    subtitle: "Plan your law colleges and counselling rounds, free.",
+    panelTitle: "Free law counselling call",
+    panelSubtitle: "Talk to a ProCounsel counsellor about your rank, your law college options and the counselling rounds.",
+    seeAll: null,
+    course: "Law (LLB)",
+    leadExam: "CLAT",
   },
   abroad: {
     title: "We help you apply to universities abroad",
@@ -216,7 +226,7 @@ export function usePredictorPartners(exam: PredictorStripExam): PartnerEntry[] {
       return (live.length ? live : engineeringCollegesFor(exam, ENGINEERING_SEED)).map(fromStrip);
     }
     if (exam === "neet") return MEDICAL_PARTNERS.slice(0, STRIP_MAX_SHOWN).map(fromStrip);
-    if (exam === "cuetug" || exam === "cuetpg") return [];
+    if (exam === "cuetug" || exam === "cuetpg" || exam === "law") return [];
     return ABROAD_STRIP_UNIVERSITIES.slice(0, STRIP_MAX_SHOWN).map((u) => {
       const country = abroadCountry(u.country);
       return {

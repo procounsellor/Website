@@ -67,7 +67,7 @@ export const JEE_PAGES: { label: string; to: string; detail: string }[] = [
 /* ------------------------------------------------------------- schema */
 
 /** WebApplication + BreadcrumbList + FAQPage (the FAQs are rendered on the page). */
-export function jeeToolJsonLd(copy: JeeToolCopy) {
+export function jeeToolJsonLd(copy: Pick<JeeToolCopy, "path" | "name" | "description" | "faqs">) {
   const url = absoluteUrl(copy.path);
   return [
     {

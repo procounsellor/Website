@@ -1,3 +1,4 @@
+import { searchColleges, type CollegeSearchResult } from "@/api/collegeSearch";
 import { useEffect, useMemo, useState, useRef, useCallback } from "react";
 import type { DragEvent, ChangeEvent, FormEvent, MouseEvent } from "react";
 import { useQuery } from "@tanstack/react-query";
@@ -10,17 +11,6 @@ import {
   uploadProBuddyPhoto,
   uploadProBuddyIdCardPhoto,
 } from "@/api/pro-buddies";
-
-// New college search API types
-interface CollegeSearchResult {
-  id: number;
-  college_name: string;
-  university_name: string;
-  state: string;
-  district: string;
-  college_type: string | null;
-  university_type: string | null;
-}
 
 const DAYS_OF_WEEK = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"];
 const ACCEPTED_IMAGE_TYPES = ["image/jpeg", "image/png"];
@@ -102,19 +92,7 @@ export default function ProBuddiesRegistration() {
   // Fetch colleges from search API with debounced query
   const { data: colleges = [], isLoading: isCollegesLoading } = useQuery({
     queryKey: ["college-search", debouncedSearchQuery],
-    queryFn: async () => {
-      if (!debouncedSearchQuery || debouncedSearchQuery.length < 3) {
-        return [];
-      }
-      const response = await fetch(
-        `https://college-search-api.vercel.app/search?q=${encodeURIComponent(debouncedSearchQuery)}&limit=20`
-      );
-      if (!response.ok) {
-        throw new Error("Failed to fetch colleges");
-      }
-      const data = await response.json();
-      return data.results || [];
-    },
+    queryFn: () => searchColleges(debouncedSearchQuery),
     enabled: debouncedSearchQuery.length >= 3,
     staleTime: 5 * 60 * 1000,
   });
@@ -128,7 +106,7 @@ export default function ProBuddiesRegistration() {
     setFormData((prev) => ({
       ...prev,
       institution: college.college_name,
-      location: college.state,
+      location: college.state ?? "",
     }));
   };
 

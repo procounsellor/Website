@@ -9,6 +9,7 @@ import { LazyMotion, domAnimation } from "framer-motion";
 import { queryClient } from "./lib/queryClient";
 import { persistPaidVisit, persistVisitSource } from "./lib/leadSource";
 import { flushPendingLeads } from "./api/leads";
+import { NEET_API_URL } from "./api/neetApiBase";
 import { IS_PRERENDER } from "./lib/clientReady";
 
 // Dev-only: loaded as a separate chunk in dev, never bundled into production.
@@ -17,8 +18,6 @@ const ReactQueryDevtools = import.meta.env.DEV
       import("@tanstack/react-query-devtools").then((m) => ({ default: m.ReactQueryDevtools }))
     )
   : () => null;
-
-const ANALYTICS_API = "https://college-search-api.vercel.app";
 
 // Hostnames whose traffic is real. Anything else — localhost, a LAN IP from
 // `vite --host`, a *.vercel.app preview — is us, not a visitor.
@@ -105,9 +104,10 @@ function useVisitorTracking() {
     }
 
     // Fire-and-forget — never blocks the page
-    fetch(`${ANALYTICS_API}/track-referrer`, {
+    fetch(`${NEET_API_URL}/api/v1/visits/track`, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
+      keepalive: true,
       body: JSON.stringify({
         source,
         referrerUrl: referrer || "",

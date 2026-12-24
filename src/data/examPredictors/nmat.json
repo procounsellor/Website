@@ -1,0 +1,84 @@
+{
+ "exam": "nmat",
+ "metric": "score",
+ "year": "2026",
+ "round": null,
+ "retrievedAt": "2026-12-24",
+ "sources": [
+  {
+   "title": "Mandatory Disclosure (academic year 2025-26)",
+   "publisher": "T A Pai Management Institute, Manipal",
+   "url": "https://www.tapmi.edu.in/wp-content/uploads/2026/01/Mandatory-Disclosure.pdf"
+  },
+  {
+   "title": "Eligibility Criteria for MBA 2027-29 Intake",
+   "publisher": "IFMR Graduate School of Business, Krea University",
+   "url": "https://krea.edu.in/ifmr-gsb/admissions/mba/eligibility/"
+  },
+  {
+   "title": "MBA admissions",
+   "publisher": "ATLAS SkillTech University (ISME), Mumbai",
+   "url": "https://atlasuniversity.edu.in/schools/isme/admissions/postgraduate/admissions-mba-master-of-business-administration"
+  }
+ ],
+ "notes": [
+  "Only three institutes publish an NMAT cut-off. NMIMS and most others decide it each year and do not publish it.",
+  "TAPMI printed 230 for its main MBA too, but that programme no longer accepts NMAT, so it is not listed.",
+  "Where an institute publishes one cut-off for everyone, that figure is used for every category.",
+  "A minimum only makes you eligible or brings you into consideration. Institutes then look at academics, work experience, group discussion and interview.",
+  "Each institute's latest published figure is used, and some are a few years old. Older ones show their batch year."
+ ],
+ "maxScores": [
+  360
+ ],
+ "domicile": false,
+ "categories": {
+  "": [
+   "General"
+  ]
+ },
+ "universities": {},
+ "courses": [
+  "MBA",
+  "MBA (Artificial Intelligence & Data Science)",
+  "MBA (Banking and Financial Services)",
+  "MBA (Human Resource Management)",
+  "MBA (International Business)",
+  "MBA (Marketing Management)"
+ ],
+ "quotas": [],
+ "byGender": false,
+ "colleges": 3,
+ "rows": 7,
+ "defaultCategory": "General",
+ "kinds": [
+  "minimum"
+ ],
+ "mixedYears": true,
+ "top": [
+  {
+   "college": "T A Pai Management Institute (TAPMI)",
+   "city": "Manipal",
+   "course": "MBA (Banking and Financial Services)",
+   "cutoff": 230,
+   "maxScore": 360,
+   "kind": "minimum"
+  },
+  {
+   "college": "IFMR Graduate School of Business, Krea University",
+   "city": "Sri City",
+   "course": "MBA",
+   "cutoff": 210,
+   "maxScore": 360,
+   "kind": "minimum"
+  },
+  {
+   "college": "ISME School of Management & Entrepreneurship, ATLAS SkillTech University",
+   "city": "Mumbai",
+   "course": "MBA",
+   "cutoff": 200,
+   "maxScore": 360,
+   "kind": "minimum"
+  }
+ ]
+}

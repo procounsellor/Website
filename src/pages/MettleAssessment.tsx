@@ -1,3 +1,4 @@
+import { NEET_API_URL } from "@/api/neetApiBase";
 import { ORGANIZATION_REF } from "@/lib/organizationSchema";
 import { useState, useEffect, useRef } from "react";
 import PageSEO from "@/components/SEO/PageSEO";
@@ -12,7 +13,6 @@ import { METTLE_COUPONS, METTLE_PRICE, type MettleFlow } from "@/lib/mettleFlow"
 import { absoluteUrl } from "@/lib/siteUrl.mjs";
 
 
-const API = "https://college-search-api.vercel.app";
 
 // METTLE_PRICE and METTLE_COUPONS now live in lib/mettleFlow, because the price
 // is a property of the flow rather than of the page — a school student opens
@@ -550,12 +550,12 @@ export default function MettleAssessment({ flow }: { flow: MettleFlow }) {
       score: ans[i] ?? 3,
     }));
     try {
-      const res = await fetch(`${API}/assess`, {
+      const res = await fetch(`${NEET_API_URL}/api/v1/career-assessment`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ name: name.trim(), answers: payload }),
       });
-      if (!res.ok) { const d = await res.json(); throw new Error(d.error || "Server error"); }
+      if (!res.ok) { const d = await res.json().catch(() => ({})); throw new Error(typeof d.detail === "string" ? d.detail : "We could not create your report right now. Please try again."); }
       setReport(await res.json()); setScreen("report");
     } catch (e: unknown) {
       setErr(e instanceof Error ? e.message : "Could not reach the assessment server.");

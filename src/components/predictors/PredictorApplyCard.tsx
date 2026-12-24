@@ -26,6 +26,7 @@ const CALL_BENEFITS: Record<PredictorStripExam, string[]> = {
   mhtcet: ["A college list for your percentile", "CAP rounds, step by step", "Your option form reviewed before you lock it"],
   mba: ["A B-school list for your percentile and profile", "Applications and deadlines, college by college", "WAT-PI preparation"],
   abroad: ["A university shortlist for your profile", "Intakes, entry rules and documents", "Applications, step by step"],
+  law: ["A law college list for your rank", "Counselling rounds, step by step", "Your college preferences reviewed before you lock them"],
   cuetug: ["Subjects that fit the courses you want", "A university and course list for your score", "Each university's admission rounds, step by step"],
   cuetpg: ["Test papers that fit your target programmes", "A university and programme list for your score", "Each university's admission process, step by step"],
 };
