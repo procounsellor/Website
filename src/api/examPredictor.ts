@@ -65,7 +65,10 @@ export async function predictExamColleges(exam: string, request: ExamPredictRequ
   const body = JSON.stringify(request);
   // One retry: a cold start can time out or answer 5xx.
   let response = await ask(url, body).catch(() => null);
-  if (!response || response.status >= 500) response = await ask(url, body);
+  // A second network failure throws a browser message ("Failed to fetch", "signal is aborted…"): never show it.
+  // An empty message makes the page show its own "your details are still here, try again" line.
+  if (!response || response.status >= 500) response = await ask(url, body).catch(() => null);
+  if (!response) throw new Error("");
   if (!response.ok) {
     const detail = (await response.json().catch(() => ({})))?.detail;
     throw new Error(typeof detail === "string" ? detail : "");

@@ -59,6 +59,9 @@ export async function predictStudyAbroadColleges(
       ...(token ? { Authorization: `Bearer ${token}` } : {}),
     },
     body: JSON.stringify(input),
+  }).catch(() => {
+    // Never the browser's own "Failed to fetch".
+    throw new Error("We could not reach the matcher. Check your internet connection and try again.");
   });
   const body = await response.json().catch(() => ({})) as StudyAbroadPrediction & { detail?: unknown };
   if (response.status === 401 || response.status === 403) throw new Error("Log in again to see your matches.");
