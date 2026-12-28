@@ -64,11 +64,14 @@ function canAutoAdvance(): boolean {
 export default function PredictorApplyCard({
   exam,
   page,
+  leadExam,
   className = "",
 }: {
   exam: PredictorStripExam;
   /** Analytics / lead placement id, e.g. "jee_rank_predictor". */
   page: string;
+  /** The exam saved on leads from this card, when the page's exam differs from the group's (XAT on the MBA card). */
+  leadExam?: string;
   className?: string;
 }) {
   const headingId = useId();
@@ -182,7 +185,7 @@ export default function PredictorApplyCard({
                 aria-label={`${i + 1} of ${count}`}
                 className="flex w-[86%] shrink-0 snap-start [scroll-snap-stop:always] sm:w-full"
               >
-                <Slide entry={e} exam={exam} page={page} first={i === 0} />
+                <Slide entry={e} exam={exam} page={page} first={i === 0} leadExam={leadExam} />
               </li>
             ))}
           </ul>
@@ -232,7 +235,7 @@ export default function PredictorApplyCard({
               </li>
             ))}
           </ul>
-          <CounsellingCall exam={exam} page={page} placement="hero" />
+          <CounsellingCall exam={exam} page={page} placement="hero" leadExam={leadExam} />
         </>
       )}
     </section>
@@ -258,7 +261,7 @@ function ArrowButton({ label, onClick, children }: { label: string; onClick: () 
  * block at all. Slides stretch to the tallest one, with Apply pinned to the
  * bottom, so the carousel never changes height between slides.
  */
-function Slide({ entry, exam, page, first }: { entry: PartnerEntry; exam: PredictorStripExam; page: string; first: boolean }) {
+function Slide({ entry, exam, page, first, leadExam }: { entry: PartnerEntry; exam: PredictorStripExam; page: string; first: boolean; leadExam?: string }) {
   const [coverFailed, setCoverFailed] = useState(false);
   const cover = entry.coverUrl && !coverFailed ? entry.coverUrl : null;
   const onOpenPage = () => trackPartnerClick(exam, page, "hero", entry.key, "college_page");
@@ -316,7 +319,7 @@ function Slide({ entry, exam, page, first }: { entry: PartnerEntry; exam: Predic
           </div>
         )}
         <div className="mt-auto pt-3">
-          <PartnerApply entry={entry} exam={exam} page={page} placement="hero" size="solid" label="Apply now" />
+          <PartnerApply entry={entry} exam={exam} page={page} placement="hero" size="solid" label="Apply now" leadExam={leadExam} />
         </div>
       </div>
     </article>

@@ -82,6 +82,19 @@ export default function ExamCollegePredictor({ config, data }: { config: ExamPre
   const [gender, setGender] = useState<"Male" | "Female">("Male");
   const [course, setCourse] = useState(config.courseChoices?.[0].value ?? "");
   const [seatType, setSeatType] = useState(config.seatTypes?.[0].value ?? "");
+  // A seat type kept for one category (MAH MBA CET minority seats) and that category go together.
+  const tied = config.seatTypeCategory ?? {};
+  const changeSeatType = (value: string) => {
+    setSeatType(value);
+    if (tied[value]) setCategory(tied[value]);
+    else if (Object.values(tied).includes(category)) setCategory(data.defaultCategory);
+  };
+  const changeCategory = (value: string) => {
+    setCategory(value);
+    const seat = Object.keys(tied).find((s) => tied[s] === value);
+    if (seat) setSeatType(seat);
+    else if (tied[seatType]) setSeatType(config.seatTypes?.[0].value ?? "");
+  };
 
   const [prediction, setPrediction] = useState<ExamPrediction | null>(null);
   const [search, setSearch] = useState<PredictorSearch | null>(null);
@@ -201,7 +214,7 @@ export default function ExamCollegePredictor({ config, data }: { config: ExamPre
           crumbs={jeeCrumbs(copy.name)}
           title={copy.h1}
           lead={copy.lead}
-          aside={<PredictorApplyCard exam={config.partnerExam} page={tool} />}
+          aside={<PredictorApplyCard exam={config.partnerExam} page={tool} leadExam={config.exam} />}
           asideOnPhones={false}
         />
 
@@ -264,8 +277,8 @@ export default function ExamCollegePredictor({ config, data }: { config: ExamPre
               )}
 
               {config.seatTypes && (
-                <JeeField id={id("seat")} label={config.seatTypeLabel ?? "Seat type"}>
-                  <Select value={seatType} onValueChange={setSeatType}>
+                <JeeField id={id("seat")} label={config.seatTypeLabel ?? "Seat type"} hint={config.seatTypeHint}>
+                  <Select value={seatType} onValueChange={changeSeatType}>
                     <SelectTrigger id={id("seat")} className={JEE_SELECT_CLASS}>
                       <SelectValue />
                     </SelectTrigger>
@@ -317,7 +330,7 @@ export default function ExamCollegePredictor({ config, data }: { config: ExamPre
 
               {categories.length > 1 && (
                 <JeeField id={id("category")} label="Category">
-                  <Select value={category} onValueChange={setCategory}>
+                  <Select value={category} onValueChange={changeCategory}>
                     <SelectTrigger id={id("category")} className={JEE_SELECT_CLASS}>
                       <SelectValue />
                     </SelectTrigger>
@@ -511,7 +524,7 @@ export default function ExamCollegePredictor({ config, data }: { config: ExamPre
 
           {/* Phones: the tool first, the partner card after it (the hero copy is desktop-only). */}
           <div className="mt-8 lg:hidden">
-            <PredictorApplyCard exam={config.partnerExam} page={tool} />
+            <PredictorApplyCard exam={config.partnerExam} page={tool} leadExam={config.exam} />
           </div>
 
           <div className="mt-16 space-y-14">

@@ -147,9 +147,10 @@ function CollegeCard({
 }
 
 /** No colleges to list: the free counselling call alone. */
-export function CounsellingCall({ exam, page, placement }: { exam: PredictorStripExam; page: string; placement: PartnerPlacement }) {
+export function CounsellingCall({ exam, page, placement, leadExam }: { exam: PredictorStripExam; page: string; placement: PartnerPlacement; leadExam?: string }) {
   const [open, setOpen] = useState(false);
-  const copy = PARTNER_COPY[exam];
+  const base = PARTNER_COPY[exam];
+  const copy = leadExam ? { ...base, leadExam } : base;
   return (
     <div className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-1">
       <button

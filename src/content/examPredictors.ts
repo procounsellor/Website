@@ -58,6 +58,10 @@ export interface ExamPredictorConfig {
   /** Seat types the student picks between; the first is preselected. */
   seatTypeLabel?: string;
   seatTypes?: { label: string; value: string }[];
+  /** One line under the seat type picker, when the choice needs explaining. */
+  seatTypeHint?: string;
+  /** Seat types published for one category only (seat value -> category): picking either selects the other. */
+  seatTypeCategory?: Record<string, string>;
   /** Replaces the sentence above the cut-off table where it needs to say more. */
   tableNote?: string;
   /** Interested course on the lead. */
@@ -213,9 +217,24 @@ export const MAH_MBA_CET: ExamPredictorConfig = {
   valueHint: "Your MAH-MBA/MMS CET percentile",
   placeholder: "e.g. 92.5",
   coursePlaceholder: "e.g. MMS",
+  // CAP keeps separate merit lists by seat type; mixing them shows seats a student cannot get (values as in the data).
+  seatTypes: [
+    { label: "State Level", value: "State Level seats" },
+    { label: "Home University", value: "Home University seats, for home university candidates" },
+    { label: "Other Than Home University", value: "Other Than Home University seats, for other university candidates" },
+    { label: "Minority", value: "Minority seats" },
+  ],
+  seatTypeHint: "Home University: colleges under the university you graduate from. Other Than Home University: colleges under any other university.",
+  seatTypeCategory: { "Minority seats": "Minority" },
   course: "MBA",
   partnerExam: "mba",
   counselling: "the Maharashtra CET Cell",
+  extraFaqs: [
+    {
+      q: "Which seat type should I choose?",
+      a: "In CAP, each college keeps separate merit lists. Choose State Level for seats open to all Maharashtra candidates, Home University for colleges under the university you graduate from, Other Than Home University for colleges under any other university, and Minority only if you belong to that college's minority community. Run the predictor once for each seat type you can use. Seats moved from one list to another after a round are not shown.",
+    },
+  ],
   links: [
     { label: "MAH MBA CET exam guide", to: "/mba-entrance-exams/mah-mba-cet" },
     { label: "CAT college predictor", to: "/cat-college-predictor" },

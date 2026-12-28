@@ -1,14 +1,20 @@
 import type { ComponentType } from "react";
 import { existsSync } from "node:fs";
-import { fireEvent, render, screen, waitFor } from "@testing-library/react";
+import { fireEvent, render, screen, waitFor, within } from "@testing-library/react";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { HelmetProvider } from "react-helmet-async";
 import { MemoryRouter } from "react-router-dom";
 import { beforeEach, describe, expect, it, vi } from "vitest";
+import userEvent from "@testing-library/user-event";
 import { NEET_API_URL } from "@/api/neetApiBase";
 import { PREDICTORS } from "@/components/predictors/predictorList";
 import { EXAM_PREDICTOR_ROUTES, EXAM_PREDICTOR_SLUGS } from "@/lib/examPredictorRoutes.mjs";
 import ClatCollegePredictor from "@/pages/exam-predictors/ClatCollegePredictor";
+
+// Shows which exam a lead would be saved with, without the real form.
+vi.mock("@/components/Revamp/home/LeadDialog", () => ({
+  default: ({ title, exam }: { title: string; exam?: string }) => <div data-testid="lead-dialog" data-exam={exam}>{title}</div>,
+}));
 
 const answer = {
   metric: "rank", year: "2026", round: "final", total: 1,
@@ -98,4 +104,58 @@ it("CUET PG needs the course the paper was for", async () => {
   fireEvent.click(screen.getByRole("button", { name: "Predict colleges" }));
   await screen.findByText("Test Law University");
   expect(JSON.parse(String(calls()[0][1]!.body))).toMatchObject({ value: 180, max_score: 300, university: "Delhi University", course: "Economics" });
+});
+
+describe("new exam predictors: lead exam and seat types", () => {
+  beforeEach(() => {
+    vi.stubGlobal("fetch", vi.fn(async () => json({ ...answer, metric: "percentile" })));
+    Element.prototype.scrollIntoView = vi.fn();
+    Element.prototype.hasPointerCapture = vi.fn(() => false);
+    Element.prototype.releasePointerCapture = vi.fn();
+  });
+
+  it("MH-CET Law leads from the admission card are saved as MH-CET Law, not CLAT", async () => {
+    const { default: Page } = await import("@/pages/exam-predictors/MhCetLawCollegePredictor");
+    open("/mh-cet-law-college-predictor", Page);
+    const card = (await screen.findAllByTestId("predictor-apply-card"))[0];
+    const action = within(card).queryAllByText("Apply now")[0] ?? within(card).getByText("Get a free counselling call");
+    fireEvent.click(action.closest("button")!);
+    expect(await screen.findByTestId("lead-dialog")).toHaveAttribute("data-exam", "MH-CET Law");
+  });
+
+  it("the counselling call on the card also uses the page's exam", async () => {
+    const { CounsellingCall } = await import("@/components/predictors/PredictorPartnerStrip");
+    render(<CounsellingCall exam="mba" page="nmat_college_predictor" placement="hero" leadExam="NMAT" />);
+    fireEvent.click(screen.getByRole("button", { name: "Get a free counselling call" }));
+    const dialog = screen.getByTestId("lead-dialog");
+    expect(dialog).toHaveAttribute("data-exam", "NMAT");
+    expect(dialog).toHaveTextContent("Free NMAT admission counselling");
+  });
+
+  it("MAH MBA CET sends one CAP seat type, and minority seats go with the Minority category", async () => {
+    const user = userEvent.setup();
+    const { default: Page } = await import("@/pages/exam-predictors/MahMbaCetCollegePredictor");
+    open("/mah-mba-cet-college-predictor?percentile=95", Page);
+    fireEvent.click(screen.getByRole("button", { name: "Predict colleges" }));
+    await screen.findByText("Test Law University");
+    expect(JSON.parse(String(calls()[0][1]!.body))).toMatchObject({ value: 95, category: "Open", quota: "State Level seats" });
+
+    await user.click(screen.getByLabelText("Seat type"));
+    await user.click(await screen.findByRole("option", { name: "Home University" }));
+    fireEvent.click(screen.getByRole("button", { name: "Predict colleges" }));
+    await waitFor(() => expect(calls()).toHaveLength(2));
+    expect(JSON.parse(String(calls()[1][1]!.body)).quota).toBe("Home University seats, for home university candidates");
+
+    await user.click(screen.getByLabelText("Seat type"));
+    await user.click(await screen.findByRole("option", { name: "Minority" }));
+    fireEvent.click(screen.getByRole("button", { name: "Predict colleges" }));
+    await waitFor(() => expect(calls()).toHaveLength(3));
+    expect(JSON.parse(String(calls()[2][1]!.body))).toMatchObject({ category: "Minority", quota: "Minority seats" });
+
+    await user.click(screen.getByLabelText("Category"));
+    await user.click(await screen.findByRole("option", { name: "OBC" }));
+    fireEvent.click(screen.getByRole("button", { name: "Predict colleges" }));
+    await waitFor(() => expect(calls()).toHaveLength(4));
+    expect(JSON.parse(String(calls()[3][1]!.body))).toMatchObject({ category: "OBC", quota: "State Level seats" });
+  });
 });
