@@ -52,6 +52,7 @@ export function PartnerApply({
   placement,
   size,
   label: text,
+  leadExam,
 }: {
   entry: PartnerEntry;
   exam: PredictorStripExam;
@@ -60,9 +61,12 @@ export function PartnerApply({
   size: "compact" | "solid";
   /** Button text; "Apply" (compact) or "Apply with ProCounsel" (solid) by default. */
   label?: string;
+  /** Overrides the group's lead exam (PARTNER_COPY[exam].leadExam), e.g. "XAT" on the XAT predictor. */
+  leadExam?: string;
 }) {
   const [open, setOpen] = useState(false);
-  const copy = PARTNER_COPY[exam];
+  const base = PARTNER_COPY[exam];
+  const copy = leadExam ? { ...base, leadExam } : base;
   const cls = size === "compact" ? APPLY_COMPACT_CLASS : APPLY_SOLID_CLASS;
   const closedCls = size === "compact" ? CLOSED_COMPACT_CLASS : CLOSED_SOLID_CLASS;
   const label: ReactNode = (

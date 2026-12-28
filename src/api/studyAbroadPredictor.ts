@@ -1,4 +1,5 @@
 import { NEET_API_URL } from "@/api/neetApiBase";
+import { getToken } from "@/lib/tokenManager";
 // The predictor always uses the deployed service, including during local
 // frontend development, so dev and production exercise the same AI backend.
 const STUDY_ABROAD_PREDICTOR_API = `${NEET_API_URL}/api/v1`;
@@ -49,12 +50,18 @@ export interface StudyAbroadPrediction {
 export async function predictStudyAbroadColleges(
   input: StudyAbroadPredictorInput,
 ): Promise<StudyAbroadPrediction> {
+  const token = getToken();
   const response = await fetch(`${STUDY_ABROAD_PREDICTOR_API}/study-abroad/predict`, {
     method: "POST",
-    headers: { Accept: "application/json", "Content-Type": "application/json" },
+    headers: {
+      Accept: "application/json",
+      "Content-Type": "application/json",
+      ...(token ? { Authorization: `Bearer ${token}` } : {}),
+    },
     body: JSON.stringify(input),
   });
   const body = await response.json().catch(() => ({})) as StudyAbroadPrediction & { detail?: unknown };
+  if (response.status === 401 || response.status === 403) throw new Error("Log in again to see your matches.");
   if (!response.ok) throw new Error(typeof body.detail === "string" ? body.detail : "Could not create university matches.");
   return body;
 }

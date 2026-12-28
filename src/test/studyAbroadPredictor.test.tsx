@@ -109,7 +109,7 @@ describe("Study Abroad College Predictor", () => {
     expect(screen.getByLabelText("Field of study")).toHaveValue("Computer Science");
   });
 
-  it("captures the lead and renders the structured AI shortlist", async () => {
+  it("saves the call-back lead, asks a signed-out student to log in, then builds the shortlist", async () => {
     const user = userEvent.setup();
     renderPage();
 
@@ -122,20 +122,27 @@ describe("Study Abroad College Predictor", () => {
     await user.type(screen.getByLabelText("Email address"), "asha@example.com");
     await user.click(screen.getByRole("button", { name: /Build my university shortlist/i }));
 
-    await waitFor(() => expect(predictStudyAbroadColleges).toHaveBeenCalledTimes(1));
-    expect(createForeignStudent).toHaveBeenCalledWith(expect.objectContaining({
+    // The paid AI call waits for the login; the call-back request does not.
+    await waitFor(() => expect(createForeignStudent).toHaveBeenCalledWith(expect.objectContaining({
       name: "Asha Student",
       phone: "9876543210",
       interestedCountry: "Germany",
-    }));
+    })));
+    expect(useAuthStore.getState().isLoginToggle).toBe(true);
+    expect(predictStudyAbroadColleges).not.toHaveBeenCalled();
 
+    act(() => useAuthStore.setState({ isAuthenticated: true, isLoginToggle: false }));
+    await waitFor(() => expect(predictStudyAbroadColleges).toHaveBeenCalledTimes(1));
+    expect(createForeignStudent).toHaveBeenCalledTimes(1);
     expect(await screen.findByText("Your six initial matches")).toBeInTheDocument();
     expect(screen.getByText("Technical University of Munich")).toBeInTheDocument();
     expect(screen.getByText("University of Potsdam")).toBeInTheDocument();
     expect(screen.getByText("82")).toBeInTheDocument();
+    useAuthStore.setState({ isAuthenticated: false });
   }, 15000);
 
-  it("builds the shortlist without contact details, locks it until login, then offers a soft call-back", async () => {
+  it("builds the shortlist straight away for a signed-in student, then offers a soft call-back", async () => {
+    useAuthStore.setState({ isAuthenticated: true });
     const user = userEvent.setup();
     renderPage();
 
@@ -147,10 +154,8 @@ describe("Study Abroad College Predictor", () => {
 
     await waitFor(() => expect(predictStudyAbroadColleges).toHaveBeenCalledTimes(1));
     expect(createForeignStudent).not.toHaveBeenCalled();
+    expect(useAuthStore.getState().isLoginToggle).toBe(false);
     expect(await screen.findByText("Your six initial matches")).toBeInTheDocument();
-    // No number given on the form: the matches are behind a free login.
-    expect(screen.getByRole("button", { name: "Log in to see my matches" })).toBeInTheDocument();
-    act(() => useAuthStore.setState({ isAuthenticated: true }));
     expect(screen.getByRole("heading", { name: /want a counsellor to review this list/i })).toBeInTheDocument();
     useAuthStore.setState({ isAuthenticated: false });
   }, 15000);

@@ -550,11 +550,14 @@ export default function MettleAssessment({ flow }: { flow: MettleFlow }) {
       score: ans[i] ?? 3,
     }));
     try {
+      const token = getToken();
       const res = await fetch(`${NEET_API_URL}/api/v1/career-assessment`, {
         method: "POST",
-        headers: { "Content-Type": "application/json" },
+        // The report is a paid AI call: the server needs the login token (401 without it).
+        headers: { "Content-Type": "application/json", ...(token ? { Authorization: `Bearer ${token}` } : {}) },
         body: JSON.stringify({ name: name.trim(), answers: payload }),
       });
+      if (res.status === 401 || res.status === 403) throw new Error("Your login has expired. Log in again, then take the test again to get your report.");
       if (!res.ok) { const d = await res.json().catch(() => ({})); throw new Error(typeof d.detail === "string" ? d.detail : "We could not create your report right now. Please try again."); }
       setReport(await res.json()); setScreen("report");
     } catch (e: unknown) {

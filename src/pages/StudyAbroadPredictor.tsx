@@ -33,6 +33,7 @@ import {
   type StudyAbroadPredictorInput,
 } from "@/api/studyAbroadPredictor";
 import { getTrackedSource } from "@/lib/leadSource";
+import { useOpenLogin, useSignedIn } from "@/lib/loginGate";
 import WhatsAppShare from "@/components/predictors/WhatsAppShare";
 import { absoluteUrl } from "@/lib/siteUrl.mjs";
 
@@ -116,6 +117,11 @@ export default function StudyAbroadPredictor() {
   const [leadSaved, setLeadSaved] = useState(false);
   const resultRef = useRef<HTMLDivElement>(null);
   const leadCaptured = useRef(false);
+  // The matcher is a paid AI call that needs a login: a signed-out student logs in first, then it runs.
+  const signedIn = useSignedIn();
+  const openLogin = useOpenLogin("study_abroad_predictor");
+  const [waitingForLogin, setWaitingForLogin] = useState(false);
+  const pendingLead = useRef<Promise<boolean> | null>(null);
 
   // Opened from the home page hero with a percentage: fill in the marks.
   useEffect(() => {
@@ -206,8 +212,6 @@ export default function StudyAbroadPredictor() {
     // No persistPredictorSearch here: that search is attached to the counselling
     // CRM lead at login, and study-abroad enquiries belong to the abroad desk only.
 
-    setLoading(true);
-    setResult(null);
     const { source, landingPage } = getTrackedSource();
     const remarks = [
       "AI Study Abroad College Predictor",
@@ -245,6 +249,28 @@ export default function StudyAbroadPredictor() {
             return false;
           });
 
+    if (!signedIn) {
+      pendingLead.current = leadRequest;
+      setWaitingForLogin(true);
+      toast("Log in free with your mobile number to see your matches.");
+      openLogin();
+      return;
+    }
+    await runMatcher(leadRequest);
+  };
+
+  // Logged in after pressing the button: run the shortlist they asked for.
+  useEffect(() => {
+    if (!waitingForLogin || !signedIn) return;
+    setWaitingForLogin(false);
+    void runMatcher(pendingLead.current ?? Promise.resolve(leadCaptured.current));
+    pendingLead.current = null;
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [waitingForLogin, signedIn]);
+
+  const runMatcher = async (leadRequest: Promise<boolean>) => {
+    setLoading(true);
+    setResult(null);
     try {
       const [prediction, saved] = await Promise.all([
         predictStudyAbroadColleges(profile),
