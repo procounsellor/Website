@@ -68,6 +68,15 @@ describe("exam college predictor", () => {
     expect(screen.queryByText("Test Law University")).toBeNull();
   });
 
+  it("never shows the browser's own error when the service can't be reached", async () => {
+    vi.mocked(fetch).mockImplementation(async () => { throw new TypeError("Failed to fetch"); });
+    open("/clat-college-predictor?rank=800");
+    fireEvent.click(screen.getByRole("button", { name: "Predict colleges" }));
+    expect(await screen.findByText("Your details are still here, so try again in a minute.")).toBeInTheDocument();
+    expect(screen.queryByText(/Failed to fetch/)).toBeNull();
+    expect(calls()).toHaveLength(2);
+  });
+
   it("retries once, then offers a retry with the details kept", async () => {
     vi.mocked(fetch).mockImplementation(async () => json({}, 503));
     open("/clat-college-predictor?rank=800");
