@@ -1,5 +1,24 @@
 import type { Infrastructure } from '@/types/academic';
 
+/** The stored description is HTML ("<p><strong>Introduction</strong></p><p>…"): show it as plain paragraphs. */
+function textParagraphs(html: string): string[] {
+  return html
+    .split(/<\/(?:p|div|li|h[1-6])>|<br\s*\/?>/i)
+    .map((part) =>
+      part
+        .replace(/<[^>]*>/g, " ")
+        .replace(/&nbsp;/g, " ")
+        .replace(/&amp;/g, "&")
+        .replace(/&lt;/g, "<")
+        .replace(/&gt;/g, ">")
+        .replace(/&quot;/g, '"')
+        .replace(/&#39;/g, "'")
+        .replace(/\s+/g, " ")
+        .trim(),
+    )
+    .filter(Boolean);
+}
+
 interface InfrastructureTabProps {
   infrastructure?: Infrastructure[];
   campusSize?: string;
@@ -21,7 +40,7 @@ const InfrastructureTab = ({
   );
 
   const overview = campusSize?.trim()
-    ? `${collegeName} has a campus spread over ${campusSize} acres.`
+    ? `${collegeName} has a campus spread over ${campusSize.trim().replace(/\s*acres?\.?$/i, "")} acres.`
     : '';
 
   if (sections.length === 0 && !overview) {
@@ -56,14 +75,15 @@ const InfrastructureTab = ({
           key={index}
           className="bg-white rounded-2xl border border-[#EFEFEF] shadow-[0px_0px_4px_0px_#23232326] flex flex-col gap-4 p-3.5 md:p-4"
         >
-          {section.infraDescription?.trim() && (
+          {textParagraphs(section.infraDescription ?? '').map((para, i) => (
             <p
+              key={i}
               className="text-[#718EBF] font-medium text-[14px] md:text-[16px] leading-[150%]"
               style={{ fontFamily: 'Poppins' }}
             >
-              {section.infraDescription}
+              {para}
             </p>
-          )}
+          ))}
 
           {(section.infraPhotos || []).length > 0 && (
             <div className="grid grid-cols-2 md:grid-cols-3 gap-3">

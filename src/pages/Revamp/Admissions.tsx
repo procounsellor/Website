@@ -13,8 +13,8 @@ import ExamDates from "@/components/Revamp/home/ExamDates";
 import HomeTrustStrip from "@/components/Revamp/home/HomeTrustStrip";
 import MobileCallBar from "@/components/Revamp/home/MobileCallBar";
 import { freeToolsSchema, homeFaqSchema } from "@/components/Revamp/home/homeJsonLd";
-import { loadSavedExam, saveExam, type ExamKey } from "@/data/homeExams";
-import { organizationJsonLd, websiteJsonLd } from "@/lib/organizationSchema";
+import { EXAM_DATES_CHECKED, loadSavedExam, saveExam, type ExamKey } from "@/data/homeExams";
+import { ORGANIZATION_REF, WEBSITE_ID, organizationJsonLd, websiteJsonLd } from "@/lib/organizationSchema";
 import { absoluteUrl } from "@/lib/siteUrl.mjs";
 
 // Below-the-fold sections: lazy-loaded so they don't bloat the initial JS that
@@ -124,6 +124,20 @@ export default function Admissions() {
   // goes stale between deploys.
   const faqSchema = homeFaqSchema();
   const toolsSchema = freeToolsSchema();
+  // The page itself. Its dated content is the entrance exam dates table, so
+  // dateModified is the day those dates were last checked (shown under the
+  // table); the sitemap takes its <lastmod> from here.
+  const homePageSchema = {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": `${absoluteUrl("/")}#webpage`,
+    url: absoluteUrl("/"),
+    name: "College admission counselling for MBA, NEET and JEE",
+    inLanguage: "en-IN",
+    isPartOf: { "@id": WEBSITE_ID },
+    publisher: ORGANIZATION_REF,
+    dateModified: EXAM_DATES_CHECKED.iso,
+  };
 
   return (
     <>
@@ -132,7 +146,7 @@ export default function Admissions() {
         description="Free admission counselling in India for MBA, NEET, JEE, law and study abroad: predictors, official cut-offs and a call with a verified counsellor."
         canonical="/"
         keywords="college admission counselling, admission counselling india, cat college predictor, mba admission counselling, career counselling services, neet counselling, jee counselling, admission form filling help, choice filling counselling, college admission guidance, education consultant in india, university admission support, career guidance for students, talk to college seniors, colleges in india, study abroad consultant india"
-        jsonLd={[siteNavigationSchema, websiteSchema, organizationSchema, faqSchema, toolsSchema]}
+        jsonLd={[siteNavigationSchema, websiteSchema, organizationSchema, homePageSchema, faqSchema, toolsSchema]}
       />
     <div className="min-h-screen">
       <ExamSeasonStrip exam={exam} />

@@ -23,6 +23,10 @@ import {
   type CounsellingAuthority,
 } from "@/data/neetDirectory";
 import { absoluteUrl } from "@/lib/siteUrl.mjs";
+import { UpdatedOn } from "@/components/common/UpdatedOn";
+
+/** When this page's list was last updated; also its dateModified. */
+const PAGE_UPDATED = "2026-11-26";
 
 const ACCENT = "#059669";
 
@@ -67,7 +71,7 @@ export default function NEETStateCounselling() {
         url: absoluteUrl("/neet-counselling"),
         // Last edit to this page's copy and data (git history, 26 Nov 2026).
         // Bump it when the page content changes.
-        dateModified: "2026-11-26",
+        dateModified: PAGE_UPDATED,
       },
       {
         "@context": "https://schema.org",
@@ -143,6 +147,7 @@ export default function NEETStateCounselling() {
               India Quota (MCC) and every state &amp; union territory. Register on the right
               portal, on time — and only on official sites.
             </p>
+            <UpdatedOn iso={PAGE_UPDATED} className="mt-3 text-xs md:text-sm text-emerald-50/80" />
           </div>
         </div>
 

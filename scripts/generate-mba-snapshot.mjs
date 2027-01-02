@@ -241,9 +241,22 @@ export function buildExam(raw) {
         marking: v.marking.map((m) => ({ type: m.type, correct: m.correct, incorrect: m.incorrect, unanswered: m.unanswered })),
         totalDurationMinutes: v.totalDurationMinutes,
         sectionOrderLocked: v.sectionOrderLocked === true,
-        source: officialSource(v.source, `cat_exam ${v.year}`),
+        source: catVersionSource(v.source, `cat_exam ${v.year}`),
       })),
   };
+}
+
+/**
+ * A CAT version's source. When the official PDF is gone (`offlineSince`), the
+ * link points at its Internet Archive copy and the title says so, so no page
+ * cites a dead link.
+ */
+function catVersionSource(src, where) {
+  const s = officialSource(src, where);
+  if (!s || !strOrNull(src?.offlineSince)) return s;
+  const archiveUrl = archiveCopyOf(src.archiveUrl, s.url, where);
+  if (!archiveUrl) throw new Error(`${where}: an offline source needs its archived copy`);
+  return { ...s, url: archiveUrl, title: `${s.title} (Internet Archive copy: no longer on the CAT website)` };
 }
 
 // ── Optional folders: colleges/, exams/, cat-cutoffs/, nirf-management.json ──
@@ -1041,7 +1054,11 @@ function archiveSource(src, where) {
   const s = officialSource(src, where);
   if (!s) return null;
   if (!IIM_HOST_RE.test(hostOf(s.url))) throw new Error(`${where}: source is not an official IIM host (${s.url})`);
-  return { ...s, archiveUrl: archiveCopyOf(src.archiveUrl, s.url, where) };
+  const archiveUrl = archiveCopyOf(src.archiveUrl, s.url, where);
+  const offlineSince = strOrNull(src.offlineSince);
+  if (offlineSince && !/^\d{4}-\d{2}-\d{2}$/.test(offlineSince)) throw new Error(`${where}: offlineSince must be YYYY-MM-DD`);
+  if (offlineSince && !archiveUrl) throw new Error(`${where}: an offline source needs its archived copy`);
+  return offlineSince ? { ...s, archiveUrl, offlineSince } : { ...s, archiveUrl };
 }
 
 /**

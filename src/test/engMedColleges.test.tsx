@@ -15,7 +15,7 @@ import {
   medicalCollegePath,
 } from "@/lib/engMedCollegeRoutes.mjs";
 import { JOSAA_FINAL, JOSAA_INSTITUTES, JOSAA_SOURCE } from "@/data/josaaInstituteCutoffs";
-import { JOSAA_INSTITUTE_SUMMARY, JOSAA_SUMMARY_SOURCE } from "@/data/josaaInstituteSummary";
+import { IIT_SUMMARY_SOURCE, JOSAA_INSTITUTE_SUMMARY, JOSAA_SUMMARY_SOURCE } from "@/data/josaaInstituteSummary";
 import { AIIMS_MCC_CUTOFFS, AIIMS_MCC_ROUNDS } from "@/data/aiimsMccCutoffs";
 import { JOSAA_CATEGORIES, NOT_VERIFIED, engineeringFaqs, isPaper2Programme, josaaTable, lowestOpen, mccTables, splitProgramme } from "@/lib/engMedColleges";
 import { JEE_PAGES } from "@/lib/jeeTools";
@@ -88,8 +88,13 @@ describe("official data behind the pages", () => {
   it("ranks are positive and the closing rank is never below the opening rank", () => {
     for (const i of JOSAA_INSTITUTES)
       for (const r of [...i.final, ...i.round1, ...i.previousFinal]) {
-        expect(r[4]).toBeGreaterThan(0);
-        expect(r[5]).toBeGreaterThanOrEqual(r[4]);
+        expect(r[5]).toBeGreaterThan(0);
+        // IIT rows come from a closing-rank-only table: no opening rank, never a made-up one.
+        if (i.type === "IIT") expect(r[4]).toBeNull();
+        else {
+          expect(r[4]).toBeGreaterThan(0);
+          expect(r[5]).toBeGreaterThanOrEqual(r[4]!);
+        }
         expect(i.programmes[r[0]]).toBeTruthy();
       }
     for (const a of AIIMS_MCC_CUTOFFS) for (const r of a.rows) expect(r[4]).toBeGreaterThanOrEqual(r[3]);
@@ -204,18 +209,36 @@ describe("engineering pages", () => {
     expect(robots()).not.toMatch(/noindex/);
   });
 
-  it("an IIT page without ranks says 'Not verified yet' and is noindex", async () => {
+  it("every IIT has JoSAA's final-round closing ranks, All India quota only, cited to JoSAA's IIT table", () => {
+    for (const e of IIT_INSTITUTES) {
+      const inst = JOSAA_INSTITUTES.find((i) => i.slug === e.slug)!;
+      expect(inst, e.slug).toBeTruthy();
+      expect(inst.final.length, e.slug).toBeGreaterThan(0);
+      expect(new Set(inst.final.map((r) => r[1]))).toEqual(new Set(["AI"]));
+      expect(inst.round1).toHaveLength(0);
+      expect(inst.previousFinal).toHaveLength(0);
+      expect(inst.source?.url).toMatch(/^https:\/\/josaa\.admissions\.nic\.in\//);
+      expect(inst.source?.retrievedAt).toMatch(/^\d{4}-\d{2}-\d{2}$/);
+    }
+    expect(IIT_SUMMARY_SOURCE.url).toMatch(/^https:\/\/josaa\.admissions\.nic\.in\//);
+  });
+
+  it("an IIT page shows its JoSAA closing ranks with JoSAA's IIT source and is indexed", async () => {
+    const inst = JOSAA_INSTITUTES.find((i) => i.slug === "iit-bombay")!;
     renderAt(engineeringCollegePath("iit-bombay"));
-    expect(screen.getByRole("heading", { level: 1, name: "IIT Bombay: admission through JEE Advanced and JoSAA" })).toBeInTheDocument();
-    expect(screen.getAllByText(/Not verified yet/).length).toBeGreaterThan(3);
-    expect(screen.queryAllByRole("columnheader", { name: "OPEN" })).toHaveLength(0);
-    await waitFor(() => expect(robots()).toMatch(/noindex/));
+    expect(screen.getByRole("heading", { level: 1, name: `IIT Bombay: JoSAA ${JOSAA_FINAL.year} cut-off and admission` })).toBeInTheDocument();
+    for (const c of JOSAA_CATEGORIES) expect(screen.getAllByRole("columnheader", { name: c }).length).toBeGreaterThan(0);
+    for (const cite of screen.getAllByTestId("cite")) expect(within(cite).getByRole("link")).toHaveAttribute("href", inst.source!.url);
+    // No round 1 or 2025 figures for IITs, so no round-by-round table.
+    expect(screen.queryByRole("heading", { name: "How the OPEN closing rank moved" })).not.toBeInTheDocument();
+    expect(screen.getAllByText(/All India \(AI\)/).length).toBeGreaterThan(0);
+    await waitFor(() => expect(robots()).not.toMatch(/noindex/));
     expectFaqSchemaMatchesPage();
   });
 
   it("an unknown slug goes back to the hub, which links every NIT and IIT", () => {
     renderAt("/engineering-colleges/nope");
-    expect(screen.getByRole("heading", { level: 1, name: /NIT cut-offs/ })).toBeInTheDocument();
+    expect(screen.getByRole("heading", { level: 1, name: /NIT and IIT cut-offs/ })).toBeInTheDocument();
     const hrefs = new Set([...document.querySelectorAll("a")].map((a) => a.getAttribute("href")));
     for (const n of NIT_INSTITUTES) expect(hrefs.has(engineeringCollegePath(n.slug)), n.slug).toBe(true);
     for (const i of IIT_INSTITUTES) expect(hrefs.has(engineeringCollegePath(i.slug)), i.slug).toBe(true);

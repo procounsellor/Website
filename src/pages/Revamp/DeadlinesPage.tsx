@@ -23,7 +23,7 @@ import DeadlinesCard from "@/components/Revamp/admissions/DeadlinesCard";
 import DeadlineFilters from "@/components/Revamp/deadlinePage/DeadlineFilters";
 import PageSEO from "@/components/SEO/PageSEO";
 import ExamDates from "@/components/Revamp/home/ExamDates";
-import { EXAM_DATES, examStatus } from "@/data/homeExams";
+import { EXAM_DATES, EXAM_DATES_CHECKED, examStatus } from "@/data/homeExams";
 
 /** "SNAP 2026 (13, 19 and 26 December 2026), XAT 2027 (Sunday, 3 January 2027) …": exams still to come, on the build day. */
 function nextExams(): string {
@@ -140,6 +140,8 @@ export default function DeadlinesPage() {
           description: "College admission deadlines, exam dates and application cut-offs in one place: JEE, NEET, study abroad and university application timelines.",
           path: "/admissions/deadlines",
           crumbs: [{ name: "Admission deadlines" }],
+          // The later of the two dated sources on the page: the exam dates and the MBA college deadlines.
+          dateModified: [EXAM_DATES_CHECKED.iso, (MBA_SNAPSHOT.retrievedAt ?? "").slice(0, 10)].sort().at(-1),
         })}
         keywords={`college admission deadlines ${ADMISSION_YEAR - 1}, entrance exam dates ${ADMISSION_YEAR}, JEE application dates, NEET deadlines, study abroad deadlines, university application timeline India`}
       />

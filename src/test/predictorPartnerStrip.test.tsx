@@ -127,7 +127,12 @@ describe("the strip, by exam", () => {
     expect(names.slice(0, 2)).toEqual(["SIU Dubai", "SP Jain Dubai"]);
     const partnerNames = new Set([...Object.keys(PARTNER_COLLEGES).map((slug) => MBA_COLLEGE_CARDS[slug]?.shortName), "SIU Dubai", "SP Jain Dubai"]);
     for (const n of names) expect(partnerNames).toContain(n);
-    expect(within(strip()).getAllByRole("button", { name: /^Apply to / }).length + within(strip()).queryAllByRole("link", { name: /^Apply to / }).length).toBeGreaterThanOrEqual(6);
+    // Each college has an Apply control, or "Applications closed" once its deadline has passed.
+    expect(
+      within(strip()).queryAllByRole("button", { name: /^Apply to / }).length +
+        within(strip()).queryAllByRole("link", { name: /^Apply to / }).length +
+        within(strip()).queryAllByText("Applications closed").length,
+    ).toBeGreaterThanOrEqual(6);
     expect(within(strip()).getByRole("link", { name: /See all/ })).toHaveAttribute("href", "/mba-colleges");
     expect(within(strip()).getAllByRole("link", { name: names[0] })[0].getAttribute("href")).toBe("/dubai-colleges/siu-dubai");
     expect(within(strip()).getAllByRole("link", { name: names[2] })[0].getAttribute("href")).toMatch(/^\/mba-colleges\//);

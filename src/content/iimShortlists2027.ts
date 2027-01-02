@@ -41,7 +41,7 @@ export interface ShortlistRow {
 }
 
 /** Last full check of the table (YYYY-MM-DD). */
-export const IIM_SHORTLISTS_UPDATED = "2026-12-17";
+export const IIM_SHORTLISTS_UPDATED = "2026-12-30";
 /** First publication of /iim-shortlists-2027. Do not change. */
 export const IIM_SHORTLISTS_PUBLISHED = "2026-12-07";
 
@@ -67,26 +67,38 @@ const MDI_ADMISSIONS: Source = {
   retrievedAt: "2026-12-07",
 };
 
+const IIML_MBA_PAGE: Source = {
+  kind: "official",
+  title: "IIM Lucknow — Master of Business Administration (MBA) admissions page",
+  url: "https://www.iiml.ac.in/master-business-administration",
+  year: 2026,
+  retrievedAt: "2026-12-30",
+};
+
+/** Every official admissions page was re-read on 30 Dec 2026: no 2027-29 shortlist anywhere yet. */
+const CHECKED = "2026-12-30";
+
 const awaited = (slug: string, window: ShortlistRow["window"] = null): ShortlistRow => ({
   slug,
   status: "awaited",
   window,
   notice: null,
-  updatedOn: "2026-12-07",
+  updatedOn: CHECKED,
 });
 
 /** The 21 IIMs, in the order the table shows them (alphabetical, as the snapshot). */
 export const IIM_SHORTLIST_ROWS: ShortlistRow[] = [
   awaited("iim-ahmedabad", { text: "Shortlist tentatively by the second week of January 2027", source: IIMA_POLICY_2027 }),
   awaited("iim-amritsar"),
-  awaited("iim-bangalore"),
+  // iimb.ac.in refused automated access on 30 Dec 2026 (HTTP 403): last read 7 Dec.
+  { ...awaited("iim-bangalore"), updatedOn: "2026-12-07" },
   awaited("iim-bodh-gaya"),
   awaited("iim-calcutta"),
   awaited("iim-indore", { text: "Shortlisted candidates informed in January 2027", source: IIM_INDORE_POLICY_2027 }),
   awaited("iim-jammu"),
   awaited("iim-kashipur"),
-  { ...awaited("iim-kozhikode", { text: "Interview shortlist around the 2nd week of January 2027", source: IIMK_POLICY_2027 }), updatedOn: "2026-12-17" },
-  awaited("iim-lucknow"),
+  awaited("iim-kozhikode", { text: "Interview shortlist around the 2nd week of January 2027", source: IIMK_POLICY_2027 }),
+  awaited("iim-lucknow", { text: "WAT and PI usually from the end of February (no 2027 date yet)", source: IIML_MBA_PAGE }),
   awaited("iim-mumbai"),
   awaited("iim-nagpur"),
   awaited("iim-raipur"),

@@ -114,6 +114,8 @@ export default function BlogsPageCard({
           <img loading="lazy" decoding="async"
             ref={handleImageRef}
             {...thumbImgProps(imageUrl, 300)}
+            width={300}
+            height={136}
             alt={title}
             onLoadStart={() => setIsImageLoading(true)}
             onLoad={() => setIsImageLoading(false)}
@@ -251,6 +253,8 @@ export default function BlogsPageCard({
                 <img loading="lazy" decoding="async"
                   ref={handleImageRef}
                   {...thumbImgProps(imageUrl, 300)}
+                  width={308}
+                  height={167}
                   alt={title}
                   onLoadStart={() => setIsImageLoading(true)}
                   onLoad={() => setIsImageLoading(false)}

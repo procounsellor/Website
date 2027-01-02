@@ -156,6 +156,14 @@ export default function Footer() {
                 </li>
                 <li>
                   <Link
+                    to="/methodology"
+                    className="block font-montserrat font-normal text-sm sm:text-base leading-none text-white hover:text-[#FA660F] transition-colors"
+                  >
+                    How our tools work
+                  </Link>
+                </li>
+                <li>
+                  <Link
                     to="/contact"
                     className="block font-montserrat font-normal text-sm sm:text-base leading-none text-white hover:text-[#FA660F] transition-colors"
                   >

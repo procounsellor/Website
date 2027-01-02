@@ -9,6 +9,7 @@ import { IS_PRERENDER } from "@/lib/clientReady";
 import PageSEO from "@/components/SEO/PageSEO";
 import SeoArticle from "@/components/SEO/SeoArticle";
 import { probuddiesContent } from "@/components/SEO/seoContent";
+import { faqPageJsonLd } from "@/components/common/FaqSection";
 
 const proBuddyHighlights = [
   {
@@ -81,6 +82,9 @@ export default function ProBuddies() {
         description="ProBuddies connects aspiring students with college seniors for real guidance on admissions, campus life, and course selection. Find your ProBuddy today."
         canonical="/pro-buddies"
         keywords="probuddy, college senior mentors, peer mentorship india, campus life guidance, admission peer help"
+
+        // The FAQs shown in the guide below, as FAQPage schema from the same list.
+        jsonLd={[faqPageJsonLd((probuddiesContent.faqs ?? []).map((f) => ({ q: f.question, a: f.answer })))]}
       />
     <div className="">
         <div className="w-full bg-[url('/probuddiesbg-1024.webp')] md:bg-[url('/probuddiesbg.webp')] bg-cover bg-center">

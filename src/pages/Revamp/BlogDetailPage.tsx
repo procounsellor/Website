@@ -7,9 +7,10 @@ import QuickLeadForm from "@/components/leads/QuickLeadForm";
 import { useBlogDetail, useBlogsList } from "@/hooks/useBlogs";
 import { formatPublishedHeading } from "@/api/blogs";
 import { getAuthorImageWithFallback, getAuthorProfileByName } from "@/lib/blogAuthors";
-import { canonicalHostLinks, demoteBodyHeadings, dropEmptyHeadings, dropRedundantLeadingHeading, extractBlogFaqs, fillImageAlts } from "@/lib/blogHtml";
+import { canonicalHostLinks, demoteBodyHeadings, dropEmptyHeadings, dropRedundantLeadingHeading, extractBlogFaqs, fillImageAlts, splitLeadParagraph } from "@/lib/blogHtml";
 import { relatedBlogs, relatedCounsellingPage } from "@/lib/blogRelated";
 import { absoluteUrl } from "@/lib/siteUrl.mjs";
+import { clampDescription } from "@/lib/seoDescription";
 import AdSenseUnit from "@/components/ads/AdSenseUnit";
 import { thumbBlogHtml } from "@/lib/imageThumbs";
 
@@ -124,7 +125,8 @@ export default function BlogDetailPage() {
   }, [blog?.slug, id, navigate]);
 
   const descriptionHtml = useMemo(
-    () => (blog?.description ? thumbBlogHtml(normalizeDescriptionToHtml(blog.description, blog.title)) : ""),
+    // Answer-first: a long opening paragraph is split after a full sentence (lib/blogHtml).
+    () => (blog?.description ? thumbBlogHtml(splitLeadParagraph(normalizeDescriptionToHtml(blog.description, blog.title))) : ""),
     [blog?.description, blog?.title]
   );
 
@@ -162,7 +164,8 @@ export default function BlogDetailPage() {
       image: blog.imageUrl || undefined,
       articleSection: blog.category,
       keywords: blog.keywords,
-      description: metaDescription,
+      // The same short summary as the meta description, not the whole article.
+      description: clampDescription(metaDescription),
       url: canonicalUrl,
       mainEntityOfPage: { "@type": "WebPage", "@id": canonicalUrl },
       publisher: ORGANIZATION_REF,

@@ -262,7 +262,7 @@ export const INDIA_CAMPUSES: IndiaCampus[] = [
       "Apply online through the Illinois Tech portal (the ₹5,000 application fee is waived).",
       "Send official transcripts and any optional material: SAT/ACT and up to three recommendations for undergraduates; CV, statement of purpose and one recommendation for master's (GRE optional, no GMAT/GRE for the MBA).",
       "Interview with the admission team. Admission is rolling, and decisions usually come within a week.",
-      "Scholarship priority round deadline: 21 December 2026.",
+      "The scholarship priority round closed on 21 December 2026.",
     ],
     scholarships:
       "Up to 30% of tuition over a four-year bachelor's and up to 20% over a two-year master's (merit, need-based and special-achievement), decided at admission with no separate application, from AY 2027-28.",

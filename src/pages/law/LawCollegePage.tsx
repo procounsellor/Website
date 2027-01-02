@@ -12,6 +12,7 @@ import { campusFaqJsonLd, lawCollegeFaqs, lawCollegeLead } from "@/lib/campusAns
 import { FaqList } from "@/components/campuses/FaqList";
 import { nameWithCity } from "@/lib/placeName";
 import { absoluteUrl } from "@/lib/siteUrl.mjs";
+import { UpdatedOn } from "@/components/common/UpdatedOn";
 
 /**
  * /law-colleges/<slug>: one law college's verified profile. Every fact is from
@@ -155,6 +156,7 @@ export default function LawCollegePage() {
               <p className="mt-3 max-w-2xl font-[Poppins] text-[15px] leading-relaxed text-[#C3CBDD]">
                 {lawCollegeLead(college, cutoffs, CLAT_CUTOFF_YEAR)}
               </p>
+              <UpdatedOn iso={college.checked} label="Facts checked on" className="mt-2 font-[Poppins] text-[13px] text-[#C3CBDD]/80" />
               <div className="mt-2 font-[Poppins] text-[13.5px] text-[#C3CBDD]/80">
                 <MapPin className="-mt-0.5 mr-1 inline h-4 w-4" aria-hidden="true" />
                 {place}

@@ -3,7 +3,8 @@ import PageSEO from "@/components/SEO/PageSEO";
 import QuickLeadForm from "@/components/leads/QuickLeadForm";
 import { Container, Crumbs, LinkCards, LinkChips, PageShell, Section, TableWrap, Td, Th } from "@/components/mba-public/MbaPublicUi";
 import { EXAM_GUIDES, OTHER_EXAM_GUIDES } from "@/content/examGuides";
-import { EXAM_DATES, examStatus } from "@/data/homeExams";
+import { EXAM_DATES, EXAM_DATES_CHECKED, examStatus } from "@/data/homeExams";
+import { UpdatedOn } from "@/components/common/UpdatedOn";
 import { useToday } from "@/lib/clientReady";
 import { ADMISSION_YEAR } from "@/lib/admissionYear";
 import { EXAMS_HUB_PATH, examGuidePath } from "@/lib/examGuideRoutes.mjs";
@@ -50,6 +51,18 @@ export default function ExamsHub() {
   // Build date on the first render (so the prerender hydrates), visitor's date after mount.
   const today = useToday();
   const jsonLd = [
+    {
+      // The exam dates table is this page's dated content: dateModified is the
+      // day those dates were last checked against the official sites.
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "@id": `${absoluteUrl(EXAMS_HUB_PATH)}#webpage`,
+      url: absoluteUrl(EXAMS_HUB_PATH),
+      name: TITLE,
+      description: DESCRIPTION,
+      inLanguage: "en-IN",
+      dateModified: EXAM_DATES_CHECKED.iso,
+    },
     {
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
@@ -141,6 +154,11 @@ export default function ExamsHub() {
                 ))}
               </tbody>
             </TableWrap>
+            <UpdatedOn
+              iso={EXAM_DATES_CHECKED.iso}
+              label="Dates last checked against the official websites on"
+              className="mt-3 text-[13px] text-slate-500"
+            />
           </Section>
 
           <Section id="predictors" title="Free predictors and cut-offs">

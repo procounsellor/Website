@@ -105,7 +105,7 @@ const pick = (label: string) => CAT_2026_KEY_DATES.filter((d) => d.label === lab
 const CALENDAR: CatDateRow[] = [
   ...CAT_2026_KEY_DATES.filter((d) => d.label !== "Result" && d.label !== "Score valid until"),
   ...CAT_2026_AFTER_EXAM,
-  ...pick("Result").map((d) => ({ ...d, label: "Result (awaited)" })),
+  ...pick("Result").map((d) => ({ ...d, label: RESULT_DECLARED_ON ? "Result" : "Result (awaited)" })),
   {
     label: "IIM shortlists (interview calls)",
     value:

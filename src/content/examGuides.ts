@@ -113,6 +113,17 @@ const CLAT_TOP = CLAT_CUTOFFS_2026.slice(0, 3)
   .map((e) => `${e.generalFinal} at ${e.nlu}`)
   .join(", ");
 const CLAT_OBJECTIONS = "10 am, 9 December 2026 to 10 am, 11 December 2026";
+/** The Consortium's notices after the exam (consortiumofnlus.ac.in/clat-2027/, read 30 Dec 2026). */
+const CLAT_NOTICE = {
+  finalKey: "https://s3.ap-south-1.amazonaws.com/files2027.consortiumofnlus.ac.in/sites/consortiumofnlus.ac.in/entity-uploads/notification/attachment/Attachment_c88dcf5916e341918a804e23ed3baa16_62105.pdf",
+  result: "https://s3.ap-south-1.amazonaws.com/files2027.consortiumofnlus.ac.in/sites/consortiumofnlus.ac.in/entity-uploads/notification/attachment/Attachment_1b93d243121a4e66bb9ea48c4837613f_99823.pdf",
+  counselling: "https://s3.ap-south-1.amazonaws.com/files2027.consortiumofnlus.ac.in/sites/consortiumofnlus.ac.in/entity-uploads/notification/attachment/Attachment_d0203faa29c94886bf9007a352704a58_39385.pdf",
+  ugHold: "https://s3.ap-south-1.amazonaws.com/files2027.consortiumofnlus.ac.in/sites/consortiumofnlus.ac.in/entity-uploads/notification/attachment/Attachment_7e6d86f51b3e43038fff19d6207dc46e_30102.pdf",
+  pgHold: "https://s3.ap-south-1.amazonaws.com/files2027.consortiumofnlus.ac.in/sites/consortiumofnlus.ac.in/entity-uploads/notification/attachment/Attachment_ba4577a4a3224d7e994c09e4c889fe81_12418.pdf",
+};
+const CLAT_RESULT_DAY = "18 December 2026";
+const CLAT_ON_HOLD =
+  "Counselling registration opened on 18 December 2026, but on 22 December the Consortium put UG counselling on hold, as directed by the Delhi High Court on 21 December, while court petitions on the final answer key are heard; PG counselling was put on hold on 26 December. A revised counselling calendar will be notified, and registrations and fees already paid stay valid.";
 const CUET_PG_DAYS = "2–5, 8–9, 12, 15–19, 24–25 and 29–31 March 2027";
 
 /**
@@ -576,15 +587,15 @@ export const EXAM_GUIDES: ExamGuide[] = [
     leadExam: "CLAT",
     conductedBy: "Consortium of National Law Universities",
     officialSite: { label: "consortiumofnlus.ac.in", url: "https://consortiumofnlus.ac.in/clat-2027/" },
-    title: `${CLAT}: Answer Key, Exam Pattern, Eligibility, NLUs`,
-    description: `${CLAT} explained: the provisional answer key and objections, exam pattern, eligibility, the 26 National Law Universities, counselling and other colleges.`,
-    h1: `${CLAT}: Answer Key, Exam Pattern, Eligibility and NLUs`,
+    title: `${CLAT} Result, Counselling, Exam Pattern and NLUs`,
+    description: `${CLAT} result (declared ${CLAT_RESULT_DAY}), the final answer key, counselling status, exam pattern, eligibility and the 26 National Law Universities.`,
+    h1: `${CLAT}: Result, Counselling, Exam Pattern and NLUs`,
     answer: `CLAT is the entrance test for the 5-year integrated LLB and the LLM at 26 National Law Universities, run by the Consortium of NLUs. ${CLAT} was held on ${CLAT_EXAM_DAY} as a 2-hour pen-and-paper test of 120 questions, with 0.25 marks deducted for each wrong answer. ${
       CLAT_OBJECTIONS_OPEN
         ? `The provisional answer keys are out, and objections can be raised from ${CLAT_OBJECTIONS} through the CLAT login.`
-        : `The provisional answer keys are out and the objection window (${CLAT_OBJECTIONS}) has closed; the final answer key and the result are awaited, with no date announced yet.`
+        : `The Consortium published the final answer key and declared the result on ${CLAT_RESULT_DAY}; scorecards are in the CLAT 2027 portal login. ${CLAT_ON_HOLD}`
     }`,
-    updated: { iso: "2026-12-10", label: "10 Dec 2026" },
+    updated: { iso: "2026-12-30", label: "30 Dec 2026" },
     overview: [
       "The Consortium of National Law Universities runs one test, CLAT, for admission to the 5-year integrated LLB (UG) and the 1-year LLM (PG) at its 26 member NLUs, from NLSIU Bengaluru and NALSAR Hyderabad to the newer NLUs. Several private law schools also accept CLAT scores in their own admission process.",
       "Your CLAT score is only the first step. NLU seats are allotted through the Consortium's centralised counselling, round by round, using your rank, category, domicile and the order in which you list the NLUs. NRI, NRI-sponsored and foreign-national seats are not allotted by the Consortium; those go to each NLU directly.",
@@ -597,6 +608,8 @@ export const EXAM_GUIDES: ExamGuide[] = [
       { label: "Questions and marks", value: "120 multiple-choice questions, 1 mark each (120 marks)" },
       { label: "Marking", value: "+1 for a correct answer, −0.25 for a wrong one, 0 for unanswered" },
       { label: `Application fee (${CLAT})`, value: "₹4,000 (General, OBC); ₹3,500 (SC, ST, BPL, PwD)" },
+      { label: `${CLAT} result`, value: `Declared on ${CLAT_RESULT_DAY}` },
+      { label: "Counselling registration fee", value: "₹30,000 (General); ₹20,000 (ST, SC, OBC, BC, EWS, PwD)" },
       { label: "How often", value: "Once a year" },
       { label: "Official site", value: "consortiumofnlus.ac.in" },
     ],
@@ -630,11 +643,15 @@ export const EXAM_GUIDES: ExamGuide[] = [
         { event: `${CLAT} exam (held)`, when: CLAT_EXAM_DAY, source: "https://consortiumofnlus.ac.in/clat-2027/notifications/Press_Release_CLAT_2027.pdf" },
         { event: "Provisional answer keys and question booklets published", when: "9 December 2026, 10 am", source: "https://s3.ap-south-1.amazonaws.com/files2027.consortiumofnlus.ac.in/sites/consortiumofnlus.ac.in/entity-uploads/notification/attachment/Attachment_e45ec3b79ed04b9889e77c41536e429c_84196.pdf" },
         { event: "Objections to the answer key (₹500 each, refunded if upheld)", when: CLAT_OBJECTIONS, source: "https://s3.ap-south-1.amazonaws.com/files2027.consortiumofnlus.ac.in/sites/consortiumofnlus.ac.in/entity-uploads/notification/attachment/Attachment_e45ec3b79ed04b9889e77c41536e429c_84196.pdf" },
+        { event: "Final answer key published", when: CLAT_RESULT_DAY, source: CLAT_NOTICE.finalKey },
+        { event: `${CLAT} result declared (scorecards in the CLAT portal)`, when: CLAT_RESULT_DAY, source: CLAT_NOTICE.result },
+        { event: "Counselling registration (as first notified)", when: "6 pm, 18 December 2026 to 10 pm, 28 December 2026", source: CLAT_NOTICE.counselling },
+        { event: "UG counselling put on hold (Delhi High Court direction of 21 December)", when: "22 December 2026", source: CLAT_NOTICE.ugHold },
+        { event: "PG counselling put on hold", when: "26 December 2026", source: CLAT_NOTICE.pgHold },
       ],
       usual: [
-        "The Consortium has not announced the dates of the final answer key or the result yet; both are published on consortiumofnlus.ac.in.",
-        "Its FAQ says counselling will be held in December or January. Registration dates, the counselling fee and the number of rounds are not announced yet.",
-        "NLU seats are offered in provisional allotment lists over several rounds. In recent cycles, candidates paid a counselling fee (adjusted against the university fee) and chose to freeze, float or exit after each allotment.",
+        "Court petitions challenge some answers in the final answer key. The Consortium says it will ask the Supreme Court to have them heard together by one High Court, and will notify a revised counselling calendar after that.",
+        "NLU seats are offered in provisional allotment lists over five rounds. After each allotment you choose Freeze, Float or Exit; freezing or floating a seat needs a non-refundable ₹20,000 confirmation fee, and the counselling and confirmation fees are adjusted against the university fee.",
       ],
     },
     acceptedBy: [
@@ -663,8 +680,8 @@ export const EXAM_GUIDES: ExamGuide[] = [
         }`,
       },
       {
-        q: "When is the CLAT 2027 result?",
-        a: "The Consortium has not announced a result date yet. The final answer key and the result will be published on consortiumofnlus.ac.in, and counselling registration follows the result.",
+        q: "When was the CLAT 2027 result declared?",
+        a: `On ${CLAT_RESULT_DAY}, with the final answer key the same day. Download your scorecard by logging in to the CLAT 2027 portal on consortiumofnlus.ac.in.`,
       },
       {
         q: "What was the CLAT cut-off last year?",
@@ -687,8 +704,8 @@ export const EXAM_GUIDES: ExamGuide[] = [
         a: "All 26 National Law Universities in the Consortium admit through CLAT counselling. Several private law schools also accept CLAT in their own process, such as Manipal Law School Bengaluru, MUJ, BITS Law School and NMIMS Kirit P. Mehta School of Law.",
       },
       {
-        q: "When is CLAT counselling?",
-        a: "The Consortium's FAQ says counselling will be held in December or January. The registration dates, counselling fee and number of rounds are not announced yet; check consortiumofnlus.ac.in.",
+        q: "When is CLAT 2027 counselling?",
+        a: `${CLAT_ON_HOLD} The registration fee is ₹30,000 for General and ₹20,000 for ST, SC, OBC, BC, EWS and PwD candidates. Check consortiumofnlus.ac.in for the revised dates.`,
       },
       {
         q: "Does ProCounsel help with CLAT counselling?",

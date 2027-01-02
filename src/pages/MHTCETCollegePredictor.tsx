@@ -34,6 +34,27 @@ import { persistPredictorSearch, type PredictorSearch } from "@/lib/predictorInt
 import PredictorLeadPrompt from "@/components/predictors/PredictorLeadPrompt";
 import WhatsAppShare from "@/components/predictors/WhatsAppShare";
 import { formatShareNumber } from "@/lib/predictorShare";
+import { FaqSection, faqPageJsonLd, type FaqItem } from "@/components/common/FaqSection";
+/** The page's own explanation, as questions. */
+const FAQS: FaqItem[] = [
+  {
+    q: "How does the MHT-CET college predictor work?",
+    a: "It uses your marks, percentile or rank along with your category and branch preference to suggest colleges you can get into. Predictions are based on historical MHT-CET counselling data for engineering admissions in Maharashtra.",
+  },
+  {
+    q: "Can I use my MHT-CET marks, percentile or rank?",
+    a: "Any one of them. Choose marks, percentile or rank, enter it with your category and branch preference, and the predictor lists the Maharashtra engineering colleges that fit, each with its closing percentile.",
+  },
+  {
+    q: "How accurate is the MHT-CET college prediction?",
+    a: "Predictions are based on previous-year trends and are for information only. Actual seat allocation depends on cut-offs, seat availability and the choices of other candidates in the current counselling round.",
+  },
+  {
+    q: "Do I need to log in to see the colleges?",
+    a: "Yes. The college list needs a free login with your mobile number and a one-time code.",
+  },
+];
+
 
 type PredictionMode = "marks" | "percentile" | "rank";
 
@@ -258,12 +279,12 @@ export default function MHTCETCollegePredictor() {
         title="MHT-CET College Predictor 2027: Colleges by Percentile"
         description="Predict which Maharashtra engineering colleges you can get with your MHT-CET percentile, marks or rank, by category and CAP round. Free MHT-CET college predictor by ProCounsel."
         canonical="/mhtcet-college-predictor"
-        jsonLd={webPageJsonLd({
+        jsonLd={[...webPageJsonLd({
           name: "MHT-CET college predictor",
           description: "Predict which Maharashtra engineering colleges you can get with your MHT-CET percentile, marks or rank, by category and CAP round.",
           path: "/mhtcet-college-predictor",
           crumbs: [{ name: "Predictors", path: "/predictors" }, { name: "MHT-CET college predictor" }],
-        })}
+        }), faqPageJsonLd(FAQS)]}
         keywords="MHT-CET college predictor, Maharashtra engineering colleges, MHT CET rank predictor, CAP round Maharashtra, engineering admission Maharashtra"
       />
     <div className="min-h-screen bg-gray-50 pb-8">
@@ -310,7 +331,7 @@ export default function MHTCETCollegePredictor() {
           <p className="mt-3 text-indigo-50/90 text-sm md:text-base max-w-2xl mx-auto lg:mx-0">
             Find the Maharashtra engineering colleges you can realistically target — by
             MHT-CET percentile, marks or rank, across categories and CAP rounds, with an
-            admission probability for each college.
+            a chance label for each college from past MHT-CET counselling data.
           </p>
           </div>
           <PredictorApplyCard exam="mhtcet" page="mhtcet_college_predictor" className="mx-auto mt-6 max-w-[560px] lg:mx-0 lg:mt-0 lg:max-w-none" />
@@ -870,34 +891,7 @@ export default function MHTCETCollegePredictor() {
           </div>
         )}
 
-        <section className="mt-16 bg-white p-8 rounded-2xl border border-gray-200">
-          <h2 className="text-xl font-bold mb-6 text-gray-800">
-            About MHT-CET College Predictor
-          </h2>
-          <div className="grid md:grid-cols-2 gap-8 text-sm text-gray-600 leading-relaxed">
-            <div>
-              <h3 className="font-bold text-gray-800 mb-2">
-                How does it work?
-              </h3>
-              <p>
-                Our MHT-CET College Predictor uses your marks, percentile, or
-                rank along with your category and branch preference to suggest
-                colleges you can get into. Predictions are based on historical
-                MHT-CET counseling data for engineering admissions in
-                Maharashtra.
-              </p>
-            </div>
-            <div>
-              <h3 className="font-bold text-gray-800 mb-2">Disclaimer</h3>
-              <p>
-                Predictions are based on previous year trends and are for
-                informational purposes only. Actual seat allocation depends on
-                cutoffs, seat availability, and choices of other candidates in
-                the current counseling round.
-              </p>
-            </div>
-          </div>
-        </section>
+        <FaqSection faqs={FAQS} title="About the MHT-CET college predictor" className="mt-16" />
       </div>
 
       <AdSenseUnit />

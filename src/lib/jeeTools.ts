@@ -67,7 +67,7 @@ export const JEE_PAGES: { label: string; to: string; detail: string }[] = [
 /* ------------------------------------------------------------- schema */
 
 /** WebApplication + BreadcrumbList + FAQPage (the FAQs are rendered on the page). */
-export function jeeToolJsonLd(copy: Pick<JeeToolCopy, "path" | "name" | "description" | "faqs">) {
+export function jeeToolJsonLd(copy: Pick<JeeToolCopy, "path" | "name" | "description" | "faqs"> & { dateModified?: string }) {
   const url = absoluteUrl(copy.path);
   return [
     {
@@ -75,6 +75,7 @@ export function jeeToolJsonLd(copy: Pick<JeeToolCopy, "path" | "name" | "descrip
       "@type": "WebApplication",
       name: `ProCounsel ${copy.name}`,
       description: copy.description,
+      ...(copy.dateModified ? { dateModified: copy.dateModified } : {}),
       applicationCategory: "EducationalApplication",
       operatingSystem: "Web",
       url,

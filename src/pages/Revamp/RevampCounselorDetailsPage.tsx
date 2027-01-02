@@ -107,6 +107,13 @@ export default function RevampCounselorDetailsPage() {
 
   const [subscriptionDetails, setSubscriptionDetails] = useState<SubscribedCounsellor | null>(null);
   const [reviews, setReviews] = useState<CounselorReview[]>([]);
+  // True once the reviews request has answered. The prerender blocks API calls, so
+  // without this every saved profile would say "No reviews yet" whatever the truth.
+  const [reviewsLoaded, setReviewsLoaded] = useState(false);
+  const gotReviews = (list: CounselorReview[]) => {
+    setReviews(list);
+    setReviewsLoaded(true);
+  };
   const [userReview, setUserReview] = useState<CounselorReview | null>(null);
   
   const [loadingData, setLoadingData] = useState(true);
@@ -133,7 +140,7 @@ export default function RevampCounselorDetailsPage() {
     if (!computedId) return;
     try {
       const fetchedReviews = await getReviewsByCounselorId(computedId);
-      setReviews(fetchedReviews);
+      gotReviews(fetchedReviews);
       
       if (userId && !isCurrentUserCounselor) {
         const foundReview = fetchedReviews.find(r => r.userName === userId);
@@ -161,7 +168,7 @@ export default function RevampCounselorDetailsPage() {
         if (!userId || !token) {
           setSubscriptionDetails(null);
           const fetchedReviews = await getReviewsByCounselorId(computedId);
-          setReviews(fetchedReviews);
+          gotReviews(fetchedReviews);
           setUserReview(null);
           return;
         }
@@ -169,7 +176,7 @@ export default function RevampCounselorDetailsPage() {
         if (isCurrentUserCounselor) {
           setSubscriptionDetails(null);
           const fetchedReviews = await getReviewsByCounselorId(computedId);
-          setReviews(fetchedReviews);
+          gotReviews(fetchedReviews);
           setUserReview(null);
           return;
         }
@@ -197,7 +204,7 @@ export default function RevampCounselorDetailsPage() {
         // Handle Reviews
         if (results[1].status === "fulfilled") {
           const fetchedReviews = results[1].value;
-          setReviews(fetchedReviews);
+          gotReviews(fetchedReviews);
           
           if (userId && !isCurrentUserCounselor) {
             const foundReview = fetchedReviews.find(r => r.userName === userId);
@@ -450,6 +457,7 @@ export default function RevampCounselorDetailsPage() {
       <div className="w-full mt-auto">
         <RevampCounselorReviews 
           reviews={reviews}
+          reviewsLoaded={reviewsLoaded}
           isSubscribed={!!subscriptionDetails}
           counsellorId={computedId}
           onSubmitReview={handleSubmitReview}

@@ -118,7 +118,7 @@ export default function DubaiPartnerPromo({ page, dubaiOnly = false, className =
                     >
                       <span className={`flex h-10 w-10 shrink-0 items-center justify-center overflow-hidden rounded-lg border border-[#EEF1F6] ${!p.logoUrl && f.logoOnDark ? "bg-[#0E1629]" : "bg-white"}`}>
                         {logo ? (
-                          <img src={logo} alt="" loading="lazy" decoding="async" className="max-h-full max-w-full object-contain p-1" />
+                          <img src={logo} alt="" width={44} height={44} loading="lazy" decoding="async" className="max-h-full max-w-full object-contain p-1" />
                         ) : (
                           <span aria-hidden="true" className="font-[Poppins] text-[11px] font-bold text-[#2F43F2]">{initialsOf(f.shortName)}</span>
                         )}
@@ -166,7 +166,8 @@ export function PartnerPromoStrip({
   const shownOthers = dubaiOnly ? [] : others.slice(0, OTHERS_SHOWN);
 
   return (
-    <section
+    // An aside: promotion beside the page's content, not part of it.
+    <aside
       aria-label="Partner colleges, admissions open"
       // Above the page content: keep it out of search snippets, which should quote the page itself.
       data-nosnippet=""
@@ -175,7 +176,10 @@ export function PartnerPromoStrip({
       <div className="mx-auto max-w-6xl px-4 py-3 md:px-8">
         <div className="flex items-center justify-between gap-3">
           <p className="font-[Poppins] text-[13px] font-semibold text-[#0E1629]">
-            Admissions open at our partner colleges
+            Admissions open at our partner colleges{" "}
+            <Link to="/methodology#partners" className="font-normal text-gray-500 underline hover:text-[#2F43F2]">
+              About partners
+            </Link>
           </p>
           <Link
             to={dubaiOnly ? DUBAI_CAMPUSES_PATH : "/colleges"}
@@ -193,7 +197,7 @@ export function PartnerPromoStrip({
           ))}
         </ul>
       </div>
-    </section>
+    </aside>
   );
 }
 
@@ -204,7 +208,7 @@ function StripDubaiItem({ campus: c, partner, page }: { campus: DubaiCampus; par
   return (
     <li onClick={openDetails} className="flex w-[300px] shrink-0 cursor-pointer snap-start items-center gap-3 rounded-xl border border-[#E3E7F0] bg-white p-2.5 transition-colors hover:border-[#C9D0FA] sm:w-[340px]">
       <span className="flex h-11 w-11 shrink-0 items-center justify-center overflow-hidden rounded-lg border border-[#EEF1F6] bg-white">
-        {c.logo ? <img src={partner?.logoUrl ?? c.logo} alt="" loading="lazy" decoding="async" className="max-h-full max-w-full object-contain p-1" /> : null}
+        {c.logo ? <img src={partner?.logoUrl ?? c.logo} alt="" width={44} height={44} loading="lazy" decoding="async" className="max-h-full max-w-full object-contain p-1" /> : null}
       </span>
       <span className="min-w-0 flex-1">
         <Link to={href} onClick={track} className="block truncate font-[Poppins] text-[14px] font-semibold text-[#0E1629] hover:text-[#2F43F2]">
@@ -245,7 +249,7 @@ function StripPartnerItem({ partner: p, page }: { partner: LivePartner; page: st
     <li onClick={openDetails} className="flex w-[300px] shrink-0 cursor-pointer snap-start items-center gap-3 rounded-xl border border-[#E3E7F0] bg-white p-2.5 transition-colors hover:border-[#C9D0FA] sm:w-[320px]">
       <span className={`flex h-11 w-11 shrink-0 items-center justify-center overflow-hidden rounded-lg border border-[#EEF1F6] ${!p.logoUrl && f.logoOnDark ? "bg-[#0E1629]" : "bg-white"}`}>
         {logo ? (
-          <img src={logo} alt="" loading="lazy" decoding="async" className="max-h-full max-w-full object-contain p-1" />
+          <img src={logo} alt="" width={44} height={44} loading="lazy" decoding="async" className="max-h-full max-w-full object-contain p-1" />
         ) : (
           <span aria-hidden="true" className="font-[Poppins] text-[11px] font-bold text-[#2F43F2]">{initialsOf(f.shortName)}</span>
         )}

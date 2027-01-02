@@ -172,7 +172,7 @@ describe("each IIM's page", () => {
     expect(screen.getByText(/No CAT percentile minimum for the 2027-29 batch\./)).toBeInTheDocument();
     expect(screen.queryByRole("table", { name: /minimums the call predictor checks/ })).not.toBeInTheDocument();
     expect(screen.getAllByText(/publishes no CAT 2026 percentile minimum/).length).toBeGreaterThan(0);
-    expect(screen.getByText(/its 2027-29 policy sets no CAT percentile minimum/)).toBeInTheDocument();
+    expect(screen.getAllByText(/Its 2027-29 policy sets no CAT percentile minimum/).length).toBeGreaterThan(0);
   });
 
   it("labels last year's figures: IIM Udaipur's minimums and IIM Visakhapatnam's formula", () => {

@@ -442,10 +442,10 @@ export default function CatAfterResultPack() {
           leadSubheading="Share your number and an MBA counsellor will call you after the result to go through your IIM options and interview preparation. Free, no login needed."
           answer={
             <p>
-              The CAT 2026 after-result pack puts what you need between the result and your interview calls in one free PDF:
-              every IIM&rsquo;s shortlisting weights and minimum CAT percentiles by category, each with its official source
-              and policy batch, plus {PACK_COUNTS.wat} WAT, {PACK_COUNTS.gd} GD and {PACK_COUNTS.pi} PI practice topics and a
-              short checklist.
+              The CAT 2026 after-result pack is one free PDF for the weeks between the result and your interview calls.
+              It has every IIM&rsquo;s shortlisting weights and minimum CAT percentiles by category, each with its official
+              source and policy batch, plus {PACK_COUNTS.wat} WAT, {PACK_COUNTS.gd} GD and {PACK_COUNTS.pi} PI practice topics
+              and a short checklist.
             </p>
           }
         />

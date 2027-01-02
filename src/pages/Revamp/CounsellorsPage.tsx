@@ -18,6 +18,7 @@ import { COUNSELLORS_SNAPSHOT_LIST } from "@/hooks/useCounselors";
 import { counsellorsContent } from "@/components/SEO/seoContent";
 import EditProfileModal from "@/components/student-dashboard/EditProfileModal";
 import { updateUserProfile } from "@/api/user";
+import { faqPageJsonLd } from "@/components/common/FaqSection";
 
 function adaptApiDataToCardData(apiCounselor: AllCounselor) {
     const firstName = apiCounselor.firstName || "Unknown";
@@ -394,6 +395,9 @@ const CounsellorsPage: React.FC = () => {
             // for this intent, so these URLs stay out of the index.
             noIndex={wantedExpertise.length > 0}
             keywords="best career consultant, professional career coach, personal career counselor, career consultant, certified career coach, top career coaches"
+
+            // The FAQs shown in the guide below, as FAQPage schema from the same list.
+            jsonLd={[faqPageJsonLd((counsellorsContent.faqs ?? []).map((f) => ({ q: f.question, a: f.answer })))]}
           />
         <div className="bg-[#C6DDF040] w-full py-6 md:py-8">
             <h1 className="sr-only">Find the Best Career Counsellors &amp; Certified Career Coaches — ProCounsel</h1>

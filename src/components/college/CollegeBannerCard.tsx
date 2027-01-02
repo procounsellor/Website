@@ -43,14 +43,6 @@ const CollegeBannerCard: React.FC<CollegeBannerProps> = ({
           </p>
         </div>
         
-        <div className="bg-[#E8F0FE] px-2.5 py-1 md:px-3 md:py-1 rounded-full shrink-0">
-            <span 
-              className="text-[#13097D] font-medium text-[10px] md:text-sm" 
-              style={{ fontFamily: 'Poppins' }}
-            >
-              Top Rated
-            </span>
-        </div>
       </div>
     </div>
   );

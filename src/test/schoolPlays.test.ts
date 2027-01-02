@@ -1,4 +1,4 @@
-import { describe, it, expect, beforeEach } from "vitest";
+import { describe, it, expect, beforeEach, afterEach, vi } from "vitest";
 import { getPlay, listPlays, playCount, recordPlay } from "@/lib/schoolPlays";
 import { emptyProgress, withServerRecord } from "@/lib/schoolStudentProgress";
 import type { SchoolStudent } from "@/api/schoolStudentApi";
@@ -27,7 +27,13 @@ const run = (over: Partial<Parameters<typeof recordPlay>[1]> = {}) => ({
   ...over,
 });
 
-beforeEach(() => localStorage.clear());
+// The ledger keeps 120 days, so the fixture day must stay "recent": freeze the clock near it.
+beforeEach(() => {
+  localStorage.clear();
+  vi.useFakeTimers({ toFake: ["Date"] });
+  vi.setSystemTime(new Date("2026-09-10T12:00:00+05:30"));
+});
+afterEach(() => vi.useRealTimers());
 
 describe("the play ledger", () => {
   it("remembers a finished run against the student and the day", () => {

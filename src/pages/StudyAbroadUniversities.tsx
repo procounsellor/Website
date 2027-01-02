@@ -38,6 +38,7 @@ import {
   type AbroadCategory,
 } from "@/lib/abroadCategories";
 import { absoluteUrl } from "@/lib/siteUrl.mjs";
+import { UpdatedOn } from "@/components/common/UpdatedOn";
 
 /**
  * /study-abroad/universities and /study-abroad/universities/<country>:
@@ -152,6 +153,7 @@ function Hero({
                 ? `Find the right university in ${country.inSentence} by study level and way in. We help you apply, free.`
                 : "Universities in the UK, USA, Australia and Ireland. Find the ones that fit you, and we help you apply, free."}
           </p>
+          <UpdatedOn iso={ABROAD_PAGES_UPDATED} className="mt-3 text-[13px] text-white/60" />
           <ul className="mt-6 space-y-2">
             {PROMISES.map((p) => (
               <li key={p} className="flex items-center gap-3 text-[14px] text-white/85">

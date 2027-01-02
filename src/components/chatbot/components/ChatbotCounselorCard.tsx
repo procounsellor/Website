@@ -39,6 +39,8 @@ export function ChatbotCounselorCard({ counselor }: ChatbotCounselorCardProps) {
         <div className="flex gap-2 md:gap-3 text-[#6C6969] font-sans">
           <img loading="lazy" decoding="async"
             {...thumbImgProps(counselor?.photoUrlSmall || fallback, 48)}
+            width={48}
+            height={48}
             alt={fullName}
             className="w-10 h-10 md:w-12 md:h-12 rounded-full border-[#6C6969] border-[1px] shrink-0"
             onError={(e) => {

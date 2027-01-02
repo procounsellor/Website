@@ -97,6 +97,8 @@ export default function FancyCard({
             fetchPriority={priority ? "high" : undefined}
             decoding="async"
             {...thumbImgProps(imageUrl, 240)}
+            width={220}
+            height={208}
             alt={name}
             className="w-full md:w-55 h-33.75 md:h-52 rounded-[10px] object-cover shrink-0"
             // The prerender blocks third-party images: keep the <img> in the saved

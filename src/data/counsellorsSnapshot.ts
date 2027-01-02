@@ -87,7 +87,7 @@ export const COUNSELLORS_SNAPSHOT: CounsellorSnapshotItem[] = [
     "organisationName": "Aspire Educations",
     "ratePerYear": 999,
     "plusAmount": 999,
-    "proAmount": 25000,
+    "proAmount": 50000,
     "eliteAmount": 100000,
     "bioLength": 575
   },
@@ -939,7 +939,7 @@ export const COUNSELLORS_SNAPSHOT: CounsellorSnapshotItem[] = [
     "plusAmount": 4000,
     "proAmount": 10000,
     "eliteAmount": 50000,
-    "bioLength": 1479
+    "bioLength": 1430
   },
   {
     "counsellorId": "7410019075",
@@ -3330,7 +3330,7 @@ export const COUNSELLORS_SNAPSHOT: CounsellorSnapshotItem[] = [
     "plusAmount": 10000,
     "proAmount": 50000,
     "eliteAmount": 100000,
-    "bioLength": 1213
+    "bioLength": 1157
   },
   {
     "counsellorId": "9322737690",

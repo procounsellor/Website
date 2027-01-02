@@ -137,6 +137,8 @@ export const STATIC_ROUTES = [
   // University categories: level, route and specialist school (src/lib/abroadCategoryRoutes.mjs).
   ...ABROAD_CATEGORY_ROUTES,
   "/about",
+  // How each tool and data page works (src/pages/Methodology.tsx).
+  "/methodology",
 
   // Admissions sub-pages
   "/admissions/blogs",

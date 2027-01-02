@@ -1,5 +1,5 @@
 /** Title length for search results (see PageSEO). */
-const TRAILING_FILLER = /\s+(?:a|an|the|and|or|for|to|of|in|on|with|at|by|is|are|your)$/i;
+const TRAILING_FILLER = /\s+(?:a|an|the|and|&|or|for|from|to|of|in|on|with|at|by|is|are|your)$/i;
 
 /**
  * Templates fed by long names (a counsellor with six cities, a blog headline,

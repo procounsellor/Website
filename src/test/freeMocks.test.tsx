@@ -65,7 +65,7 @@ describe("free mock routes and SEO", () => {
 
   it("keeps the signed-in player out of search engines", () => {
     expect(readFileSync("public/robots.txt", "utf8")).toMatch(/^Disallow: \/mock-test\/$/m);
-    expect(readFileSync("public/_headers", "utf8")).toMatch(/^\/mock-test\/\*\n {2}X-Robots-Tag: noindex, nofollow$/m);
+    expect(readFileSync("public/_headers", "utf8").replace(/\r\n/g, "\n")).toMatch(/^\/mock-test\/\*\n {2}X-Robots-Tag: noindex, nofollow$/m);
     for (const route of FREE_MOCK_ROUTES) expect(route.startsWith("/mock-test/")).toBe(false);
   });
 

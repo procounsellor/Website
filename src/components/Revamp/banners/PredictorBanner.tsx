@@ -85,7 +85,7 @@ const cardConfig: Record<PredictorVariant, PredictorCardConfig> = {
   'neet-rank': {
     title: 'NEET Rank Predictor',
     description:
-      'Turn your expected NEET score into an accurate All India Rank estimate built on real NEET cutoff data.',
+      'Turn your expected NEET score into an estimated All India Rank range from NEET 2025 marks-versus-rank data.',
     cta: 'Predict NEET Rank',
     path: '/neet-rank-predictor',
     gradient: 'linear-gradient(96deg, #A7E8CE -12%, #ECFBF4 65%, #FFFFFF 110%)',

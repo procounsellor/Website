@@ -168,8 +168,8 @@ export const CAT_2026_TIMELINE: ResultMilestone[] = [
   {
     id: "shortlists",
     label: "IIM interview shortlists",
-    when: "After the result. IIM Ahmedabad: tentatively by the second week of January 2027; IIM Indore: January 2027",
-    detail: "Each IIM releases its own list on its website and by email. Other IIMs have not announced dates.",
+    when: "After the result. IIM Ahmedabad and IIM Kozhikode: around the second week of January 2027; IIM Indore: January 2027",
+    detail: "Each IIM releases its own list on its website and by email. The other IIMs have not published a shortlist date yet; the tracker shows each one.",
     status: "awaited",
     verified: true,
     source: IIMA_POLICY_2027,

@@ -16,6 +16,8 @@ export interface JosaaInstituteSummary {
 
 export const JOSAA_SUMMARY_SOURCE = { title: "JoSAA opening and closing ranks (josaa.nic.in)", url: "https://josaa.nic.in/", retrievedAt: "2026-12-13" };
 export const JOSAA_SUMMARY_FINAL = { year: 2026, round: 5 } as const;
+/** The IITs' closing ranks are JoSAA's IIT and IISc table (JEE Advanced ranks). */
+export const IIT_SUMMARY_SOURCE = {"title":"JoSAA 2026 Opening and Closing Ranks, Round 5, IITs and IISc","url":"https://josaa.admissions.nic.in/applicant/SeatAllotmentResult/CurrentORCR.aspx","retrievedAt":"2026-12-24"};
 export const JOSAA_INSTITUTE_SUMMARY: JosaaInstituteSummary[] = [
  {
   "slug": "nit-tiruchirappalli",
@@ -431,6 +433,305 @@ export const JOSAA_INSTITUTE_SUMMARY: JosaaInstituteSummary[] = [
    "programme": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
    "quota": "OS",
    "closing": 18799
+  }
+ },
+ {
+  "slug": "iit-bombay",
+  "short": "IIT Bombay",
+  "institute": "Indian Institute of Technology Bombay",
+  "type": "IIT",
+  "state": "Maharashtra",
+  "programmeCount": 16,
+  "bestOpen": {
+   "programme": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+   "quota": "AI",
+   "closing": 67
+  }
+ },
+ {
+  "slug": "iit-delhi",
+  "short": "IIT Delhi",
+  "institute": "Indian Institute of Technology Delhi",
+  "type": "IIT",
+  "state": "Delhi",
+  "programmeCount": 23,
+  "bestOpen": {
+   "programme": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+   "quota": "AI",
+   "closing": 128
+  }
+ },
+ {
+  "slug": "iit-madras",
+  "short": "IIT Madras",
+  "institute": "Indian Institute of Technology Madras",
+  "type": "IIT",
+  "state": "Tamil Nadu",
+  "programmeCount": 18,
+  "bestOpen": {
+   "programme": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+   "quota": "AI",
+   "closing": 151
+  }
+ },
+ {
+  "slug": "iit-kanpur",
+  "short": "IIT Kanpur",
+  "institute": "Indian Institute of Technology Kanpur",
+  "type": "IIT",
+  "state": "Uttar Pradesh",
+  "programmeCount": 15,
+  "bestOpen": {
+   "programme": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+   "quota": "AI",
+   "closing": 283
+  }
+ },
+ {
+  "slug": "iit-kharagpur",
+  "short": "IIT Kharagpur",
+  "institute": "Indian Institute of Technology Kharagpur",
+  "type": "IIT",
+  "state": "West Bengal",
+  "programmeCount": 24,
+  "bestOpen": {
+   "programme": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+   "quota": "AI",
+   "closing": 509
+  }
+ },
+ {
+  "slug": "iit-roorkee",
+  "short": "IIT Roorkee",
+  "institute": "Indian Institute of Technology Roorkee",
+  "type": "IIT",
+  "state": "Uttarakhand",
+  "programmeCount": 19,
+  "bestOpen": {
+   "programme": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+   "quota": "AI",
+   "closing": 587
+  }
+ },
+ {
+  "slug": "iit-guwahati",
+  "short": "IIT Guwahati",
+  "institute": "Indian Institute of Technology Guwahati",
+  "type": "IIT",
+  "state": "Assam",
+  "programmeCount": 12,
+  "bestOpen": {
+   "programme": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+   "quota": "AI",
+   "closing": 822
+  }
+ },
+ {
+  "slug": "iit-hyderabad",
+  "short": "IIT Hyderabad",
+  "institute": "Indian Institute of Technology Hyderabad",
+  "type": "IIT",
+  "state": "Telangana",
+  "programmeCount": 15,
+  "bestOpen": {
+   "programme": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+   "quota": "AI",
+   "closing": 680
+  }
+ },
+ {
+  "slug": "iit-bhu-varanasi",
+  "short": "IIT (BHU) Varanasi",
+  "institute": "Indian Institute of Technology (BHU) Varanasi",
+  "type": "IIT",
+  "state": "Uttar Pradesh",
+  "programmeCount": 17,
+  "bestOpen": {
+   "programme": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+   "quota": "AI",
+   "closing": 1439
+  }
+ },
+ {
+  "slug": "iit-ism-dhanbad",
+  "short": "IIT (ISM) Dhanbad",
+  "institute": "Indian Institute of Technology (ISM) Dhanbad",
+  "type": "IIT",
+  "state": "Jharkhand",
+  "programmeCount": 18,
+  "bestOpen": {
+   "programme": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+   "quota": "AI",
+   "closing": 4167
+  }
+ },
+ {
+  "slug": "iit-indore",
+  "short": "IIT Indore",
+  "institute": "Indian Institute of Technology Indore",
+  "type": "IIT",
+  "state": "Madhya Pradesh",
+  "programmeCount": 12,
+  "bestOpen": {
+   "programme": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+   "quota": "AI",
+   "closing": 1676
+  }
+ },
+ {
+  "slug": "iit-gandhinagar",
+  "short": "IIT Gandhinagar",
+  "institute": "Indian Institute of Technology Gandhinagar",
+  "type": "IIT",
+  "state": "Gujarat",
+  "programmeCount": 8,
+  "bestOpen": {
+   "programme": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+   "quota": "AI",
+   "closing": 2315
+  }
+ },
+ {
+  "slug": "iit-ropar",
+  "short": "IIT Ropar",
+  "institute": "Indian Institute of Technology Ropar",
+  "type": "IIT",
+  "state": "Punjab",
+  "programmeCount": 12,
+  "bestOpen": {
+   "programme": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+   "quota": "AI",
+   "closing": 3214
+  }
+ },
+ {
+  "slug": "iit-bhubaneswar",
+  "short": "IIT Bhubaneswar",
+  "institute": "Indian Institute of Technology Bhubaneswar",
+  "type": "IIT",
+  "state": "Odisha",
+  "programmeCount": 8,
+  "bestOpen": {
+   "programme": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+   "quota": "AI",
+   "closing": 4899
+  }
+ },
+ {
+  "slug": "iit-jodhpur",
+  "short": "IIT Jodhpur",
+  "institute": "Indian Institute of Technology Jodhpur",
+  "type": "IIT",
+  "state": "Rajasthan",
+  "programmeCount": 13,
+  "bestOpen": {
+   "programme": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+   "quota": "AI",
+   "closing": 3755
+  }
+ },
+ {
+  "slug": "iit-patna",
+  "short": "IIT Patna",
+  "institute": "Indian Institute of Technology Patna",
+  "type": "IIT",
+  "state": "Bihar",
+  "programmeCount": 32,
+  "bestOpen": {
+   "programme": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+   "quota": "AI",
+   "closing": 3635
+  }
+ },
+ {
+  "slug": "iit-mandi",
+  "short": "IIT Mandi",
+  "institute": "Indian Institute of Technology Mandi",
+  "type": "IIT",
+  "state": "Himachal Pradesh",
+  "programmeCount": 15,
+  "bestOpen": {
+   "programme": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+   "quota": "AI",
+   "closing": 3762
+  }
+ },
+ {
+  "slug": "iit-tirupati",
+  "short": "IIT Tirupati",
+  "institute": "Indian Institute of Technology Tirupati",
+  "type": "IIT",
+  "state": "Andhra Pradesh",
+  "programmeCount": 6,
+  "bestOpen": {
+   "programme": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+   "quota": "AI",
+   "closing": 6030
+  }
+ },
+ {
+  "slug": "iit-palakkad",
+  "short": "IIT Palakkad",
+  "institute": "Indian Institute of Technology Palakkad",
+  "type": "IIT",
+  "state": "Kerala",
+  "programmeCount": 6,
+  "bestOpen": {
+   "programme": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+   "quota": "AI",
+   "closing": 7625
+  }
+ },
+ {
+  "slug": "iit-jammu",
+  "short": "IIT Jammu",
+  "institute": "Indian Institute of Technology Jammu",
+  "type": "IIT",
+  "state": "Jammu and Kashmir",
+  "programmeCount": 9,
+  "bestOpen": {
+   "programme": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+   "quota": "AI",
+   "closing": 7218
+  }
+ },
+ {
+  "slug": "iit-dharwad",
+  "short": "IIT Dharwad",
+  "institute": "Indian Institute of Technology Dharwad",
+  "type": "IIT",
+  "state": "Karnataka",
+  "programmeCount": 10,
+  "bestOpen": {
+   "programme": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+   "quota": "AI",
+   "closing": 8332
+  }
+ },
+ {
+  "slug": "iit-bhilai",
+  "short": "IIT Bhilai",
+  "institute": "Indian Institute of Technology Bhilai",
+  "type": "IIT",
+  "state": "Chhattisgarh",
+  "programmeCount": 7,
+  "bestOpen": {
+   "programme": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+   "quota": "AI",
+   "closing": 8886
+  }
+ },
+ {
+  "slug": "iit-goa",
+  "short": "IIT Goa",
+  "institute": "Indian Institute of Technology Goa",
+  "type": "IIT",
+  "state": "Goa",
+  "programmeCount": 4,
+  "bestOpen": {
+   "programme": "Computer Science and Engineering (4 Years, Bachelor of Technology)",
+   "quota": "AI",
+   "closing": 7024
   }
  }
 ];

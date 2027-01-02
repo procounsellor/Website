@@ -38,7 +38,7 @@ import {
 
 const PATH = MBA_PATHS.examCalendar;
 /** When this page's copy last changed (each date carries its own source). */
-const UPDATED = "2026-12-20";
+const UPDATED = "2026-12-30";
 const PUBLISHED = "2026-12-11";
 const TITLE = "MBA Exam Calendar 2027: XAT, NMAT, CMAT Dates";
 const H1 = "MBA Entrance Exam Calendar 2027: Every Date After CAT";
@@ -187,6 +187,13 @@ const snapDays =
   snapTests.length > 0
     ? `${snapTests.map((e) => Number(e.start!.slice(8, 10))).join(", ").replace(/, (\d+)$/, " and $1")} ${shortDay(snapTests[0].start!).split(" ").slice(1).join(" ")}`
     : null;
+/** The last SNAP 2026 test day (YYYY-MM-DD), to switch the wording to past tense after it. */
+const snapLastDay = snapTests.length ? snapTests.map((e) => e.end ?? e.start!).sort().at(-1)! : null;
+const snapHeld = (today: string) => !!snapLastDay && today > snapLastDay;
+const resultOut = (id: string, today: string) => {
+  const e = byId(id);
+  return !!e?.start && today >= e.start;
+};
 
 function buildFaqs(today: string): Faq[] {
   const xat = byId("xat-exam");
@@ -212,7 +219,9 @@ function buildFaqs(today: string): Faq[] {
     {
       q: "When are the SNAP 2026 tests and the result?",
       a: snapDays
-        ? `SNAP 2026 is held as three tests, on ${snapDays}; you may take up to three and the best score counts.${snapResult ? ` Symbiosis announces the result on ${snapResult}.` : ""}`
+        ? snapHeld(today)
+          ? `SNAP 2026 was held as three tests, on ${snapDays}; candidates could take up to three and the best score counts.${snapResult ? (resultOut("snap-result", today) ? ` Symbiosis announced the result on ${snapResult}.` : ` Symbiosis announces the result on ${snapResult}.`) : ""}`
+          : `SNAP 2026 is held as three tests, on ${snapDays}; you may take up to three and the best score counts.${snapResult ? ` Symbiosis announces the result on ${snapResult}.` : ""}`
         : "Symbiosis International University publishes the SNAP dates on snaptest.org.",
     },
     {
@@ -294,8 +303,13 @@ export default function MbaExamCalendar() {
     <>
       <p>
         {xat && <>XAT 2027 is on {xat.when}. </>}
-        {snapDays && <>SNAP 2026 runs on {snapDays}{whenOf("snap-result") ? `, with the result on ${whenOf("snap-result")}` : ""}. </>}
-        {nmat?.end && <>NMAT&rsquo;s test window closes on {shortDay(nmat.end)}. </>}
+        {snapDays &&
+          (snapHeld(today) ? (
+            <>SNAP 2026 was held on {snapDays}{whenOf("snap-result") ? `; ${resultOut("snap-result", today) ? "the result came out on" : "the result is due on"} ${whenOf("snap-result")}` : ""}. </>
+          ) : (
+            <>SNAP 2026 runs on {snapDays}{whenOf("snap-result") ? `, with the result on ${whenOf("snap-result")}` : ""}. </>
+          ))}
+        {nmat?.end && (today > nmat.end ? <>NMAT&rsquo;s test window closed on {shortDay(nmat.end)}. </> : <>NMAT&rsquo;s test window closes on {shortDay(nmat.end)}. </>)}
         {catResult?.start
           ? <>The CAT 2026 result came out on {shortDay(catResult.start)}, and IIM shortlists follow. </>
           : <>The CAT 2026 result is expected by the first week of January 2027, and IIM shortlists follow. </>}

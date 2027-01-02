@@ -82,6 +82,8 @@ export default function BlogCard({ id, slug, title, author, readTime, imageUrl }
             <img loading="lazy" decoding="async"
               ref={imageRef}
               {...thumbImgProps(imageUrl, 300)}
+              width={300}
+              height={167}
               alt={title}
               onLoadStart={() => setIsImageLoading(true)}
               onLoad={() => setIsImageLoading(false)}

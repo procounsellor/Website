@@ -66,3 +66,43 @@ export function dropRuntimeModulePreloads(html) {
   });
   return { html: html.slice(0, css) + tail + html.slice(head), count };
 }
+
+const IMG = /<img\b[^>]*>/gi;
+
+/**
+ * Most <img> tags in the saved HTML have no width/height (the header icons,
+ * partner logos, campus photos), so the browser cannot reserve their space and
+ * the layout shifts as each one loads; Lighthouse and crawl audits flag every
+ * one. For a local image (src starting with one "/"), write its real pixel
+ * size: CSS still sets the shown size, the attributes only give the browser
+ * the aspect ratio up front. `sizeOf(path)` returns { width, height } or null;
+ * remote images and tags that already have either attribute are left alone.
+ * React 19 does not compare these attributes when it hydrates.
+ *
+ * Tailwind's base styles give every image `height: auto`, so the height
+ * attribute never wins over CSS, but the width attribute does whenever no CSS
+ * width is set. An image whose classes set only a height (a logo at `h-10`)
+ * would then be drawn at its full pixel width and stretched, so those are
+ * skipped: the attributes are only written when the classes set a width, or
+ * set no size at all (the image then shows at the very size written).
+ */
+const HEIGHT_CLASS = /(^|\s)(?:[\w-]+:)*(?:h|max-h|min-h|size)-\S+/;
+// max-w/min-w only bound the width; they do not set it.
+const WIDTH_CLASS = /(^|\s)(?:[\w-]+:)*(?:w|size)-\S+/;
+
+export function addImageDimensions(html, sizeOf) {
+  let count = 0;
+  const out = html.replace(IMG, (tag) => {
+    if (/\s(width|height)\s*=/i.test(tag)) return tag;
+    const cls = tag.match(/\sclass="([^"]*)"/i)?.[1] ?? "";
+    if (HEIGHT_CLASS.test(cls) && !WIDTH_CLASS.test(cls)) return tag;
+    const src = tag.match(/\ssrc="([^"]+)"/i)?.[1];
+    if (!src || !src.startsWith("/") || src.startsWith("//")) return tag;
+    const size = sizeOf(src.split(/[?#]/)[0]);
+    if (!size || !(size.width > 0) || !(size.height > 0)) return tag;
+    count += 1;
+    const end = tag.endsWith("/>") ? tag.length - 2 : tag.length - 1;
+    return `${tag.slice(0, end).replace(/\s+$/, "")} width="${size.width}" height="${size.height}"${tag.slice(end)}`;
+  });
+  return { html: out, count };
+}

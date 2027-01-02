@@ -14,6 +14,13 @@ import { JEE_PAGES, chanceTier, josaaQuota, type ChanceTier, type JeeCrumb, type
 
 /* ------------------------------------------------------------- header */
 
+const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+/** "24 Dec 2026" from "2026-12-24". */
+const formatIsoDay = (iso: string) => {
+  const [y, m, d] = iso.slice(0, 10).split("-").map(Number);
+  return `${d} ${MONTHS[m - 1]} ${y}`;
+};
+
 /** One width for the hero and everything under it, so their edges line up. */
 export const JEE_CONTAINER_CLASS = "mx-auto max-w-6xl px-4 sm:px-6 lg:px-10";
 
@@ -23,11 +30,14 @@ export function JeeHero({
   lead,
   aside,
   asideOnPhones = true,
+  updated,
 }: {
   crumbs: JeeCrumb[];
   title: string;
   lead: string;
   aside?: ReactNode;
+  /** Shown under the lead: the day the page's figures were last checked. */
+  updated?: { iso: string; label: string };
   /** false: the aside shows from lg up only (the page repeats it after the tool for phones). */
   asideOnPhones?: boolean;
 }) {
@@ -56,6 +66,11 @@ export function JeeHero({
               {title}
             </h1>
             <p className="mt-3 max-w-2xl text-[15px] leading-7 text-slate-600 sm:text-[16px]">{lead}</p>
+            {updated && (
+              <p className="mt-3 text-[13px] text-slate-500">
+                {updated.label} <time dateTime={updated.iso}>{formatIsoDay(updated.iso)}</time>
+              </p>
+            )}
           </div>
           {aside && <div className={`mt-6 min-w-0 lg:mt-0 ${asideOnPhones ? "" : "hidden lg:block"}`}>{aside}</div>}
         </div>

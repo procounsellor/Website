@@ -36,6 +36,8 @@ const formatTimeAgo = (timestamp: { seconds: number; nanos: number }) => {
 
 interface CounselorReviewsProps {
   reviews: CounselorReview[];
+  /** False until the reviews request answers; the empty message waits for it. */
+  reviewsLoaded?: boolean;
   isSubscribed: boolean;
   counsellorId: string;
   onSubmitReview: (reviewText: string, rating: number) => Promise<void>;
@@ -43,7 +45,7 @@ interface CounselorReviewsProps {
   onUpdateReview: (reviewText: string, rating: number) => Promise<void>;
 }
 
-export function RevampCounselorReviews({ reviews, isSubscribed, onSubmitReview, userReview, onUpdateReview }: CounselorReviewsProps) {
+export function RevampCounselorReviews({ reviews, reviewsLoaded = true, isSubscribed, onSubmitReview, userReview, onUpdateReview }: CounselorReviewsProps) {
   const [userRating, setUserRating] = useState(0);
   const [reviewText, setReviewText] = useState('');
   const [isSubmitting, setIsSubmitting] = useState(false);
@@ -200,9 +202,9 @@ export function RevampCounselorReviews({ reviews, isSubscribed, onSubmitReview, 
                 </p>
               </div>
 
-            )) : (
+            )) : reviewsLoaded ? (
               <p className="text-[#6B7280] w-full text-center">No reviews for this counsellor yet.</p>
-            )}
+            ) : null}
           </div>
 
           {/* See All Button using the provided custom component */}

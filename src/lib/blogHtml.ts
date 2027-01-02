@@ -1,3 +1,5 @@
+import { LEAD_MAX_WORDS, sentenceEnds } from "@/lib/splitLead";
+
 // Heading hygiene for author-written blog bodies.
 //
 // Blog bodies come from the CMS as free-form HTML, and authors nearly always
@@ -129,4 +131,57 @@ export function extractBlogFaqs(html: string): { q: string; a: string }[] {
     if (q && a) faqs.push({ q, a });
   }
   return faqs;
+}
+
+const VOID_TAGS = new Set(["br", "img", "wbr", "hr", "input", "source"]);
+
+/**
+ * Answer-first opening for a blog post (see lib/splitLead for the page
+ * version): when the post's first paragraph, before any heading, runs past
+ * `maxWords`, it is split after the last full sentence that fits, and the rest
+ * follows as a second paragraph with the same attributes. Nothing is reworded
+ * or dropped. The split is only made in text outside any inline tag (never
+ * inside a link or <strong>), and a paragraph holding block elements, or one
+ * long sentence, is left alone.
+ */
+export function splitLeadParagraph(html: string, maxWords = LEAD_MAX_WORDS): string {
+  const m = /<p\b([^>]*)>([\s\S]*?)<\/p>/i.exec(html);
+  if (!m) return html;
+  if (/<h[1-6]\b/i.test(html.slice(0, m.index))) return html;
+  const [whole, attrs, inner] = m;
+  if (/<(p|div|ul|ol|li|table|h[1-6]|blockquote|figure|section)\b/i.test(inner)) return html;
+
+  // The paragraph's text, with each character's offset in `inner` (-1 inside a tag's content).
+  let text = "";
+  const at: number[] = [];
+  let depth = 0;
+  const token = /<\/?([a-z][a-z0-9]*)\b[^>]*>|[^<]+/gi;
+  let t: RegExpExecArray | null;
+  while ((t = token.exec(inner))) {
+    if (t[1]) {
+      const name = t[1].toLowerCase();
+      if (VOID_TAGS.has(name) || t[0].endsWith("/>")) continue;
+      depth += t[0].startsWith("</") ? -1 : 1;
+      continue;
+    }
+    for (let i = 0; i < t[0].length; i++) {
+      text += t[0][i];
+      at.push(depth === 0 ? t.index + i : -1);
+    }
+  }
+  const words = (s: string) => (s.trim() ? s.trim().split(/\s+/).length : 0);
+  if (words(text) <= maxWords) return html;
+
+  let cut = -1;
+  for (const end of sentenceEnds(text)) {
+    const n = words(text.slice(0, end));
+    if (n > maxWords) break;
+    // The full stop and the space after it must both be outside inline tags.
+    if (n >= 8 && at[end - 1] >= 0 && (at[end] ?? -1) >= 0) cut = at[end - 1] + 1;
+  }
+  if (cut < 0) return html;
+  const first = inner.slice(0, cut).trimEnd();
+  const rest = inner.slice(cut).trimStart();
+  if (!rest) return html;
+  return html.slice(0, m.index) + `<p${attrs}>${first}</p><p${attrs}>${rest}</p>` + html.slice(m.index + whole.length);
 }

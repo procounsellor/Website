@@ -220,7 +220,7 @@ export const COUNSELLING_CATEGORIES: CounsellingCategory[] = [
         paragraphs: [
           "Choosing a counsellor for something as important as engineering admission is a serious decision. You should be able to ask questions without feeling that someone is simply trying to push you towards a particular college.",
           "ProCounsel's platform focuses on personalised admission guidance, college exploration and practical tools that students can use while planning their choices — JEE rank and college predictors, MHT-CET college prediction, MHT-CET option-form support, college profiles, admission deadlines, college shortlisting and ProBuddies who connect students with college seniors.",
-          "ProCounsel has guided 10,000+ students, has 15+ years of experience, and is trusted by 50,000+ families, with 300+ ProBuddies and 850+ mentee connections. Those numbers are useful context, but they shouldn't be the reason you choose a counselling platform. The more important question is whether the guidance actually helps you understand your options.",
+          "A platform's size or follower count shouldn't be the reason you choose it for counselling. The more important question is whether the guidance actually helps you understand your options.",
           "Engineering admission doesn't stop when you get a seat. You still have a degree to complete, skills to build, internships to find and career choices to make. The college decision is important, but it is still one part of a much longer journey.",
         ],
       },
@@ -434,7 +434,7 @@ export const COUNSELLING_CATEGORIES: CounsellingCategory[] = [
         paragraphs: [
           "Medical admission is too important to approach with random advice. Your friend may have a different rank. Your cousin may have gone through a different counselling process. A YouTube video may be talking about last year's cut-offs. And a college list found online may not take your category, quota, state or personal preferences into account.",
           "ProCounsel brings admission resources and counselling support together so students can spend less time jumping between different sources and more time understanding their actual options. The platform includes a NEET Rank Predictor, NEET College Predictor, NEET cut-off resources, NEET counselling information, MBBS college information and access to admission counsellors, along with ProBuddies who connect students with college seniors.",
-          "ProCounsel has guided 10,000+ students, has 15+ years of experience, and is trusted by 50,000+ families. Those numbers may give you some context, but they shouldn't be the only reason you choose a counsellor. What matters more is whether you get guidance that is relevant to your situation.",
+          "A platform's size shouldn't be the reason you choose a counsellor. What matters more is whether you get guidance that is relevant to your situation.",
         ],
       },
     ],
@@ -1047,7 +1047,7 @@ export const COUNSELLING_CATEGORIES: CounsellingCategory[] = [
         paragraphs: [
           "There are plenty of websites where you can search for colleges. So why consider a counselling platform? One reason is that education decisions rarely happen in isolation. You may need to understand a course, compare colleges, check your admission possibilities, follow deadlines and decide how to arrange your choices — all around the same time.",
           "ProCounsel brings several of these pieces together: personalised admission guidance, experienced admission counsellors, college and course exploration, JEE and NEET rank and college predictors, MHT-CET college prediction and option-form support, admission deadlines, college profiles for shortlisting, and ProBuddies connecting students with college seniors.",
-          "ProCounsel has guided 10,000+ students, has 15+ years of experience, and is trusted by 50,000+ families. The platform also supports later stages such as internships, placements and further studies — because getting into college is not the only decision students will make.",
+          "ProCounsel also supports later stages such as internships, placements and further studies — because getting into college is not the only decision students will make.",
           "The point of guidance is not to tell every student to follow the same path. It is to help each student understand their own options more clearly.",
         ],
       },

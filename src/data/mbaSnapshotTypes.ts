@@ -192,6 +192,8 @@ export interface NirfRanking {
 export type ArchivedSource = OfficialSource & {
   /** The Internet Archive copy of `url` that was read, or null when the live page was. */
   archiveUrl: string | null;
+  /** The day `url` was found gone from the official site; the archived copy is then the link to follow. */
+  offlineSince?: string;
 };
 
 /** One row of a NIRF Management edition (rankings/nirf-management-<year>.json). */

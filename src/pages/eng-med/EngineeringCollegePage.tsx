@@ -108,6 +108,32 @@ function toolLinks(type: "NIT" | "IIT"): LinkItem[] {
   ];
 }
 
+/**
+ * Up to six other institutes of the same type, so each college page links to
+ * its peers and not only to the hub: same-state institutes first, then the
+ * ones whose lowest OPEN closing rank is nearest (similar competition).
+ */
+function similarColleges(c: Identity): LinkItem[] {
+  const mine = c.inst ? lowestOpen(c.inst)?.closing ?? null : null;
+  const peers = (c.type === "IIT" ? IIT_INSTITUTES : NIT_INSTITUTES)
+    .filter((p) => p.slug !== c.slug)
+    .map((p) => identify(p.slug))
+    .filter((p): p is Identity => !!p && p.indexable)
+    .map((p) => ({ p, best: p.inst ? lowestOpen(p.inst) : null }));
+  const gap = (closing: number | null) => (mine === null || closing === null ? Number.MAX_SAFE_INTEGER : Math.abs(closing - mine));
+  peers.sort(
+    (a, b) =>
+      Number(b.p.state === c.state) - Number(a.p.state === c.state) ||
+      gap(a.best?.closing ?? null) - gap(b.best?.closing ?? null) ||
+      a.p.short.localeCompare(b.p.short),
+  );
+  return peers.slice(0, 6).map(({ p, best }) => ({
+    to: engineeringCollegePath(p.slug),
+    label: p.short,
+    detail: best ? `${p.state}. Lowest OPEN closing rank ${rank(best.closing)} (JoSAA ${JOSAA_FINAL.year})` : p.state,
+  }));
+}
+
 function CutoffTable({ inst, quota, gender }: { inst: JosaaInstitute; quota: string; gender: "GN" | "F" }) {
   const rows = josaaTable(inst, inst.final, quota, gender);
   if (!rows.length) return null;
@@ -166,11 +192,13 @@ export default function EngineeringCollegePage() {
   const programmeCount = inst ? new Set(inst.final.map((r) => r[0])).size : 0;
   const quotas = inst ? sortQuotas(inst.final.map((r) => r[1])) : [];
   const finalLabel = josaaRoundLabel(JOSAA_FINAL.year, JOSAA_FINAL.round, true);
-  const updated = JOSAA_SOURCE.retrievedAt;
+  const source = inst?.source ?? JOSAA_SOURCE;
+  const updated = source.retrievedAt;
   const place = c.city ? `${c.city}, ${c.state}` : c.state;
   // IIEST Shibpur is in JoSAA's NIT group but is not itself an NIT.
   const isNit = c.type === "NIT" && /National Institute of Technology/i.test(c.name);
   const typeLabel = c.type === "IIT" ? "IIT" : isNit ? "NIT" : "NIT group (JoSAA)";
+  const similar = similarColleges(c);
 
   const title = inst
     ? `${c.short} Cut-off ${JOSAA_FINAL.year}: JoSAA Closing Ranks, Admission`
@@ -290,7 +318,7 @@ export default function EngineeringCollegePage() {
       <div className="mx-auto mt-8 max-w-6xl space-y-6 px-5 sm:px-6 lg:px-10">
         <Section title="Key facts">
           <KeyFacts facts={facts} />
-          {inst && <Cite source={{ ...JOSAA_SOURCE, title: `${JOSAA_SOURCE.title}: ${finalLabel}` }} />}
+          {inst && <Cite source={{ ...source, title: `${source.title}: ${finalLabel}` }} />}
           <p className="mt-2 text-[12.5px] text-slate-500">
             "{NOT_VERIFIED}" means we have not yet checked that figure against an official document, so we do not show one.
           </p>
@@ -322,7 +350,7 @@ export default function EngineeringCollegePage() {
                   ))}
                 </details>
               )}
-              <Cite source={{ ...JOSAA_SOURCE, title: `${JOSAA_SOURCE.title}: ${finalLabel}` }} />
+              <Cite source={{ ...source, title: `${source.title}: ${finalLabel}` }} />
             </>
           ) : (
             <p className="text-[14.5px] leading-7 text-slate-700">
@@ -333,7 +361,7 @@ export default function EngineeringCollegePage() {
           )}
         </Section>
 
-        {inst && trend.length > 0 && (JOSAA_ROUND1 || JOSAA_PREVIOUS_FINAL) && (
+        {inst && trend.some((t) => t.previous !== null || t.first !== null) && (JOSAA_ROUND1 || JOSAA_PREVIOUS_FINAL) && (
           <Section
             title="How the OPEN closing rank moved"
             lead={`OPEN gender-neutral closing ranks${JOSAA_PREVIOUS_FINAL ? ` in JoSAA ${JOSAA_PREVIOUS_FINAL.year}'s final round` : ""}${JOSAA_ROUND1 ? `, in ${JOSAA_FINAL.year} round ${JOSAA_ROUND1.round}` : ""} and in ${JOSAA_FINAL.year}'s final round. Ranks usually rise from round to round as seats are vacated and re-allotted.`}
@@ -377,17 +405,25 @@ export default function EngineeringCollegePage() {
           <LinkCards items={toolLinks(c.type)} />
         </Section>
 
+        {similar.length > 0 && (
+          <Section title={`Compare similar ${c.type === "IIT" ? "IITs" : "NITs"}`}>
+            <LinkCards items={similar} />
+          </Section>
+        )}
+
         <Section title={`${c.short}: quick answers`}>
           <FaqList faqs={faqs} />
         </Section>
 
         <Section title="Sources">
           <p className="text-[13.5px] text-slate-600">
-            {inst
+            {inst?.source
+              ? `Closing ranks are JoSAA's own table for the IITs and IISc (${finalLabel}): JEE Advanced ranks, All India quota. Seats on the separate preparatory-course rank list are left out. Programme names and durations are as JoSAA lists them. Confirm on the official site before you fill choices.`
+              : inst
               ? `Closing ranks are JoSAA's own opening and closing rank tables (${finalLabel}${JOSAA_ROUND1 ? `; round ${JOSAA_ROUND1.round}` : ""}${JOSAA_PREVIOUS_FINAL ? `; ${JOSAA_PREVIOUS_FINAL.year} round ${JOSAA_PREVIOUS_FINAL.round}` : ""}). Programme names and durations are as JoSAA lists them. Confirm on the official site before you fill choices.`
               : "Admission steps follow JoSAA's published process. Confirm dates and rules on the official site."}
           </p>
-          <Cite source={JOSAA_SOURCE} />
+          <Cite source={source} />
           <p className="mt-4 text-[13.5px]">
             <Link to={ENGINEERING_HUB_PATH} className="inline-flex items-center gap-1 font-semibold text-[#2F43F2] hover:underline">
               Compare every NIT's closing ranks <ArrowRight className="h-3.5 w-3.5" aria-hidden />

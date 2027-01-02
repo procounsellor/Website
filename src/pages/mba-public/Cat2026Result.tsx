@@ -12,6 +12,7 @@ import {
   MbaToolsNav,
   PageShell,
   RelatedMbaPages,
+  AfterResultReading,
   Section,
   SourcesList,
   TableWrap,
@@ -78,7 +79,7 @@ const FAQS: Faq[] = [
   },
   {
     q: "When do IIMs release interview shortlists after the CAT result?",
-    a: "Each IIM releases its own list after the result. IIM Ahmedabad's 2027-29 policy says its shortlist is tentatively out by the second week of January 2027, and IIM Indore's says shortlisted candidates will be informed in January 2027. Other IIMs have not announced dates; our IIM shortlist tracker follows every one.",
+    a: "Each IIM releases its own list after the result. IIM Ahmedabad's 2027-29 policy says its shortlist is tentatively out by the second week of January 2027, and IIM Indore's says shortlisted candidates will be informed in January 2027, and IIM Kozhikode's plans its list for around the second week of January 2027. The other IIMs have not published a shortlist date yet; our IIM shortlist tracker follows every one.",
   },
 ];
 
@@ -154,8 +155,12 @@ export default function Cat2026Result() {
           title={H1}
           officialData={false}
           updated={formatDay(PAGE_UPDATED)}
-          leadHeading="Know your IIM chances the day the result is out"
-          leadSubheading="Share your number and an MBA counsellor will call you after the result with the IIMs and other colleges to target, and how to prepare for interviews. Free, no login needed."
+          leadHeading={RESULT_DECLARED_ON ? "Got your CAT 2026 percentile? Know your IIM chances" : "Know your IIM chances the day the result is out"}
+          leadSubheading={
+            RESULT_DECLARED_ON
+              ? "Share your number and an MBA counsellor will call you with the IIMs and other colleges to target with your percentile, and how to prepare for interviews. Free, no login needed."
+              : "Share your number and an MBA counsellor will call you after the result with the IIMs and other colleges to target, and how to prepare for interviews. Free, no login needed."
+          }
           answer={
             RESULT_DECLARED_ON ? (
               <p>
@@ -305,7 +310,10 @@ export default function Cat2026Result() {
             </ol>
             <p className="mt-3 max-w-3xl text-[12.5px] leading-6 text-slate-500">
               Based on the CAT 2026 bulletin (scorecards on the CAT website) and the CAT 2023 result release (scorecards
-              downloaded by logging in). The exact name of the link is confirmed only when the CAT 2026 result is out.
+              downloaded by logging in).{" "}
+              {RESULT_DECLARED_ON
+                ? "The link names on iimcat.ac.in can change from year to year: if a step looks different, use the scorecard link in your login."
+                : "The exact name of the link is confirmed only when the CAT 2026 result is out."}
             </p>
           </Section>
 
@@ -422,6 +430,7 @@ export default function Cat2026Result() {
 
           <MbaToolsNav current={PATH} />
 
+          <AfterResultReading current={PATH} />
           <RelatedMbaPages current={PATH} />
 
           <MbaConversion

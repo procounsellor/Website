@@ -25,6 +25,7 @@ import {
   examInfo,
   formatDay,
   lastCheckedIso,
+  shownUpdated,
   lastDayIso,
   articleJsonLd,
   breadcrumbJsonLd,
@@ -329,7 +330,8 @@ function Page({ e }: { e: ExamInfo }) {
           eyebrow="MBA entrance exam"
           title={`${e.shortName}${yr}: Exam Dates, Eligibility, Pattern, Syllabus and Fees`}
           answer={answer}
-          updated={formatDay(checked)}
+          // The same day as the Article schema (lifted to the publish day when the check came first).
+          updated={formatDay(shownUpdated(path, checked) ?? checked)}
         >
           <div className="mt-5">
             <LeadHooks name={e.shortName} kind="exam" slug={e.id} exam={e.shortName} brochure={officialBrochure(e.sources)} />

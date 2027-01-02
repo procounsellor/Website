@@ -214,6 +214,7 @@ export default function ExamCollegePredictor({ config, data }: { config: ExamPre
           crumbs={jeeCrumbs(copy.name)}
           title={copy.h1}
           lead={copy.lead}
+          updated={{ iso: copy.dateModified, label: "Cut-offs last checked" }}
           aside={<PredictorApplyCard exam={config.partnerExam} page={tool} leadExam={config.exam} />}
           asideOnPhones={false}
         />

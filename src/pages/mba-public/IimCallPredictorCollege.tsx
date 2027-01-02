@@ -21,6 +21,7 @@ import {
   MinimumsCaveat,
   PageShell,
   RelatedMbaPages,
+  AfterResultReading,
   Section,
   SourcesList,
   TableWrap,
@@ -201,7 +202,10 @@ function heroAnswer(inst: MbaCollege, f: Facts): string {
     : f.catOnly
       ? `. ${name} ranks the interview shortlist on the CAT percentile alone`
       : `, and your composite under its own formula (${factorsUsed(policy!).join(", ")})`;
-  return `Enter your CAT percentiles, category, academics and work experience to check them against ${name}'s official${which} shortlisting policy: ${minimum}${composite}. It is an estimate, not a call.`;
+  // Answer first, in its own sentence: the lead splits after it when the
+  // whole runs past the answer-first word budget (lib/splitLead).
+  const detail = minimum.charAt(0).toUpperCase() + minimum.slice(1);
+  return `This tool checks your CAT percentiles, category, academics and work experience against ${name}'s official${which} shortlisting policy. ${detail}${composite}. It is an estimate, not a call.`;
 }
 
 /** The composite in one table: each part's weight and what it scores (point tables stay on the criteria page). */
@@ -566,6 +570,7 @@ function CollegePredictor({ inst }: { inst: MbaCollege }) {
 
           <MbaToolsNav />
 
+          <AfterResultReading current={path} />
           <RelatedMbaPages current={path} />
 
           <MbaConversion intent={`${name} call predictor enquiry`} formId="iim_call_predictor_college_page" heading={`Planning your ${name} application?`} />

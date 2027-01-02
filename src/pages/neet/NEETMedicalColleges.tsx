@@ -30,6 +30,10 @@ import {
   INSTITUTE_TOTALS,
 } from "@/data/neetDirectory";
 import { absoluteUrl } from "@/lib/siteUrl.mjs";
+import { UpdatedOn } from "@/components/common/UpdatedOn";
+
+/** When this page's list was last updated; also its dateModified. */
+const PAGE_UPDATED = "2026-11-26";
 
 const ACCENT = "#059669";
 const PER_PAGE = 30;
@@ -112,7 +116,7 @@ export default function NEETMedicalColleges() {
         url: absoluteUrl("/mbbs-colleges"),
         // Last edit to this page's copy and data (git history, 26 Nov 2026).
         // Bump it when the page content changes.
-        dateModified: "2026-11-26",
+        dateModified: PAGE_UPDATED,
       },
       {
         "@context": "https://schema.org",
@@ -187,6 +191,7 @@ export default function NEETMedicalColleges() {
               established and seat count — browse by state and college type to plan your NEET
               counselling choices.
             </p>
+            <UpdatedOn iso={PAGE_UPDATED} className="mt-3 text-xs md:text-sm text-emerald-50/80" />
             <div className="mt-6 flex flex-wrap items-center justify-center gap-3">
               <Stat label="Colleges" value={INSTITUTE_TOTALS.colleges.toLocaleString("en-IN")} />
               <Stat label="MBBS Seats" value={INSTITUTE_TOTALS.seats.toLocaleString("en-IN")} />

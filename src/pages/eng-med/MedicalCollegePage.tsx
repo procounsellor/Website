@@ -15,6 +15,7 @@ import {
   Crumbs,
   KeyFacts,
   LinkCards,
+  type LinkItem,
   Section,
   Steps,
   TableWrap,
@@ -34,6 +35,27 @@ const roundLabel = (n: number) => AIIMS_MCC_ROUNDS.find((r) => r.round === n)?.l
 const roundUrl = (n: number) => AIIMS_MCC_ROUNDS.find((r) => r.round === n)?.url ?? null;
 
 
+/**
+ * Up to six other AIIMS, so each AIIMS page links to its peers and not only to
+ * the hub: the ones whose Round 1 General (OPEN) closing rank is nearest.
+ */
+function similarAiims(slug: string, mine: number | null): LinkItem[] {
+  const peers = AIIMS_INSTITUTES.filter((a) => a.slug !== slug).flatMap((a) => {
+    const rows = AIIMS_MCC_CUTOFFS.find((d) => d.slug === a.slug)?.rows;
+    return rows ? [{ a, closing: mccClosing(rows, MAIN_AIIMS_QUOTA, "OPEN", 1) }] : [];
+  });
+  const gap = (closing: number | null) => (mine === null || closing === null ? Number.MAX_SAFE_INTEGER : Math.abs(closing - mine));
+  peers.sort((x, y) => gap(x.closing) - gap(y.closing) || x.a.shortName.localeCompare(y.a.shortName));
+  return peers.slice(0, 6).map(({ a, closing }) => ({
+    to: medicalCollegePath(a.slug),
+    label: a.shortName,
+    detail:
+      closing !== null
+        ? `${a.state}. General (OPEN) closing rank ${rank(closing)} (MCC ${AIIMS_MCC_YEAR} Round 1)`
+        : a.state,
+  }));
+}
+
 export default function MedicalCollegePage() {
   const { slug = "" } = useParams();
   const c = AIIMS_INSTITUTES.find((a) => a.slug === slug);
@@ -46,6 +68,7 @@ export default function MedicalCollegePage() {
   const tables = mccTables(data.rows);
   const open1 = mccClosing(data.rows, MAIN_AIIMS_QUOTA, "OPEN", 1);
   const updated = AIIMS_MCC_RETRIEVED;
+  const similar = similarAiims(c.slug, open1);
   const r1Source = { title: `MCC NEET UG ${AIIMS_MCC_YEAR}, ${roundLabel(1)} result (PDF)`, url: roundUrl(1) as string, retrievedAt: updated };
 
   const title = `${c.shortName} NEET Cut-off ${AIIMS_MCC_YEAR}: MBBS Closing Ranks, Admission`;
@@ -193,6 +216,12 @@ export default function MedicalCollegePage() {
         <Section title="Plan your MCC choices">
           <LinkCards items={MEDICAL_TOOL_LINKS} />
         </Section>
+
+        {similar.length > 0 && (
+          <Section title="Compare other AIIMS">
+            <LinkCards items={similar} />
+          </Section>
+        )}
 
         <Section title={`${c.shortName}: quick answers`}>
           <FaqList faqs={faqs} />
