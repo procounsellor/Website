@@ -25,7 +25,7 @@ export const PREDICTORS: PredictorItem[] = [
     title: "NEET Rank Predictor",
     exam: "NEET UG",
     description:
-      "Convert your expected NEET marks into an accurate All India Rank estimate built on real cutoff data.",
+      "Convert your expected NEET marks into an estimated All India Rank range from NEET 2025 marks-versus-rank data.",
     path: "/neet-rank-predictor",
     icon: <TrendingUp className="h-6 w-6" />,
     accent: "#059669",

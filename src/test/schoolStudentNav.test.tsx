@@ -2,6 +2,7 @@ import { describe, it, expect, beforeEach } from "vitest";
 import { render, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { MemoryRouter, Route, Routes } from "react-router-dom";
+import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import RevampHeader from "@/components/Revamp/RevampHeader";
 import RevampLayout from "@/layouts/RevampLayout";
 import { useAuthStore } from "@/store/AuthStore";
@@ -53,6 +54,8 @@ beforeEach(() => {
 
 const renderSiteLayout = (at = "/admissions") =>
   render(
+    // The layout's partner strip reads the live partner list through React Query.
+    <QueryClientProvider client={new QueryClient({ defaultOptions: { queries: { retry: false } } })}>
     <MemoryRouter initialEntries={[at]}>
       <Routes>
         <Route element={<RevampLayout />}>
@@ -61,7 +64,8 @@ const renderSiteLayout = (at = "/admissions") =>
         </Route>
         <Route path="/school-student/dashboard" element={<div>school shell</div>} />
       </Routes>
-    </MemoryRouter>,
+    </MemoryRouter>
+    </QueryClientProvider>,
   );
 
 describe("a school student never renders the site layout", () => {

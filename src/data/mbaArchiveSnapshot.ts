@@ -2338,7 +2338,8 @@ export const MBA_ARCHIVE_SNAPSHOT: MbaArchiveSnapshot = {
             "url": "https://www.iima.ac.in/c/document_library/Shortlisting%20Criteria%20for%20PGP%202021-23%20batch.pdf",
             "year": 2020,
             "retrievedAt": "2026-12-22",
-            "archiveUrl": "https://web.archive.org/web/20210116140128/https://www.iima.ac.in/c/document_library/Shortlisting%20Criteria%20for%20PGP%202021-23%20batch.pdf"
+            "archiveUrl": "https://web.archive.org/web/20210116140128/https://www.iima.ac.in/c/document_library/Shortlisting%20Criteria%20for%20PGP%202021-23%20batch.pdf",
+            "offlineSince": "2026-12-30"
           },
           "extraSources": []
         },
@@ -2431,7 +2432,8 @@ export const MBA_ARCHIVE_SNAPSHOT: MbaArchiveSnapshot = {
             "url": "https://www.iima.ac.in/c/document_library/Shortlisting%20Criteria%20for%20PGP%202022-24%20batch.pdf",
             "year": 2021,
             "retrievedAt": "2026-12-22",
-            "archiveUrl": "https://web.archive.org/web/20220420024229/https://www.iima.ac.in/c/document_library/Shortlisting%20Criteria%20for%20PGP%202022-24%20batch.pdf"
+            "archiveUrl": "https://web.archive.org/web/20220420024229/https://www.iima.ac.in/c/document_library/Shortlisting%20Criteria%20for%20PGP%202022-24%20batch.pdf",
+            "offlineSince": "2026-12-30"
           },
           "extraSources": []
         },
@@ -2912,7 +2914,8 @@ export const MBA_ARCHIVE_SNAPSHOT: MbaArchiveSnapshot = {
             "url": "https://iimamritsar.ac.in/p/admission",
             "year": 2020,
             "retrievedAt": "2026-12-22",
-            "archiveUrl": "https://web.archive.org/web/20210125161525/https://iimamritsar.ac.in/p/admission"
+            "archiveUrl": "https://web.archive.org/web/20210125161525/https://iimamritsar.ac.in/p/admission",
+            "offlineSince": "2026-12-30"
           },
           "extraSources": []
         },
@@ -3005,7 +3008,8 @@ export const MBA_ARCHIVE_SNAPSHOT: MbaArchiveSnapshot = {
             "url": "https://iimamritsar.ac.in/p/admission",
             "year": 2021,
             "retrievedAt": "2026-12-22",
-            "archiveUrl": "https://web.archive.org/web/20211210070646/https://iimamritsar.ac.in/p/admission"
+            "archiveUrl": "https://web.archive.org/web/20211210070646/https://iimamritsar.ac.in/p/admission",
+            "offlineSince": "2026-12-30"
           },
           "extraSources": []
         },
@@ -3098,7 +3102,8 @@ export const MBA_ARCHIVE_SNAPSHOT: MbaArchiveSnapshot = {
             "url": "https://iimamritsar.ac.in/p/admission",
             "year": 2022,
             "retrievedAt": "2026-12-22",
-            "archiveUrl": "https://web.archive.org/web/20221204112747/https://iimamritsar.ac.in/p/admission"
+            "archiveUrl": "https://web.archive.org/web/20221204112747/https://iimamritsar.ac.in/p/admission",
+            "offlineSince": "2026-12-30"
           },
           "extraSources": []
         },
@@ -3191,7 +3196,8 @@ export const MBA_ARCHIVE_SNAPSHOT: MbaArchiveSnapshot = {
             "url": "https://iimamritsar.ac.in/p/admission",
             "year": 2023,
             "retrievedAt": "2026-12-22",
-            "archiveUrl": "https://web.archive.org/web/20240108181702/https://iimamritsar.ac.in/p/admission"
+            "archiveUrl": "https://web.archive.org/web/20240108181702/https://iimamritsar.ac.in/p/admission",
+            "offlineSince": "2026-12-30"
           },
           "extraSources": []
         },
@@ -3476,7 +3482,8 @@ export const MBA_ARCHIVE_SNAPSHOT: MbaArchiveSnapshot = {
             "url": "https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admission-process-2022_Sep%2022_2021.pdf",
             "year": 2020,
             "retrievedAt": "2026-12-22",
-            "archiveUrl": "https://web.archive.org/web/20220103142112/https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admission-process-2022_Sep%2022_2021.pdf"
+            "archiveUrl": "https://web.archive.org/web/20220103142112/https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admission-process-2022_Sep%2022_2021.pdf",
+            "offlineSince": "2026-12-30"
           },
           "extraSources": []
         },
@@ -3569,7 +3576,8 @@ export const MBA_ARCHIVE_SNAPSHOT: MbaArchiveSnapshot = {
             "url": "https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admission-process-2023.pdf",
             "year": 2021,
             "retrievedAt": "2026-12-22",
-            "archiveUrl": "https://web.archive.org/web/20221130035501/https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admission-process-2023.pdf"
+            "archiveUrl": "https://web.archive.org/web/20221130035501/https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admission-process-2023.pdf",
+            "offlineSince": "2026-12-30"
           },
           "extraSources": []
         },
@@ -3662,7 +3670,8 @@ export const MBA_ARCHIVE_SNAPSHOT: MbaArchiveSnapshot = {
             "url": "https://www.iimb.ac.in/sites/default/files/inline-files/PGP-2024-Admission-process.pdf",
             "year": 2022,
             "retrievedAt": "2026-12-22",
-            "archiveUrl": "https://web.archive.org/web/20240224034437/https://www.iimb.ac.in/sites/default/files/inline-files/PGP-2024-Admission-process.pdf"
+            "archiveUrl": "https://web.archive.org/web/20240224034437/https://www.iimb.ac.in/sites/default/files/inline-files/PGP-2024-Admission-process.pdf",
+            "offlineSince": "2026-12-30"
           },
           "extraSources": [
             {
@@ -3671,7 +3680,8 @@ export const MBA_ARCHIVE_SNAPSHOT: MbaArchiveSnapshot = {
               "url": "https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admissionprocess2023_Jan16_2023.pdf",
               "year": 2022,
               "retrievedAt": "2026-12-22",
-              "archiveUrl": "https://web.archive.org/web/20240630014309/https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admissionprocess2023_Jan16_2023.pdf"
+              "archiveUrl": "https://web.archive.org/web/20240630014309/https://www.iimb.ac.in/sites/default/files/inline-files/PGP-admissionprocess2023_Jan16_2023.pdf",
+              "offlineSince": "2026-12-30"
             }
           ]
         },
@@ -3764,7 +3774,8 @@ export const MBA_ARCHIVE_SNAPSHOT: MbaArchiveSnapshot = {
             "url": "https://www.iimb.ac.in/sites/default/files/inline-files/PGP-2025-admissions-process_0.pdf",
             "year": 2023,
             "retrievedAt": "2026-12-22",
-            "archiveUrl": "https://web.archive.org/web/20241104135641/https://www.iimb.ac.in/sites/default/files/inline-files/PGP-2025-admissions-process_0.pdf"
+            "archiveUrl": "https://web.archive.org/web/20241104135641/https://www.iimb.ac.in/sites/default/files/inline-files/PGP-2025-admissions-process_0.pdf",
+            "offlineSince": "2026-12-30"
           },
           "extraSources": [
             {
@@ -3773,7 +3784,8 @@ export const MBA_ARCHIVE_SNAPSHOT: MbaArchiveSnapshot = {
               "url": "https://www.iimb.ac.in/sites/default/files/inline-files/PGP-Admission-process-2024.pdf",
               "year": 2023,
               "retrievedAt": "2026-12-22",
-              "archiveUrl": "https://web.archive.org/web/20240722000728/https://www.iimb.ac.in/sites/default/files/inline-files/PGP-Admission-process-2024.pdf"
+              "archiveUrl": "https://web.archive.org/web/20240722000728/https://www.iimb.ac.in/sites/default/files/inline-files/PGP-Admission-process-2024.pdf",
+              "offlineSince": "2026-12-30"
             }
           ]
         },
@@ -4067,7 +4079,8 @@ export const MBA_ARCHIVE_SNAPSHOT: MbaArchiveSnapshot = {
             "url": "http://iimbg.ac.in/wp-content/uploads/2021/01/IIMBG_MBA_2021_23_PI_shortlisting_criteria_JAN.pdf",
             "year": 2020,
             "retrievedAt": "2026-12-22",
-            "archiveUrl": "https://web.archive.org/web/20210130135800/http://iimbg.ac.in/wp-content/uploads/2021/01/IIMBG_MBA_2021_23_PI_shortlisting_criteria_JAN.pdf"
+            "archiveUrl": "https://web.archive.org/web/20210130135800/http://iimbg.ac.in/wp-content/uploads/2021/01/IIMBG_MBA_2021_23_PI_shortlisting_criteria_JAN.pdf",
+            "offlineSince": "2026-12-30"
           },
           "extraSources": []
         },
@@ -5204,7 +5217,8 @@ export const MBA_ARCHIVE_SNAPSHOT: MbaArchiveSnapshot = {
             "url": "https://www.iimidr.ac.in/wp-content/uploads/Admissions-Procedure-PGP-2021-23-Batch.pdf",
             "year": 2020,
             "retrievedAt": "2026-12-22",
-            "archiveUrl": "https://web.archive.org/web/20210518141612/https://www.iimidr.ac.in/wp-content/uploads/Admissions-Procedure-PGP-2021-23-Batch.pdf"
+            "archiveUrl": "https://web.archive.org/web/20210518141612/https://www.iimidr.ac.in/wp-content/uploads/Admissions-Procedure-PGP-2021-23-Batch.pdf",
+            "offlineSince": "2026-12-30"
           },
           "extraSources": []
         },
@@ -5297,7 +5311,8 @@ export const MBA_ARCHIVE_SNAPSHOT: MbaArchiveSnapshot = {
             "url": "https://www.iimidr.ac.in/wp-content/uploads/Admissions-Procedure-PGP-2022-24-Batch.pdf",
             "year": 2021,
             "retrievedAt": "2026-12-22",
-            "archiveUrl": "https://web.archive.org/web/20220630195308/https://www.iimidr.ac.in/wp-content/uploads/Admissions-Procedure-PGP-2022-24-Batch.pdf"
+            "archiveUrl": "https://web.archive.org/web/20220630195308/https://www.iimidr.ac.in/wp-content/uploads/Admissions-Procedure-PGP-2022-24-Batch.pdf",
+            "offlineSince": "2026-12-30"
           },
           "extraSources": []
         },
@@ -5390,7 +5405,8 @@ export const MBA_ARCHIVE_SNAPSHOT: MbaArchiveSnapshot = {
             "url": "https://www.iimidr.ac.in/wp-content/uploads/Admission-Procedure-PGP-2023-25-Batch-Domestic.pdf",
             "year": 2022,
             "retrievedAt": "2026-12-22",
-            "archiveUrl": "https://web.archive.org/web/20230316110806/https://www.iimidr.ac.in/wp-content/uploads/Admission-Procedure-PGP-2023-25-Batch-Domestic.pdf"
+            "archiveUrl": "https://web.archive.org/web/20230316110806/https://www.iimidr.ac.in/wp-content/uploads/Admission-Procedure-PGP-2023-25-Batch-Domestic.pdf",
+            "offlineSince": "2026-12-30"
           },
           "extraSources": []
         },
@@ -5483,7 +5499,8 @@ export const MBA_ARCHIVE_SNAPSHOT: MbaArchiveSnapshot = {
             "url": "https://www.iimidr.ac.in/wp-content/uploads/Admissions-Procedure-PGP-2024-26-Batch.pdf",
             "year": 2023,
             "retrievedAt": "2026-12-22",
-            "archiveUrl": "https://web.archive.org/web/20240207180936/https://www.iimidr.ac.in/wp-content/uploads/Admissions-Procedure-PGP-2024-26-Batch.pdf"
+            "archiveUrl": "https://web.archive.org/web/20240207180936/https://www.iimidr.ac.in/wp-content/uploads/Admissions-Procedure-PGP-2024-26-Batch.pdf",
+            "offlineSince": "2026-12-30"
           },
           "extraSources": []
         },
@@ -5576,7 +5593,8 @@ export const MBA_ARCHIVE_SNAPSHOT: MbaArchiveSnapshot = {
             "url": "https://iimidr.ac.in/wp-content/uploads/2024/11/Admissions-Procedure-PGP-2025-27-Batch.pdf",
             "year": 2024,
             "retrievedAt": "2026-12-22",
-            "archiveUrl": "https://web.archive.org/web/20250816024340/https://iimidr.ac.in/wp-content/uploads/2024/11/Admissions-Procedure-PGP-2025-27-Batch.pdf"
+            "archiveUrl": "https://web.archive.org/web/20250816024340/https://iimidr.ac.in/wp-content/uploads/2024/11/Admissions-Procedure-PGP-2025-27-Batch.pdf",
+            "offlineSince": "2026-12-30"
           },
           "extraSources": []
         },
@@ -5776,7 +5794,8 @@ export const MBA_ARCHIVE_SNAPSHOT: MbaArchiveSnapshot = {
             "url": "http://www.iimj.ac.in/sites/default/files/2021-03/MBA_Admission_Policy_2021.pdf",
             "year": 2020,
             "retrievedAt": "2026-12-22",
-            "archiveUrl": "https://web.archive.org/web/20210517170512/http://www.iimj.ac.in/sites/default/files/2021-03/MBA_Admission_Policy_2021.pdf"
+            "archiveUrl": "https://web.archive.org/web/20210517170512/http://www.iimj.ac.in/sites/default/files/2021-03/MBA_Admission_Policy_2021.pdf",
+            "offlineSince": "2026-12-30"
           },
           "extraSources": []
         },
@@ -5877,7 +5896,8 @@ export const MBA_ARCHIVE_SNAPSHOT: MbaArchiveSnapshot = {
             "url": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy",
             "year": 2021,
             "retrievedAt": "2026-12-22",
-            "archiveUrl": "https://web.archive.org/web/20220228212234/https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy"
+            "archiveUrl": "https://web.archive.org/web/20220228212234/https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy",
+            "offlineSince": "2026-12-30"
           },
           "extraSources": []
         },
@@ -6065,7 +6085,8 @@ export const MBA_ARCHIVE_SNAPSHOT: MbaArchiveSnapshot = {
             "url": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy",
             "year": 2022,
             "retrievedAt": "2026-12-22",
-            "archiveUrl": "https://web.archive.org/web/20230330103711/https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy"
+            "archiveUrl": "https://web.archive.org/web/20230330103711/https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy",
+            "offlineSince": "2026-12-30"
           },
           "extraSources": []
         },
@@ -6338,7 +6359,8 @@ export const MBA_ARCHIVE_SNAPSHOT: MbaArchiveSnapshot = {
             "url": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy",
             "year": 2023,
             "retrievedAt": "2026-12-22",
-            "archiveUrl": "https://web.archive.org/web/20240420000907/https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy"
+            "archiveUrl": "https://web.archive.org/web/20240420000907/https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy",
+            "offlineSince": "2026-12-30"
           },
           "extraSources": []
         },
@@ -6611,7 +6633,8 @@ export const MBA_ARCHIVE_SNAPSHOT: MbaArchiveSnapshot = {
             "url": "https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy",
             "year": 2024,
             "retrievedAt": "2026-12-22",
-            "archiveUrl": "https://web.archive.org/web/20250119123919/https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy"
+            "archiveUrl": "https://web.archive.org/web/20250119123919/https://www.iimj.ac.in/programs/post-graduate-program-pgp/admission-policy",
+            "offlineSince": "2026-12-30"
           },
           "extraSources": []
         },
@@ -7575,7 +7598,8 @@ export const MBA_ARCHIVE_SNAPSHOT: MbaArchiveSnapshot = {
             "url": "https://iimk.ac.in/uploads/programsmenu/IIMKPGPAdmissionsPolicy2022_20210915061832.pdf",
             "year": 2021,
             "retrievedAt": "2026-12-22",
-            "archiveUrl": "https://web.archive.org/web/20211104231258/https://iimk.ac.in/uploads/programsmenu/IIMKPGPAdmissionsPolicy2022_20210915061832.pdf"
+            "archiveUrl": "https://web.archive.org/web/20211104231258/https://iimk.ac.in/uploads/programsmenu/IIMKPGPAdmissionsPolicy2022_20210915061832.pdf",
+            "offlineSince": "2026-12-30"
           },
           "extraSources": []
         },
@@ -7761,7 +7785,8 @@ export const MBA_ARCHIVE_SNAPSHOT: MbaArchiveSnapshot = {
             "url": "https://iimk.ac.in/uploads/programsmenu/IIMK%20_%20PGP%20Admissions%20Policy%20and%20Procedure%20for%202024-2026%20Batch_20231103110242.pdf",
             "year": 2023,
             "retrievedAt": "2026-12-22",
-            "archiveUrl": "https://web.archive.org/web/20231113043502/https://iimk.ac.in/uploads/programsmenu/IIMK%20_%20PGP%20Admissions%20Policy%20and%20Procedure%20for%202024-2026%20Batch_20231103110242.pdf"
+            "archiveUrl": "https://web.archive.org/web/20231113043502/https://iimk.ac.in/uploads/programsmenu/IIMK%20_%20PGP%20Admissions%20Policy%20and%20Procedure%20for%202024-2026%20Batch_20231103110242.pdf",
+            "offlineSince": "2026-12-30"
           },
           "extraSources": []
         },
@@ -7947,7 +7972,8 @@ export const MBA_ARCHIVE_SNAPSHOT: MbaArchiveSnapshot = {
             "url": "https://iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%2026-28_20251209102809.pdf",
             "year": 2025,
             "retrievedAt": "2026-12-22",
-            "archiveUrl": "https://web.archive.org/web/20260101224004/https://iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%2026-28_20251209102809.pdf"
+            "archiveUrl": "https://web.archive.org/web/20260101224004/https://iimk.ac.in/uploads/programsmenu/PGP%20Admissions%20Policy%2026-28_20251209102809.pdf",
+            "offlineSince": "2026-12-30"
           },
           "extraSources": []
         }
@@ -9540,7 +9566,8 @@ export const MBA_ARCHIVE_SNAPSHOT: MbaArchiveSnapshot = {
             "url": "https://iiml.ac.in/sites/default/files/2025-07/IIML%20Admission%20Policy%20Batch%202026-2028.pdf",
             "year": 2025,
             "retrievedAt": "2026-12-22",
-            "archiveUrl": "https://web.archive.org/web/20250803074828/https://iiml.ac.in/sites/default/files/2025-07/IIML%20Admission%20Policy%20Batch%202026-2028.pdf"
+            "archiveUrl": "https://web.archive.org/web/20250803074828/https://iiml.ac.in/sites/default/files/2025-07/IIML%20Admission%20Policy%20Batch%202026-2028.pdf",
+            "offlineSince": "2026-12-30"
           },
           "extraSources": []
         }
@@ -9954,7 +9981,8 @@ export const MBA_ARCHIVE_SNAPSHOT: MbaArchiveSnapshot = {
             "url": "https://www.iimnagpur.ac.in/admissions/mba/domestic/admissions-policy/",
             "year": 2020,
             "retrievedAt": "2026-12-22",
-            "archiveUrl": "https://web.archive.org/web/20210512134803/https://www.iimnagpur.ac.in/admissions/mba/domestic/admissions-policy/"
+            "archiveUrl": "https://web.archive.org/web/20210512134803/https://www.iimnagpur.ac.in/admissions/mba/domestic/admissions-policy/",
+            "offlineSince": "2026-12-30"
           },
           "extraSources": []
         },
@@ -10047,7 +10075,8 @@ export const MBA_ARCHIVE_SNAPSHOT: MbaArchiveSnapshot = {
             "url": "https://www.iimnagpur.ac.in/admissions/mba/domestic/admissions-policy/",
             "year": 2021,
             "retrievedAt": "2026-12-22",
-            "archiveUrl": "https://web.archive.org/web/20220204150212/https://www.iimnagpur.ac.in/admissions/mba/domestic/admissions-policy/"
+            "archiveUrl": "https://web.archive.org/web/20220204150212/https://www.iimnagpur.ac.in/admissions/mba/domestic/admissions-policy/",
+            "offlineSince": "2026-12-30"
           },
           "extraSources": []
         },
@@ -10140,7 +10169,8 @@ export const MBA_ARCHIVE_SNAPSHOT: MbaArchiveSnapshot = {
             "url": "https://www.iimnagpur.ac.in/admissions/mba/domestic/admissions-policy/",
             "year": 2022,
             "retrievedAt": "2026-12-22",
-            "archiveUrl": "https://web.archive.org/web/20230530210026/https://www.iimnagpur.ac.in/admissions/mba/domestic/admissions-policy/"
+            "archiveUrl": "https://web.archive.org/web/20230530210026/https://www.iimnagpur.ac.in/admissions/mba/domestic/admissions-policy/",
+            "offlineSince": "2026-12-30"
           },
           "extraSources": []
         },
@@ -10233,7 +10263,8 @@ export const MBA_ARCHIVE_SNAPSHOT: MbaArchiveSnapshot = {
             "url": "https://www.iimnagpur.ac.in/admissions/mba/domestic/admissions-policy/",
             "year": 2023,
             "retrievedAt": "2026-12-22",
-            "archiveUrl": "https://web.archive.org/web/20240703215327/https://www.iimnagpur.ac.in/admissions/mba/domestic/admissions-policy/"
+            "archiveUrl": "https://web.archive.org/web/20240703215327/https://www.iimnagpur.ac.in/admissions/mba/domestic/admissions-policy/",
+            "offlineSince": "2026-12-30"
           },
           "extraSources": []
         },
@@ -10326,7 +10357,8 @@ export const MBA_ARCHIVE_SNAPSHOT: MbaArchiveSnapshot = {
             "url": "https://www.iimnagpur.ac.in/admissions/mba/domestic/admissions-policy/",
             "year": 2024,
             "retrievedAt": "2026-12-22",
-            "archiveUrl": "https://web.archive.org/web/20250715005345/https://www.iimnagpur.ac.in/admissions/mba/domestic/admissions-policy/"
+            "archiveUrl": "https://web.archive.org/web/20250715005345/https://www.iimnagpur.ac.in/admissions/mba/domestic/admissions-policy/",
+            "offlineSince": "2026-12-30"
           },
           "extraSources": []
         },
@@ -10518,7 +10550,8 @@ export const MBA_ARCHIVE_SNAPSHOT: MbaArchiveSnapshot = {
             "url": "https://iimraipur.ac.in/index.php/programmes/admission/post-graduate-pgp",
             "year": 2020,
             "retrievedAt": "2026-12-22",
-            "archiveUrl": "https://web.archive.org/web/20210127004830/https://iimraipur.ac.in/index.php/programmes/admission/post-graduate-pgp"
+            "archiveUrl": "https://web.archive.org/web/20210127004830/https://iimraipur.ac.in/index.php/programmes/admission/post-graduate-pgp",
+            "offlineSince": "2026-12-30"
           },
           "extraSources": []
         },
@@ -10611,7 +10644,8 @@ export const MBA_ARCHIVE_SNAPSHOT: MbaArchiveSnapshot = {
             "url": "https://www.iimraipur.ac.in/index.php/programmes/admission/post-graduate-pgp",
             "year": 2021,
             "retrievedAt": "2026-12-22",
-            "archiveUrl": "https://web.archive.org/web/20220526135853/https://www.iimraipur.ac.in/index.php/programmes/admission/post-graduate-pgp"
+            "archiveUrl": "https://web.archive.org/web/20220526135853/https://www.iimraipur.ac.in/index.php/programmes/admission/post-graduate-pgp",
+            "offlineSince": "2026-12-30"
           },
           "extraSources": []
         },
@@ -10797,7 +10831,8 @@ export const MBA_ARCHIVE_SNAPSHOT: MbaArchiveSnapshot = {
             "url": "https://iimraipur.ac.in/admission-policy-2/",
             "year": 2023,
             "retrievedAt": "2026-12-22",
-            "archiveUrl": "https://web.archive.org/web/20240114175603/https://iimraipur.ac.in/admission-policy-2/"
+            "archiveUrl": "https://web.archive.org/web/20240114175603/https://iimraipur.ac.in/admission-policy-2/",
+            "offlineSince": "2026-12-30"
           },
           "extraSources": []
         },
@@ -11082,7 +11117,8 @@ export const MBA_ARCHIVE_SNAPSHOT: MbaArchiveSnapshot = {
             "url": "https://iimranchi.ac.in/uploads/1aa53b29ee12bf11b1864f3520ba91c1.pdf",
             "year": 2020,
             "retrievedAt": "2026-12-22",
-            "archiveUrl": "https://web.archive.org/web/20210813193535/https://iimranchi.ac.in/uploads/1aa53b29ee12bf11b1864f3520ba91c1.pdf"
+            "archiveUrl": "https://web.archive.org/web/20210813193535/https://iimranchi.ac.in/uploads/1aa53b29ee12bf11b1864f3520ba91c1.pdf",
+            "offlineSince": "2026-12-30"
           },
           "extraSources": [
             {
@@ -11091,7 +11127,8 @@ export const MBA_ARCHIVE_SNAPSHOT: MbaArchiveSnapshot = {
               "url": "https://iimranchi.ac.in/uploads/8b09a2594e9c1f7a1c880d5d1cad1a6a.pdf",
               "year": 2020,
               "retrievedAt": "2026-12-22",
-              "archiveUrl": "https://web.archive.org/web/20210117204155/https://iimranchi.ac.in/uploads/8b09a2594e9c1f7a1c880d5d1cad1a6a.pdf"
+              "archiveUrl": "https://web.archive.org/web/20210117204155/https://iimranchi.ac.in/uploads/8b09a2594e9c1f7a1c880d5d1cad1a6a.pdf",
+              "offlineSince": "2026-12-30"
             }
           ]
         },
@@ -11184,7 +11221,8 @@ export const MBA_ARCHIVE_SNAPSHOT: MbaArchiveSnapshot = {
             "url": "https://iimranchi.ac.in/uploads/dc47a5eab65efbd64cb5d77daa43a38d.pdf",
             "year": 2021,
             "retrievedAt": "2026-12-22",
-            "archiveUrl": "https://web.archive.org/web/20220525213633/https://iimranchi.ac.in/uploads/dc47a5eab65efbd64cb5d77daa43a38d.pdf"
+            "archiveUrl": "https://web.archive.org/web/20220525213633/https://iimranchi.ac.in/uploads/dc47a5eab65efbd64cb5d77daa43a38d.pdf",
+            "offlineSince": "2026-12-30"
           },
           "extraSources": []
         },
@@ -11277,7 +11315,8 @@ export const MBA_ARCHIVE_SNAPSHOT: MbaArchiveSnapshot = {
             "url": "https://iimranchi.ac.in/uploads/28545a7c0abe17899071e2ec7331dd7d.pdf",
             "year": 2022,
             "retrievedAt": "2026-12-22",
-            "archiveUrl": "https://web.archive.org/web/20230316110803/https://iimranchi.ac.in/uploads/28545a7c0abe17899071e2ec7331dd7d.pdf"
+            "archiveUrl": "https://web.archive.org/web/20230316110803/https://iimranchi.ac.in/uploads/28545a7c0abe17899071e2ec7331dd7d.pdf",
+            "offlineSince": "2026-12-30"
           },
           "extraSources": []
         },
@@ -11655,7 +11694,8 @@ export const MBA_ARCHIVE_SNAPSHOT: MbaArchiveSnapshot = {
             "url": "https://www.iimrohtak.ac.in/pdf/pgpadmissionpolicy2021-23.pdf",
             "year": 2020,
             "retrievedAt": "2026-12-22",
-            "archiveUrl": "https://web.archive.org/web/20210102223748/https://www.iimrohtak.ac.in/pdf/pgpadmissionpolicy2021-23.pdf"
+            "archiveUrl": "https://web.archive.org/web/20210102223748/https://www.iimrohtak.ac.in/pdf/pgpadmissionpolicy2021-23.pdf",
+            "offlineSince": "2026-12-30"
           },
           "extraSources": []
         },
@@ -11748,7 +11788,8 @@ export const MBA_ARCHIVE_SNAPSHOT: MbaArchiveSnapshot = {
             "url": "https://www.iimrohtak.ac.in/pdf/pgpadmissionpolicy2022-24.pdf",
             "year": 2021,
             "retrievedAt": "2026-12-22",
-            "archiveUrl": "https://web.archive.org/web/20220103142151/https://www.iimrohtak.ac.in/pdf/pgpadmissionpolicy2022-24.pdf"
+            "archiveUrl": "https://web.archive.org/web/20220103142151/https://www.iimrohtak.ac.in/pdf/pgpadmissionpolicy2022-24.pdf",
+            "offlineSince": "2026-12-30"
           },
           "extraSources": []
         },
@@ -11841,7 +11882,8 @@ export const MBA_ARCHIVE_SNAPSHOT: MbaArchiveSnapshot = {
             "url": "https://www.iimrohtak.ac.in/pdf/pgpadmissionpolicy2023-25.pdf",
             "year": 2022,
             "retrievedAt": "2026-12-22",
-            "archiveUrl": "https://web.archive.org/web/20230131235411/https://www.iimrohtak.ac.in/pdf/pgpadmissionpolicy2023-25.pdf"
+            "archiveUrl": "https://web.archive.org/web/20230131235411/https://www.iimrohtak.ac.in/pdf/pgpadmissionpolicy2023-25.pdf",
+            "offlineSince": "2026-12-30"
           },
           "extraSources": []
         },
@@ -11934,7 +11976,8 @@ export const MBA_ARCHIVE_SNAPSHOT: MbaArchiveSnapshot = {
             "url": "http://www.iimrohtak.ac.in/panel/assets/images/admission-policy/pgpadmissionpolicy2024-26.pdf",
             "year": 2023,
             "retrievedAt": "2026-12-22",
-            "archiveUrl": "https://web.archive.org/web/20231224041639/http://www.iimrohtak.ac.in/panel/assets/images/admission-policy/pgpadmissionpolicy2024-26.pdf"
+            "archiveUrl": "https://web.archive.org/web/20231224041639/http://www.iimrohtak.ac.in/panel/assets/images/admission-policy/pgpadmissionpolicy2024-26.pdf",
+            "offlineSince": "2026-12-30"
           },
           "extraSources": []
         },
@@ -12227,7 +12270,8 @@ export const MBA_ARCHIVE_SNAPSHOT: MbaArchiveSnapshot = {
             "url": "https://www.iimsambalpur.ac.in/sites/default/files/inline-files/Admission%20Policy%202021.pdf",
             "year": 2020,
             "retrievedAt": "2026-12-22",
-            "archiveUrl": "https://web.archive.org/web/20220518033735/https://www.iimsambalpur.ac.in/sites/default/files/inline-files/Admission%20Policy%202021.pdf"
+            "archiveUrl": "https://web.archive.org/web/20220518033735/https://www.iimsambalpur.ac.in/sites/default/files/inline-files/Admission%20Policy%202021.pdf",
+            "offlineSince": "2026-12-30"
           },
           "extraSources": []
         },
@@ -12455,7 +12499,8 @@ export const MBA_ARCHIVE_SNAPSHOT: MbaArchiveSnapshot = {
             "url": "https://iimsambalpur.ac.in/wp-content/uploads/2024/01/admission-policy-mba-batch2024.pdf",
             "year": 2023,
             "retrievedAt": "2026-12-22",
-            "archiveUrl": "https://web.archive.org/web/20240423052018/https://iimsambalpur.ac.in/wp-content/uploads/2024/01/admission-policy-mba-batch2024.pdf"
+            "archiveUrl": "https://web.archive.org/web/20240423052018/https://iimsambalpur.ac.in/wp-content/uploads/2024/01/admission-policy-mba-batch2024.pdf",
+            "offlineSince": "2026-12-30"
           },
           "extraSources": []
         },
@@ -12769,7 +12814,8 @@ export const MBA_ARCHIVE_SNAPSHOT: MbaArchiveSnapshot = {
             "url": "https://www.iimshillong.ac.in/admissions-iims/docs/IIM%20Shillong%20PGP%202021-23%20Admission%20Process_281020.pdf",
             "year": 2020,
             "retrievedAt": "2026-12-22",
-            "archiveUrl": "https://web.archive.org/web/20210118070813/https://www.iimshillong.ac.in/admissions-iims/docs/IIM%20Shillong%20PGP%202021-23%20Admission%20Process_281020.pdf"
+            "archiveUrl": "https://web.archive.org/web/20210118070813/https://www.iimshillong.ac.in/admissions-iims/docs/IIM%20Shillong%20PGP%202021-23%20Admission%20Process_281020.pdf",
+            "offlineSince": "2026-12-30"
           },
           "extraSources": []
         },
@@ -12855,7 +12901,8 @@ export const MBA_ARCHIVE_SNAPSHOT: MbaArchiveSnapshot = {
             "url": "https://www.iimshillong.ac.in/wp-content/uploads/2022/02/PGP-2022-24-Admission-Process.pdf",
             "year": 2021,
             "retrievedAt": "2026-12-22",
-            "archiveUrl": "https://web.archive.org/web/20220625045800/https://www.iimshillong.ac.in/wp-content/uploads/2022/02/PGP-2022-24-Admission-Process.pdf"
+            "archiveUrl": "https://web.archive.org/web/20220625045800/https://www.iimshillong.ac.in/wp-content/uploads/2022/02/PGP-2022-24-Admission-Process.pdf",
+            "offlineSince": "2026-12-30"
           },
           "extraSources": []
         },
@@ -12941,7 +12988,8 @@ export const MBA_ARCHIVE_SNAPSHOT: MbaArchiveSnapshot = {
             "url": "https://www.iimshillong.ac.in/wp-content/uploads/2022/12/Admission-Process-PGP23-25.pdf",
             "year": 2022,
             "retrievedAt": "2026-12-22",
-            "archiveUrl": "https://web.archive.org/web/20230327030713/https://www.iimshillong.ac.in/wp-content/uploads/2022/12/Admission-Process-PGP23-25.pdf"
+            "archiveUrl": "https://web.archive.org/web/20230327030713/https://www.iimshillong.ac.in/wp-content/uploads/2022/12/Admission-Process-PGP23-25.pdf",
+            "offlineSince": "2026-12-30"
           },
           "extraSources": []
         },
@@ -13298,7 +13346,8 @@ export const MBA_ARCHIVE_SNAPSHOT: MbaArchiveSnapshot = {
             "url": "https://iimsirmaur.ac.in/uploadfile/file-187/upload-file-1871610976051.pdf",
             "year": 2020,
             "retrievedAt": "2026-12-22",
-            "archiveUrl": "https://web.archive.org/web/20210507225626/https://iimsirmaur.ac.in/uploadfile/file-187/upload-file-1871610976051.pdf"
+            "archiveUrl": "https://web.archive.org/web/20210507225626/https://iimsirmaur.ac.in/uploadfile/file-187/upload-file-1871610976051.pdf",
+            "offlineSince": "2026-12-30"
           },
           "extraSources": []
         },
@@ -13391,7 +13440,8 @@ export const MBA_ARCHIVE_SNAPSHOT: MbaArchiveSnapshot = {
             "url": "https://iimsirmaur.ac.in/uploadfile/file-290/upload-file-2901642676408.pdf",
             "year": 2021,
             "retrievedAt": "2026-12-22",
-            "archiveUrl": "https://web.archive.org/web/20220320084322/https://iimsirmaur.ac.in/uploadfile/file-290/upload-file-2901642676408.pdf"
+            "archiveUrl": "https://web.archive.org/web/20220320084322/https://iimsirmaur.ac.in/uploadfile/file-290/upload-file-2901642676408.pdf",
+            "offlineSince": "2026-12-30"
           },
           "extraSources": []
         },
@@ -15085,7 +15135,8 @@ export const MBA_ARCHIVE_SNAPSHOT: MbaArchiveSnapshot = {
             "url": "https://iimv.ac.in/images/PGP2021-23_Admissions_Process_V7.pdf",
             "year": 2020,
             "retrievedAt": "2026-12-22",
-            "archiveUrl": "https://web.archive.org/web/20210929011248/https://iimv.ac.in/images/PGP2021-23_Admissions_Process_V7.pdf"
+            "archiveUrl": "https://web.archive.org/web/20210929011248/https://iimv.ac.in/images/PGP2021-23_Admissions_Process_V7.pdf",
+            "offlineSince": "2026-12-30"
           },
           "extraSources": []
         },
@@ -15178,7 +15229,8 @@ export const MBA_ARCHIVE_SNAPSHOT: MbaArchiveSnapshot = {
             "url": "https://www.iimv.ac.in/images/IIM_Visakhapatnam_PGP_2022-24_Admissions_Process.pdf",
             "year": 2021,
             "retrievedAt": "2026-12-22",
-            "archiveUrl": "https://web.archive.org/web/20220509183645/https://www.iimv.ac.in/images/IIM_Visakhapatnam_PGP_2022-24_Admissions_Process.pdf"
+            "archiveUrl": "https://web.archive.org/web/20220509183645/https://www.iimv.ac.in/images/IIM_Visakhapatnam_PGP_2022-24_Admissions_Process.pdf",
+            "offlineSince": "2026-12-30"
           },
           "extraSources": []
         },
@@ -15271,7 +15323,8 @@ export const MBA_ARCHIVE_SNAPSHOT: MbaArchiveSnapshot = {
             "url": "https://iimv.ac.in/uploads/Admissions_Process_PGP_2023-25.pdf",
             "year": 2022,
             "retrievedAt": "2026-12-22",
-            "archiveUrl": "https://web.archive.org/web/20230109102313/https://iimv.ac.in/uploads/Admissions_Process_PGP_2023-25.pdf"
+            "archiveUrl": "https://web.archive.org/web/20230109102313/https://iimv.ac.in/uploads/Admissions_Process_PGP_2023-25.pdf",
+            "offlineSince": "2026-12-30"
           },
           "extraSources": []
         },
@@ -15364,7 +15417,8 @@ export const MBA_ARCHIVE_SNAPSHOT: MbaArchiveSnapshot = {
             "url": "https://www.iimv.ac.in/admission/view/pgp-adms-adm-prcs-crtra",
             "year": 2023,
             "retrievedAt": "2026-12-22",
-            "archiveUrl": "https://web.archive.org/web/20240313230231/https://www.iimv.ac.in/admission/view/pgp-adms-adm-prcs-crtra"
+            "archiveUrl": "https://web.archive.org/web/20240313230231/https://www.iimv.ac.in/admission/view/pgp-adms-adm-prcs-crtra",
+            "offlineSince": "2026-12-30"
           },
           "extraSources": []
         },
@@ -15457,7 +15511,8 @@ export const MBA_ARCHIVE_SNAPSHOT: MbaArchiveSnapshot = {
             "url": "https://www.iimv.ac.in/program/pgp-adms-adm-prcs-crtra",
             "year": 2024,
             "retrievedAt": "2026-12-22",
-            "archiveUrl": "https://web.archive.org/web/20250212051204/https://www.iimv.ac.in/program/pgp-adms-adm-prcs-crtra"
+            "archiveUrl": "https://web.archive.org/web/20250212051204/https://www.iimv.ac.in/program/pgp-adms-adm-prcs-crtra",
+            "offlineSince": "2026-12-30"
           },
           "extraSources": []
         },

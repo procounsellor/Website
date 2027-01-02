@@ -468,7 +468,9 @@ export default function RevampHeader() {
                     <span className="text-[#232323] font-semibold text-[1.25rem]">ProCounsel</span>
                 </Link>
 
-                <AnimatePresence>
+                {/* initial={false}: on first load the menu is already in place (it is in the
+                    saved HTML); it animates only when it hides or shows on scroll. */}
+                <AnimatePresence initial={false}>
                     {!isScrolled && (
                         <motion.div 
                             initial={{ opacity: 0, y: -20 }}
@@ -661,7 +663,9 @@ export default function RevampHeader() {
             
             <div className="flex md:hidden w-full flex-col px-[12px] pt-[8px]">
                 
-                <AnimatePresence>
+                {/* initial={false}: on first load the menu is already in place (it is in the
+                    saved HTML); it animates only when it hides or shows on scroll. */}
+                <AnimatePresence initial={false}>
                     {!isScrolled && (
                         <motion.div
                             initial={{ opacity: 0, height: 0, y: -10, marginBottom: 0 }}

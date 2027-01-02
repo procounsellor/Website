@@ -727,9 +727,9 @@ export default function OptionFormFilling() {
 
                 <dl className="mt-7 grid max-w-[520px] grid-cols-3 gap-px overflow-hidden rounded-2xl bg-white/10 text-center sm:mt-10">
                   {[
-                    ["10,000+", "students guided"],
-                    ["4 hrs", "to first call"],
                     ["1-on-1", "counsellor call"],
+                    ["CAP", "option form, round by round"],
+                    ["Call back", "usually within a day"],
                   ].map(([value, label]) => (
                     <div key={label} className="bg-[#0B1020] px-1.5 py-3 sm:px-3 sm:py-4">
                       <dt className="font-['Montserrat'] text-[14px] font-bold tracking-tight sm:text-lg">

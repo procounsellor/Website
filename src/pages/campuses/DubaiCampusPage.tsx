@@ -11,6 +11,7 @@ import { campusFaqJsonLd, dubaiCampusFaqs, dubaiCampusLead } from "@/lib/campusA
 import { FaqList } from "@/components/campuses/FaqList";
 import { absoluteUrl } from "@/lib/siteUrl.mjs";
 import { trackEvent } from "@/lib/analytics";
+import { UpdatedOn } from "@/components/common/UpdatedOn";
 
 /**
  * /dubai-colleges/<slug>: one of ProCounsel's partner campuses in Dubai. Every
@@ -112,6 +113,7 @@ export default function DubaiCampusPage() {
               </div>
               <h1 className="mt-3 font-[Poppins] text-[26px] font-bold leading-tight md:text-[38px]">{campus.name}</h1>
               <p className="mt-3 max-w-2xl font-[Poppins] text-[15px] leading-relaxed text-[#C3CBDD]">{dubaiCampusLead(campus)}</p>
+              <UpdatedOn iso={campus.checked} label="Facts checked on" className="mt-2 font-[Poppins] text-[13px] text-[#C3CBDD]/80" />
               <div className="mt-2 font-[Poppins] text-[13.5px] text-[#C3CBDD]/80">
                 <MapPin className="-mt-0.5 mr-1 inline h-4 w-4" aria-hidden="true" />
                 {campus.area}, Dubai

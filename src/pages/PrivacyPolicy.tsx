@@ -1,9 +1,19 @@
+import { webPageJsonLd } from "@/lib/webPageSchema";
 import PageSEO from "@/components/SEO/PageSEO";
 
 export default function PrivacyPolicyPage() {
   return (
     <div className="min-h-screen bg-gray-50">
-      <PageSEO title="Privacy Policy | ProCounsel" description="How ProCounsel collects, uses, and protects your personal data across our career counselling and admissions services." canonical="/privacy-policy" />
+      <PageSEO title="Privacy Policy | ProCounsel" description="How ProCounsel collects, uses, and protects your personal data across our career counselling and admissions services." canonical="/privacy-policy"
+        jsonLd={webPageJsonLd({
+          name: "Privacy policy",
+          description: "How ProCounsel collects, uses, and protects your personal data across our career counselling and admissions services.",
+          path: "/privacy-policy",
+          crumbs: [{ name: "Privacy policy" }],
+          // The "Last Updated" date shown on the page.
+          dateModified: "2025-08-20",
+        })}
+      />
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 pt-24 pb-12">
         <div className="max-w-4xl mx-auto bg-white rounded-lg shadow-lg p-8 lg:p-12">
           <div className="text-center mb-12">
@@ -157,7 +167,7 @@ export default function PrivacyPolicyPage() {
               <div className="bg-gray-50 p-6 rounded-lg">
                 <p className="text-gray-700 mb-2"><strong>CatalystAI Technology Private Limited</strong></p>
                 <p className="text-gray-700 mb-2"><strong>Email:</strong> hr@procounsel.co.in</p>
-                <p className="text-gray-700 mb-2"><strong>Website:</strong> www.procounsel.co.in</p>
+                <p className="text-gray-700 mb-2"><strong>Website:</strong> procounsel.co.in</p>
                 <p className="text-gray-700"><strong>Address:</strong> The Address Commercia, Shop No. 427, Near Hinjewadi Bridge, Wakad-411057, Maharashtra, India</p>
               </div>
             </section>

@@ -23,13 +23,13 @@ const GyanDhanBanner = () => {
         <div className="mt-2 md:mt-3.5 flex flex-col gap-1.5 md:gap-3">
           <div className="flex flex-col md:flex-row gap-1.5 md:gap-4">
             <div className="flex flex-row items-center gap-2">
-              <img loading="lazy" decoding="async" src="sparkles.svg" alt="sparkle" className="w-[16px] md:w-[18px] h-[16px] md:h-[18px] text-[#48387C] fill-[#48387C] shrink-0" />
+              <img loading="lazy" decoding="async" src="/sparkles.svg" alt="sparkle" className="w-[16px] md:w-[18px] h-[16px] md:h-[18px] text-[#48387C] fill-[#48387C] shrink-0" />
               <span className="font-poppins font-medium text-[12px] leading-tight md:leading-none text-[#48387C]">
                 Access the right loans
               </span>
             </div>
             <div className="flex flex-row items-center gap-2">
-              <img loading="lazy" decoding="async" src="sparkles.svg" alt="sparkle" className="w-[16px] md:w-[18px] h-[16px] md:h-[18px] text-[#48387C] fill-[#48387C] shrink-0" />
+              <img loading="lazy" decoding="async" src="/sparkles.svg" alt="sparkle" className="w-[16px] md:w-[18px] h-[16px] md:h-[18px] text-[#48387C] fill-[#48387C] shrink-0" />
               <span className="font-poppins font-medium text-[12px] leading-tight md:leading-none text-[#48387C]">
                 Get expert advice
               </span>
@@ -37,7 +37,7 @@ const GyanDhanBanner = () => {
           </div>
           
           <div className="flex flex-row items-center gap-2">
-            <img loading="lazy" decoding="async" src="sparkles.svg" alt="sparkle" className="w-[16px] md:w-[18px] h-[16px] md:h-[18px] text-[#48387C] fill-[#48387C] shrink-0" />
+            <img loading="lazy" decoding="async" src="/sparkles.svg" alt="sparkle" className="w-[16px] md:w-[18px] h-[16px] md:h-[18px] text-[#48387C] fill-[#48387C] shrink-0" />
             <span className="font-poppins font-medium text-[12px] leading-tight md:leading-none text-[#48387C]">
               A supportive network
             </span>

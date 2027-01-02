@@ -11,16 +11,19 @@ import type { LottieRefCurrentProps } from "lottie-react";
 import { IS_PRERENDER } from "@/lib/clientReady";
 import { useAuthStore } from "@/store/AuthStore";
 import { useChatStore } from "@/store/ChatStore";
-import EnquiryPopup from "@/components/Revamp/shared/EnquiryPopup";
-import LoginPromptPopup from "@/components/Revamp/shared/LoginPromptPopup";
 import AppInstallBanner from "@/components/shared/AppInstallBanner";
 import { partnerPromoHiddenOnPhones, partnerPromoMode, partnerPromoPageId } from "@/lib/partnerPromoPages";
+// Not lazy: the strip sits above the page, and loading it late made React
+// re-render it after start-up and push the page down (layout shift).
 import { PartnerPromoStrip } from "@/components/colleges/DubaiPartnerPromo";
 
 // Interaction-gated / conditional heavy components — lazy so they stay out of
 // the main bundle that hydrates on every page load (Chatbot pulls in
 // react-markdown; Lottie is a large animation lib; etc.).
 const Lottie = lazy(() => import("lottie-react"));
+// Both popups show nothing until a timer or a scroll: no reason to load them before the page.
+const EnquiryPopup = lazy(() => import("@/components/Revamp/shared/EnquiryPopup"));
+const LoginPromptPopup = lazy(() => import("@/components/Revamp/shared/LoginPromptPopup"));
 const Chatbot = lazy(() => import("@/components/chatbot/Chatbot"));
 const VoiceChat = lazy(() => import("@/components/chatbot/VoiceChat"));
 const LiveStreamView = lazy(() => import("@/components/live/userView"));
@@ -56,6 +59,13 @@ export default function RevampLayout() {
     const { isStreamActive } = useLiveStreamStore();
     const navigate = useNavigate();
     const location = useLocation();
+    // True until the visitor first moves to another page (see the page wrapper below).
+    const firstPage = useRef(true);
+    const firstPath = useRef(location.pathname);
+    useEffect(() => {
+        if (location.pathname !== firstPath.current) firstPage.current = false;
+    }, [location.pathname]);
+    const onFirstPage = firstPage.current && location.pathname === firstPath.current;
     const [chatbotAnimation, setChatbotAnimation] = useState<object | null>(null);
     const robotRef = useRef<LottieRefCurrentProps | null>(null);
     // Phones: while a form field has focus the on-screen keyboard is up and the
@@ -97,9 +107,12 @@ export default function RevampLayout() {
         location.pathname === '/shipping-exchange';
 
     // The robot animation (chatbot.json + lottie-web, ~85 KB compressed) is
-    // decoration: fetch it once the page has loaded and the browser is idle,
-    // so it never competes with the page itself on a slow phone. Visitors who
-    // ask for reduced motion keep the static icon.
+    // decoration: fetch it only once the visitor first scrolls, taps or types,
+    // and then when the browser is idle. Starting it on a timer after load
+    // still cost a mid-range phone about a second of main-thread work while
+    // the visitor was reading the page (and Lighthouse counted it as blocking
+    // time). Until then the static robot icon shows. Visitors who ask for
+    // reduced motion keep the static icon.
     useEffect(() => {
         let isMounted = true;
         // Never during prerender: the saved HTML must show the static icon the
@@ -108,6 +121,7 @@ export default function RevampLayout() {
         if (window.matchMedia?.('(prefers-reduced-motion: reduce)').matches) return;
         let timer = 0;
         let idleId = 0;
+        const INTERACTIONS = ['scroll', 'pointerdown', 'keydown', 'touchstart'] as const;
         const load = () => {
             fetch("/chatbot.json")
                 .then((response) => response.json())
@@ -118,18 +132,20 @@ export default function RevampLayout() {
                     if (isMounted) setChatbotAnimation(null);
                 });
         };
-        const whenIdle = () => {
+        const stopListening = () => INTERACTIONS.forEach((e) => window.removeEventListener(e, onInteract));
+        function onInteract() {
+            stopListening();
+            // A short pause, so the scroll or tap that started it stays smooth.
             timer = window.setTimeout(() => {
                 if ('requestIdleCallback' in window) idleId = window.requestIdleCallback(load, { timeout: 4000 });
                 else load();
-            }, 2500);
-        };
-        if (document.readyState === 'complete') whenIdle();
-        else window.addEventListener('load', whenIdle, { once: true });
+            }, 800);
+        }
+        INTERACTIONS.forEach((e) => window.addEventListener(e, onInteract, { passive: true }));
 
         return () => {
             isMounted = false;
-            window.removeEventListener('load', whenIdle);
+            stopListening();
             window.clearTimeout(timer);
             if (idleId && 'cancelIdleCallback' in window) window.cancelIdleCallback(idleId);
         };
@@ -318,7 +334,10 @@ export default function RevampLayout() {
         <div className="flex-1">
             <motion.div
                 key={location.pathname}
-                initial={{ opacity: 0, y: 8 }}
+                // The first page is already painted from the saved HTML: fading it in
+                // again after the app loads would hide it and delay the largest paint.
+                // Only pages reached by clicking a link fade in.
+                initial={onFirstPage ? false : { opacity: 0, y: 8 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.28, ease: [0.22, 1, 0.36, 1] }}
             >
@@ -327,8 +346,10 @@ export default function RevampLayout() {
         </div>
         {shouldShowFooter && <SeoFooterLinks />}
         {shouldShowFooter && <Footer />}
-        {!isRestrictedRole && !isFocusedPredictorPage && <EnquiryPopup />}
-        {!isAuthenticated && <LoginPromptPopup />}
+        <Suspense fallback={null}>
+            {!isRestrictedRole && !isFocusedPredictorPage && <EnquiryPopup />}
+            {!isAuthenticated && <LoginPromptPopup />}
+        </Suspense>
 
         <Suspense fallback={null}>
         {isLoginToggle && <LoginCard />}

@@ -1,3 +1,4 @@
+import { realRating } from "@/lib/counsellorRating";
 import { LeadParagraphs } from "@/lib/splitLead";
 import { ORGANIZATION_REF } from "@/lib/organizationSchema";
 import { wholeYearsExperience } from "@/lib/counsellorExperience";
@@ -41,7 +42,7 @@ export default function CounsellingCityPage() {
     const merged = [...byCity, ...byState.filter((c) => !byCity.includes(c))];
     const pool = merged.length > 0 ? merged : counsellors;
     return [...pool]
-      .sort((a, b) => (b.rating || 0) - (a.rating || 0))
+      .sort((a, b) => realRating(b) - realRating(a))
       .slice(0, 6);
   }, [cityData, counsellors]);
 
@@ -232,7 +233,7 @@ function CounsellorCard({ c, href }: { c: AllCounselor; href: string }) {
       className="block text-left rounded-xl border border-gray-100 bg-white hover:border-[#2F43F2]/30 hover:shadow-md transition-all p-4 cursor-pointer"
     >
       <div className="flex items-center gap-3">
-        <img loading="lazy" {...thumbImgProps(img, 56)} alt={name} className="h-14 w-14 rounded-full object-cover border border-gray-100" />
+        <img loading="lazy" {...thumbImgProps(img, 56)} width={56} height={56} alt={name} className="h-14 w-14 rounded-full object-cover border border-gray-100" />
         <div className="min-w-0">
           <p className="font-bold text-gray-800 leading-snug truncate">{name}</p>
           <p className="mt-0.5 flex items-center gap-1 text-xs text-gray-500">
@@ -242,10 +243,10 @@ function CounsellorCard({ c, href }: { c: AllCounselor; href: string }) {
         </div>
       </div>
       <div className="mt-3 flex items-center gap-3 text-xs text-gray-600">
-        {(c.rating || 0) > 0 && (
+        {realRating(c) > 0 && (
           <span className="inline-flex items-center gap-1 font-semibold text-amber-600">
             <Star className="h-3.5 w-3.5 fill-amber-500 text-amber-500" />
-            {(c.rating || 0).toFixed(1)}
+            {realRating(c).toFixed(1)}
           </span>
         )}
         {exp && (
@@ -261,8 +262,11 @@ function CounsellorCard({ c, href }: { c: AllCounselor; href: string }) {
 
 function NearbyCities({ currentSlug, region }: { currentSlug: string; region: string }) {
   const cities = useMemo(() => {
-    const sameRegion = COUNSELLING_CITIES.filter((c) => c.region === region && c.slug !== currentSlug);
-    const others = COUNSELLING_CITIES.filter((c) => c.region !== region && c.slug !== currentSlug);
+    // Guwahati is the only Northeast city: pairing it with the East keeps it
+    // linked from its neighbours' pages (and them from it).
+    const near = region === "East" || region === "Northeast" ? ["East", "Northeast"] : [region];
+    const sameRegion = COUNSELLING_CITIES.filter((c) => near.includes(c.region) && c.slug !== currentSlug);
+    const others = COUNSELLING_CITIES.filter((c) => !near.includes(c.region) && c.slug !== currentSlug);
     return [...sameRegion, ...others].slice(0, 8);
   }, [currentSlug, region]);
 

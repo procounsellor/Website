@@ -1,6 +1,6 @@
 import { useRef, useState } from 'react';
 import {  useParams } from 'react-router-dom';
-import {  MapPin, Users, Link2, Phone, AlertTriangle } from 'lucide-react';
+import { MapPin, Link2, Phone, AlertTriangle } from 'lucide-react';
 import { Radar, RadarChart, PolarAngleAxis, PolarGrid, ResponsiveContainer, Tooltip } from 'recharts';
 import { FaInstagram, FaLinkedin, FaStar,} from 'react-icons/fa6';
 import { FaCheckCircle } from 'react-icons/fa';
@@ -516,12 +516,6 @@ export default function ProBuddyProfilePage() {
                                                     </p>
                                                 </div>
                                                 <div className="flex items-center gap-[4px]">
-                                                    <Users className="w-[20px] h-[20px] text-[#6b7280]" />
-                                                    <p className="font-medium text-[#6b7280] text-[14px] tracking-[0.28px]">
-                                                        850+ students helped
-                                                    </p>
-                                                </div>
-                                                <div className="flex items-center gap-[4px]">
                                                     <MapPin className="w-[20px] h-[20px] text-[#6b7280]" />
                                                     <p className="font-medium text-[#6b7280] text-[14px] tracking-[0.28px]">
                                                         {probuddy.city+", "+probuddy.state}
@@ -544,12 +538,6 @@ export default function ProBuddyProfilePage() {
 
                                 {/* Mobile Stats (Group 1410128149 style) */}
                                 <div className="absolute left-0 top-[70px] flex flex-col gap-[4px] md:hidden">
-                                    <div className="flex items-center gap-[4px]">
-                                        <Users className="w-[15px] h-[15px] text-[#6b7280]" />
-                                        <p className="text-[#6b7280] text-[12px] font-normal leading-[18px] tracking-[0.02em]">
-                                            850+ students helped
-                                        </p>
-                                    </div>
                                     <div className="flex items-center gap-[4px]">
                                         <MapPin className="w-[15px] h-[15px] text-[#6b7280]" />
                                         <p className="text-[#6b7280] text-[12px] font-normal leading-[18px] tracking-[0.02em]">

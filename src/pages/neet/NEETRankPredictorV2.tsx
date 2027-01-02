@@ -29,6 +29,27 @@ import PredictorLeadPrompt from "@/components/predictors/PredictorLeadPrompt";
 import WhatsAppShare from "@/components/predictors/WhatsAppShare";
 import { formatShareNumber } from "@/lib/predictorShare";
 import AdSenseUnit from "@/components/ads/AdSenseUnit";
+import { FaqSection, faqPageJsonLd, type FaqItem } from "@/components/common/FaqSection";
+/** The page's own explanation, as questions; the figures are the tool's (2025 data, marks out of 720). */
+const FAQS: FaqItem[] = [
+  {
+    q: "How does the NEET rank predictor work?",
+    a: "It maps your NEET score against historical marks-versus-rank data published by the NTA. It accounts for the number of test takers and difficulty trends to estimate your expected All India Rank along with a realistic range.",
+  },
+  {
+    q: "Which year's NEET data does it use?",
+    a: "NEET 2025 marks-versus-rank data. Enter your marks out of 720.",
+  },
+  {
+    q: "How accurate is the predicted NEET rank?",
+    a: "Predictions are based on previous-year trends and are intended for guidance only, which is why a likely range is shown with the estimate. Your actual rank depends on this year's total candidates, paper difficulty, and normalization by the NTA.",
+  },
+  {
+    q: "Do I need to log in to see my rank?",
+    a: "Yes. The rank estimate needs a free login with your mobile number. From the result you can go on to check which MBBS colleges fit your rank.",
+  },
+];
+
 
 const ACCENT = "#059669";
 
@@ -89,15 +110,15 @@ export default function NEETRankPredictorV2() {
   return (
     <>
       <PageSEO
-        title="NEET Rank Predictor 2027 – Predict Your NEET UG Rank from Marks"
+        title="NEET Rank Predictor 2027: Your NEET UG Rank from Marks"
         description="Free NEET Rank Predictor: estimate your NEET UG All India Rank from your expected marks, built on real 2025 marks-vs-rank cutoff data. Then check the MBBS colleges you can get."
         canonical="/neet-rank-predictor"
-        jsonLd={webPageJsonLd({
+        jsonLd={[...webPageJsonLd({
           name: "NEET rank predictor",
           description: "Estimate your NEET UG All India Rank from your expected marks, using 2025 marks-vs-rank data, then check the MBBS colleges you can get.",
           path: "/neet-rank-predictor",
           crumbs: [{ name: "Predictors", path: "/predictors" }, { name: "NEET rank predictor" }],
-        })}
+        }), faqPageJsonLd(FAQS)]}
         keywords="NEET rank predictor, NEET 2027 rank, NEET marks vs rank, NEET UG rank calculator, NEET AIR predictor"
       />
 
@@ -127,8 +148,8 @@ export default function NEETRankPredictorV2() {
               NEET Rank Predictor
             </h1>
             <p className="mt-3 text-emerald-50/90 text-sm md:text-base max-w-2xl mx-auto lg:mx-0">
-              Enter your expected NEET score and get an accurate All India Rank estimate,
-              modelled on lakhs of past aspirants and verified NEET cutoff trends.
+              Your NEET score gives an estimated All India Rank range, worked out from NEET 2025
+              marks-versus-rank data. Enter your expected score to see yours.
             </p>
             </div>
             {/* Desktop only: phones get the card after the tool, so the form is on the first screen. */}
@@ -266,27 +287,7 @@ export default function NEETRankPredictorV2() {
             <PredictorApplyCard exam="neet" page="neet_rank_predictor" />
           </div>
 
-          <section className="mt-10 bg-white rounded-2xl border border-emerald-100 p-6 sm:p-8">
-            <h2 className="text-xl font-bold mb-5 text-gray-800">About the NEET Rank Predictor</h2>
-            <div className="grid md:grid-cols-2 gap-7 text-sm text-gray-600 leading-relaxed">
-              <div>
-                <h3 className="font-bold text-gray-800 mb-2">How does it work?</h3>
-                <p>
-                  Our predictor maps your NEET score against historical marks-versus-rank data
-                  published by the NTA. It accounts for the number of test takers and difficulty
-                  trends to estimate your expected All India Rank along with a realistic range.
-                </p>
-              </div>
-              <div>
-                <h3 className="font-bold text-gray-800 mb-2">Disclaimer</h3>
-                <p>
-                  Predictions are based on previous-year trends and are intended for guidance only.
-                  Your actual rank depends on this year's total candidates, paper difficulty, and
-                  normalization by the NTA.
-                </p>
-              </div>
-            </div>
-          </section>
+          <FaqSection faqs={FAQS} title="About the NEET rank predictor" className="mt-10" />
         </div>
 
         <AdSenseUnit />

@@ -44,6 +44,8 @@ import {
   type Faq,
   type HowToStep,
 } from "@/lib/mbaPublic";
+import { RESULT_DECLARED_ON } from "@/lib/catSeason";
+import { formatDay as formatResultDay } from "@/lib/engMedColleges";
 import { MBA_PATHS, iimCallPredictorPath, shortlistingPath } from "@/lib/mbaRoutes.mjs";
 import { absoluteUrl } from "@/lib/siteUrl.mjs";
 import {
@@ -117,7 +119,9 @@ const FAQS: Faq[] = [
   },
   {
     q: "When will IIM interview calls come?",
-    a: `After the CAT 2026 result, which the CAT bulletin says is ${RESULT_DATE?.value ?? "expected in early January 2027"}. Each IIM then publishes its own shortlist; the dates are in its admission policy.`,
+    a: RESULT_DECLARED_ON
+      ? `The CAT 2026 result was declared on ${formatResultDay(RESULT_DECLARED_ON)}. Each IIM now publishes its own shortlist; the dates are in its admission policy.`
+      : `After the CAT 2026 result, which the CAT bulletin says is ${RESULT_DATE?.value ?? "expected in early January 2027"}. Each IIM then publishes its own shortlist; the dates are in its admission policy.`,
   },
   {
     q: "Do I need to log in, and do you store my marks?",
@@ -193,11 +197,10 @@ export default function IimCallPredictor() {
           title="IIM Call Predictor: Your Composite Score at Every IIM"
           answer={
             <p>
-              Enter your CAT percentiles, category, academics and work experience. For each of the {COUNT} IIMs you see
-              whether you clear its official minimum percentiles
+              For each of the {COUNT} IIMs, this shows whether your CAT percentiles clear its official minimum percentiles
               {/* Phones: straight to the tool. The note under this line and "How is the estimate worked out?" say the rest. */}
               <span className="hidden md:inline"> (and if not, on which section)</span>, and your composite score under the
-              shortlisting formula in its own admission policy.
+              shortlisting formula in its own admission policy. Enter your percentiles, category, academics and work experience.
               <span className="hidden md:inline">
                 {" "}
                 It is an estimate: IIMs do not publish the composite at which calls stop.

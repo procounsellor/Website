@@ -2,14 +2,35 @@ import { ORGANIZATION_REF } from "@/lib/organizationSchema";
 import { Link, useNavigate } from "react-router-dom";
 import { MapPin, ArrowRight, Users, Stethoscope, GraduationCap } from "lucide-react";
 import PageSEO from "@/components/SEO/PageSEO";
-import SeoArticle from "@/components/SEO/SeoArticle";
+import SeoArticle, { type SeoFaqItem } from "@/components/SEO/SeoArticle";
 import { COUNSELLING_CITIES, CITY_CONTENT_UPDATED } from "@/lib/counsellingCities";
 import { COUNSELLING_CATEGORIES } from "@/lib/counsellingCategories";
 import { absoluteUrl } from "@/lib/siteUrl.mjs";
+import { UpdatedOn } from "@/components/common/UpdatedOn";
+import { faqPageJsonLd } from "@/components/common/FaqSection";
 
 const ACCENT = "#2F43F2";
 
 const REGION_ORDER = ["North", "South", "West", "East", "Central", "Northeast"] as const;
+
+/** Shown in the guide below and sent as FAQPage schema, from one list so they always match. */
+const HUB_FAQS: SeoFaqItem[] = [
+  {
+    question: "How do I find college admission counselling near me in India?",
+    answer:
+      "Pick your city above to see verified counsellors serving your area, or browse all counsellors. Because ProCounsel works online, you can also connect with the best counsellors anywhere in India, regardless of your city.",
+  },
+  {
+    question: "What does a college admission counsellor actually help with?",
+    answer:
+      "College shortlisting based on your marks and goals, entrance-exam strategy, understanding cut-offs and quotas, choice-filling order, counselling rounds, document verification, and course/career direction — plus study-abroad planning if that's your path.",
+  },
+  {
+    question: "Is online counselling as effective as meeting in person?",
+    answer:
+      "Yes. Online counselling gives you access to experienced counsellors and college seniors regardless of location, using the same one-on-one sessions and assessments, with far more flexibility around school and coaching.",
+  },
+];
 
 export default function CounsellingHub() {
   const navigate = useNavigate();
@@ -48,6 +69,7 @@ export default function CounsellingHub() {
         { "@type": "ListItem", position: 2, name: "Counselling", item: absoluteUrl("/counselling") },
       ],
     },
+    faqPageJsonLd(HUB_FAQS.map((f) => ({ q: f.question, a: f.answer }))),
   ];
 
   return (
@@ -81,6 +103,7 @@ export default function CounsellingHub() {
               seniors — for college shortlisting, entrance exams, counselling rounds, course
               selection and studying abroad. Pick your city to find counsellors near you.
             </p>
+            <UpdatedOn iso={CITY_CONTENT_UPDATED} className="mt-3 text-xs md:text-sm text-gray-400" />
             <div className="mt-7 flex flex-wrap justify-center gap-3">
               <button
                 type="button"
@@ -207,23 +230,7 @@ export default function CounsellingHub() {
               ],
             },
           ]}
-          faqs={[
-            {
-              question: "How do I find college admission counselling near me in India?",
-              answer:
-                "Pick your city above to see verified counsellors serving your area, or browse all counsellors. Because ProCounsel works online, you can also connect with the best counsellors anywhere in India, regardless of your city.",
-            },
-            {
-              question: "What does a college admission counsellor actually help with?",
-              answer:
-                "College shortlisting based on your marks and goals, entrance-exam strategy, understanding cut-offs and quotas, choice-filling order, counselling rounds, document verification, and course/career direction — plus study-abroad planning if that's your path.",
-            },
-            {
-              question: "Is online counselling as effective as meeting in person?",
-              answer:
-                "Yes. Online counselling gives you access to experienced counsellors and college seniors regardless of location, using the same one-on-one sessions and assessments, with far more flexibility around school and coaching.",
-            },
-          ]}
+          faqs={HUB_FAQS}
           accent={ACCENT}
         />
       </div>

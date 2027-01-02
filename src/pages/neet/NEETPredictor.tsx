@@ -41,6 +41,7 @@ import {
   type NEETTargetType,
 } from "@/api/neetCounselling";
 import { absoluteUrl } from "@/lib/siteUrl.mjs";
+import { FaqSection, faqPageJsonLd, type FaqItem } from "@/components/common/FaqSection";
 
 /**
  * NEET predictor — /neet-college-predictor
@@ -76,6 +77,26 @@ const DIRECTORY_LIMIT = 300;
 const ALL_INDIA = "__all_india__";
 const SHELL_MAX = "max-w-6xl";
 const SHELL = `mx-auto w-full ${SHELL_MAX} px-5 sm:px-6 lg:px-10`;
+
+/** Answered from what the tool does and says on this page; no new figures. */
+const FAQS: FaqItem[] = [
+  {
+    q: "How does the NEET college predictor work?",
+    a: "Enter your NEET All India Rank (or your score, if you do not have a rank yet), your domicile state, category and the type of college you want. The predictor checks them against previous-year round-wise closing ranks compiled from public counselling sources and lists the MBBS and BDS colleges you can realistically target.",
+  },
+  {
+    q: "Should I enter my NEET rank or my score?",
+    a: "Your rank, if you have it: it is far more accurate than a score. The score is used only when the rank field is left blank.",
+  },
+  {
+    q: "How accurate is the NEET college prediction?",
+    a: "It is indicative only. Actual allotment depends on the counselling authority, the seat matrix and the current year's candidate pool, so verify every figure against the official counselling authority before acting on it.",
+  },
+  {
+    q: "Can I see every medical college in my state?",
+    a: "Yes. The Colleges by state tab lists every MBBS and BDS college in a state, or in all of India if you leave the state blank, with seats, fees and round-wise closing ranks. Downloading the list as a PDF needs a free login.",
+  },
+];
 
 export default function NEETPredictor() {
   const { isAuthenticated, toggleLogin } = useAuthStore();
@@ -382,12 +403,13 @@ export default function NEETPredictor() {
         },
       ],
     },
+    faqPageJsonLd(FAQS),
   ];
 
   return (
     <>
       <PageSEO
-        title="NEET College Predictor 2027 — Medical Colleges by Rank & State | ProCounsel"
+        title="NEET College Predictor 2027: MBBS Colleges by Rank & State"
         description="Predict the MBBS colleges you can get with your NEET rank or score, and browse every medical college state by state with cutoffs, seats and fees."
         canonical="/neet-college-predictor"
         keywords="neet college predictor, neet rank predictor, mbbs college predictor, neet counselling, medical colleges by state, neet cutoff"
@@ -842,6 +864,7 @@ export default function NEETPredictor() {
           <AdSenseUnit className={SHELL_MAX} />
           <CounsellingCTA accent={ACCENT} exam="NEET" containerClass={SHELL_MAX} />
         </div>
+        <FaqSection faqs={FAQS} className={`${SHELL} mt-12`} />
         <OtherPredictors
           currentPath="/neet-college-predictor"
           accent={ACCENT}

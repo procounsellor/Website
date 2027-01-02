@@ -82,7 +82,7 @@ export const IIT_INSTITUTES = Object.freeze([
 ]);
 
 /** IIT pages with official JoSAA ranks in the generated data: indexed and in the sitemap. */
-export const IIT_SLUGS_WITH_CUTOFFS = Object.freeze([]);
+export const IIT_SLUGS_WITH_CUTOFFS = Object.freeze(IIT_INSTITUTES.map((c) => c.slug));
 
 /**
  * AIIMS institutes with MBBS seats in MCC's NEET UG 2026 round results.

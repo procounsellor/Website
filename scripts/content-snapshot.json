@@ -9,7 +9,7 @@
       "establishedYear": "1887",
       "accreditation": "AICTE, NBA, NAAC",
       "collegeType": "Govt",
-      "popularityCount": 1197,
+      "popularityCount": 1257,
       "coursesOffered": [
         {
           "courseId": "ENGINEERING",
@@ -46,7 +46,7 @@
       "establishedYear": "1999",
       "accreditation": "NAAC, AICTE",
       "collegeType": "Pvt",
-      "popularityCount": 985,
+      "popularityCount": 1057,
       "coursesOffered": [
         {
           "courseId": "MANAGEMENT",
@@ -84,14 +84,14 @@
     },
     {
       "collegeId": "CEP_PUNE",
-      "collegeName": "College of Engineering Pune",
+      "collegeName": "COEP Technological University",
       "collegesLocationCity": "Pune",
       "collegesLocationState": "Maharashtra",
       "logoUrl": "https://storage.googleapis.com/procounsellor-71824.firebasestorage.app/college/CEP_PUNE/logo/CEP_PUNE_logo_20250829_102026_coep.png",
       "establishedYear": "1854",
       "accreditation": "AICTE, NBA, NAAC, UGC",
       "collegeType": "Govt",
-      "popularityCount": 890,
+      "popularityCount": 945,
       "coursesOffered": [
         {
           "courseId": "ENGINEERING",
@@ -123,7 +123,7 @@
       "establishedYear": "1994",
       "accreditation": "NAAC (A+), NBA, AICTE",
       "collegeType": "Pvt",
-      "popularityCount": 482,
+      "popularityCount": 553,
       "coursesOffered": [
         {
           "courseId": "ENGINEERING",
@@ -143,7 +143,7 @@
       "establishedYear": "1983",
       "accreditation": "NAAC (A), NBA, AICTE",
       "collegeType": "Pvt",
-      "popularityCount": 475,
+      "popularityCount": 524,
       "coursesOffered": [
         {
           "courseId": "ENGINEERING",
@@ -184,7 +184,7 @@
       "establishedYear": "1981",
       "accreditation": "AACSB, AMBA, EQUIS",
       "collegeType": "Pvt",
-      "popularityCount": 474,
+      "popularityCount": 520,
       "coursesOffered": [
         {
           "courseId": "MANAGEMENT",
@@ -225,7 +225,7 @@
       "establishedYear": "1960",
       "accreditation": "AICTE, UGC, NBA, NIRF",
       "collegeType": "Govt",
-      "popularityCount": 442,
+      "popularityCount": 492,
       "coursesOffered": [
         {
           "courseId": "ENGINEERING",
@@ -262,7 +262,7 @@
       "establishedYear": "2021",
       "accreditation": "AICTE, NAAC, NBA",
       "collegeType": "Pvt",
-      "popularityCount": 431,
+      "popularityCount": 485,
       "coursesOffered": [
         {
           "courseId": "MANAGEMENT",
@@ -295,7 +295,7 @@
       "establishedYear": "2005",
       "accreditation": "AICTE, NAAC, NBA",
       "collegeType": "Pvt",
-      "popularityCount": 419,
+      "popularityCount": 474,
       "coursesOffered": [
         {
           "courseId": "ENGINEERING",
@@ -332,7 +332,7 @@
       "establishedYear": "2006",
       "accreditation": "NAAC (A+), AICTE",
       "collegeType": "Pvt",
-      "popularityCount": 398,
+      "popularityCount": 448,
       "coursesOffered": [
         {
           "courseId": "ENGINEERING",
@@ -365,6 +365,103 @@
       ]
     },
     {
+      "collegeId": "AIT_PUNE",
+      "collegeName": "Army Institute of Technology",
+      "collegesLocationCity": "Pune",
+      "collegesLocationState": "Maharashtra",
+      "logoUrl": "https://storage.googleapis.com/procounsellor-71824.firebasestorage.app/college/AIT_PUNE/logo/AIT_PUNE_logo_20250829_134130_army_institute_of_technology_ait_pune_logo.jpeg",
+      "establishedYear": "1994",
+      "accreditation": "AICTE, NAAC, NBA",
+      "collegeType": "Pvt",
+      "popularityCount": 423,
+      "coursesOffered": [
+        {
+          "courseId": "ENGINEERING",
+          "courseName": "Engineering",
+          "courseLevel": "UG",
+          "duration": "4 Years",
+          "examsAccepted": [
+            {
+              "examId": "JEE_MAIN",
+              "examName": "JEE Main"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "collegeId": "CCEFW_PUNE",
+      "collegeName": "Cummins College of Engineering for Women",
+      "collegesLocationCity": "Pune",
+      "collegesLocationState": "Maharashtra",
+      "logoUrl": "https://storage.googleapis.com/procounsellor-71824.firebasestorage.app/college/CCEFW_PUNE/logo/CCEFW_PUNE_logo_20250830_112714_logo.jpeg",
+      "establishedYear": "1991",
+      "accreditation": "NAAC (A), NBA, AICTE",
+      "collegeType": "Pvt",
+      "popularityCount": 423,
+      "coursesOffered": [
+        {
+          "courseId": "ENGINEERING",
+          "courseName": "Engineering",
+          "courseLevel": "UG",
+          "duration": "4 Years",
+          "examsAccepted": [
+            {
+              "examId": "JEE_MAIN",
+              "examName": "JEE Main"
+            },
+            {
+              "examId": "MHT_CET",
+              "examName": "MHT CET"
+            }
+          ]
+        },
+        {
+          "courseId": "MTECH",
+          "courseName": "Mtech",
+          "courseLevel": "PG",
+          "duration": "2 Years",
+          "examsAccepted": []
+        }
+      ]
+    },
+    {
+      "collegeId": "GRCE_NAGPUR",
+      "collegeName": "G.H. Raisoni College of Engineering",
+      "collegesLocationCity": "Nagpur",
+      "collegesLocationState": "Maharashtra",
+      "logoUrl": "https://storage.googleapis.com/procounsellor-71824.firebasestorage.app/college/GRCE_NAGPUR/logo/GRCE_NAGPUR_logo_20250830_102714_ghrce-logo-white.png",
+      "establishedYear": "1996",
+      "accreditation": "NBA, NAAC (A+), AICTE",
+      "collegeType": "Pvt",
+      "popularityCount": 423,
+      "coursesOffered": [
+        {
+          "courseId": "ENGINEERING",
+          "courseName": "Engineering",
+          "courseLevel": "UG",
+          "duration": "4 Years",
+          "examsAccepted": [
+            {
+              "examId": "JEE_MAIN",
+              "examName": "JEE Main"
+            },
+            {
+              "examId": "MHT_CET",
+              "examName": "MHT CET"
+            }
+          ]
+        },
+        {
+          "courseId": "MTECH",
+          "courseName": "Mtech",
+          "courseLevel": "PG",
+          "duration": "2 Years",
+          "examsAccepted": []
+        }
+      ]
+    },
+    {
       "collegeId": "WIMDR_MUMBAI",
       "collegeName": "Welingkar Institute of Management Development & Research",
       "collegesLocationCity": "Mumbai",
@@ -373,7 +470,7 @@
       "establishedYear": "1977",
       "accreditation": "NBA, NAAC, AACSB (Membership), AICTE",
       "collegeType": "Pvt",
-      "popularityCount": 377,
+      "popularityCount": 423,
       "coursesOffered": [
         {
           "courseId": "MANAGEMENT",
@@ -410,67 +507,6 @@
       ]
     },
     {
-      "collegeId": "CCEFW_PUNE",
-      "collegeName": "Cummins College of Engineering for Women",
-      "collegesLocationCity": "Pune",
-      "collegesLocationState": "Maharashtra",
-      "logoUrl": "https://storage.googleapis.com/procounsellor-71824.firebasestorage.app/college/CCEFW_PUNE/logo/CCEFW_PUNE_logo_20250830_112714_logo.jpeg",
-      "establishedYear": "1991",
-      "accreditation": "NAAC (A), NBA, AICTE",
-      "collegeType": "Pvt",
-      "popularityCount": 372,
-      "coursesOffered": [
-        {
-          "courseId": "ENGINEERING",
-          "courseName": "Engineering",
-          "courseLevel": "UG",
-          "duration": "4 Years",
-          "examsAccepted": [
-            {
-              "examId": "JEE_MAIN",
-              "examName": "JEE Main"
-            },
-            {
-              "examId": "MHT_CET",
-              "examName": "MHT CET"
-            }
-          ]
-        },
-        {
-          "courseId": "MTECH",
-          "courseName": "Mtech",
-          "courseLevel": "PG",
-          "duration": "2 Years",
-          "examsAccepted": []
-        }
-      ]
-    },
-    {
-      "collegeId": "AIT_PUNE",
-      "collegeName": "Army Institute of Technology",
-      "collegesLocationCity": "Pune",
-      "collegesLocationState": "Maharashtra",
-      "logoUrl": "https://storage.googleapis.com/procounsellor-71824.firebasestorage.app/college/AIT_PUNE/logo/AIT_PUNE_logo_20250829_134130_army_institute_of_technology_ait_pune_logo.jpeg",
-      "establishedYear": "1994",
-      "accreditation": "AICTE, NAAC, NBA",
-      "collegeType": "Pvt",
-      "popularityCount": 370,
-      "coursesOffered": [
-        {
-          "courseId": "ENGINEERING",
-          "courseName": "Engineering",
-          "courseLevel": "UG",
-          "duration": "4 Years",
-          "examsAccepted": [
-            {
-              "examId": "JEE_MAIN",
-              "examName": "JEE Main"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "collegeId": "JBIMS_MUMBAI",
       "collegeName": "Jamnalal Bajaj Institute of Management Studies",
       "collegesLocationCity": "Mumbai",
@@ -479,7 +515,7 @@
       "establishedYear": "1965",
       "accreditation": "AICTE, NAAC",
       "collegeType": "Govt",
-      "popularityCount": 367,
+      "popularityCount": 413,
       "coursesOffered": [
         {
           "courseId": "MANAGEMENT",
@@ -512,42 +548,6 @@
       ]
     },
     {
-      "collegeId": "GRCE_NAGPUR",
-      "collegeName": "G.H. Raisoni College of Engineering",
-      "collegesLocationCity": "Nagpur",
-      "collegesLocationState": "Maharashtra",
-      "logoUrl": "https://storage.googleapis.com/procounsellor-71824.firebasestorage.app/college/GRCE_NAGPUR/logo/GRCE_NAGPUR_logo_20250830_102714_ghrce-logo-white.png",
-      "establishedYear": "1996",
-      "accreditation": "NBA, NAAC (A+), AICTE",
-      "collegeType": "Pvt",
-      "popularityCount": 366,
-      "coursesOffered": [
-        {
-          "courseId": "ENGINEERING",
-          "courseName": "Engineering",
-          "courseLevel": "UG",
-          "duration": "4 Years",
-          "examsAccepted": [
-            {
-              "examId": "JEE_MAIN",
-              "examName": "JEE Main"
-            },
-            {
-              "examId": "MHT_CET",
-              "examName": "MHT CET"
-            }
-          ]
-        },
-        {
-          "courseId": "MTECH",
-          "courseName": "Mtech",
-          "courseLevel": "PG",
-          "duration": "2 Years",
-          "examsAccepted": []
-        }
-      ]
-    },
-    {
       "collegeId": "IIM_PUNE",
       "collegeName": "Indira Institute of Management",
       "collegesLocationCity": "Pune",
@@ -556,7 +556,7 @@
       "establishedYear": "1994",
       "accreditation": "NA",
       "collegeType": "Pvt",
-      "popularityCount": 364,
+      "popularityCount": 411,
       "coursesOffered": [
         {
           "courseId": "MANAGEMENT",
@@ -601,7 +601,7 @@
       "establishedYear": "1978",
       "accreditation": "NAAC, NBA, AICTE",
       "collegeType": "Pvt",
-      "popularityCount": 357,
+      "popularityCount": 403,
       "coursesOffered": [
         {
           "courseId": "MANAGEMENT",
@@ -626,7 +626,7 @@
       "establishedYear": "1995",
       "accreditation": "AMBA, AACSB, NBA",
       "collegeType": "Govt",
-      "popularityCount": 353,
+      "popularityCount": 399,
       "coursesOffered": [
         {
           "courseId": "MANAGEMENT",
@@ -643,31 +643,6 @@
       ]
     },
     {
-      "collegeId": "NMIMS_MUMBAI",
-      "collegeName": "Narsee Monjee Institute of Management Studies",
-      "collegesLocationCity": "Navi Mumbai",
-      "collegesLocationState": "Maharashtra",
-      "logoUrl": "https://storage.googleapis.com/procounsellor-71824.firebasestorage.app/college/NMIMS_MUMBAI/logo/NMIMS_MUMBAI_logo_20250828_125251_Narsee%20Monjee%20Institute%20of%20Management%20Studies%20logo.jpg",
-      "establishedYear": "2017",
-      "accreditation": "AICTE, NBA",
-      "collegeType": "Pvt",
-      "popularityCount": 340,
-      "coursesOffered": [
-        {
-          "courseId": "MANAGEMENT",
-          "courseName": "Management",
-          "courseLevel": "PG",
-          "duration": "2 Years",
-          "examsAccepted": [
-            {
-              "examId": "NMAT",
-              "examName": "NMAT"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "collegeId": "DMS_PUNE",
       "collegeName": "Department of Management Sciences (PUMBA)",
       "collegesLocationCity": "Pune",
@@ -676,7 +651,7 @@
       "establishedYear": "1971",
       "accreditation": "AICTE, NAAC, UGC, NBA",
       "collegeType": "Govt",
-      "popularityCount": 335,
+      "popularityCount": 386,
       "coursesOffered": [
         {
           "courseId": "MANAGEMENT",
@@ -701,6 +676,31 @@
       ]
     },
     {
+      "collegeId": "NMIMS_MUMBAI",
+      "collegeName": "Narsee Monjee Institute of Management Studies",
+      "collegesLocationCity": "Navi Mumbai",
+      "collegesLocationState": "Maharashtra",
+      "logoUrl": "https://storage.googleapis.com/procounsellor-71824.firebasestorage.app/college/NMIMS_MUMBAI/logo/NMIMS_MUMBAI_logo_20250828_125251_Narsee%20Monjee%20Institute%20of%20Management%20Studies%20logo.jpg",
+      "establishedYear": "2017",
+      "accreditation": "AICTE, NBA",
+      "collegeType": "Pvt",
+      "popularityCount": 386,
+      "coursesOffered": [
+        {
+          "courseId": "MANAGEMENT",
+          "courseName": "Management",
+          "courseLevel": "PG",
+          "duration": "2 Years",
+          "examsAccepted": [
+            {
+              "examId": "NMAT",
+              "examName": "NMAT"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "collegeId": "MUICT_MUMBAI",
       "collegeName": "Institute of Chemical Technology",
       "collegesLocationCity": "Mumbai",
@@ -709,7 +709,7 @@
       "establishedYear": "1933",
       "accreditation": "UGC, AICTE, NBA, NAAC",
       "collegeType": "Govt",
-      "popularityCount": 335,
+      "popularityCount": 385,
       "coursesOffered": [
         {
           "courseId": "ENGINEERING",
@@ -750,7 +750,7 @@
       "establishedYear": "1993",
       "accreditation": "NAAC, NBA, AICTE",
       "collegeType": "Pvt",
-      "popularityCount": 335,
+      "popularityCount": 381,
       "coursesOffered": [
         {
           "courseId": "MANAGEMENT",
@@ -775,7 +775,7 @@
       "establishedYear": "1963",
       "accreditation": "NAAC, AICTE",
       "collegeType": "Govt",
-      "popularityCount": 331,
+      "popularityCount": 377,
       "coursesOffered": [
         {
           "courseId": "MANAGEMENT",
@@ -800,7 +800,7 @@
       "establishedYear": "1981",
       "accreditation": "NBA, NAAC, AACSB (Member), AICTE",
       "collegeType": "Pvt",
-      "popularityCount": 331,
+      "popularityCount": 377,
       "coursesOffered": [
         {
           "courseId": "MANAGEMENT",
@@ -833,31 +833,6 @@
       ]
     },
     {
-      "collegeId": "TISS_MUMBAI",
-      "collegeName": "Tata Institute of Social Sciences",
-      "collegesLocationCity": "Mumbai",
-      "collegesLocationState": "Maharashtra",
-      "logoUrl": "https://storage.googleapis.com/procounsellor-71824.firebasestorage.app/college/TISS_MUMBAI/logo/TISS_MUMBAI_logo_20250828_112403_Tata%20Institute%20of%20Social%20Sciences%20logo.png",
-      "establishedYear": "1936",
-      "accreditation": "NAAC, UGC",
-      "collegeType": "Deemed",
-      "popularityCount": 329,
-      "coursesOffered": [
-        {
-          "courseId": "MANAGEMENT",
-          "courseName": "Management",
-          "courseLevel": "PG",
-          "duration": "2 Years",
-          "examsAccepted": [
-            {
-              "examId": "TISSNET_MBA",
-              "examName": "TISS NET – MBA"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "collegeId": "ISBM_PUNE",
       "collegeName": "International School of Business & Media",
       "collegesLocationCity": "Pune",
@@ -866,7 +841,7 @@
       "establishedYear": "2000",
       "accreditation": "AICTE",
       "collegeType": "Pvt",
-      "popularityCount": 326,
+      "popularityCount": 376,
       "coursesOffered": [
         {
           "courseId": "MANAGEMENT",
@@ -897,6 +872,31 @@
             {
               "examId": "GMAT",
               "examName": "GMAT"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "collegeId": "TISS_MUMBAI",
+      "collegeName": "Tata Institute of Social Sciences",
+      "collegesLocationCity": "Mumbai",
+      "collegesLocationState": "Maharashtra",
+      "logoUrl": "https://storage.googleapis.com/procounsellor-71824.firebasestorage.app/college/TISS_MUMBAI/logo/TISS_MUMBAI_logo_20250828_112403_Tata%20Institute%20of%20Social%20Sciences%20logo.png",
+      "establishedYear": "1936",
+      "accreditation": "NAAC, UGC",
+      "collegeType": "Deemed",
+      "popularityCount": 375,
+      "coursesOffered": [
+        {
+          "courseId": "MANAGEMENT",
+          "courseName": "Management",
+          "courseLevel": "PG",
+          "duration": "2 Years",
+          "examsAccepted": [
+            {
+              "examId": "TISSNET_MBA",
+              "examName": "TISS NET – MBA"
             }
           ]
         }
@@ -1698,7 +1698,7 @@
       "description": "As an Education Counsellor, I help students make confident and informed decisions about their academic and career paths. I take the time to understand each student’s interests, strengths, and goals, and guide them toward courses, colleges, and careers that truly fit their potential. My approach combines up-to-date knowledge of educational trends, entrance exams, and admission processes with a deep commitment to mentorship. I believe counselling is not just about giving advice — it’s about empowering students to discover their path with clarity, purpose, and confidence.",
       "ratePerYear": 999,
       "plusAmount": 999,
-      "proAmount": 25000,
+      "proAmount": 50000,
       "eliteAmount": 100000
     },
     {
@@ -2545,7 +2545,7 @@
       "numberOfRatings": 0,
       "photoUrl": "",
       "organisationName": "KM Institute",
-      "description": "Dr. Sandesh Ajay Bhagat\n​Medical Educator & Competitive Exam Specialist\n📍 Shop No 6, Jai Plaza, Dahanu | 📞 7391866727 | ✉️ sandeshbhagat2000@gmail.com\n​Professional Summary\n​Accomplished Medical Educator with 3 years of experience in clinical instruction and entrance exam coaching. Currently associated with KM Paramedical Institute, I specialize in high-stakes academic preparation for medical and engineering aspirants.\n​My expertise spans professional paramedical subjects like Pharmacology and Zoology, as well as rigorous coaching for NEET, MHT-CET, and JEE. I employ a result-oriented teaching methodology, limiting intake to 10 students per month to ensure personalized mentorship, conceptual depth, and intensive practice required for national-level competitive exams.\n​Educational & Coaching Expertise\n​NEET & MHT-CET Specialist: Comrehensive Biology coaching focusing on NCERT mastery, high-weightage topics (Genetics, Human Physiology, Ecology), and MCQ-solving techniques.\n​Paramedical Instruction: Expert teaching in Zoology and Pharmacology, bridging the gap between theory and medical application.\n​Strategic Mentorship: Dedicated focus on small batches to track individual progress and improve exam performance.\n​Current Affiliation & Experience\n​Medical Educator | KM Paramedical Institute Dahanu, Maharashtra * Duration: 3 Years\n​Key Responsibilities: Curriculum development for paramedical students and specialized coaching for competitive exams (NEET/CET).",
+      "description": "Dr. Sandesh Ajay Bhagat\n​Medical Educator & Competitive Exam Specialist\n📍 Shop No 6, Jai Plaza, Dahanu\n​Professional Summary\n​Accomplished Medical Educator with 3 years of experience in clinical instruction and entrance exam coaching. Currently associated with KM Paramedical Institute, I specialize in high-stakes academic preparation for medical and engineering aspirants.\n​My expertise spans professional paramedical subjects like Pharmacology and Zoology, as well as rigorous coaching for NEET, MHT-CET, and JEE. I employ a result-oriented teaching methodology, limiting intake to 10 students per month to ensure personalized mentorship, conceptual depth, and intensive practice required for national-level competitive exams.\n​Educational & Coaching Expertise\n​NEET & MHT-CET Specialist: Comrehensive Biology coaching focusing on NCERT mastery, high-weightage topics (Genetics, Human Physiology, Ecology), and MCQ-solving techniques.\n​Paramedical Instruction: Expert teaching in Zoology and Pharmacology, bridging the gap between theory and medical application.\n​Strategic Mentorship: Dedicated focus on small batches to track individual progress and improve exam performance.\n​Current Affiliation & Experience\n​Medical Educator | KM Paramedical Institute Dahanu, Maharashtra * Duration: 3 Years\n​Key Responsibilities: Curriculum development for paramedical students and specialized coaching for competitive exams (NEET/CET).",
       "ratePerYear": 4000,
       "plusAmount": 4000,
       "proAmount": 10000,
@@ -4936,7 +4936,7 @@
       "numberOfRatings": 0,
       "photoUrl": "https://storage.googleapis.com/procounsellor-71824.firebasestorage.app/counsellors/9322149557/1772986741667photo.jpg",
       "organisationName": "Disha Educare Institute",
-      "description": "Disha Educare – Admission Guidance & Career Counselling Center\n\nAt Disha Educare, we are committed to guiding students towards the right academic and career paths. Under the guidance of Dr. Dhananjay Khanke, we provide professional admission guidance and career counselling to help students make confident decisions about their future.\n\nWe specialize in counselling and admission support for Medical, Engineering, and Pharmacy fields. Our expertise includes guidance for competitive exams such as NEET, MHT-CET, and IIT-JEE, along with admissions for courses like MBBS, BAMS, BHMS, Engineering, and Pharmacy.\n\nAt our center, we believe that every student has unique potential. To help students understand their strengths and interests better, we also conduct Psychometric Tests, which scientifically assess a student’s abilities, personality, and career suitability. This helps students and parents choose the most suitable career path.\n\nOur goal is to provide honest guidance, clear direction, and complete admission support, ensuring that students can secure admissions in the right colleges and build successful careers.\n\nCounsellor: Dr. Dhananjay Khanke\n📞 Mobile: 9322149557\n📧 Email: dishaeducare7@gmail.com",
+      "description": "Disha Educare – Admission Guidance & Career Counselling Center\n\nAt Disha Educare, we are committed to guiding students towards the right academic and career paths. Under the guidance of Dr. Dhananjay Khanke, we provide professional admission guidance and career counselling to help students make confident decisions about their future.\n\nWe specialize in counselling and admission support for Medical, Engineering, and Pharmacy fields. Our expertise includes guidance for competitive exams such as NEET, MHT-CET, and IIT-JEE, along with admissions for courses like MBBS, BAMS, BHMS, Engineering, and Pharmacy.\n\nAt our center, we believe that every student has unique potential. To help students understand their strengths and interests better, we also conduct Psychometric Tests, which scientifically assess a student’s abilities, personality, and career suitability. This helps students and parents choose the most suitable career path.\n\nOur goal is to provide honest guidance, clear direction, and complete admission support, ensuring that students can secure admissions in the right colleges and build successful careers.\n\nCounsellor: Dr. Dhananjay Khanke",
       "ratePerYear": 10000,
       "plusAmount": 10000,
       "proAmount": 50000,
@@ -5895,7 +5895,7 @@
           "applicationProcess": "Apply via institution/department or as per sponsor notification."
         }
       ],
-      "popularityCount": 1197,
+      "popularityCount": 1257,
       "nirfOverallRank": "ranked 101-150 band (Engineering, NIRF 2023)",
       "accreditation": "AICTE, NBA, NAAC",
       "establishedYear": "1887",
@@ -6063,7 +6063,7 @@
           "applicationProcess": "The committee identifies candidates with exceptional entrance exam scores or academic backgrounds and may offer a scholarship as an incentive to join. This decision is part of their evaluation of your admission application"
         }
       ],
-      "popularityCount": 985,
+      "popularityCount": 1057,
       "nirfOverallRank": "46th in the Management Category by NIRF (2023)",
       "accreditation": "NAAC, AICTE",
       "establishedYear": "1999",
@@ -6243,8 +6243,8 @@
           "applicationProcess": "As per sponsor/dept. guidelines; announced to students each academic year."
         }
       ],
-      "popularityCount": 890,
-      "nirfOverallRank": "ranked 73rd (Engineering, NIRF 2023)",
+      "popularityCount": 945,
+      "nirfOverallRank": "ranked 90th (Engineering, NIRF 2025)",
       "accreditation": "AICTE, NBA, NAAC, UGC",
       "establishedYear": "1854",
       "events": [
@@ -6287,7 +6287,7 @@
       },
       "prospectus": "",
       "logoUrl": "https://storage.googleapis.com/procounsellor-71824.firebasestorage.app/college/CEP_PUNE/logo/CEP_PUNE_logo_20250829_102026_coep.png",
-      "collegeName": "College of Engineering Pune",
+      "collegeName": "COEP Technological University",
       "importantDates": [
         {
           "importantDateId": 1,
@@ -6340,8 +6340,8 @@
       "universityAffiliatedTo": "COEP Technological University (State Public University, Autonomous)",
       "contactPhone": "020-25507000",
       "updated": {
-        "seconds": 1756540597,
-        "nanos": 82086000
+        "seconds": 1797757940,
+        "nanos": 484000000
       }
     },
     "SJIMR_MUMBAI": {
@@ -6392,7 +6392,7 @@
           "applicationProcess": "Guidelines circulated; award based on merit and need"
         }
       ],
-      "popularityCount": 474,
+      "popularityCount": 520,
       "nirfOverallRank": "20th in the Management Category by NIRF (2024)",
       "accreditation": "AACSB, AMBA, EQUIS",
       "establishedYear": "1981",
@@ -6575,7 +6575,7 @@
           "applicationProcess": "Apply on Maharashtra DTE website and college office."
         }
       ],
-      "popularityCount": 442,
+      "popularityCount": 492,
       "nirfOverallRank": "41st in Engineering by NIRF (2023)",
       "accreditation": "AICTE, UGC, NBA, NIRF",
       "establishedYear": "1960",
@@ -6732,7 +6732,7 @@
           "applicationProcess": "Application and supporting documents required during admissions."
         }
       ],
-      "popularityCount": 431,
+      "popularityCount": 485,
       "nirfOverallRank": "NA",
       "accreditation": "AICTE, NAAC, NBA",
       "establishedYear": "2021",
@@ -6867,7 +6867,7 @@
           "applicationProcess": "Apply through the Maharashtra state scholarship portal after admission."
         }
       ],
-      "popularityCount": 372,
+      "popularityCount": 423,
       "nirfOverallRank": "101-150 band (Engineering, 2023)",
       "accreditation": "NAAC (A), NBA, AICTE",
       "establishedYear": "1991",
@@ -7018,7 +7018,7 @@
           "applicationProcess": "Automatic/department nomination each academic year."
         }
       ],
-      "popularityCount": 419,
+      "popularityCount": 474,
       "nirfOverallRank": "151-200 band (Engineering, NIRF 2023)",
       "accreditation": "AICTE, NAAC, NBA",
       "establishedYear": "2005",
@@ -7129,7 +7129,7 @@
         "AICTE"
       ],
       "scholarships": [],
-      "popularityCount": 364,
+      "popularityCount": 411,
       "nirfOverallRank": "NA",
       "accreditation": "NA",
       "establishedYear": "1994",
@@ -7209,7 +7209,7 @@
           "applicationProcess": "Apply through government scholarship portals after admission."
         }
       ],
-      "popularityCount": 482,
+      "popularityCount": 553,
       "nirfOverallRank": "101-150 band (Engineering, 2023)",
       "accreditation": "NAAC (A+), NBA, AICTE",
       "establishedYear": "1994",
@@ -7347,7 +7347,7 @@
           "applicationProcess": "Apply through MahaDBT scholarship portal after admission."
         }
       ],
-      "popularityCount": 475,
+      "popularityCount": 524,
       "nirfOverallRank": "201-250 band (Engineering, 2023)",
       "accreditation": "NAAC (A), NBA, AICTE",
       "establishedYear": "1983",
@@ -7489,7 +7489,7 @@
           "applicationProcess": "Apply through government portals and validate with institute."
         }
       ],
-      "popularityCount": 357,
+      "popularityCount": 403,
       "nirfOverallRank": "13th (Management Category, 2024)",
       "accreditation": "NAAC, NBA, AICTE",
       "establishedYear": "1978",
@@ -7624,7 +7624,7 @@
           "applicationProcess": "Apply online through the state/national scholarship portals with required documentation."
         }
       ],
-      "popularityCount": 366,
+      "popularityCount": 423,
       "nirfOverallRank": "130th by NIRF",
       "accreditation": "NBA, NAAC (A+), AICTE",
       "establishedYear": "1996",
@@ -7759,7 +7759,7 @@
           "applicationProcess": "Shortlisted and selected by institute committee based on performance."
         }
       ],
-      "popularityCount": 367,
+      "popularityCount": 413,
       "nirfOverallRank": "6th (IIRF, 2025)",
       "accreditation": "AICTE, NAAC",
       "establishedYear": "1965",
@@ -7905,7 +7905,7 @@
           "applicationProcess": "Apply as per notification each academic year."
         }
       ],
-      "popularityCount": 370,
+      "popularityCount": 423,
       "nirfOverallRank": "Ranked in 101–150 band (Engineering, NIRF 2023)",
       "accreditation": "AICTE, NAAC, NBA",
       "establishedYear": "1994",
@@ -8066,7 +8066,7 @@
           "applicationProcess": "Automatic or application through student portal."
         }
       ],
-      "popularityCount": 353,
+      "popularityCount": 399,
       "nirfOverallRank": "10th (Management, 2024)",
       "accreditation": "AMBA, AACSB, NBA",
       "establishedYear": "1995",
@@ -8201,7 +8201,7 @@
           "applicationProcess": "Apply through national/state government portals after admission."
         }
       ],
-      "popularityCount": 398,
+      "popularityCount": 448,
       "nirfOverallRank": "101-150 band (Engineering, 2023)",
       "accreditation": "NAAC (A+), AICTE",
       "establishedYear": "2006",
@@ -8329,7 +8329,7 @@
           "applicationProcess": "Automatic or via institute/centralized portal as notified."
         }
       ],
-      "popularityCount": 335,
+      "popularityCount": 381,
       "nirfOverallRank": "31st (University Rankings, 2024)",
       "accreditation": "NAAC, NBA, AICTE",
       "establishedYear": "1993",
@@ -8455,7 +8455,7 @@
           "applicationProcess": "Scholarship applications are processed during the first year of the program.\nSelection is done through an internal process by the institute."
         }
       ],
-      "popularityCount": 331,
+      "popularityCount": 377,
       "nirfOverallRank": "31st (Management, 2024)",
       "accreditation": "NAAC, AICTE",
       "establishedYear": "1963",
@@ -8600,7 +8600,7 @@
           "applicationProcess": "Via sponsor/department each year."
         }
       ],
-      "popularityCount": 335,
+      "popularityCount": 385,
       "nirfOverallRank": "5th in Pharmacy, 25th in Engineering by NIRF (2023)",
       "accreditation": "UGC, AICTE, NBA, NAAC",
       "establishedYear": "1933",
@@ -8765,7 +8765,7 @@
           "applicationProcess": "Application via relevant government scholarship portal and college verification."
         }
       ],
-      "popularityCount": 340,
+      "popularityCount": 386,
       "nirfOverallRank": "21st (Management category, 2024)",
       "accreditation": "AICTE, NBA",
       "establishedYear": "2017",
@@ -8900,7 +8900,7 @@
           "applicationProcess": "Students must submit financial documents for review by the TISS Financial Aid Committee."
         }
       ],
-      "popularityCount": 329,
+      "popularityCount": 375,
       "nirfOverallRank": "58th (Universities, 2024)",
       "accreditation": "NAAC, UGC",
       "establishedYear": "1936",
@@ -9042,7 +9042,7 @@
           "applicationProcess": "Apply through institute's scholarship portal with required documents after securing admission."
         }
       ],
-      "popularityCount": 331,
+      "popularityCount": 377,
       "nirfOverallRank": "63rd (Management Category, 2024)",
       "accreditation": "NBA, NAAC, AACSB (Member), AICTE",
       "establishedYear": "1981",
@@ -9170,7 +9170,7 @@
           "applicationProcess": "Eligible students may apply post-admission through the student portal; selection is based on academic and financial documents."
         }
       ],
-      "popularityCount": 377,
+      "popularityCount": 423,
       "nirfOverallRank": "73rd (Management Category, 2023)",
       "accreditation": "NBA, NAAC, AACSB (Membership), AICTE",
       "establishedYear": "1977",
@@ -9344,7 +9344,7 @@
           "applicationProcess": "Apply during admissions; shortlisting by committee based on profile and interactions."
         }
       ],
-      "popularityCount": 326,
+      "popularityCount": 376,
       "nirfOverallRank": "78th (IIRF Ranking, 2024)",
       "accreditation": "AICTE",
       "establishedYear": "2000",
@@ -9515,7 +9515,7 @@
           "applicationProcess": "Awarded automatically based on academic records."
         }
       ],
-      "popularityCount": 335,
+      "popularityCount": 386,
       "nirfOverallRank": "19th (Management Category, 2021)",
       "accreditation": "AICTE, NAAC, UGC, NBA",
       "establishedYear": "1971",

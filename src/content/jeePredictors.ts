@@ -94,7 +94,7 @@ export const JEE_COLLEGE_PREDICTOR: JeeToolCopy = {
   title: `JEE Main College Predictor ${Y} by Rank & Percentile`,
   description: `Free JEE Main college predictor for ${Y}. Enter your marks or percentile, category, home state and seat pool to see the NITs and IIITs in reach.`,
   h1: `JEE Main College Predictor ${Y}`,
-  lead: "Enter your JEE Main marks or percentile with your category, home state and seat pool. You get the NITs, IIITs and GFTIs your rank reached in JoSAA 2026, with each one's closing rank, quota and your chance. Cut-offs change every year, so treat the list as a guide.",
+  lead: "This predictor lists the NITs, IIITs and GFTIs your JEE Main rank reached in JoSAA 2026, with each one's closing rank, quota and your chance. Enter your marks or percentile, category, home state and seat pool. Cut-offs change every year, so treat the list as a guide.",
   how: [
     {
       heading: "How the college predictor works",

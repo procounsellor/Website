@@ -20,7 +20,9 @@
 
 import fs from "node:fs/promises";
 import path from "node:path";
-import { dropRuntimeModulePreloads, moveQueryStateToBodyEnd, shieldEmails } from "./prerender-html-perf.mjs";
+import { readFileSync } from "node:fs";
+import { addImageDimensions, dropRuntimeModulePreloads, moveQueryStateToBodyEnd, shieldEmails } from "./prerender-html-perf.mjs";
+import { imageSize } from "./image-size.mjs";
 
 const DIST = path.resolve(process.cwd(), "dist");
 
@@ -69,8 +71,25 @@ function slashInternalLinks(html, served) {
   return { html: out, count };
 }
 
+const sizes = new Map();
+/** Pixel size of a built file such as "/logo.svg", read once per file; null when it is not a readable image. */
+function sizeOfBuilt(src) {
+  if (sizes.has(src)) return sizes.get(src);
+  let size = null;
+  try {
+    const rel = decodeURIComponent(src).replace(/^\/+/, "");
+    const file = path.resolve(DIST, rel);
+    if (file.startsWith(DIST + path.sep)) size = imageSize(readFileSync(file), path.extname(file).slice(1).toLowerCase());
+  } catch {
+    size = null;
+  }
+  sizes.set(src, size);
+  return size;
+}
+
 async function main() {
   let files = 0;
+  let sized = 0;
   let stamped = 0;
   let slashed = 0;
   let statesMoved = 0;
@@ -103,6 +122,9 @@ async function main() {
     const preloads = dropRuntimeModulePreloads(html);
     html = preloads.html;
     preloadsDropped += preloads.count;
+    const dims = addImageDimensions(html, sizeOfBuilt);
+    html = dims.html;
+    sized += dims.count;
 
     if (html !== original) {
       await fs.writeFile(file, html, "utf8");
@@ -110,7 +132,7 @@ async function main() {
     }
   }
 
-  console.log(`[prerender-seo] Tagged ${stamped} prerendered SEO tags across ${files} prerendered pages; pointed ${slashed} internal links at their served (trailing-slash) URL; moved ${statesMoved} query-state scripts to the end of <body>; kept the email addresses of ${emailsShielded} pages out of Cloudflare email obfuscation; dropped ${preloadsDropped} runtime modulepreloads.`);
+  console.log(`[prerender-seo] Tagged ${stamped} prerendered SEO tags across ${files} prerendered pages; pointed ${slashed} internal links at their served (trailing-slash) URL; moved ${statesMoved} query-state scripts to the end of <body>; kept the email addresses of ${emailsShielded} pages out of Cloudflare email obfuscation; dropped ${preloadsDropped} runtime modulepreloads; gave ${sized} images their width and height.`);
 }
 
 main().catch((error) => {

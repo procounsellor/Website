@@ -12,6 +12,7 @@ import {
   MinimumsCaveat,
   PageShell,
   RelatedMbaPages,
+  AfterResultReading,
   Section,
   SourcesList,
   TableWrap,
@@ -368,6 +369,7 @@ export default function IimShortlistingCollege() {
 
           <MbaToolsNav />
 
+          <AfterResultReading current={path} />
           <RelatedMbaPages current={path} />
 
           <MbaConversion intent={`${name} shortlisting criteria enquiry`} formId="iim_shortlisting_criteria_college" />

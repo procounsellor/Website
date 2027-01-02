@@ -73,6 +73,8 @@ export function RevampCounselorProfileCard({
         <div className="relative shrink-0">
           <img loading="lazy" decoding="async"
             {...thumbImgProps(imageUrl, 120)}
+            width={119}
+            height={119}
             alt={fullName}
             className="w-[96px] h-[96px] sm:w-[119px] sm:h-[119px] rounded-[8px] border border-[#EFEFEF] object-cover"
           />

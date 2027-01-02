@@ -29,7 +29,7 @@ export const NEXT_EXAM: Record<ExamKey, { name: string; date: string | null }> =
 export const JEE_SESSION1 = { start: "2027-01-20", end: "2027-01-28", label: "20–24 & 28 Jan", long: "20, 21, 22, 23, 24 and 28 January 2027" };
 
 /** When EXAM_DATES was last checked against the official exam websites. */
-export const EXAM_DATES_CHECKED = { iso: "2026-12-14", label: "14 Dec 2026" };
+export const EXAM_DATES_CHECKED = { iso: "2026-12-30", label: "30 Dec 2026" };
 
 export interface ExamDate {
   name: string;
@@ -55,7 +55,7 @@ export interface ExamDate {
  */
 export const EXAM_DATES: ExamDate[] = [
   { name: "CAT 2026", stream: "mba", short: "Sun, 29 Nov", long: "Sunday, 29 November 2026", start: "2026-11-29", end: "2026-11-29", body: "IIMs (conducted by IIM Indore)", site: "https://iimcat.ac.in", to: "/mba-entrance-exams/cat" },
-  { name: "NMAT", stream: "mba", short: "Window till 20 Dec", long: "Testing window open till 20 December 2026", start: null, end: "2026-12-20", body: "GMAC", site: "https://www.mba.com/exams/nmat", to: "/mba-entrance-exams/nmat" },
+  { name: "NMAT", stream: "mba", short: "Window till 20 Dec", long: "Testing window up to 20 December 2026", start: null, end: "2026-12-20", body: "GMAC", site: "https://www.mba.com/exams/nmat", to: "/mba-entrance-exams/nmat" },
   { name: "SNAP 2026", stream: "mba", short: "13, 19 & 26 Dec", long: "13, 19 and 26 December 2026", start: "2026-12-13", end: "2026-12-26", body: "Symbiosis International University", site: "https://www.snaptest.org/", to: "/mba-entrance-exams/snap" },
   { name: "XAT 2027", stream: "mba", short: "Sun, 3 Jan", long: "Sunday, 3 January 2027", start: "2027-01-03", end: "2027-01-03", body: "XLRI Jamshedpur", site: "https://xatonline.in/", to: "/mba-entrance-exams/xat" },
   // NTA public notice of 23 Nov 2026 (cmat.nta.nic.in): CMAT 2027 on 11 Feb 2027, applications until

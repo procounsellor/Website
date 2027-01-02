@@ -412,6 +412,30 @@ export function RelatedMbaPages({ current }: { current: string }) {
   );
 }
 
+/** Guides for the weeks after the CAT result, linked from the result and per-IIM pages. Unpublished ones drop out. */
+const AFTER_RESULT_READING: LinkItem[] = [
+  { to: "/mba-resources/good-cat-percentile", label: "What is a good CAT percentile?" },
+  { to: "/mba-resources/how-to-get-into-iim", label: "How to get into an IIM" },
+  { to: "/mba-resources/iim-calls-with-low-academics", label: "IIM calls with low academics" },
+  { to: "/mba-resources/iim-cap-2027", label: "IIM CAP 2027 explained" },
+  { to: MBA_PATHS.admissionChanges, label: "CAT 2026 admission changes" },
+  { to: "/mba-resources/mba-admission-process", label: "MBA admission process" },
+  { to: "/mba-resources/mba-scholarships", label: "MBA scholarships" },
+];
+
+export function AfterResultReading({ current }: { current: string }) {
+  const items = AFTER_RESULT_READING.filter((r) => r.to !== current && isPublished(r.to));
+  if (items.length === 0) return null;
+  return (
+    <section aria-labelledby="after-result-reading" className="mt-10">
+      <h2 id="after-result-reading" className="mb-3 font-[Poppins] text-[17px] font-semibold text-slate-900">
+        Read next after your CAT result
+      </h2>
+      <LinkChips label="Guides for after the CAT result" items={items} />
+    </section>
+  );
+}
+
 export function TableWrap({ children, caption, fit = false }: { children: ReactNode; caption?: string; fit?: boolean }) {
   // Wide data tables keep a 640px minimum and scroll sideways on phones; label/value
   // tables (fit) wrap to the screen instead, so nothing is cut off.

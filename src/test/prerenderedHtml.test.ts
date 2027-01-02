@@ -21,7 +21,7 @@ const REVIEWED_URLS = [
   "college-details/SPIT_MUMBAI",
   "college-details/VJTI_MUMBAI",
   "college-details/DJSCE_MUMBAI",
-  "admissions/deadlines/aeee_2026_phase_2_examination",
+  // No deadline detail page: a deadline page turns noindex by design once its date has passed.
 ];
 
 // A 200 that says any of these is a soft 404.

@@ -77,6 +77,31 @@ export function metricWords(metric: CutoffMetric): { noun: string; your: string 
   return { noun: metric, your: metric };
 }
 
+/** "MBA colleges" → "MBA Colleges", "IITs" stays: for titles. */
+const titleWords = (s: string) => s.replace(/\b([a-z])/g, (c) => c.toUpperCase());
+
+/** 67 → "67"; 99.9618138 → "99.96"; 956.2602 out of 1000 → "956.26 out of 1000". */
+function figureText(metric: CutoffMetric, value: number, maxScore?: number | null): string {
+  const n = Number.isInteger(value) ? value.toLocaleString("en-IN") : String(Math.floor(value * 100) / 100);
+  if (metric === "percentile") return `${n} percentile`;
+  if (metric === "rank") return `rank ${n}`;
+  return maxScore ? `${n} out of ${maxScore}` : `${n} marks`;
+}
+
+/** One real figure from the data for the lead: the most sought-after course's cut-off. */
+function leadFigure(data: ExamPredictorData): string {
+  const t = data.top?.[0];
+  if (!t) return "";
+  const what = `${t.course} at ${t.college}`;
+  const value = figureText(data.metric, t.cutoff, t.maxScore);
+  const cat = data.defaultCategory;
+  if (t.kind === "closing") {
+    const when = data.mixedYears ? "in the latest published round" : `in ${[data.year, data.round].filter(Boolean).join(", ")}`;
+    return `${what[0].toUpperCase()}${what.slice(1)} closed at ${value} (${cat}) ${when}.`;
+  }
+  return `The published minimum for ${what} is ${value} (${cat}).`;
+}
+
 export function examPredictorCopy(config: ExamPredictorConfig, data: ExamPredictorData) {
   const { exam, collegesWord, counselling } = config;
   const { metric } = data;
@@ -90,11 +115,13 @@ export function examPredictorCopy(config: ExamPredictorConfig, data: ExamPredict
   return {
     path: examPredictorPath(config.slug),
     name: `${exam} College Predictor`,
-    title: `${exam} College Predictor: ${collegesWord} by ${metric[0].toUpperCase()}${metric.slice(1)}`,
+    title: `${exam} College Predictor ${data.mixedYears ? "" : `${data.year} `}: ${titleWords(collegesWord)} by ${metric[0].toUpperCase()}${metric.slice(1)}`.replace(" :", ":"),
     description: `Free ${exam} college predictor. Enter your ${metric}${has} to see the ${collegesWord} within reach, from the official ${from} ${figure} of ${data.colleges} institutes.`,
     keywords: `${exam} college predictor, ${exam} ${metric} predictor, ${exam} cut off, ${collegesWord} by ${exam} ${metric}`,
     h1: `${exam} College Predictor`,
-    lead: `Enter your ${exam} ${metric}${has} to see which ${collegesWord} you can aim for. Results use the official ${figure} of ${data.colleges} institutes.`,
+    // Answer-first: the real figure, then what the tool does with yours.
+    lead: `${leadFigure(data)} Enter your ${exam} ${metric}${has} to see which ${collegesWord} you can aim for, from the official ${figure} of ${data.colleges} institutes.`.trim(),
+    dateModified: data.retrievedAt,
     sourceLine: `Based on ${from} ${figure}${data.round ? `, ${data.round}` : ""}.`,
     tableTitle: `${exam} ${figure} at the most sought-after ${collegesWord}`,
     tableIntro: `${data.defaultCategory} category, ${when}. ${mixed ? `A cut-off is either the last ${metric} admitted or the lowest one considered` : closing ? `The closing ${metric} is the last one admitted` : `The minimum ${metric} is the lowest one considered`}; each institute's hardest course to get is shown.${config.tableNote ? ` ${config.tableNote}` : ""}`,

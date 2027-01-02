@@ -26,6 +26,17 @@ const linkClass = "underline decoration-dotted underline-offset-2 hover:text-[#2
 
 /** "Official document ↗ · archived copy we read ↗" for one source. */
 export function ArchiveSourceLinks({ source, label = "Official document" }: { source: ArchivedSource; label?: string }) {
+  if (source.offlineSince && source.archiveUrl) {
+    return (
+      <span className="text-[12px] leading-5 text-slate-500">
+        <a href={source.archiveUrl} target="_blank" rel="noopener noreferrer" title={`Archived copy of: ${source.title}`} className={`wrap-anywhere ${linkClass}`}>
+          {label} (archived copy)
+          <ExternalLink className="ml-0.5 inline h-3 w-3 align-[-1px]" aria-hidden />
+        </a>
+        {" · "}no longer on the IIM&rsquo;s site (checked {formatDay(source.offlineSince)})
+      </span>
+    );
+  }
   return (
     <span className="text-[12px] leading-5 text-slate-500">
       <a href={source.url} target="_blank" rel="noopener noreferrer" title={source.title} className={`wrap-anywhere ${linkClass}`}>

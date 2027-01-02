@@ -245,8 +245,8 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
         "sectionOrderLocked": true,
         "source": {
           "kind": "official",
-          "title": "Media Release for Common Admission Test 2022 (CAT 2022), CAT Centre IIM Bangalore, 21 Dec 2022",
-          "url": "https://cdn.digialm.com/per/g01/pub/756/ASM/WebPortal/19/PDF/Media_Release_CAT_2022_21st_Dec_2022_v1.pdf",
+          "title": "Media Release for Common Admission Test 2022 (CAT 2022), CAT Centre IIM Bangalore, 21 Dec 2022 (Internet Archive copy: no longer on the CAT website)",
+          "url": "https://web.archive.org/web/20221223215121/https://cdn.digialm.com/per/g01/pub/756/ASM/WebPortal/19/PDF/Media_Release_CAT_2022_21st_Dec_2022_v1.pdf",
           "year": 2022,
           "retrievedAt": "2026-11-13"
         }
@@ -475,8 +475,8 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
         "sectionOrderLocked": true,
         "source": {
           "kind": "official",
-          "title": "Media Release for CAT 2017, IIM Lucknow, 29 Jul 2017",
-          "url": "https://iimcat.ac.in/per/g01/pub/756/ASM/WebPortal/1/PDF/CAT-2017_MediaRelease.pdf",
+          "title": "Media Release for CAT 2017, IIM Lucknow, 29 Jul 2017 (Internet Archive copy: no longer on the CAT website)",
+          "url": "https://web.archive.org/web/20240229060856/https://iimcat.ac.in/per/g01/pub/756/ASM/WebPortal/1/PDF/CAT-2017_MediaRelease.pdf",
           "year": 2017,
           "retrievedAt": "2026-11-13"
         }
@@ -19726,7 +19726,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       "facts": [
         {
           "label": "Exam cycle",
-          "value": "MAT December 2026 (upcoming session: PBT 20 Dec 2026, CBT 27 Dec 2026)",
+          "value": "MAT December 2026 (sessions: PBT 20 Dec 2026, CBT 27 Dec 2026)",
           "note": null,
           "tentative": false,
           "source": {
@@ -38216,7 +38216,7 @@ export const MBA_SNAPSHOT: MbaSnapshot = {
       ]
     }
   ],
-  "verificationAsOf": "2026-12-21",
+  "verificationAsOf": "2027-01-02",
   "capMeta": {
     "title": "Cut Off Merit for Maharashtra & Minority Seats CAP Round-I for Admission to First Year of Two Years Full Time Post Graduate Degree Course in Management viz . MBA/MMS for the Academic Year 2026-27.",
     "round": "CAP Round I",

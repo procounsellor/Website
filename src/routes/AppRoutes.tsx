@@ -54,6 +54,7 @@ const TestGroupDetails = lazy(() =>
 const CollegeDetailsPageNew = lazy(() => import('@/pages/CollegeDetailsPage'));
 const TestGroupCardDetails = lazy(() => import('@/components/Revamp/courses/TestGroupDetails'));
 const RevampAbout = lazy(() => import('@/components/Revamp/about/RevampAbout'));
+const MethodologyPage = lazy(() => import('@/pages/Methodology'));
 // Lazy like every other page: eager, it put the home page and its data
 // (counsellor snapshot, college cards, exam lists) into the entry chunk that
 // every page downloads. The prerendered home page lists this chunk as a
@@ -520,6 +521,7 @@ export default function AppRoutes() {
 
                         {/* Info / Static Pages */}
                         <Route path="/about" element={<RevampAbout />} />
+                        <Route path="/methodology" element={<MethodologyPage />} />
                         <Route path="/contact" element={<ContactPage />} />
                         <Route path="/privacy-policy" element={<PrivacyPolicyPage />} />
                         <Route path="/terms" element={<TermsPage />} />

@@ -1,3 +1,4 @@
+import { realRating } from "@/lib/counsellorRating";
 import { LeadParagraphs } from "@/lib/splitLead";
 import AfterCatLinks from "@/components/mba-public/AfterCatLinks";
 import { ORGANIZATION_REF } from "@/lib/organizationSchema";
@@ -88,7 +89,7 @@ export default function CounsellingCategoryPage({ slug: slugProp }: { slug?: str
     return COUNSELLORS_SNAPSHOT_LIST.filter((c) =>
       (c.expertise || []).some((e) => wanted.has((e || "").toLowerCase())),
     )
-      .sort((a, b) => (b.rating || 0) - (a.rating || 0))
+      .sort((a, b) => realRating(b) - realRating(a))
       .slice(0, 6);
   }, [category]);
 
@@ -365,10 +366,10 @@ export default function CounsellingCategoryPage({ slug: slugProp }: { slug?: str
                       </div>
                     </div>
                     <div className="mt-3 flex flex-wrap items-center gap-3 text-xs text-gray-600">
-                      {(c.rating || 0) > 0 && (
+                      {realRating(c) > 0 && (
                         <span className="inline-flex items-center gap-1 font-semibold text-amber-600">
                           <Star className="h-3.5 w-3.5 fill-amber-500 text-amber-500" />
-                          {(c.rating || 0).toFixed(1)}
+                          {realRating(c).toFixed(1)}
                         </span>
                       )}
                       {exp && (

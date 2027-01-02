@@ -27,6 +27,7 @@ import {
   type SortKey,
   type StreamFilter,
 } from "@/lib/collegeDirectory";
+import { faqPageJsonLd } from "@/components/common/FaqSection";
 
 /**
  * /colleges: one searchable directory of every college on ProCounsel (the
@@ -221,6 +222,8 @@ export default function CollegesPage() {
         .sort((a, b) => a.shortName.localeCompare(b.shortName))
         .map((c, i) => ({ "@type": "ListItem", position: i + 1, name: c.name, url: absoluteUrl(c.href) })),
     },
+    // The FAQs shown in the guide below, from the same list.
+    faqPageJsonLd((collegesGuide.faqs ?? []).map((f) => ({ q: f.question, a: f.answer }))),
   ];
 
   const partnersShown = showAllPartners ? partners : partners.slice(0, PARTNERS_SHOWN);
